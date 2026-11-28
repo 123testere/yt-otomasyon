@@ -1023,7 +1023,8 @@
           6
         ],
         "shortsSaat": "14:00"
-      }
+      },
+      "v4Bekleme": false
     },
     "brief": {
       "format": "belgesel",
@@ -1107,26 +1108,7 @@
       "Simidin ortası neden delik? Evliya Çelebi’ye göre 1630'larda İstanbul’da 70 simit fırını vardı",
       "Ayakkabı bağcığının ucundaki o küçük plastiğin bir adı var: aglet."
     ],
-    "oylamalar": [
-      {
-        "kaynak": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
-        "baslik": "Plastik Saat İsviçre'yi Nasıl Kurtardı? | Markaların Hikâyesi 6",
-        "a": "Saat",
-        "b": "Toka",
-        "oyA": 0,
-        "oyB": 0,
-        "yayin": "2026-11-24T15:00:00.000Z"
-      },
-      {
-        "kaynak": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_short1",
-        "baslik": "Romalılar Neden Yüz Binlerce Çiviyi Toprağa Gömdü?",
-        "a": "Kibrit",
-        "b": "Ayna",
-        "oyA": 0,
-        "oyB": 0,
-        "yayin": "2026-11-24T16:00:00.000Z"
-      }
-    ]
+    "oylamalar": []
   },
   {
     "id": "UCxWquu5-pogg4RKdmpKkawQ",
