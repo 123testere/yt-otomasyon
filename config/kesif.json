@@ -1,4 +1,725 @@
 {
-  "guncellendi": "2026-11-21T22:18:50.143Z",
-  "adaylar": []
+  "guncellendi": "2026-11-28T22:55:29.859Z",
+  "adaylar": [
+    {
+      "sira": 1,
+      "id": "UCV03SRZXJEz-hchIAogeJOg",
+      "ad": "Claude",
+      "ulke": null,
+      "dil": "en",
+      "arama": "whiteboard animation story",
+      "acilis": "2026-01-22T16:44:50.349111Z",
+      "yasGun": 310,
+      "abone": 789000,
+      "izlenme": 376038781,
+      "videoSayisi": 256,
+      "gunlukIzlenme": 1212022,
+      "avatar": "https://yt3.ggpht.com/_AYZE3VGGjlD8tLScyYLu9jQ_mUQYpCoeUNb4mP1hjGO-xaZr5_X4bhL3Zv9wHdnuU4rnycSTg=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "The AI for problem solvers. Built by Anthropic to be safe, accurate, and secure. Talk to Claude on claude.ai or download the app on desktop & mobile.\n",
+      "enIyi": [
+        {
+          "id": "Gy1jSeSzAhk",
+          "baslik": "Your apps have moved into Claude",
+          "izlenme": 3504916,
+          "sure": 61,
+          "yayin": "2026-11-10T17:26:06Z",
+          "kapak": "https://i.ytimg.com/vi/Gy1jSeSzAhk/hqdefault.jpg",
+          "aciklama": "With interactive connectors, you can now open the full version of a tool inside Claude. Work in Adobe, Atlassian, and Box beside your conversation. Make changes yourself, or ask Claude to make them with you.\n\nIn this video, Claude adds a summary to a launch plan in Confluence, applies a dither effec"
+        },
+        {
+          "id": "vdYynH177h0",
+          "baslik": "Claude Fable 5.2 designs a working voice-assistant hub",
+          "izlenme": 1783180,
+          "sure": 48,
+          "yayin": "2026-11-09T18:57:00Z",
+          "kapak": "https://i.ytimg.com/vi/vdYynH177h0/hqdefault.jpg",
+          "aciklama": "Claude Fable 5.2 designed this voice-assistant hub from a one-paragraph prompt. It laid out the circuit board, modeled the case in CAD and wrote the firmware. Diode Computers then built the board straight from Claude’s design files. It’s an early prototype, one of three devices Claude designed for t"
+        },
+        {
+          "id": "UTubvRLX2j4",
+          "baslik": "Introducing Personal Finance in Claude",
+          "izlenme": 1607451,
+          "sure": 92,
+          "yayin": "2026-11-05T18:00:30Z",
+          "kapak": "https://i.ytimg.com/vi/UTubvRLX2j4/hqdefault.jpg",
+          "aciklama": "Get clear answers to the money questions you’ve never felt comfortable asking. Connect your accounts, and Claude explains your spending, bills, and balances in a way that makes sense.\n\nClaude’s access is read-only. You pick the accounts and can unlink anytime.\n\nNow in beta and rolling out gradually "
+        }
+      ]
+    },
+    {
+      "sira": 2,
+      "id": "UCQS7hQPXKmFokIHCVFpUDJA",
+      "ad": "STICK TO IT",
+      "ulke": "US",
+      "dil": "en",
+      "arama": "stick figure animation story",
+      "acilis": "2026-10-17T12:04:58.630276Z",
+      "yasGun": 42,
+      "abone": 26500,
+      "izlenme": 39564307,
+      "videoSayisi": 44,
+      "gunlukIzlenme": 931983,
+      "avatar": "https://yt3.ggpht.com/TlBo8X6dgkRL5vwIH2BDqKMpJpIMFWhAETLvJRhzwjK5WdiNe3i7MXax_Yl72_XAl_WdkC4gkZY=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "Learn to create these animations ⬇️\n",
+      "enIyi": [
+        {
+          "id": "unihdJSBYCk",
+          "baslik": "Fake Friend vs Real Friend: Who Falls With You? #shorts #viral #stickman",
+          "izlenme": 4530561,
+          "sure": 63,
+          "yayin": "2026-11-10T09:24:06Z",
+          "kapak": "https://i.ytimg.com/vi/unihdJSBYCk/hqdefault.jpg",
+          "aciklama": "A green car, a mud puddle and two very different friends. One wipes your face clean and grins the second you look away. The other laughs so hard he slips and lands in the mud right next to you.\n\nThen four more moments: the breakup, the dropped ice cream, the failed test and the rain. Watch who stays"
+        },
+        {
+          "id": "_3S_gvHBSvA",
+          "baslik": "Overthinker vs Doer: 6 AM Alarm #shorts #viral #stickman",
+          "izlenme": 173864,
+          "sure": 17,
+          "yayin": "2026-11-06T10:11:39Z",
+          "kapak": "https://i.ytimg.com/vi/_3S_gvHBSvA/hqdefault.jpg",
+          "aciklama": "Same alarm. One was out the door with his coffee before the other one even decided whether to snooze.\nWhich one are you? Be honest 👇\n\n#morningroutine #overthinking #relatable #alarm #mindset #stickman #animation #fyp #foryou #viral"
+        },
+        {
+          "id": "eA9SzfbsFFc",
+          "baslik": "Make It Happen, Prove It To Yourself #shorts #motivation #stickman",
+          "izlenme": 169048,
+          "sure": 36,
+          "yayin": "2026-11-21T09:07:18Z",
+          "kapak": "https://i.ytimg.com/vi/eA9SzfbsFFc/hqdefault.jpg",
+          "aciklama": "One deep shaft beats five shallow holes. One bar of gold outweighs a pile of promises. Motivation shows up for two days, discipline shows up for 365. Hard now, easy later. Everybody starts pushing their stone up the hill, only one keeps going. ⛰️\nWhich one are you right now? Tell me below 👇\n\n#short"
+        }
+      ]
+    },
+    {
+      "sira": 3,
+      "id": "UC6SMANr0NH7I8wsHGkF-oKw",
+      "ad": "MapLore",
+      "ulke": null,
+      "dil": "en",
+      "arama": "animated history explained",
+      "acilis": "2026-04-09T15:52:23.966178Z",
+      "yasGun": 233,
+      "abone": 109000,
+      "izlenme": 155554617,
+      "videoSayisi": 76,
+      "gunlukIzlenme": 666776,
+      "avatar": "https://yt3.ggpht.com/Cm4kMu9nm_mObkf_aqZSZcwUpaEYuUkx5GTTit-wgDMKVz5lB7V86IDdFqq5rNyw0OAcsWe4=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "MapLore explores the wars, rivalries, and geopolitical turning points that shaped the modern world. All scripts and animations are 100% original.\n\nHistory looks different depending on where you grew up — and that's exactly what makes it worth discussing. Our content is based on mainstream historical",
+      "enIyi": [
+        {
+          "id": "Jl98B4oyHEI",
+          "baslik": "how did japan, with a huge advantage, lose midway? #history #didyouknow #ww2",
+          "izlenme": 6808605,
+          "sure": 146,
+          "yayin": "2026-10-22T13:42:30Z",
+          "kapak": "https://i.ytimg.com/vi/Jl98B4oyHEI/hqdefault.jpg",
+          "aciklama": "In June 1942, Japan showed up to the Battle of Midway with 200 warships, eight aircraft carriers, and over 600 planes. America had three carriers and knew it was outgunned.\n\nSo how did Japan walk away having lost four of its best carriers in a single morning?\n\nIn this video, we break down exactly wh"
+        },
+        {
+          "id": "cVw8yf8kCe8",
+          "baslik": "How Did Japan's Best Fighter Become Target Practice? #history #ww2 #didyouknow",
+          "izlenme": 4209421,
+          "sure": 166,
+          "yayin": "2026-11-23T12:12:09Z",
+          "kapak": "https://i.ytimg.com/vi/cVw8yf8kCe8/hqdefault.jpg",
+          "aciklama": "When the Pacific War began, Japan's Zero was running circles around the Allies. Just two and a half years later, American pilots were shooting Zeros down so easily that they called it a turkey shoot.\n\nSo how did one of the best fighters in the world become target practice?\n\nIn this short, we break d"
+        },
+        {
+          "id": "b8sRaLO1vlQ",
+          "baslik": "why did japan not invade india during world war 2？ #history #ww2 #didyouknow",
+          "izlenme": 3717010,
+          "sure": 145,
+          "yayin": "2026-10-06T11:55:14Z",
+          "kapak": "https://i.ytimg.com/vi/b8sRaLO1vlQ/hqdefault.jpg",
+          "aciklama": "This video is heavily inspired by the popular history animation YouTube channel Oversimplified!\n\nIn this video, we explore the complete story of Japan's invasion of India in World War Two — why India was never Japan's original target, what changed in 1943, and how a hundred thousand Japanese troops "
+        }
+      ]
+    },
+    {
+      "sira": 4,
+      "id": "UCiW4JYAUQ4n7PrBS-imvUrw",
+      "ad": "~MindForge~",
+      "ulke": "IT",
+      "dil": "en",
+      "arama": "stick figure animation story",
+      "acilis": "2026-10-27T10:47:45.00075Z",
+      "yasGun": 33,
+      "abone": 45100,
+      "izlenme": 20299959,
+      "videoSayisi": 66,
+      "gunlukIzlenme": 624511,
+      "avatar": "https://yt3.ggpht.com/15dR2ZEzoGu-OSZjtyd7wL-lCLmirwNy-5_HkLjcHVriDL1oHRH4PyGzVa1R5Ui1ZGGZDb4zug=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "Your mind knows exactly how to keep you weak.\n\nShort animated stories about ego, dopamine, discipline, and the lies we tell ourselves.\n\nBreak the loop. Become someone else.",
+      "enIyi": [
+        {
+          "id": "cATKc4Ds4Io",
+          "baslik": "He waved every morning… until I stopped looking back💔 #dad #fatherandson #family #emotional #regret",
+          "izlenme": 56066,
+          "sure": 24,
+          "yayin": "2026-11-12T05:08:48Z",
+          "kapak": "https://i.ytimg.com/vi/cATKc4Ds4Io/hqdefault.jpg",
+          "aciklama": "When was the last time you looked back and waved? 👋\nEvery morning, a boy waved at the window. Years later, his dad waved back.\n▫️ Age 5: \"Bye, Dad!\" \"Bye, buddy!\"\n▫️ Rain, snow, falling leaves: every single morning.\n▫️ Age 30: \"…bye, son.\" He didn't turn around.\n▫️ The next morning, the window was "
+        },
+        {
+          "id": "-pslgJO2Mc0",
+          "baslik": "Now it's my turn, Dad. 💔 #sad",
+          "izlenme": 37838,
+          "sure": 26,
+          "yayin": "2026-11-14T18:03:35Z",
+          "kapak": "https://i.ytimg.com/vi/-pslgJO2Mc0/hqdefault.jpg",
+          "aciklama": "Dad drove me home a thousand times. Now it's my turn. 🚗💔\nFollow for more.\n\n#dad #fatherandson #family #emotional #memories #animation #stickman #fyp"
+        },
+        {
+          "id": "TI5dJweOq3E",
+          "baslik": "5 More Minutes, Mom…⏰ #mom #family #childhood #nostalgia #emotional #sad #love #lifelesson #memories",
+          "izlenme": 32825,
+          "sure": 21,
+          "yayin": "2026-11-11T14:23:47Z",
+          "kapak": "https://i.ytimg.com/vi/TI5dJweOq3E/hqdefault.jpg",
+          "aciklama": "Did your mom wake you up every morning?\nEvery day he begged for 5 more minutes. One day nobody came to wake him.\n▫️ Age 7: the alarm, the blanket, the pillow fight\n▫️ Age 9–14: every season, every morning, she opened the curtains\n▫️ Age 16: a warm cup by the bed\n▫️ Years later: no one opens the door"
+        }
+      ]
+    },
+    {
+      "sira": 5,
+      "id": "UCZKQ6gUvPTb4T0vP21s65iw",
+      "ad": " Hikayeni Çizelim",
+      "ulke": "TR",
+      "dil": "tr",
+      "arama": "animasyon hikaye türkçe",
+      "acilis": "2026-10-08T17:25:05.124089Z",
+      "yasGun": 51,
+      "abone": 21700,
+      "izlenme": 16712979,
+      "videoSayisi": 129,
+      "gunlukIzlenme": 326238,
+      "avatar": "https://yt3.ggpht.com/pe7p5obXRNbZRuxRhzLAw40doiliPRh_suiTuhBqOTXsZ2OBx7R0grC5SuOMqBaev4CM5SHcnw=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "  Gerçek hayattan komik, ilginç ve unutulmaz hikayeleri el çizimi animasyonla anlatıyoruz. ✏️\n  Siz anlatın, biz çizelim!\n  Senin de anlatacak bir hikayen mi var? Yorumlara yaz, belki bir sonraki video seninki olur.\n",
+      "enIyi": [
+        {
+          "id": "KYYWpvsoO6Y",
+          "baslik": "Babam Galatasaraylıydı, Ben Gizli Fenerliydim: 6-0'lık Gece Formam Beni Ele Verdi ⚽",
+          "izlenme": 405370,
+          "sure": 84,
+          "yayin": "2026-11-25T14:30:16Z",
+          "kapak": "https://i.ytimg.com/vi/KYYWpvsoO6Y/hqdefault.jpg",
+          "aciklama": "6 Kasım 2002, Kadıköy'de derbi. O gece skor 6-0 olacaktı. Bizim evde bir kural vardı: derbi günü herkes sarı-kırmızı giyerdi, çünkü babam koyu Galatasaraylıydı. Ben de giydim... ama altına, gizlice, lacivert-sarı formamı. Her golde sevincimi bastırdım; öksürdüm, banyoda sessizce zıpladım. Altıncı go"
+        },
+        {
+          "id": "6w1O2JRemck",
+          "baslik": "Eğer Bir Sabah Zombi İstilasına Uyansaydın | Bölüm 1: İlk Sabah Part 2",
+          "izlenme": 107116,
+          "sure": 178,
+          "yayin": "2026-11-23T12:30:20Z",
+          "kapak": "https://i.ytimg.com/vi/6w1O2JRemck/hqdefault.jpg",
+          "aciklama": "Kapı deliğinden bakıyorsun: karşı komşun Nermin teyze. \"Yavrum, aç kapıyı. Bir şey soracağım.\" Ama bir şey yanlış; sesi sanki bir kayıttan geliyor. Emre arıyor: saat altıda Üsküdar İskelesi'nden son tekne kalkacak. Çatıya çıkıyorsun ve İstanbul'u görüyorsun. Karşı çatıdaki adam parmağını dudağına gö"
+        },
+        {
+          "id": "hxsozqkwOm0",
+          "baslik": "Ömer Şanlı: Aspava'da Döner Beklerken Garson Patatesi Önüme Attı 😅",
+          "izlenme": 40908,
+          "sure": 60,
+          "yayin": "2026-11-24T15:00:28Z",
+          "kapak": "https://i.ytimg.com/vi/hxsozqkwOm0/hqdefault.jpg",
+          "aciklama": "Yıllardır herkes Ömer Şanlı'ya Ankara'nın meşhur Aspava'sını anlatıyordu; çekim için Ankara'ya gidince oturdu. Normal bir döner dürüm söyledi; beklerken patates, çiğ köfte, leğende salata geldi. Meğer ikramlar sınırsızmış: patates bitince garson elindeki tabaktan önüne patates attı. \"Abi Allah rızas"
+        }
+      ]
+    },
+    {
+      "sira": 6,
+      "id": "UC2BYd5sPepBtzZpE2x4oA3Q",
+      "ad": "Kurmaca Evren",
+      "ulke": "TR",
+      "dil": "tr",
+      "arama": "animasyon hikaye türkçe",
+      "acilis": "2026-11-14T18:10:46.095758Z",
+      "yasGun": 14,
+      "abone": 2700,
+      "izlenme": 3991502,
+      "videoSayisi": 12,
+      "gunlukIzlenme": 281137,
+      "avatar": "https://yt3.ggpht.com/HNLkItJaqpF5vwsh8J8sjvNP4Qx6xIIKJ6kSpOp4NBh5kEFusl9UdH0rjHsk3lLEwbDDRgH2b0s=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "",
+      "enIyi": [
+        {
+          "id": "jb-uuP8uoxI",
+          "baslik": "Bu Kasabada Herkes Sadece 3 Kere “Hayır” Diyebilir 🙅",
+          "izlenme": 740752,
+          "sure": 112,
+          "yayin": "2026-11-16T11:02:31Z",
+          "kapak": "https://i.ytimg.com/vi/jb-uuP8uoxI/hqdefault.jpg",
+          "aciklama": "Bu kasabada herkesin bileğinde üç nokta var. Her “hayır”da biri söner. Üçü de bitince, ne sorulursa sorulsun cevabın “evet” olur.\nCan’ın tek hakkı kaldı. Annesi ise hiç “hayır” demiyor… Ta ki Bay Sarp kapıyı çalana kadar. 🙅🏠\n\nSen bu kasabada olsan, üç hayırını neye harcardın? 👇\n\n#shorts #hikaye #"
+        },
+        {
+          "id": "BZh56zOOabU",
+          "baslik": "Bu Kasabada Ağlayan Kişinin Gözyaşı Altına Dönüşür 💧",
+          "izlenme": 655759,
+          "sure": 108,
+          "yayin": "2026-11-15T16:26:26Z",
+          "kapak": "https://i.ytimg.com/vi/BZh56zOOabU/hqdefault.jpg",
+          "aciklama": "Bu kasabada ağlayan herkesin gözyaşı altına dönüşür. Bir damla, bir altın. Ama hiç ağlamamış bir çocuk ve sadece gülen babaannesi, kasabanın en değerli şeyini bulur. 💧😄\n\nSen bu kasabada olsan, altın için ağlar mıydın yoksa gülmeyi mi seçerdin? 👇\n\n#shorts #hikaye #animasyon #kurmacaevren"
+        },
+        {
+          "id": "qG_7JkrR-NA",
+          "baslik": "Bu Kasabada Her Söz Verdiğinde Saçın Beyazlar 👴",
+          "izlenme": 554770,
+          "sure": 98,
+          "yayin": "2026-11-17T08:15:27Z",
+          "kapak": "https://i.ytimg.com/vi/qG_7JkrR-NA/hqdefault.jpg",
+          "aciklama": "Bu kasabada her söz verdiğinde saçının bir teli beyazlar. Sözünü tuttuğunda rengi geri gelir.\nKerem 12 yaşında ve saçları bembeyaz. Herkes ona \"Yalancı Kerem\" diyor…\nAma kimse onun her akşam kime söz verdiğini bilmiyor.\n\nSen bu kasabada yaşasaydın, saçın şu an ne renkte olurdu? Yorumlara yaz 👇\n\nHiç"
+        }
+      ]
+    },
+    {
+      "sira": 7,
+      "id": "UC-x-JS9azXYE-Aks8NLt4GA",
+      "ad": "Mp Ghibli Love World ",
+      "ulke": "IN",
+      "dil": "en",
+      "arama": "2d animation storytime",
+      "acilis": "2026-08-04T14:59:26.787221Z",
+      "yasGun": 116,
+      "abone": 73300,
+      "izlenme": 28567256,
+      "videoSayisi": 127,
+      "gunlukIzlenme": 245570,
+      "avatar": "https://yt3.ggpht.com/Lf90aIHRqNw4NUvzwkj4iZuTqmR-9UGjijeIa1ymQPH51qIndDCRSn_0ab4-Osp2zGoXXjlxBw=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "❤️ Welcome to Mp Ghibli Love World! 🌸\n\nStep into a magical world of love, romance, laughter, and emotions! 💕\n\nEnjoy beautiful 2D anime-style stories featuring cute husband-wife romance, caring moments, funny couple comedy, sweet surprises, emotional love stories, and heartwarming Indian daily life",
+      "enIyi": [
+        {
+          "id": "mH3Ni5JqdNI",
+          "baslik": "He Couldn't Survive One Day Without His Wife! ❤️😂 #shorts #husbandwife #trending #viral #couplegoal",
+          "izlenme": 2410929,
+          "sure": 167,
+          "yayin": "2026-11-16T12:32:48Z",
+          "kapak": "https://i.ytimg.com/vi/mH3Ni5JqdNI/hqdefault.jpg",
+          "aciklama": "He Couldn't Survive One Day Without His Wife! ❤️😂 #shorts #husbandwife #trending #viral #couplegoal \n\nVarun drops Riya off at her parents' house (Maika) in the morning, thinking he can easily get through his workday. Just two hours later, he realizes how empty his life feels without her! After nons"
+        },
+        {
+          "id": "_3FKd2sFq_U",
+          "baslik": "Husband Planned A Secret Flight Surprise For His Wife's First Time! ✈️❤️ #shorts #husbandwife #viral",
+          "izlenme": 1091997,
+          "sure": 176,
+          "yayin": "2026-11-17T12:38:13Z",
+          "kapak": "https://i.ytimg.com/vi/_3FKd2sFq_U/hqdefault.jpg",
+          "aciklama": "Husband Planned A Secret Flight Surprise For His Wife's First Time! ✈️❤️ #shorts #husbandwife #viral\n\nWhen Riya insisted on joining Varun on his \"business trip,\" she had no idea he was secretly fulfilling her biggest dream—her very first flight! ✈️❤️ Watch this heartwarming Indian husband-wife roman"
+        },
+        {
+          "id": "-OPH-qAetyc",
+          "baslik": "Husband's Funny Bargaining Prank for Wife's Jhumkas! #shorts #husbandwife #trending #lovestory #ai",
+          "izlenme": 408737,
+          "sure": 169,
+          "yayin": "2026-11-21T10:37:54Z",
+          "kapak": "https://i.ytimg.com/vi/-OPH-qAetyc/hqdefault.jpg",
+          "aciklama": "Husband's Funny Bargaining Prank for Wife's Jhumkas! #shorts #husbandwife #trending #lovestory #ai \n\nWatch this heartwarming and funny Indian husband-wife love story! Riya wants new pearl jhumkas for her saree, and Varun puts on a hilarious bargaining show at the market—only to surprise her with the"
+        }
+      ]
+    },
+    {
+      "sira": 8,
+      "id": "UCa3SumhkKZRz6KymwxpZsPg",
+      "ad": "AniMoney",
+      "ulke": null,
+      "dil": "en",
+      "arama": "animated documentary",
+      "acilis": "2026-10-09T07:33:28.63714Z",
+      "yasGun": 51,
+      "abone": 10300,
+      "izlenme": 12162179,
+      "videoSayisi": 10,
+      "gunlukIzlenme": 240168,
+      "avatar": "https://yt3.ggpht.com/GdWQifmMVMR92VKUrRGkU9w6bz7j2p1ku8Fcbyy7ZgKS9ieycNjyvjc-lfmkIpPNrkQ7h1Yh8hw=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "",
+      "enIyi": [
+        {
+          "id": "1yZ8WpHgAeU",
+          "baslik": "HOW A POOR BOY DESTROYED LAY's IN INDIA | ₹5,000 Crore Empire Story | BALAJI WAFERS | AniMoney",
+          "izlenme": 8379703,
+          "sure": 1119,
+          "yayin": "2026-10-15T12:44:35Z",
+          "kapak": "https://i.ytimg.com/vi/1yZ8WpHgAeU/hqdefault.jpg",
+          "aciklama": "Anidoc Course- https://www.onemanstudio.in/go/animoney\n\nIn this video you'll learn:\nHow one small problem in a cinema canteen gave birth to Balaji Wafers.\nThe half-built ₹50 lakh plant that nearly bankrupted him How giving more chips at a lower price still makes a profit.\nHow \"Less air, more wafers\""
+        },
+        {
+          "id": "rWJF1zL0ds4",
+          "baslik": "Why Hero Bought Ather — Then Became Its Biggest Rival? | Ather vs Vida | Case Study AniMoney",
+          "izlenme": 1384418,
+          "sure": 1325,
+          "yayin": "2026-11-12T14:31:44Z",
+          "kapak": "https://i.ytimg.com/vi/rWJF1zL0ds4/hqdefault.jpg",
+          "aciklama": "Anidoc Course- https://www.onemanstudio.in/go/animoney\n\n2014, Bengaluru. Investors laughed at a 25-year-old: \"Making scooters is Honda's and Bajaj's job.\" Today his company, Ather Energy, is worth around ₹72,000 crore.\n\nIn this video, discover how two IIT Madras friends, Tarun Mehta and Swapnil Jain"
+        },
+        {
+          "id": "6ZjHoNZ_PME",
+          "baslik": "Why Tata Killed Its Own Legendary Car | TATA SUMO STORY | CaseStudy | ANIMONEY",
+          "izlenme": 915004,
+          "sure": 1302,
+          "yayin": "2026-11-21T12:48:49Z",
+          "kapak": "https://i.ytimg.com/vi/6ZjHoNZ_PME/hqdefault.jpg",
+          "aciklama": "Anidoc Course- https://www.onemanstudio.in/go/animoney\n\nWhy did Tata quietly kill the Tata Sumo, the king of Indian roads? 🚙\n\nIn 90s India, one name was everywhere: the Tata Sumo. From shared taxis in the hills to wedding convoys and politicians' motorcades, the Sumo ruled Indian roads for 25 years"
+        }
+      ]
+    },
+    {
+      "sira": 9,
+      "id": "UCZDmrAO-bnBxU4_LiH40CjA",
+      "ad": "Nobody Gets In",
+      "ulke": "EG",
+      "dil": "en",
+      "arama": "stick figure animation story",
+      "acilis": "2026-10-01T19:02:56.339894Z",
+      "yasGun": 58,
+      "abone": 74100,
+      "izlenme": 13184193,
+      "videoSayisi": 34,
+      "gunlukIzlenme": 226682,
+      "avatar": "https://yt3.ggpht.com/9w3Lo2WD3h_GhJ2KVYAne1JeZ4FqedY6FeT4Z8ClCPGnwLaoQgVsHAge1AYpMfrW-TA4Lwfp7wE=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "Nobody Gets In is an animated survival story series. Every episode drops the same red-cap hero into a new place (a prison, a zoo, a cruise ship, an airport, a hotel bunker) with new characters, a new problem and a new ending. Two stories run as serials: The Supermarket and Lincoln High. Every film i",
+      "enIyi": [
+        {
+          "id": "7V9Is3ng5do",
+          "baslik": "I'm the Principal Now, and the Bell Must Stay On (School, Part 2)",
+          "izlenme": 780057,
+          "sure": 506,
+          "yayin": "2026-10-21T15:07:15Z",
+          "kapak": "https://i.ytimg.com/vi/7V9Is3ng5do/hqdefault.jpg",
+          "aciklama": "Day 31. The vice principal flew away on the last helicopter and left you behind: fifteen years old, in a school full of the dead. She took her purse and her coffee mug. She left the bell on.\n\nPart 2 of \"Zombie Outbreak: 30 Days Locked Inside a School\". Mr. Hale still has your phone. The second picku"
+        },
+        {
+          "id": "oy8RuvHQ-00",
+          "baslik": "Back to Detention, With My Mom (School, Part 3)",
+          "izlenme": 455980,
+          "sure": 527,
+          "yayin": "2026-10-26T15:01:57Z",
+          "kapak": "https://i.ytimg.com/vi/oy8RuvHQ-00/hqdefault.jpg",
+          "aciklama": "Day 61. Yesterday you finally got out of Lincoln High. Today you're going back for thirty more days, with your mom, and with the vice principal who left you behind.\n\nPart 3 of the school story. Watch Part 1 and Part 2 first: [link]\n\nThis is a fictional survival story. The practical details in it are"
+        },
+        {
+          "id": "xzFiBfBKkdw",
+          "baslik": "Three Blinks Means Goodnight. Someone on the Ridge Blinked Back.",
+          "izlenme": 356494,
+          "sure": 683,
+          "yayin": "2026-10-23T16:22:23Z",
+          "kapak": "https://i.ytimg.com/vi/xzFiBfBKkdw/hqdefault.jpg",
+          "aciklama": "Grandpa shoves the treehouse ladder up at you, limps to his cabin and bolts the door. For a month you live twenty feet up an oak and he lives forty steps away, with the dead standing in between.\n\nA standalone about a rope line, a bucket of notes and a family code: three blinks of a flashlight means "
+        }
+      ]
+    },
+    {
+      "sira": 10,
+      "id": "UCCdn9OyCQqwP6MuuXhwFxuw",
+      "ad": "Film Frame",
+      "ulke": "US",
+      "dil": "en",
+      "arama": "animated documentary",
+      "acilis": "2026-02-15T21:55:58.974647Z",
+      "yasGun": 286,
+      "abone": 34300,
+      "izlenme": 63541712,
+      "videoSayisi": 189,
+      "gunlukIzlenme": 222142,
+      "avatar": "https://yt3.ggpht.com/d7a5vltvpYbbJhVcVck-FAOAF10SdydkGPqTnMd47KwXcj_h_ZMYXF3YMgu_P5A8a_pD5Qd3NA=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "Every frame tells a story.\n\nFilm Frame is a cinema-focused YouTube channel exploring the art of film through movie analysis, film reviews, scene breakdowns and storytelling deep dives.\n\nFrom classic cinema to new movie releases, from trailer analysis to hidden details, we break down the frames that ",
+      "enIyi": [
+        {
+          "id": "Kt7Xfvx4YkQ",
+          "baslik": "Dune's strangest scene has a SECRET 😳",
+          "izlenme": 2374775,
+          "sure": 46,
+          "yayin": "2026-11-18T19:00:02Z",
+          "kapak": "https://i.ytimg.com/vi/Kt7Xfvx4YkQ/hqdefault.jpg",
+          "aciklama": "The black-and-white scenes on Giedi Prime in Dune: Part Two weren't filmed in ordinary black and white. Denis Villeneuve and cinematographer Greig Fraser used modified infrared cameras to create that strange, colorless world. The technique even made some black costumes appear white, forcing the cost"
+        },
+        {
+          "id": "LHAJdbIPkbM",
+          "baslik": "There was another Harry Potter 😳",
+          "izlenme": 2201380,
+          "sure": 46,
+          "yayin": "2026-11-26T19:00:22Z",
+          "kapak": "https://i.ytimg.com/vi/LHAJdbIPkbM/hqdefault.jpg",
+          "aciklama": "David Holmes spent nearly a decade as Daniel Radcliffe's stunt double in the Harry Potter films. After a serious accident during Deathly Hallows rehearsals in 2009, his life changed forever. But Daniel never forgot him. In 2023, he helped produce a documentary about David's life called David Holmes:"
+        },
+        {
+          "id": "T0zsCPMKSRc",
+          "baslik": "Disney almost fired Johnny Depp 😳",
+          "izlenme": 1950607,
+          "sure": 46,
+          "yayin": "2026-11-24T19:00:20Z",
+          "kapak": "https://i.ytimg.com/vi/T0zsCPMKSRc/hqdefault.jpg",
+          "aciklama": "Johnny Depp almost got fired from Pirates of the Caribbean because Disney executives couldn't understand his version of Jack Sparrow. They thought he was acting drunk and ruining the movie. But when The Curse of the Black Pearl came out in 2003, Jack became the character everyone loved. And the supp"
+        }
+      ]
+    },
+    {
+      "sira": 11,
+      "id": "UC4kgnm6KEkB50IvWct_MHuA",
+      "ad": "Nicomeetssiren",
+      "ulke": null,
+      "dil": "en",
+      "arama": "animated history explained",
+      "acilis": "2026-10-18T19:11:08.060645Z",
+      "yasGun": 41,
+      "abone": 20500,
+      "izlenme": 8821098,
+      "videoSayisi": 55,
+      "gunlukIzlenme": 214334,
+      "avatar": "https://yt3.ggpht.com/T5dDYAiWWuSx3MVjrW17JBqiFZjY0gPe-PdE_eMKK2Ikem258rzmx3t0k6s93qhQOV7kiCZu=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "Download Siren Mind on the AppStore! \nIG @nicomeetssiren ",
+      "enIyi": [
+        {
+          "id": "QhvGiX0KfuE",
+          "baslik": "Whoever can string my husband's old bow #greekmythology",
+          "izlenme": 465739,
+          "sure": 142,
+          "yayin": "2026-11-22T16:28:32Z",
+          "kapak": "https://i.ytimg.com/vi/QhvGiX0KfuE/hqdefault.jpg",
+          "aciklama": ""
+        },
+        {
+          "id": "ix008RcuZL0",
+          "baslik": "Why Siren has wings! #greekmythology",
+          "izlenme": 461386,
+          "sure": 81,
+          "yayin": "2026-11-17T04:14:51Z",
+          "kapak": "https://i.ytimg.com/vi/ix008RcuZL0/hqdefault.jpg",
+          "aciklama": ""
+        },
+        {
+          "id": "dJ8eg_tj1Hs",
+          "baslik": "The only goddess Zeus feared! #greekmythology #animation",
+          "izlenme": 354079,
+          "sure": 135,
+          "yayin": "2026-11-19T11:51:59Z",
+          "kapak": "https://i.ytimg.com/vi/dJ8eg_tj1Hs/hqdefault.jpg",
+          "aciklama": ""
+        }
+      ]
+    },
+    {
+      "sira": 12,
+      "id": "UCMp8xsg9eDYTXiiuK4qTvoQ",
+      "ad": "Çubuk adam",
+      "ulke": null,
+      "dil": "tr",
+      "arama": "animasyon hikaye türkçe",
+      "acilis": "2026-11-03T13:31:37.552096Z",
+      "yasGun": 25,
+      "abone": 4140,
+      "izlenme": 5405543,
+      "videoSayisi": 25,
+      "gunlukIzlenme": 212887,
+      "avatar": "https://yt3.ggpht.com/D2mXDhnq3u383kOeHDdl9_UnoxTxlT792Q0fymIYjsDXHyNkqZWuNLNoklLxg_gY_FnGKi8S=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "Tarihin ve bilimin en tuhaf anları, bir dakikalık çizgi filmlerle.\nHer video kaynaklara dayanır; efsane olanları da söyleriz.\n",
+      "enIyi": [
+        {
+          "id": "9KCh2Z7xU50",
+          "baslik": "Japonya'da para verip tek gecede kaybolabilirsin 🌙 #shorts",
+          "izlenme": 1531119,
+          "sure": 65,
+          "yayin": "2026-11-07T08:36:37Z",
+          "kapak": "https://i.ytimg.com/vi/9KCh2Z7xU50/hqdefault.jpg",
+          "aciklama": "Japonya'da \"yonige-ya\" denen firmalar var: gece taşıyıcıları. Bir telefonla gece yarısı kapına gelir, hayatını birkaç kutuya sığdırır, seni kimsenin tanımadığı bir şehre taşırlar.\n\nKendi isteğiyle giden bir yetişkini, ortada suç yoksa polis aramıyor. Kişisel verilerin korunması yüzünden aileler ve d"
+        },
+        {
+          "id": "_3sZhmpBK54",
+          "baslik": "Zengin Neden Hep Daha Zengin? Cevap Bir Kümeste 🐔 #shorts",
+          "izlenme": 1501024,
+          "sure": 118,
+          "yayin": "2026-11-12T10:31:08Z",
+          "kapak": "https://i.ytimg.com/vi/_3sZhmpBK54/hqdefault.jpg",
+          "aciklama": "Bir köyde herkese aynı tavuk veriliyor. Bir grup tavuğu yiyor, bir grup yumurtasını yiyor, bir grup da yumurtayı tavuğa çeviriyor. Aynı başlangıç, üç farklı son.\n\nSence sen hangi gruptasın? Yorumlara yaz 👇\n\n#shorts #zengin #fakir #biriktirme #yatırım #paraeğitimi #bileşikgetiri #kartopuetkisi #tavu"
+        },
+        {
+          "id": "TT2wh7Enhz4",
+          "baslik": "Bu sanduka tam 15 yıl bir müzede bekledi 🇹🇷 #shorts",
+          "izlenme": 917177,
+          "sure": 71,
+          "yayin": "2026-11-10T06:23:11Z",
+          "kapak": "https://i.ytimg.com/vi/TT2wh7Enhz4/hqdefault.jpg",
+          "aciklama": "Saygı, minnet ve özlemle. 🇹🇷\n\n10 Kasım 1938'de hayatını kaybeden Mustafa Kemal Atatürk'ün naaşı, Anıtkabir tamamlanana kadar Ankara Etnografya Müzesi'ndeki geçici kabirde kaldı. Bekleyiş 15 yıl sürdü. Kasım 1953'te tabut Prof. Dr. Kâmile Şevki Mutlu'nun gözetiminde açıldı. 10 Kasım 1953 sabahı, sa"
+        }
+      ]
+    },
+    {
+      "sira": 13,
+      "id": "UCNXqx9lYBEcJKlyZV6iHwIg",
+      "ad": "Özetle Tanı",
+      "ulke": "TR",
+      "dil": "tr",
+      "arama": "animasyon hikaye türkçe",
+      "acilis": "2026-10-19T10:39:00.777858Z",
+      "yasGun": 41,
+      "abone": 20200,
+      "izlenme": 7915846,
+      "videoSayisi": 74,
+      "gunlukIzlenme": 195398,
+      "avatar": "https://yt3.ggpht.com/_6eELkAFzUW29Wjt00t6_Oxenatbcd0mRCyLCRsq9swBA2ZzJwDRCrz5izEoaCyAdjrvEvkOnA=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "Tarihin en büyük komutanlarını, bilim insanlarını ve efsane karakterlerini sıkıcı ansiklopedi diliyle değil, bizzat kendi ağzından, mahalle kahvesinde anlatır gibi 1 dakikada dinleyin!\n\nKim doğarken ne yaşadı, kime kızıp nereyi fethetti, kimden kazık yedi ve nasıl öldü? Uzun uzun belgesel izlemeye v",
+      "enIyi": [
+        {
+          "id": "S71u89QfKig",
+          "baslik": "Sarı Selim Kimdir? II. Selim’in Hayatı, Selimiye ve Taht Kavgası #shorts",
+          "izlenme": 219774,
+          "sure": 179,
+          "yayin": "2026-11-16T17:00:12Z",
+          "kapak": "https://i.ytimg.com/vi/S71u89QfKig/hqdefault.jpg",
+          "aciklama": "II. Selim, yani Şehzade Sarı Selim kimdir? Kanuni Sultan Süleyman ile Hürrem Sultan’ın oğlu, 11. Osmanlı padişahı Sarı Selim’in hayatını 3 dakikada, minyatür animasyonla özetledik. Videoda şunlar var:\n\n“Selîmî” mahlasıyla yazan şair padişahın çocukluğu\nKonya ve Manisa sancakbeyliği\nNurbanu Sultan ve"
+        },
+        {
+          "id": "d0EcFcQje9E",
+          "baslik": "Muammer Kaddafi'nin Hayatı: Çöl Çadırından Çılgın Albaya 🇱🇾 | 42 Yıllık Diktatör #shorts",
+          "izlenme": 123681,
+          "sure": 179,
+          "yayin": "2026-11-21T16:00:06Z",
+          "kapak": "https://i.ytimg.com/vi/d0EcFcQje9E/hqdefault.jpg",
+          "aciklama": "Muammer Kaddafi kimdir? 1942'de Sirte yakınlarında bir Bedevi çadırında doğan çoban çocuğunun 42 yıl Libya'yı yöneten \"Çılgın Albay\"a dönüşmesini kum sanatı animasyonuyla anlatıyoruz:\n\n1969'da 27 yaşında yaptığı kansız darbe, petrolün millileştirilmesi ve Büyük Yapay Nehir.\nYeşil Kitap, Amazon korum"
+        },
+        {
+          "id": "nHj-V2XwXNk",
+          "baslik": "Saddam Hüseyin’in Hayatı: Tikrit’ten Darağacına | Irak Diktatörünün Hikayesi #shorts",
+          "izlenme": 118544,
+          "sure": 178,
+          "yayin": "2026-11-19T17:00:09Z",
+          "kapak": "https://i.ytimg.com/vi/nHj-V2XwXNk/hqdefault.jpg",
+          "aciklama": "Saddam Hüseyin kimdir? 1937'de Tikrit’in Avca köyünde doğan, babasız büyüyen ve okula gönderilmeyen bir çocuğun Irak’ın en güçlü ve en tartışmalı liderine dönüşmesini animasyonla anlatıyoruz:\n\nBaas Partisi, başarısız suikast girişimi, Mısır’a kaçış.\n1968 darbesi ve 1979'da cumhurbaşkanlığı.\nSekiz yı"
+        }
+      ]
+    },
+    {
+      "sira": 14,
+      "id": "UC89zAOaWqGNnQIZMrjnU1Nw",
+      "ad": "МЕМ КВАДРАТ",
+      "ulke": null,
+      "dil": "en",
+      "arama": "2d animation storytime",
+      "acilis": "2026-03-01T14:07:45.792233Z",
+      "yasGun": 272,
+      "abone": 19500,
+      "izlenme": 39617847,
+      "videoSayisi": 313,
+      "gunlukIzlenme": 145458,
+      "avatar": "https://yt3.ggpht.com/hxPQqOPe0ikU2FQfaA4rEpeS2PRrB61AczWuLDlwbzgtMPKEpJQDKYNnfz5FSyCLQwADctBi9A=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "soutVPN: @sout\n\nПОДПИШИСЬ)) НОВОЕ ВИДЕО КАЖДЫЙ ДЕНЬ‼️\n\nСвязь/Реклама\ntg: @rezkams\ngmail: partnerkakanala@gmail.com\n",
+      "enIyi": [
+        {
+          "id": "ITOQtfo7goU",
+          "baslik": "Часть (5/6) | Истории из автошколы🚗 | Автор: Найс | #анимация #storytime #animation #мультик",
+          "izlenme": 280798,
+          "sure": 68,
+          "yayin": "2026-11-21T13:00:24Z",
+          "kapak": "https://i.ytimg.com/vi/ITOQtfo7goU/hqdefault.jpg",
+          "aciklama": "Автор:  @unoniceguy  \n\nСпасибо что заценил  🖤 надеюсь тебе зашло, если так то не забудь влепить лайк или диз👊)\nА так же подписывайся что бы не пропускать новые мемы🎁\n\nПодписывайся! Санитары с контентом ждут!\n👉МЕМ КВАДРАТ : https://www.youtube.com/channel/UC89zAOaWqGNnQIZMrjnU1Nw?sub_confirmation"
+        },
+        {
+          "id": "gdatZLlr6H0",
+          "baslik": "Часть (6/6) | Истории из автошколы🚗 | Автор: Найс | #анимация #storytime #animation #мультик",
+          "izlenme": 75871,
+          "sure": 61,
+          "yayin": "2026-11-22T10:00:28Z",
+          "kapak": "https://i.ytimg.com/vi/gdatZLlr6H0/hqdefault.jpg",
+          "aciklama": "Автор:  @unoniceguy  \n\nСпасибо что заценил  🖤 надеюсь тебе зашло, если так то не забудь влепить лайк или диз👊)\nА так же подписывайся что бы не пропускать новые мемы🎁\n\nПодписывайся! Санитары с контентом ждут!\n👉МЕМ КВАДРАТ : https://www.youtube.com/channel/UC89zAOaWqGNnQIZMrjnU1Nw?sub_confirmation"
+        },
+        {
+          "id": "KtxPsgvNwhw",
+          "baslik": "Часть (3/6) | Истории из автошколы🚗 | Автор: Найс | #анимация #storytime #animation #мультик",
+          "izlenme": 64183,
+          "sure": 55,
+          "yayin": "2026-11-20T13:00:14Z",
+          "kapak": "https://i.ytimg.com/vi/KtxPsgvNwhw/hqdefault.jpg",
+          "aciklama": "#starvell\n\nАвтор: @unoniceguy \n\nСпасибо что заценил  🖤 надеюсь тебе зашло, если так то не забудь влепить лайк или диз👊)\nА так же подписывайся что бы не пропускать новые мемы🎁\n\nПодписывайся! Санитары с контентом ждут!\n👉МЕМ КВАДРАТ : https://www.youtube.com/channel/UC89zAOaWqGNnQIZMrjnU1Nw?sub_con"
+        }
+      ]
+    },
+    {
+      "sira": 15,
+      "id": "UCZvs1D5Bmq5K5XC97qUlMAg",
+      "ad": "Qadirballs",
+      "ulke": "TR",
+      "dil": "tr",
+      "arama": "animasyonlu anlatım tarih",
+      "acilis": "2026-03-15T21:00:40.689193Z",
+      "yasGun": 258,
+      "abone": 28900,
+      "izlenme": 37102512,
+      "videoSayisi": 88,
+      "gunlukIzlenme": 143764,
+      "avatar": "https://yt3.ggpht.com/J6WzkStglJ07mQsU3vZRsNNweCM9_bPvpRY7-2QTu_57bMQ6Zx2TAZp2nPjkj_KYWN6Mmug=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "Selam ben Kadir! Burası Qadirballs. Ülkelerin birbirine girdiği, haritaların değiştiği ve en komik/absürt Countryball hikayelerinin döndüğü yerdesin.\n​Ciddi dersleri okulda bırak, burada sadece toplar ve onların bitmek bilmeyen draması var! 🗺️⚔️\n\nReklam ve işbirliği için: kadircountryballs@gmail.co",
+      "enIyi": [
+        {
+          "id": "dL2ATLy2j0w",
+          "baslik": "BABANIN BÜYÜK EMANETİ🥺💔 #countryballs #türkiye #azerbaycan #sad #tarih #mizah #animation #animasyon",
+          "izlenme": 2523727,
+          "sure": 21,
+          "yayin": "2026-11-16T13:13:23Z",
+          "kapak": "https://i.ytimg.com/vi/dL2ATLy2j0w/hqdefault.jpg",
+          "aciklama": "Yıllar geçse de unutulmayan bir söz, ardında bırakılan büyük bir emanet ve bitmeyen bir bekleyiş... Babasının bıraktığı emanete sahip çıkan bir evladın yürek burkan hikâyesi.\n\nSiz bu emanet hakkında ne düşünüyorsunuz? Düşüncelerinizi ve duygularınızı yorumlarda paylaşmayı unutmayın.😎 \n\nVideoyu beğe"
+        },
+        {
+          "id": "q8dPDymWVZI",
+          "baslik": "BEBECUK, TÜRKİYE'Yİ KURTARIYOR💣👶 #countryballs #türkiye #komedi #animation #azerbaycan #mizah #kids",
+          "izlenme": 1181028,
+          "sure": 26,
+          "yayin": "2026-10-11T13:14:36Z",
+          "kapak": "https://i.ytimg.com/vi/q8dPDymWVZI/hqdefault.jpg",
+          "aciklama": "Bebecuk bu sefer Türkiye'ye doğru gelen bombayı fark ediyor ve ortalık fena karışıyor! Eğlenceli ve komik bir Countryballs macerası sizleri bekliyor. Sonunu mutlaka izleyin! 😂💥\n\nSizce Bebecuk bombayı nereye göndermeliydi? Yorumlarda belirtmeyi unutmayın! 👇\n\nVideoyu beğendiyseniz Like atmayı ve ye"
+        },
+        {
+          "id": "fwApGzuFYyo",
+          "baslik": "KİMSE KARDEŞİME ŞAMAR ATAMAZ!👊 #countryballs #türkiye #azerbaycan #mizah #animation #animasyon",
+          "izlenme": 1121292,
+          "sure": 17,
+          "yayin": "2026-11-08T13:23:31Z",
+          "kapak": "https://i.ytimg.com/vi/fwApGzuFYyo/hqdefault.jpg",
+          "aciklama": "Türkiye ve Azerbaycan kardeşliğine kimse dokunamaz! Kardeşimize uzanan eller her zaman cevabını alır. 🇹🇷🇦🇿💥\n\nCountryballs tarzında hazırladığım bu yeni animasyonda iki kardeşin sarsılmaz bağını izliyoruz.\n\n👇 Yorumlarda buluşalım: En sevdiğin sahne hangisi oldu? Yorumlarda belirtmeyi ve sonraki"
+        }
+      ]
+    },
+    {
+      "sira": 16,
+      "id": "UCDb8G9ojmJImrrI5gTZlPQA",
+      "ad": "Cozy Village Roundup",
+      "ulke": "IN",
+      "dil": "en",
+      "arama": "2d animation storytime",
+      "acilis": "2026-09-11T11:11:36.830579Z",
+      "yasGun": 78,
+      "abone": 21200,
+      "izlenme": 10528503,
+      "videoSayisi": 30,
+      "gunlukIzlenme": 134140,
+      "avatar": "https://yt3.ggpht.com/SBZ575Y8nLGuJ0XIDzhToK-psVFkOXnjIhcMcFDu6W1b8DoafpxRxqow6z4cNlev9aHWBHb5=s240-c-k-c0x00ffffff-no-rj",
+      "aciklama": "🌿 Welcome to Cozy Village Roundup🌾\n\nSlow down, breathe in the fresh countryside air, and step into the peaceful beauty of village life. ✨\n\nFrom traditional recipes cooked with love to quiet mornings, golden sunsets, simple family moments, and the soothing sounds of nature — every video captures th",
+      "enIyi": [
+        {
+          "id": "C2bF2vW5Dbk",
+          "baslik": "Our Goat Fell Into a Deep Snake Pit! 🐐🐍 Building a DIY Jungle Ladder & Rescuing Her | ASMR #shorts",
+          "izlenme": 4653436,
+          "sure": 153,
+          "yayin": "2026-11-10T14:02:41Z",
+          "kapak": "https://i.ytimg.com/vi/C2bF2vW5Dbk/hqdefault.jpg",
+          "aciklama": "Our Goat Fell Into a Deep Snake Pit! 🐐🐍 Building a DIY Jungle Ladder & Rescuing Her | ASMR #shorts\n\nWhen our goat accidentally falls into a deep, dark pit inhabited by four venomous snakes, we don't panic—we engineer! Watch our 1990s village bushcraft as we carve tree branches, braid natural jungl"
+        },
+        {
+          "id": "6yOA7mTRjMQ",
+          "baslik": "A Leopard Attacked Our Goats at Midnight... So We Built a Bamboo Fortress! #shorts",
+          "izlenme": 1894331,
+          "sure": 139,
+          "yayin": "2026-11-09T13:00:23Z",
+          "kapak": "https://i.ytimg.com/vi/6yOA7mTRjMQ/hqdefault.jpg",
+          "aciklama": "A Leopard Attacked Our Goats at Midnight... So We Built a Bamboo Fortress! #shorts\n\nWhen a wild leopard sneaks into our 1990s village courtyard at midnight to attack our goats, we build an 8-foot elevated bamboo fortress complete with a pulley drawbridge, slippery oiled pillars, thorny barriers, and"
+        },
+        {
+          "id": "5Qz0nVRcpOc",
+          "baslik": "Jackals Attacked at Midnight... So We Built a Bamboo Trap #shorts",
+          "izlenme": 1300728,
+          "sure": 161,
+          "yayin": "2026-11-05T12:31:29Z",
+          "kapak": "https://i.ytimg.com/vi/5Qz0nVRcpOc/hqdefault.jpg",
+          "aciklama": "1990s Indian Village Life 🌴 Midnight Jackal Attack! 🦊🐓 Building a Bamboo Fortress & Clever Village Alarm Trap | 1990s ASMR #shorts\n\n1990s indian village life, ghibli style indian village, jackal attack chicken coop, building bamboo chicken coop asmr, clever animal trap village, studio ghibli indi"
+        }
+      ]
+    }
+  ]
 }
