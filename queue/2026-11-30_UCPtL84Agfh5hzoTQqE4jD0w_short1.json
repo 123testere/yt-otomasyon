@@ -1,0 +1,117 @@
+{
+ "id": "2026-11-30_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "format": "cizim",
+ "publishAt": "2026-11-30T15:00:00.000Z",
+ "topic": "Elisha Otis'in 1854'te asansör güvenlik frenini halatı kestirerek göstermesi",
+ "title": "Otis 1854'te Halatı Kestirdi",
+ "description": "Eşyaların Hikayesi\nElisha Otis 1854'te New York'taki bir fuarda asansör platformunun halatını kestirerek güvenlik freninin çalıştığını gösterdi; bu fren yüksek binalarda asansör kullanımının önünü açtı denir.\n\nKaynaklar: britannica.com/biography/Elisha-Graves-Otis · en.wikipedia.org/wiki/Elisha_Otis\n\n#asansör #otis #eşyalarınhikayesi",
+ "tags": [
+  "asansör",
+  "otis",
+  "elisha otis",
+  "güvenlik freni",
+  "eşyaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Halatı kestirdi:",
+  "asansör düştü mü?"
+ ],
+ "rozet": "Eşyaların Hikâyesi",
+ "soru": {
+  "metin": "Halat kesilince platform ne yaptı?",
+  "a": "Aşağı düştü",
+  "b": "Yerinde kaldı",
+  "dogru": "b"
+ },
+ "kapanis": {
+  "soru": "Siz asansöre binerken hiç halatı düşündünüz mü?",
+  "alt": "Yorumlara yazın"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Bina ve Şehir İcatları",
+ "ilgiliVideo": "https://youtu.be/btO8Kzwl_EU",
+ "paket": {
+  "merak": "Halat kesilince asansör platformu düştü mü?",
+  "cevap": "Hayır, güvenlik mandalları platformu yerinde tuttu",
+  "cevapSahne": 5,
+  "kapakAni": "İlk kare: kesilen halat ve havada duran platform"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://www.britannica.com/biography/Elisha-Graves-Otis",
+   "not": "Elisha Otis, güvenlik freni, 1854 New York gösterisi (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Elisha_Otis",
+   "not": "Halatın kesilmesi ve 'her şey güvenli' sözü anlatılana göre sunuldu (açılamadı)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Otis Had the Rope Cut in 1854",
+   "description": "Story of Things\nIn 1854 Elisha Otis had the rope of an elevator platform cut at a New York fair to show his safety brake worked, a step said to have opened the way for elevators in tall buildings.\n\n#elevator #otis #storyofthings"
+  }
+ },
+ "kontrol": {
+  "O1": "evet: kendi yazımımız ve çizimimiz",
+  "O10": "evet: kanalın nişi",
+  "O11": "evet: yeni video",
+  "O12": "evet: en fazla 6 etiket",
+  "O2": "evet: yasak tür yok",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar \"söylenir/anlatılana göre\" diye geçti",
+  "O4": "evet: başlıktaki vaat videoda karşılanıyor",
+  "O5": "evet: YZ beyanı motor ayarında açık",
+  "O6": "evet: koşullu etkileşim yok",
+  "O7": "evet: lisanslı müzik ve kendi seslerimiz",
+  "O8": "evet: motor -14 LUFS ayarlar ve ölçer",
+  "O9": "evet: motor SRT yükler",
+  "S1": "evet: ilk kare ve ilk cümle konuya girer",
+  "S2": "evet: motor düzeni güvenli alanda",
+  "S3": "evet: süreyi hikâye belirler",
+  "S4": "evet: ilgiliVideo dolu; tek çağrı sonda",
+  "S5": "evet: günlük Shorts planı kullanıcı kararı",
+  "S6": "evet: başlık ≤40 karakter",
+  "Y1": "evet: haftalık ritimde",
+  "Y2": "evet: format sürüyor",
+  "Y3": "evet: kanalın tipik aralığıyla ölçülecek",
+  "Y4": "evet: gerekirse paket değişir"
+ },
+ "scenes": [
+  {
+   "narration": "Bir adam asansörün halatını herkesin önünde kestirdi. Sence ne oldu? Platform düştü mü, yerinde mi kaldı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const a=w('asansörün');ink(ln([500,80],[500,300],10),{w:7,seed:1,pp:eo(pr(u,a-.3,a+.4))});ink(kutu(340,300,320,40),{close:true,fill:'#B8893B',w:8,seed:2,pp:eo(pr(u,a,a+.6))});ink(ln([360,300],[500,230],6),{w:5,seed:3,pp:eo(pr(u,a+.1,a+.6))});ink(ln([640,300],[500,230],6),{w:5,seed:4,pp:eo(pr(u,a+.1,a+.6))});const k=w('kestirdi');ink(ln([470,150],[530,150+Math.sin(T*10)*6],2),{w:10,c:K.bordo,seed:5,pp:eo(pr(u,k,k+.4))});const q=w('Cevap');txt('?',180,420+Math.sin(T*4)*10,150,{c:K.ak,a:eo(pr(u,q,q+.4))});txt('?',820,420+Math.cos(T*4)*10,150,{c:K.ak,a:eo(pr(u,q,q+.4))});etk('1854',500,600,eo(pr(u,.3,.9)),{size:60,c:K.ak});"
+  },
+  {
+   "narration": "1854'te New York'taki bir fuarda Elisha Otis, yüksekte duran bir platforma çıktı.",
+   "ifade": "anlatiyor",
+   "cizim": "const y=w('1854');txt(String(Math.round(1750+104*eo(pr(u,y,y+.9)))),500,110,90,{c:K.ak,a:eo(pr(u,y-.2,y+.3))});const f=w('fuarda');for(let i=0;i<5;i++){ink(ell(130+i*95,570,20,20,12),{close:true,w:5,seed:10+i,pp:eo(pr(u,f+i*.1,f+i*.1+.4))});ink(ln([130+i*95,590],[130+i*95,640],2),{w:5,seed:15+i,pp:eo(pr(u,f+i*.1,f+i*.1+.4))});}const p=w('platforma');const up=eo(pr(u,p,p+1.2));const py=520-up*220;ink(kutu(600,py,200,24),{close:true,fill:'#B8893B',w:7,seed:20,pp:1});ink(ell(700,py-45,20,20,12),{close:true,w:6,seed:21,pp:1});ink(ln([700,py-25],[700,py],2),{w:6,seed:22,pp:1});ink(ln([620,py],[620,170],2),{w:5,seed:23,pp:1});ink(ln([780,py],[780,170],2),{w:5,seed:24,pp:1});etk('Elisha Otis',330,300,eo(pr(u,w('Elisha'),w('Elisha')+.5)),{size:48,c:K.mavi});"
+  },
+  {
+   "narration": "Yardımcısı halatı kesti. Platform sarsıldı ama güvenlik mandalları raya kenetlendi.",
+   "ifade": "saskin",
+   "cizim": "const r=w('halatı');ink(ln([300,100],[300,640],14),{w:6,seed:30,pp:1});ink(ln([700,100],[700,640],14),{w:6,seed:31,pp:1});for(let i=0;i<10;i++){ink(ln([300,150+i*50],[318,165+i*50],2),{w:4,seed:32+i,pp:1});ink(ln([700,150+i*50],[682,165+i*50],2),{w:4,seed:42+i,pp:1});}const k=w('kesti');const c=eo(pr(u,k,k+.3));const sh=Math.sin(T*25)*5*(1-eo(pr(u,w('sarsıldı')+.4,w('sarsıldı')+.9)))*c;ink(kutu(320,380+sh,360,30),{close:true,fill:'#B8893B',w:8,seed:60,pp:1});const m=w('mandalları');ink(ln([320,395],[300,395],2),{w:9,c:K.bordo,seed:61,pp:eo(pr(u,m,m+.4))});ink(ln([680,395],[700,395],2),{w:9,c:K.bordo,seed:62,pp:eo(pr(u,m,m+.4))});ink(ln([500,100],[500,330],8),{w:6,seed:63,pp:1-c});etk('mandal',500,590,eo(pr(u,m,m+.5)),{size:48});"
+  },
+  {
+   "narration": "Anlatılana göre Otis seyirciye, her şey güvenli beyler, diye seslendi.",
+   "ifade": "gulumsuyor",
+   "cizim": "const o=w('Otis');ink(ell(260,380,38,38,16),{close:true,w:6,seed:70,pp:eo(pr(u,o,o+.5))});ink(ln([260,418],[260,540],4),{w:6,seed:71,pp:eo(pr(u,o,o+.5))});ink(ln([260,450],[330,400+Math.sin(T*5)*20],4),{w:6,seed:72,pp:eo(pr(u,o,o+.5))});ink(ln([260,540],[220,620],3),{w:6,seed:73,pp:eo(pr(u,o,o+.5))});ink(ln([260,540],[300,620],3),{w:6,seed:74,pp:eo(pr(u,o,o+.5))});const s=w('seslendi');ink(kutu(380,180,520,150),{close:true,fill:'#FBF6EA',w:6,seed:75,pp:eo(pr(u,s-.5,s+.2))});etk('Her şey güvenli!',640,275,eo(pr(u,s-.2,s+.4)),{size:56,c:K.bordo});"
+  },
+  {
+   "narration": "Doğru cevap: yerinde kaldı. Bu güvenlik freni, yüksek binaların yolunu açtı denir.",
+   "ifade": "gururlu",
+   "cizim": "const t=w('Doğru');ink([[160,200],[210,260],[310,140]],{w:12,c:K.yesil,seed:80,pp:eo(pr(u,t,t+.5))});const b=w('binaların');for(let i=0;i<4;i++){const h=Math.round((120+i*70)*eo(pr(u,b+i*.15,b+i*.15+.6)));ink(kutu(430+i*100,600-h,80,h),{close:true,fill:'#E9E3D6',w:6,seed:81+i});}const ey=600-eo(pr(u,b,b+1.5))*200;ink(kutu(745,ey-40,50,40),{close:true,fill:K.ak,w:5,seed:90,pp:1});etk('frenli asansör',560,650,eo(pr(u,b,b+.6)),{size:44});"
+  },
+  {
+   "narration": "Asansörlerin başka hikâyeleri ilgili videoda; kaçırmamak için abone olun, takip edin.",
+   "ifade": "gulumsuyor",
+   "cizim": "const t=w('ilgili');ink(kutu(300,230,400,240),{close:true,fill:'#EFE4CB',w:7,seed:70,pp:eo(pr(u,t-.4,t+.4))});ink([[470,300],[470,400],[570,350]],{close:true,fill:K.ak,w:5,seed:71,pp:eo(pr(u,t,t+.5))});etk('ilgili video',500,580,eo(pr(u,t,t+.6)),{size:52});const s=w('abone');ink(ell(840,150,40+6*Math.sin(T*5),40+6*Math.sin(T*5),20),{close:true,fill:K.bordo,w:5,seed:72,pp:eo(pr(u,s,s+.5))});ink(ell(160,150,30,30,16),{close:true,w:5,seed:73,pp:eo(pr(u,s,s+.5)),amp:.5+Math.sin(T*6)*.2});"
+  }
+ ]
+}

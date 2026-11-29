@@ -1,0 +1,206 @@
+{
+ "id": "2026-11-30_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "publishAt": "2026-11-30T09:00:00.000Z",
+ "fragman": true,
+ "derivedFrom": "2026-11-30_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "ilgiliVideo": "2026-11-30_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "bolum": {
+  "no": 26,
+  "ad": "Age of Empires II Ön Gösterim"
+ },
+ "title": "AoE II'de Hile Kodu Ne Çıkarıyordu?",
+ "description": "Age of Empires II'nin hikâyesi bu akşam 18:00'de kanalda: stüdyosu kapanan bir oyun nasıl yıllarca yaşadı? Sen oyunu ilk nerede oynadın?\n\n#ageofempires #oyunhikayeleri #videooyunları",
+ "tags": [
+  "age of empires 2",
+  "aoe 2",
+  "hile kodu",
+  "ensemble studios",
+  "efsane oyunların hikayesi",
+  "oyun tarihi"
+ ],
+ "topic": "Age of Empires II hikâyesi ön gösterimi: hile kodu ve stüdyonun kapanışı",
+ "soru": {
+  "metin": "Hile kodu yazınca ekrana ne çıkıyordu?",
+  "a": "Bir araba",
+  "b": "Bir ordu",
+  "dogru": "a"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "ceviriler": {
+  "en": {
+   "title": "What Did the AoE II Cheat Code Spawn?",
+   "description": "The story of Age of Empires II arrives tonight at 18:00 on the channel: how did a game whose studio closed live on for years? Where did you first play it?\n\n#ageofempires #gamestories #videogames"
+  }
+ },
+ "kapanis": {
+  "baslik": "BU AKŞAM 18:00",
+  "sonraki": "Age of Empires II · Efsane Oyunların Hikâyesi",
+  "soru": "Age of Empires II'yi ilk nerede oynadın?"
+ },
+ "tanitim": [
+  "Hile kodu",
+  "Kapanan stüdyo"
+ ],
+ "paket": {
+  "merak": "Age of Empires II'deki hile kodu ekrana ne çıkarıyordu?",
+  "cevap": "Bir araba; asıl hikâye uzun videoda",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: klavyede kod yazan şaşkın oyuncu ve dev HİLE KODU? yazısı"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Age_of_Empires_II",
+   "not": "1999 çıkış, Ensemble Studios, Microsoft, 13 medeniyet, hile kodu (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: kendi yazımımız ve çizimimiz",
+  "O10": "evet: kanalın nişi",
+  "O11": "evet: yeni video",
+  "O12": "evet: en fazla 6 etiket",
+  "O2": "evet: yasak tür yok",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar \"söylenir/anlatılana göre\" diye geçti",
+  "O4": "evet: başlıktaki vaat videoda karşılanıyor",
+  "O5": "evet: YZ beyanı motor ayarında açık",
+  "O6": "evet: koşullu etkileşim yok",
+  "O7": "evet: lisanslı müzik ve kendi seslerimiz",
+  "O8": "evet: motor -14 LUFS ayarlar ve ölçer",
+  "O9": "evet: motor SRT yükler",
+  "S1": "evet: ilk kare ve ilk cümle konuya girer",
+  "S2": "evet: motor düzeni güvenli alanda",
+  "S3": "evet: süreyi hikâye belirler",
+  "S4": "evet: ilgiliVideo dolu; tek çağrı sonda",
+  "S5": "evet: günlük Shorts planı kullanıcı kararı",
+  "S6": "evet: başlık ≤40 karakter",
+  "Y1": "evet: haftalık ritimde",
+  "Y2": "evet: format sürüyor",
+  "Y3": "evet: kanalın tipik aralığıyla ölçülecek",
+  "Y4": "evet: gerekirse paket değişir"
+ },
+ "scenes": [
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Age of Empires II'de bir hile kodu vardı: How do you turn this on. Sence ekrana ne çıkardı?"
+    }
+   ],
+   "aciklama": "0-2 sn: oyuncu klavyede kodu yazar. 2-6 sn: şaşkınlıkla ekrana bakar, dev yazı ekranda kalır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "HİLE KODU?",
+    "alt": "ekrana ne çıkıyordu?"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun 1999'da çıktı. Yapımcısı Ensemble Studios, yayıncısı Microsoft'tu."
+    }
+   ],
+   "aciklama": "0-3 sn: yönetici elini sallayarak oyunu tanıtır. 3-5 sn: geliştirici başını sallar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Orta Çağ'da geçiyordu. On üç medeniyeti vardı ve Türkler de aralarındaydı."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu heyecanla ekrana işaret eder. 3-6 sn: kameraya gülümser.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: bir araba! Ama oyunun asıl sürprizi, stüdyonun kapanışından sonra geldi."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu kahkaha atar. 3-6 sn: ekrana dönüp merakla bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "efektler": [
+    "beyaz-cakma"
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Tamamı bu akşam 18:00'de kanalda; yeni hikâyeleri kaçırmamak için abone ol, takip et ve beğen."
+    }
+   ],
+   "aciklama": "0-2 sn: kalabalık fuarda alkışlar. 2-6 sn: oyuncu kupayı kaldırır, kapanış kartı gelir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ],
+   "kalabalik": 1
+  }
+ ]
+}

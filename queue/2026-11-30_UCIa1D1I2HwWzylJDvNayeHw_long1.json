@@ -1,0 +1,803 @@
+{
+ "id": "2026-11-30_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "long",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "hiz": 1.12,
+ "publishAt": "2026-11-30T15:00:00.000Z",
+ "bolum": {
+  "no": 27,
+  "ad": "Age of Empires II"
+ },
+ "tanitim": [
+  "Kapanan stüdyo",
+  "Efsane hile kodu",
+  "Oyunun dönüşü"
+ ],
+ "title": "Age of Empires II Neden 27 Yıldır Ölmüyor?",
+ "basliklar": [
+  "Age of Empires II Neden 27 Yıldır Ölmüyor?",
+  "Stüdyosu Kapandı, Oyunu Hâlâ Oynanıyor",
+  "Age of Empires II: Kapanan Stüdyonun Oyunu"
+ ],
+ "titleAlt": "Stüdyosu Kapanan Age of Empires II Nasıl Yaşadı?",
+ "topic": "Age of Empires II'nin hikâyesi: Ensemble Studios'un kapanışı ve oyunun geri dönüşü",
+ "description": "Age of Empires II'nin hikâyesi: Ensemble Studios'un kuruluşu, 1999'da çıkan oyun, hile kodları, stüdyonun 2009'da kapanışı ve oyunun HD ile Definitive Edition sürümleriyle geri dönüşü. İlk hangi medeniyetle kale kurdun?\n\n#ageofempires #efsaneoyunlar #oyunhikayeleri",
+ "tags": [
+  "age of empires 2",
+  "aoe 2",
+  "ensemble studios",
+  "efsane oyunlar",
+  "oyun hikayeleri",
+  "strateji oyunu"
+ ],
+ "thumbnailText": "STÜDYO KAPANDI",
+ "thumbnailTextAlt": "27 YILDIR CANLI",
+ "thumbnailTextAlt2": "OYUN ÖLDÜ MÜ?",
+ "kapak": {
+  "sahne": 0,
+  "sn": 2
+ },
+ "kapaklar": [
+  {
+   "sahne": 0,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.78,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "uzgun",
+     "olcek": 1.7
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.58,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "uzgun",
+     "olcek": 1.7
+    }
+   ]
+  },
+  {
+   "sahne": 9,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 18,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa",
+     "olcek": 1.8
+    }
+   ]
+  }
+ ],
+ "paket": {
+  "merak": "Ensemble Studios kapanınca Age of Empires II de mi bitti?",
+  "cevap": "Hayır; oyun 2013'te HD ve 2019'da Definitive Edition sürümleriyle geri döndü",
+  "cevapSahne": 19,
+  "kapakAni": "1. sahne: yönetici ve geliştirici üzgün, dev 2009 yazısı"
+ },
+ "soru": {
+  "metin": "Stüdyo kapanınca oyun da mı bitti?",
+  "a": "Evet, unutuldu",
+  "b": "Hayır, geri döndü",
+  "dogru": "b"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "muzik": "oyun",
+ "ceviriler": {
+  "en": {
+   "title": "Why Is Age of Empires II Still Alive After 27 Years?",
+   "description": "The story of Age of Empires II: how Ensemble Studios was founded, the 1999 release, the cheat codes, the studio closing in 2009 and the game's return with the HD and Definitive Editions. Which civilization did you pick first?\n\n#ageofempires #gamestories #retrogaming"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Çarşamba: bir efsane oyunun daha hikâyesi",
+  "soru": "Age of Empires II'de ilk hangi medeniyeti seçtin?"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Age_of_Empires_II",
+   "not": "1999 çıkış, Ensemble Studios, Microsoft yayıncı, 13 medeniyet, kampanyalar, The Conquerors (2000), HD (2013), Definitive Edition (2019) (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ensemble_Studios",
+   "not": "1995 kuruluş, 2001 Microsoft satın alması, Halo Wars, 2009 kapanış (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: kendi yazımımız ve çizimimiz",
+  "O10": "evet: kanalın nişi",
+  "O11": "evet: yeni video",
+  "O12": "evet: en fazla 6 etiket",
+  "O2": "evet: yasak tür yok",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar \"söylenir/anlatılana göre\" diye geçti",
+  "O4": "evet: başlıktaki vaat videoda karşılanıyor",
+  "O5": "evet: YZ beyanı motor ayarında açık",
+  "O6": "evet: koşullu etkileşim yok",
+  "O7": "evet: lisanslı müzik ve kendi seslerimiz",
+  "O8": "evet: motor -14 LUFS ayarlar ve ölçer",
+  "O9": "evet: motor SRT yükler",
+  "U1": "evet: 3 başlık + 3 kapak yazısı",
+  "U2": "evet: başlıklar ≤50 karakter",
+  "U3": "evet: motor 3840x2160 çizer, videodaki gerçek an",
+  "U4": "evet: vaat/soru ile başlar",
+  "U5": "evet: süreyi hikâye belirler",
+  "U6": "evet: kısımlar bölüm olur, ilki 00:00",
+  "U7": "evet: kapanış kartı, Studio görevi",
+  "U8": "evet: yazılar 30 px üstü",
+  "U9": "evet: oynatma listesi dolu",
+  "Y1": "evet: haftalık ritimde",
+  "Y2": "evet: format sürüyor",
+  "Y3": "evet: kanalın tipik aralığıyla ölçülecek",
+  "Y4": "evet: gerekirse paket değişir"
+ },
+ "scenes": [
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2009'un başında bir oyun stüdyosunun kapıları kapandı. Milyonların oynadığı bir oyunun yapımcısıydı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Peki stüdyo kapanınca oyun da mı bitti?"
+    }
+   ],
+   "aciklama": "0-3 sn: yönetici masada elini sallar. 3-6 sn: geliştirici dosyalarını toplar, dev yazı ekranda kalır. 6-9 sn: ikisi de kameraya düşünceli bakar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.34,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "uzgun"
+    }
+   ],
+   "kisim": "Soğuk Açılış",
+   "buyukYazi": {
+    "ust": "2009",
+    "alt": "stüdyonun son günü"
+   }
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Cevap videonun sonunda. Ama önce 1990'lara, Teksas'a gidelim."
+    }
+   ],
+   "aciklama": "0-2 sn: oyuncu salonda makineye bakar. 2-5 sn: başını çevirip kameraya işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.6,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ensemble Studios 1995'te Teksas'ta kuruldu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "İlk büyük oyunları 1997'de çıkan Age of Empires oldu: antik çağda geçen bir strateji oyunu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Mısır, Yunan ve Babil gibi medeniyetlerden birini yönetirdin."
+    }
+   ],
+   "aciklama": "0-2 sn: geliştirici masada çalışır. 2-5 sn: tasarımcı gelip ekrana işaret eder. 5-9 sn: ikisi haritaya bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Bir Fikir, Bir Stüdyo",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Bir Fikir, Bir Stüdyo"
+   }
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncu küçük bir köyü büyütür, çağ atlar, ordu kurardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu fikir ilgi gördü ve stüdyo hemen devam oyununa girişti."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Aynı oyun motoru geliştirilerek devam oyununda da kullanıldı."
+    }
+   ],
+   "aciklama": "0-3 sn: geliştirici klavyede hızlı yazar. 3-6 sn: gülümseyip başparmak gösterir. 6-9 sn: ekrana döner.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "1999'da Age of Empires II: The Age of Kings çıktı. Yayıncısı Microsoft'tu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu kez sahne Orta Çağ'dı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncu kaynak toplar, kale kurar, şövalye ve mancınık üretirdi."
+    }
+   ],
+   "aciklama": "0-3 sn: yönetici elini sallayarak oyunu tanıtır. 3-6 sn: geliştirici başını sallar. 6-10 sn: ikisi ekrana bakar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunda on üç medeniyet vardı ve Türkler de aralarındaydı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu seriyi kaçırmamak için şimdi abone ol."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Türklerin özel birimi yeniçeriydi."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu ekrana bakıp heyecanla işaret eder. 3-6 sn: kameraya dönüp gülümser. 6-9 sn: ekrana tekrar bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "13 MEDENİYET",
+    "alt": "Türkler de içinde"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Tek kişilik kampanyalar gerçek kişilerin etrafında kurulmuştu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Jeanne d'Arc, Selahaddin, Cengiz Han, Barbarossa ve William Wallace oyuncunun komutasındaydı."
+    }
+   ],
+   "aciklama": "0-3 sn: tasarımcı beş başlık yazılı kâğıdı gösterir. 3-8 sn: geliştirici tek tek sayar.",
+   "kadraj": [
+    {
+     "id": "gelistirici-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ],
+   "kisim": "Ekrandaki Tarih",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "Ekrandaki Tarih"
+   }
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Birçok oyuncu bu isimleri ilk kez orada duymuş olabilir."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir strateji oyunu, tarih kitaplarına merak bile bırakabiliyordu."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu şaşkın bakar. 3-6 sn: omuz silkip gülümser.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonra çok oyunculu mod geldi. Türkiye'de pek çok kişi oyunu internet kafede ve LAN'da arkadaşlarıyla oynadığını hatırlar."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir oda, birkaç bilgisayar ve bitmek bilmeyen maçlar."
+    }
+   ],
+   "aciklama": "0-3 sn: iki oyuncu yan yana ekrana bakar. 3-8 sn: biri diğerine işaret eder, ikisi güler. 8-11 sn: oyun devam eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yazılan hile kodları da efsane oldu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "How do you turn this on, yazınca ekranda bir araba beliriyordu."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu klavyede kodu yazar. 3-6 sn: ekrana bakıp kahkaha atar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2000'de The Conquerors adlı genişleme paketiyle yeni medeniyetler eklendi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyun büyüyordu ve ekip de büyüyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Aztekler, Hunlar, Koreliler, Mayalar ve İspanyollar oyuna katıldı."
+    }
+   ],
+   "aciklama": "0-3 sn: yönetici ve geliştirici el sıkışır. 3-6 sn: geliştirici dosyalarına bakar. 6-9 sn: yeni medeniyet çizimlerini gösterir.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Kapanan Kapı",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "Kapanan Kapı"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Microsoft 2001'de Ensemble Studios'u satın aldı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Stüdyonun son oyunu Halo Wars oldu ve 2009'da çıktı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Halo Wars, konsollar için yapılmış bir strateji oyunuydu."
+    }
+   ],
+   "aciklama": "0-3 sn: yönetici ve geliştirici el sıkışır. 3-6 sn: geliştirici dosyalarına bakar. 6-9 sn: yönetici başını sallar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ardından Microsoft stüdyonun kapatılacağını açıkladı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyunu doğuran ekip dağıldı. Masalar boşaldı."
+    }
+   ],
+   "aciklama": "0-3 sn: yönetici kararı bildirir. 3-7 sn: geliştirici başını eğer, tasarımcı sırtını çevirir.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.34,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "uzgun"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunun kodu hâlâ bilgisayarlardaydı ama yapanlar artık yoktu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yeni sürüm, yeni yama gelecek miydi? Kimse bilmiyordu."
+    }
+   ],
+   "aciklama": "0-3 sn: geliştirici boş masaya bakar. 3-8 sn: omuzları düşer, ekrandan çıkar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "yuru",
+     "ifade": "uzgun",
+     "hareket": {
+      "x0": 0.5,
+      "x1": 1.2,
+      "sure": 4
+     }
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ama oyuncular gitmedi. Hayran toplulukları oyunu oynamaya, yamalar ve haritalar yapmaya devam etti."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu bilgisayar başında harita çizer. 3-7 sn: arkadaşıyla ekrana bakıp güler.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Ölmeyen Oyun",
+   "kart": {
+    "ust": "DÖRDÜNCÜ KISIM",
+    "alt": "Ölmeyen Oyun"
+   }
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2013'te oyun Steam'e HD sürümüyle yeniden çıktı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yıllar sonra yeni oyuncular ilk kez bu sürümle tanıştı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu sürüm, oyunu yeniden keşfedenler için kolay bir giriş kapısı oldu."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu yeni sürümü ekranda açar. 3-6 sn: sevinçle işaret eder. 6-9 sn: dev yazı ekranda kalır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2013",
+    "alt": "HD sürümü geri döndü"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni genişleme paketleri geldi ve oyuna yeni medeniyetler katıldı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Stüdyo yoktu ama oyun büyümeye devam ediyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ekip yoktu ama oyuncu vardı ve bu yetti."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu yeni sürümü ekranda açar. 3-6 sn: sevinçle işaret eder. 6-9 sn: yazı ekranda kalır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2019'da Definitive Edition çıktı: yenilenmiş grafikler ve yeni içerikler."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Eski oyuncular geri döndü, yenileri katıldı."
+    }
+   ],
+   "aciklama": "0-3 sn: kalabalık alkışlar. 3-6 sn: oyuncu elini kaldırıp selamlar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: oyun bitmedi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Stüdyonun kapanışından yıllar sonra bile yeni sürümler aldı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yani bir oyunu yalnızca yapanlar değil, oynayanlar da yaşatır."
+    }
+   ],
+   "aciklama": "0-3 sn: iki oyuncu yan yana oynar. 3-8 sn: biri zafer işareti yapar. 8-12 sn: alkış sürer.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ],
+   "kalabalik": 1,
+   "efektler": [
+    "beyaz-cakma"
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Aradan yirmi yedi yıl geçti ve turnuvalar hâlâ düzenleniyor."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir stüdyo kapandı ama oyun, onu sevenlerin elinde yaşamaya devam ediyor."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Artık dünyanın dört bir yanındaki oyuncular çevrim içi maçlar kuruyor."
+    }
+   ],
+   "aciklama": "0-3 sn: iki oyuncu yan yana oynar. 3-8 sn: biri zafer işareti yapar, ikisi güler. 8-12 sn: ekran alkışla dolar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Bugün",
+   "kart": {
+    "ust": "BEŞİNCİ KISIM",
+    "alt": "Bugün"
+   }
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İlk hangi medeniyetle kale kurdun? Yorumlara yaz."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yeni oyun hikâyelerini kaçırmamak için abone ol, takip et ve beğen; Çarşamba başka bir efsane oyunun hikâyesi seni bekliyor."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu kameraya gülümser. 3-9 sn: kupayı kaldırır, kalabalık alkışlar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ],
+   "kalabalik": 1
+  }
+ ]
+}

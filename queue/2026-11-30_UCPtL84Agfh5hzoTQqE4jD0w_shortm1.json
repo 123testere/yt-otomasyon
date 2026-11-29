@@ -1,0 +1,118 @@
+{
+ "id": "2026-11-30_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "format": "cizim",
+ "publishAt": "2026-11-30T11:00:00.000Z",
+ "seri": "markalar",
+ "topic": "Samsung'un 1938'de kurutulmuş balık, sebze ve erişte satan bir ticaret şirketi olarak başlaması",
+ "title": "Samsung Önce Ne Satıyordu?",
+ "description": "Markaların Hikâyesi #9\nSamsung, 1938'de Güney Kore'nin Daegu şehrinde Lee Byung-chul'un kurduğu küçük bir ticaret şirketi olarak başladı; kurutulmuş balık, sebze ve erişte satıyordu, elektronik işine 1969'da girdi.\n\nKaynaklar: britannica.com/topic/Samsung-Group · en.wikipedia.org/wiki/Samsung\n\n#samsung #markalarınhikayesi",
+ "tags": [
+  "samsung",
+  "samsung tarihi",
+  "lee byung-chul",
+  "markaların hikâyesi",
+  "marka hikayeleri",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Samsung'un ilk işi",
+  "telefon değildi"
+ ],
+ "rozet": "Markaların Hikâyesi #9",
+ "soru": {
+  "metin": "Samsung 1938'de ne satıyordu?",
+  "a": "Kurutulmuş balık",
+  "b": "Elektrikli aletler",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin evde en eski Samsung ürünü hangisi?",
+  "alt": "Yorumlara yazın"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "paket": {
+  "merak": "Samsung telefon yapmadan önce ne satıyordu?",
+  "cevap": "Kurutulmuş balık, sebze ve erişte",
+  "cevapSahne": 5,
+  "kapakAni": "İlk kare: üstü çizili telefon, balık ve soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://www.britannica.com/topic/Samsung-Group",
+   "not": "Kuruluş 1938 Daegu, ilk ticaret işi, elektronik 1969 (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Samsung",
+   "not": "Lee Byung-chul, kurutulmuş balık/sebze/erişte ticareti, adın 'üç yıldız' anlamı (açılamadı; 'söylenir' diye sunuldu)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "What Did Samsung Sell at First?",
+   "description": "Story of Brands #9\nSamsung started in 1938 as a small trading company in Daegu, South Korea, selling dried fish, vegetables and noodles. It entered electronics in 1969.\n\n#samsung #storyofbrands"
+  }
+ },
+ "kontrol": {
+  "O1": "evet: kendi yazımımız ve çizimimiz",
+  "O10": "evet: kanalın nişi",
+  "O11": "evet: yeni video",
+  "O12": "evet: en fazla 6 etiket",
+  "O2": "evet: yasak tür yok",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar \"söylenir/anlatılana göre\" diye geçti",
+  "O4": "evet: başlıktaki vaat videoda karşılanıyor",
+  "O5": "evet: YZ beyanı motor ayarında açık",
+  "O6": "evet: koşullu etkileşim yok",
+  "O7": "evet: lisanslı müzik ve kendi seslerimiz",
+  "O8": "evet: motor -14 LUFS ayarlar ve ölçer",
+  "O9": "evet: motor SRT yükler",
+  "S1": "evet: ilk kare ve ilk cümle konuya girer",
+  "S2": "evet: motor düzeni güvenli alanda",
+  "S3": "evet: süreyi hikâye belirler",
+  "S4": "evet: ilgiliVideo dolu; tek çağrı sonda",
+  "S5": "evet: günlük Shorts planı kullanıcı kararı",
+  "S6": "evet: başlık ≤40 karakter",
+  "Y1": "evet: haftalık ritimde",
+  "Y2": "evet: format sürüyor",
+  "Y3": "evet: kanalın tipik aralığıyla ölçülecek",
+  "Y4": "evet: gerekirse paket değişir"
+ },
+ "scenes": [
+  {
+   "narration": "Samsung'un ilk işi telefon değildi. Peki 1938'de ne satıyordu? Kurutulmuş balık mı, makine mi? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const a=w('telefon');ink(kutu(180,300,150,250),{close:true,fill:'#E9E3D6',w:8,seed:1,pp:eo(pr(u,a-.5,a+.3))});ink(ln([180,300],[330,550],2),{w:9,c:K.bordo,seed:2,pp:eo(pr(u,a+.3,a+.7))});ink(ln([330,300],[180,550],2),{w:9,c:K.bordo,seed:3,pp:eo(pr(u,a+.4,a+.8))});const y=w('1938');txt(String(Math.round(1800+138*eo(pr(u,y,y+.9)))),620,170,90,{c:K.ak,a:eo(pr(u,y-.2,y+.3))});const b=w('balık');ink(ell(600,400,90,45,24),{close:true,fill:'#CFC9B8',w:7,seed:4,pp:eo(pr(u,b,b+.6))});ink([[690,400],[750,350],[750,450]],{close:true,w:6,seed:5,pp:eo(pr(u,b+.2,b+.7))});const q=w('Cevap');txt('?',620,560+Math.sin(T*4)*10,130,{c:K.ak,a:eo(pr(u,q,q+.4))});"
+  },
+  {
+   "narration": "1938'de Lee Byung-chul, Güney Kore'nin Daegu şehrinde küçük bir ticaret şirketi kurdu.",
+   "ifade": "anlatiyor",
+   "cizim": "const y=w('1938');txt(String(Math.round(1900+38*eo(pr(u,y,y+.8)))),500,110,90,{c:K.ak,a:eo(pr(u,y-.2,y+.3))});const l=w('Lee');ink(ell(250,330,34,34,16),{close:true,w:6,seed:10,pp:eo(pr(u,l,l+.5))});ink(ln([250,364],[250,480],4),{w:6,seed:11,pp:eo(pr(u,l,l+.5))});ink(ln([250,400],[300+Math.sin(T*3)*10,440],4),{w:6,seed:12,pp:eo(pr(u,l,l+.5))});etk('Lee Byung-chul',250,560,eo(pr(u,l,l+.6)),{size:40});const d=w('Daegu');ink(kutu(480,330,360,200),{close:true,fill:'#EFE4CB',w:7,seed:13,pp:eo(pr(u,d,d+.7))});ink([[460,330],[660,230],[860,330]],{close:true,fill:'#E6DBC4',w:7,seed:14,pp:eo(pr(u,d+.2,d+.8))});ink(kutu(620,420,80,110),{close:true,w:6,seed:15,pp:eo(pr(u,d+.4,d+1))});etk('Daegu',660,600,eo(pr(u,d,d+.6)),{size:48,c:K.mavi});"
+  },
+  {
+   "narration": "Şirket kurutulmuş balık, sebze ve erişte satıyordu. Samsung adının Korecede üç yıldız demek olduğu söylenir.",
+   "ifade": "merakli",
+   "cizim": "const b=w('balık');ink(ell(250,260,80,40,22),{close:true,fill:'#CFC9B8',w:7,seed:20,pp:eo(pr(u,b,b+.5))});ink([[330,260],[380,225],[380,295]],{close:true,w:6,seed:21,pp:eo(pr(u,b+.2,b+.6))});const s=w('sebze');ink(ell(500,260,50,50,20),{close:true,fill:'#7BA05B',w:7,seed:22,pp:eo(pr(u,s,s+.5))});const e=w('erişte');for(let i=0;i<4;i++){const q=[];for(let k=0;k<=12;k++)q.push([650+k*14,230+i*22+Math.sin(k*.8+T*3+i)*8]);ink(q,{w:5,seed:23+i,pp:eo(pr(u,e+i*.1,e+i*.1+.5))});}const t=w('üç');for(let i=0;i<3;i++){const cx=330+i*170,cy=500+Math.sin(T*3+i)*8,pts=[];for(let k=0;k<10;k++){const r=k%2?22:52,an=-1.57+k*.628;pts.push([cx+Math.cos(an)*r,cy+Math.sin(an)*r]);}ink(pts,{close:true,fill:K.ak,w:5,seed:30+i,pp:eo(pr(u,t+i*.2,t+i*.2+.5))});}"
+  },
+  {
+   "narration": "Elektronik işine ise ancak 1969'da girdi.",
+   "ifade": "gulumsuyor",
+   "cizim": "ink(ln([140,500],[860,500],20),{w:4,seed:40,pp:eo(pr(u,0,.8))});txt('1938',240,590,52,{c:K.s,a:eo(pr(u,.2,.7))});const y=w('1969');txt(String(Math.round(1938+31*eo(pr(u,y,y+.9)))),760,590,60,{c:K.ak,a:eo(pr(u,y-.2,y+.3))});ok([240,500],[760,500],{pp:eo(pr(u,y-.6,y+.6)),c:K.ak,seed:45});const e=w('Elektronik');ink(kutu(580,230,200,150),{close:true,fill:'#E9E3D6',w:8,seed:41,pp:eo(pr(u,e,e+.6))});ink(kutu(605,255,150,100),{close:true,fill:'#CFC9B8',w:5,seed:42,pp:eo(pr(u,e+.2,e+.7))});ink(ln([680,230],[640+Math.sin(T*3)*10,160],3),{w:5,seed:43,pp:eo(pr(u,e+.3,e+.8))});ink(ln([680,230],[730-Math.sin(T*3)*10,160],3),{w:5,seed:44,pp:eo(pr(u,e+.3,e+.8))});"
+  },
+  {
+   "narration": "Doğru cevap: kurutulmuş balık, sebze ve erişte.",
+   "ifade": "gururlu",
+   "cizim": "const t=w('Doğru');ink([[160,200],[210,260],[310,140]],{w:12,c:K.yesil,seed:60,pp:eo(pr(u,t,t+.5))});const b=w('balık');ink(ell(300,420,100,50,24),{close:true,fill:'#CFC9B8',w:7,seed:61,pp:eo(pr(u,b,b+.6))});ink([[400,420],[460,375],[460,465]],{close:true,w:6,seed:62,pp:eo(pr(u,b+.2,b+.7))});const s=w('sebze');ink(ell(600,420,55,55,20),{close:true,fill:'#7BA05B',w:7,seed:63,pp:eo(pr(u,s,s+.5))});const e=w('erişte');for(let i=0;i<3;i++){const q=[];for(let k=0;k<=10;k++)q.push([720+k*10,360+i*30+Math.sin(k*.9+T*3+i)*7]);ink(q,{w:5,seed:64+i,pp:eo(pr(u,e+i*.1,e+i*.1+.5))});}etk('1938 · Daegu',500,600,eo(pr(u,.4,.9)),{size:52});"
+  },
+  {
+   "narration": "Benzer bir dönüşümün hikâyesi ilgili videoda; kaçırmamak için abone olun, takip edin.",
+   "ifade": "gulumsuyor",
+   "cizim": "const t=w('ilgili');ink(kutu(300,230,400,240),{close:true,fill:'#EFE4CB',w:7,seed:70,pp:eo(pr(u,t-.4,t+.4))});ink([[470,300],[470,400],[570,350]],{close:true,fill:K.ak,w:5,seed:71,pp:eo(pr(u,t,t+.5))});etk('ilgili video',500,580,eo(pr(u,t,t+.6)),{size:52});const s=w('abone');ink(ell(840,150,40+6*Math.sin(T*5),40+6*Math.sin(T*5),20),{close:true,fill:K.bordo,w:5,seed:72,pp:eo(pr(u,s,s+.5))});ink(ell(160,150,30,30,16),{close:true,w:5,seed:73,pp:eo(pr(u,s,s+.5)),amp:.5+Math.sin(T*6)*.2});"
+  }
+ ]
+}

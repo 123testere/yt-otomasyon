@@ -1,0 +1,39 @@
+{
+ "id": "2026-11-30_UCyLqvRzGPIsjgOvr7RUxycA_short1",
+ "channelId": "UCyLqvRzGPIsjgOvr7RUxycA",
+ "type": "short",
+ "format": "duell",
+ "publishAt": "2026-11-30T16:00:00.000Z",
+ "topic": "Aprikosen",
+ "title": "Duell 28/30: Wer erntet die meisten Aprikosen? 🍑",
+ "description": "46 Länder, echte Daten, nur eine Flagge kommt durch. Wer ist der Aprikosen-Champion Europas?\n\n#flaggenduell #europa #länder #shorts",
+ "tags": [
+  "flaggenduell",
+  "europa",
+  "länder vergleich",
+  "aprikosen",
+  "landwirtschaft",
+  "ranking",
+  "länderduell"
+ ],
+ "duell": {
+  "topicId": "aprikosen",
+  "why": [
+   "Sonnige, trockene Sommer",
+   "Große Anbauflächen"
+  ],
+  "script": {
+   "intro": "Welches Land erntet die meisten Aprikosen Europas? 46 Flaggen starten – nur eine kommt durch!",
+   "nodata": "20 Länder haben keine Aprikosendaten und fliegen sofort raus!",
+   "rounds": "Jetzt wird gesiebt! Spanien verpasst das Finale um rund 85 Tausend Tonnen!",
+   "final": "Finale! Türkei gegen Italien – wer holt die Aprikosen-Krone?",
+   "winner": "Die Türkei gewinnt! Rund 1,3 Millionen Tonnen, mehr als fünfmal so viel wie Italien!",
+   "why": "Warum die Türkei? Sonnige, trockene Sommer und große Anbauflächen.",
+   "table": "Die Türkei führt die Tabelle mit 187 Punkten an. Abonniere und like für das nächste Duell!"
+  }
+ },
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "B"
+ }
+}
