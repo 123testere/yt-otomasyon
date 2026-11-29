@@ -89,7 +89,7 @@ function slotsFor(channel, dates, now) {
       // Master v4 kanallarında Shorts süresini hikâye belirler (S3): hızlı Shorts kalıbı uygulanmaz
       targetWords: slot.type === 'short' && v4Kanal(channel.id) ? targetWords(s, 'short')
         : slot.type === 'short' ? hizliKelime(languageOf(resolveSettings(s))?.wpm ?? 115)
-        : dizi ? Math.round((s.long.minutes ?? 4) * DIZI_KELIME_DK) : targetWords(s, slot.type),
+        : dizi ? Math.round((s.long.minutes ?? 4) * (s.long.kelimeDk ?? DIZI_KELIME_DK)) : targetWords(s, slot.type),
       dil: resolveSettings(s).language,
       // Seri bölümü: uzun video (seri.uzun) ve seri Shorts'ları; numara attachSeri'de verilir
       ...(s.seri && !dizi && (slot.seri || (slot.type === 'long' && s.seri.uzun)) ? { seri: { id: s.seri.id, ad: s.seri.ad } } : {}),
