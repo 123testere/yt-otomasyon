@@ -38,7 +38,7 @@ function diziSlotlari(channel, dates) {
   const dolu = new Set(channelJobs(channel.id).filter((j) => j.format === 'dizi' && j.publishAt)
     .map((j) => `${j.type}:${dateInTz(new Date(j.publishAt), TZ)}`));
   // Bağımsız Shorts (ör. her gün Top 5 listesi): her Shorts saatinde ayrı bir video, bölüme bağlı değil.
-  if (s.diziShorts === 'bagimsiz') {
+  if (s.diziShorts === 'bagimsiz' || s.diziShorts === 'mini') {
     for (const date of dates) {
       if (s.long.days.includes(weekday(date))) slots.push({ type: 'long', idx: 1, date, time: s.long.time });
       if (shortsGunu(s, date)) [...s.shorts.times].sort().forEach((time, i) => slots.push({ type: 'short', idx: i + 1, date, time }));
@@ -229,6 +229,11 @@ function attachDizi(slots, channels) {
     const kendi = slots.filter((s) => s.channelId === c.id).sort((a, b) => a.publishAt.localeCompare(b.publishAt));
     if (bagimsiz) {
       for (const slot of kendi) slot.bolum = { no: ++son };
+      continue;
+    }
+    // Mini Shorts (denetim D-4): bölüm numarasını artırmaz; o ana kadarki hikâyeden kendi içinde biten bir sahne
+    if (c.settings.diziShorts === 'mini') {
+      for (const slot of kendi) slot.bolum = slot.type === 'long' ? { no: ++son } : { no: Math.max(1, son), mini: true };
       continue;
     }
     for (const slot of kendi.filter((s) => s.type === 'long' && !s.derleme)) slot.bolum = { no: ++son };

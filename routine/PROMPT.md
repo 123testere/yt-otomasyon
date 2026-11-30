@@ -58,6 +58,8 @@ Kanalların **kimliği sabittir, içerik gelişir.** Asla değiştirme, değişt
 Sistem kimlikle ilgili dersleri (karakter, ses, anlatıcı, stil kelimeleri geçen) **otomatik reddeder**.
 
 ## İlk saniye (her videoda, doğrulayıcı kontrol eder)
+- **Denetim D-3 (2026-11-30, kullanıcı onaylı; bkz. routine/DENETCI.md):** İzleyicinin yarısı ilk 1-2 saniyede kaydırıyordu. **İlk cümle en fazla 8 kelime** ve tek başına şaşırtıcı bir iddia ya da rakam ("1735'te dökülen çan hiç çalmadı."). Soru gerekiyorsa ikinci cümle olur ("Neden?"). İlk cümle "yarın / bu akşam / tamamı …" duyurusu olamaz. İlk karede durağan unvan kartı, logo ya da video başlığının tekrarı yok: hareket eden bir an + ekranda en fazla 4 kelimelik dev iddia/rakam (`buyukYazi`/`baslikKart` ≤4 kelime).
+- **Şablon tekrarı yasak (YouTube "inauthentic content", A1):** aynı kanalın son 10 videosundaki başlık kalıbını ve açılış cümlesi yapısını tekrar etme; her video kendi sorusu, kendi açılışı ve kendi yapısıyla.
 - İlk cümle **asla** "Merhaba", "Hoş geldiniz", "Bugün size/sizlere …", "Bu videoda …", "Biliyor muydunuz?" ile başlamaz; ilk 3 cümlede "bugün … anlatacağım" tanıtımı olmaz. Doğrudan hikâyenin şaşırtıcı anından ya da sonuçtan başla.
 - Uzun videoda **in medias res**: hikâyenin kırılma anından somut bir sahne (yıl, yer, kişi, eylem): "1960, Eskişehir. Cebinde parası olmayan bir adam fırının önünde duruyordu. Elindeki küçük kâğıt her şeyi değiştirecekti."
 - Çizim formatında uzun videonun **ilk 6 sahnesi en fazla 10 kelime**: görüntü ilk 15 saniyede 2-3 saniyede bir değişir.

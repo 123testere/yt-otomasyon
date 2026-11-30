@@ -395,6 +395,10 @@ export function cagriHatalari(job, slot) {
   if (!metinler.length) return [];
   const errors = [];
   if (YASAK_ACILIS.test(metinler[0].trim())) errors.push('ilk cümle selam/tanıtım/"biliyor muydunuz" ile başlayamaz: doğrudan hikâyenin şaşırtıcı anından ya da sonuçtan başla');
+  // Denetim D-3 (2026-11-30): ilk 1 saniye. İzleyicinin yarısı ilk 1-2 sn'de kaydırıyordu (kalma medyanı %38-43).
+  const ilkCumle = metinler[0].trim().split(/(?<=[.!?…])\s+/)[0];
+  if (kelimeSay(ilkCumle) > 8) errors.push(`ilk 1 saniye: ilk cümle ${kelimeSay(ilkCumle)} kelime; en fazla 8 kelime, şaşırtıcı iddia ya da rakamla başla ("1735'te dökülen çan hiç çalmadı.")`);
+  if (/\b(yarın|bu akşam|tamamı|tomorrow|tonight|morgen|heute abend)\b/i.test(ilkCumle)) errors.push('ilk 1 saniye: ilk cümle "yarın / bu akşam / tamamı …" duyurusu olamaz; hikâyenin en şaşırtıcı anıyla başla');
   const ilk3 = metinler.slice(0, 3).join(' ');
   if (YASAK_CUMLE.test(ilk3)) errors.push('girişte "bugün … anlatacağım" gibi tanıtım cümlesi olmaz: anlatmaya doğrudan başla');
   // Master v4: "her 3-6 sn görsel değişim" kanıtı olmayan kural; v4 kanallarında uygulanmaz
@@ -526,10 +530,8 @@ export function validateJob(job, { fileId, needed, takenTitles, haberKontrol = f
       const c = cagriEksigi(job.duell?.script?.table, slot.dil);
       if (c) errors.push(`duell.script.table: ${c} (son cümle "Abonniere und like für das nächste Duell" benzeri olmalı)`);
     }
-    if (slot?.match) {
-      req(typeof job.title === 'string' && job.title.startsWith(`Duell ${slot.match}/${slot.total}`),
-        `title "Duell ${slot.match}/${slot.total}: …" ile başlamalı`);
-    }
+    // Denetim D-1 (2026-11-30): numaralı "Duell N/30" başlık kalıbı inauthentic content riski; başlıkta numara YASAK
+    if (typeof job.title === 'string' && /\bDuell\s*\d+\s*\/\s*\d+/i.test(job.title)) errors.push('title numara içermez ("Duell 7/30" yok): her video kendi sorusuyla, farklı kalıpta bir başlık');
     if (slot) errors.push(...deneyHatalari(job, slot.deney));
     return errors;
   }

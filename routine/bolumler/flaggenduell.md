@@ -33,10 +33,9 @@ Kurallar:
   - `table`: Sezon tablosuna tek cümlelik atıf ve **abone + beğen çağrısı** (zorunlu): "Abonniere und like für das nächste Duell – und schreib dein Thema in die Kommentare!" benzeri.
 - `why` dizisi: 2-3 kısa Almanca gerekçe, her biri en fazla 40 karakter.
 - **Sezon:** `needed.json`'daki Flaggenduell öğelerinde `season`, `match`, `total` (30), `final` ve `eveOfFinal` vardır. Güncel puan tablosu `config/channels.json` → kanalın `league.table` alanındadır (puan sistemi: 1.-7. sıra 10-7-5-4-3-2-1).
-  - `title` **mutlaka** `Duell {match}/{total}: ` ile başlar (ör. `Duell 7/30: Wer erntet die meisten Äpfel? 🍎`).
   - `table` bölümünde sezon durumuna kısaca değin (ör. lider ülke ve puanı). Sadece `league.table`'daki gerçek puanları kullan.
-  - `eveOfFinal: true` (29. maç): `table` bölümü "Morgen steigt das große Saisonfinale!" duyurusuyla bitsin; `title`'da da finale değin.
-  - `final: true` (30. maç): `title` `Duell 30/30: SAISONFINALE – …` biçiminde olsun. `table` bölümünü kısa yaz; şampiyon duyurusunu motor gerçek tablodan kendisi ekler.
-- `title`: Almanca, en fazla 70 karakter, **kazananı söylemez**, merak uyandırır, sonunda konunun emojisi olabilir.
+- `title` (Denetim D-1, 2026-11-30; YouTube "inauthentic content"): **numara YOK** ("Duell 7/30" yasak, doğrulayıcı reddeder) ve **sabit kalıp YOK**. "Wer erntet die meisten X?" kalıbı son 10 videoda kullanıldı; her video farklı bir soru türüyle: iki ülke karşılaştırması ("Spanien oder Italien: Wer hat mehr Oliven?"), şaşırtıcı iddia ("Dieses kleine Land schlägt Deutschland bei Kartoffeln"), tahmin daveti ("Rate mal, wer Europas Honig-König ist"), rekor ("Kein Land erntet mehr Kirschen als dieses"). Son 10 başlıkla aynı kalıbı tekrar etme. Almanca, en fazla 70 karakter, **kazananı söylemez**, merak uyandırır, sonunda konunun emojisi olabilir.
+- `intro` her videoda farklı yapıda: rakamla, iki ülkeyle, izleyiciye tahmin sorusuyla ya da şaşırtıcı bir bilgiyle açılır; "46 Länder fallen in den Trichter" gibi her videoda aynı açılış yok. İlk cümle en fazla 8 kelime.
+- `table`: sezon puanı en fazla yarım cümle; ana vurgu izleyiciye yorum sorusu ("Welches Land hättest du getippt?").
 - `description`: 1-2 cümle ve `#flaggenduell #europa #länder #shorts`. Kaynak notu motor tarafından otomatik eklenir.
 - `hookText` yazma.

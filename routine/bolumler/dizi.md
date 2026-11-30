@@ -23,6 +23,8 @@ Bu kanal (Bölüm Bölüm) belgesel değil, **çöp adam karakterli animasyon di
 - `kapanis`: `{"baslik": "YARIN 20:00", "sonraki": "<Dizi> · Bölüm <no>: <ad>", "soru": "<tahmin sorusu, ör. Sence Su'yu bulabilecek mi?>"}` (saat kanalın uzun video saatidir).
 - Başlık merak uyandırır ve "yarın" vurgusu taşır (ör. "Yarın her şey değişiyor… ⚔️"); açıklamanın ilk satırı izleyiciye tahmin sorusu sorar, bağlantı eklenmez.
 
+**Mini Shorts (`slot.bolum.mini: true`; Denetim D-4 2026-11-30, Bölüm Bölüm):** Bölüm numarasını ilerletmez; dizinin o güne kadar yayınlanmış hikâyesinden (bölüm ≤ `slot.bolum.no`) **kendi içinde başlayıp biten** tek bir sahne: bir dövüş anı, bir sır, bir karar, bir ders. Gelecek bölümü anlatmaz, "yarın / bu akşam / tamamı" demez, fragman değildir. Yapı: ilk cümle ≤8 kelime, olayın tam ortasından (ör. "Kılıç boğazına üç parmak kaldı."); 4-6 satır; son satırda sahnenin sonucu + izleyiciye tek cümlelik soru ("Sen olsan kılıcı bırakır mıydın?"). `kapanis` {a, b} oylama kartı bu soruyla. `"dikey": true`, `"acilis": false`, `"hiz": 1.2`, `bolum: {"no": <slot.bolum.no>, "ad": "<kısa konu>"}`, `derivedFrom` yazma. Başlık soru ya da çarpıcı an, "| Zincirli" eki yok; son 10 Shorts başlığının kalıbını tekrar etme.
+
 **Bağımsız dizi Shorts'u (`type: short`, `clipOf` yok):** Kendi başına bir video; `"dikey": true`, `"acilis": false`, `"hiz": 1.2` (hızlı Shorts kuralı), `bolum` needed.json'daki gibi (`{"no": <slot.bolum.no>, "ad": "<kısa konu>"}`). Kurgu dizinin `yazim` kurallarından gelir; `derivedFrom` yazma.
 
 **Sahne yönetimi: anlatılan ne ise ekranda o görünür (kullanıcı kararı 2026-11-16, her dizi videosunda; örnekler: `ornekler/zincirli/02-zincirli-ikili-5-muhafiz.json`, `ornekler/zincirli/03-kurtarma-kacis-20sn.json` — yapıyı aynen izle):**
