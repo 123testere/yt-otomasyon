@@ -12,3 +12,6 @@ remotion/public/*
 !remotion/public/masal-muzik/
 .cache/
 ornek-videolar/
+
+# Denetçi raporları (kanal analitiği, depoya girmez)
+denetim/
