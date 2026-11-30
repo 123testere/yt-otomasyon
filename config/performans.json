@@ -4050,7 +4050,7 @@
   "UCCkZBrwh7E_SIXuHfLm121A": {
     "channelId": "UCCkZBrwh7E_SIXuHfLm121A",
     "title": "What If Earth",
-    "hafta": "2026-W48",
+    "hafta": "2026-W49",
     "raporGerekli": true,
     "otomatikRapor": [
       "Son 14 günde değerlendirilecek kadar izlenen video yok."
@@ -4071,24 +4071,24 @@
       {
         "youtubeId": "QVSkGVEw0Nc",
         "jobId": "2026-11-26_UCCkZBrwh7E_SIXuHfLm121A_long1",
-        "gosterim7": 532,
+        "gosterim7": 595,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "What If Earth Stopped for 1 Second?",
         "tip": "short",
         "yayin": "2026-11-26",
-        "izlenme7": 12,
-        "tutma": 41.38,
-        "kancaOran": 1,
-        "izlenme": 12,
-        "izlenmeArtis": 12,
+        "izlenme7": 19,
+        "tutma": 45.44,
+        "kancaOran": 0.947,
+        "izlenme": 19,
+        "izlenmeArtis": 7,
         "hedef": 100,
         "abone7": 0,
         "begeni7": 0,
         "yorum7": 0,
-        "tutma30": 0.417,
-        "tiklanma7": 2.26,
-        "etiket": "erken",
+        "tutma30": 0.444,
+        "tiklanma7": 2.35,
+        "etiket": "az-veri",
         "nedenler": [],
         "deney": null
       }

@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "id": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+    "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+    "type": "short",
+    "publishAt": "2026-12-01T11:00:00.000Z",
+    "targetWords": 86,
+    "dil": "tr",
+    "seri": {
+      "id": "markalar",
+      "ad": "Markaların Hikâyesi",
+      "no": 10
+    },
+    "masterV4": true,
+    "format": "cizim",
+    "ceviriDilleri": [
+      "en"
+    ],
+    "clipOf": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+    "fragman": true,
+    "uzunSaat": "BU AKŞAM 18:00",
+    "deney": {
+      "id": "baslik-kalip",
+      "kol": "A",
+      "talimat": "Başlık bir soru olsun ve soru işaretiyle bitsin; rakam kullanma."
+    }
+  },
+  {
+    "id": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+    "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+    "type": "long",
+    "publishAt": "2026-12-01T15:00:00.000Z",
+    "targetWords": 690,
+    "dil": "tr",
+    "seri": {
+      "id": "markalar",
+      "ad": "Markaların Hikâyesi",
+      "no": 11
+    },
+    "masterV4": true,
+    "format": "cizim",
+    "ceviriDilleri": [
+      "en"
+    ]
+  }
+]

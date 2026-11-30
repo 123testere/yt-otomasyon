@@ -303,7 +303,7 @@
       "gorselStil": "YZ görsel – sinematik",
       "cocukIcerigi": false,
       "ekTalimat": null,
-      "videoSayisi": 1,
+      "videoSayisi": 2,
       "dersler": []
     },
     "oynatmaListeleri": [
@@ -521,6 +521,7 @@
       "baslangic": "2026-11-27T15:48:40.943Z"
     },
     "recentTitles": [
+      "Su Abisini Gördü, Neden Sustu?",
       "Su Abisini Tanıdı, Neden Adını Söylemedi?",
       "Kralın Fısıltısı Surda Pusuya Döndü ⛓️",
       "Kral Dilek Verdi, O Düşmanını İstedi",
@@ -657,6 +658,8 @@
       "baslangic": "2026-11-26T19:40:43.761Z"
     },
     "recentTitles": [
+      "Oyuncuların Haritası 1 Milyon Dolara Ulaştı",
+      "Bir Akşamda Biten 3 Efsane Oyun 🎮",
       "Age of Empires II Neden 27 Yıldır Ölmüyor?",
       "AoE II'de Hile Kodu Ne Çıkarıyordu?",
       "Kafanı Yoracak 3 Bulmaca Oyunu 🎮",
@@ -1061,6 +1064,7 @@
       "baslangic": "2026-11-19T22:11:58.161Z"
     },
     "recentTitles": [
+      "1940'ta Norveç'te Ataş Taşımak Cesaretti",
       "Otis 1854'te Halatı Kestirdi",
       "Samsung Önce Ne Satıyordu?",
       "Konservenin Açacağı 1850'lerde Geldi",
@@ -1309,6 +1313,7 @@
       "baslangic": "2026-11-21T18:02:05.496Z"
     },
     "recentTitles": [
+      "Duell 29/30: Wer erntet die meisten Walnüsse? Morgen Finale 🌰",
       "Duell 28/30: Wer erntet die meisten Aprikosen? 🍑",
       "Duell 27/30: Wer erntet die meisten Erdbeeren? 🍓",
       "Duell 26/30: Wer produziert den meisten Honig? 🍯",
@@ -1343,19 +1348,19 @@
     "league": {
       "calendarStart": "2026-11-03",
       "season": 1,
-      "lastMatch": 28,
+      "lastMatch": 29,
       "table": [
         {
           "name": "Türkei",
-          "points": 197
+          "points": 207
         },
         {
           "name": "Spanien",
-          "points": 118
+          "points": 119
         },
         {
           "name": "Ukraine",
-          "points": 99
+          "points": 106
         },
         {
           "name": "Italien",
@@ -1363,7 +1368,7 @@
         },
         {
           "name": "Frankreich",
-          "points": 70
+          "points": 73
         },
         {
           "name": "Polen",
@@ -1375,7 +1380,7 @@
         },
         {
           "name": "Griechenland",
-          "points": 34
+          "points": 39
         },
         {
           "name": "Portugal",
