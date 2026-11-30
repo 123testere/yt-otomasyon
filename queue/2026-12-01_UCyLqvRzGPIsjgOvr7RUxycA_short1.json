@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-01_UCyLqvRzGPIsjgOvr7RUxycA_short1",
+  "channelId": "UCyLqvRzGPIsjgOvr7RUxycA",
+  "type": "short",
+  "format": "duell",
+  "publishAt": "2026-12-01T05:00:00.000Z",
+  "topic": "Walnüsse",
+  "title": "Duell 29/30: Wer erntet die meisten Walnüsse? Morgen Finale 🌰",
+  "description": "46 Länder, echte Daten, nur eine Flagge kommt durch. Wer knackt die meisten Walnüsse? Morgen steigt das große Saisonfinale!\n\n#flaggenduell #europa #länder #shorts",
+  "tags": ["flaggenduell", "europa", "länder vergleich", "walnüsse", "landwirtschaft", "ranking", "länderduell"],
+  "duell": {
+    "topicId": "walnuesse",
+    "why": ["Milde Sommer, kalte Winter", "Große Anbauflächen"],
+    "script": {
+      "intro": "Welches Land erntet die meisten Walnüsse Europas? 46 Flaggen starten – nur eine kommt durch!",
+      "nodata": "18 Länder haben keine Walnussdaten und fliegen sofort raus!",
+      "rounds": "Jetzt wird gesiebt! Griechenland verpasst das Finale um knapp 10 Tausend Tonnen!",
+      "final": "Finale! Ukraine gegen Türkei – wer holt die Walnuss-Krone?",
+      "winner": "Die Türkei gewinnt! Rund 426 Tausend Tonnen, fast viermal so viel wie die Ukraine!",
+      "why": "Warum die Türkei? Milde Sommer, kalte Winter und große Anbauflächen.",
+      "table": "Die Türkei führt die Tabelle mit 197 Punkten an. Morgen steigt das große Saisonfinale – abonniere und like, damit du es nicht verpasst!"
+    }
+  },
+  "deney": {"id": "yayin-saati", "kol": "A"}
+}

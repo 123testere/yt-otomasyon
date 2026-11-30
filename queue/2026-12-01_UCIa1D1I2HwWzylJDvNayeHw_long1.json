@@ -1,0 +1,691 @@
+{
+ "id": "2026-12-01_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "long",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "hiz": 1.12,
+ "publishAt": "2026-12-01T15:00:00.000Z",
+ "bolum": {
+  "no": 29,
+  "ad": "Dota"
+ },
+ "tanitim": [
+  "Hayranların haritası",
+  "İnternet kafe gecesi",
+  "1 milyon dolarlık final"
+ ],
+ "title": "Oyuncuların Haritası 1 Milyon Dolara Ulaştı",
+ "basliklar": [
+  "Oyuncuların Haritası 1 Milyon Dolara Ulaştı",
+  "Dota Bir Şirketin Değil, Hayranların Fikriydi",
+  "Dota Warcraft'ın İçinden Nasıl Çıktı?"
+ ],
+ "titleAlt": "Warcraft'ın Haritası 1 Milyon Dolarlık Oyun Oldu",
+ "topic": "Dota'nın hikâyesi: Warcraft III haritasından Dota 2 ve The International turnuvasına",
+ "description": "Dota'nın hikâyesi: 2002'de çıkan Warcraft III'ün harita editörü, Defense of the Ancients haritası, internet kafe geceleri, Valve'in Dota 2'si ve 2011'de Köln'de 1 milyon dolarlık ilk The International. Sence bu harita nereden çıktı? Yorumlara yaz.\n\n#dota #efsaneoyunlar #oyunhikayeleri",
+ "tags": [
+  "dota",
+  "dota 2",
+  "warcraft 3",
+  "the international",
+  "efsane oyunlar",
+  "oyun hikayeleri"
+ ],
+ "thumbnailText": "1 MİLYON DOLAR",
+ "thumbnailTextAlt": "HARİTA OYUN OLDU",
+ "thumbnailTextAlt2": "KİM YAPTI?",
+ "kapak": {
+  "sahne": 0,
+  "sn": 2
+ },
+ "kapaklar": [
+  {
+   "sahne": 0,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 4,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 10,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.78,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor",
+     "olcek": 1.7
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.58,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "olcek": 1.7
+    }
+   ]
+  }
+ ],
+ "paket": {
+  "merak": "1 milyon dolarlık turnuvanın oyunu nereden çıktı?",
+  "cevap": "Oyuncular yaptı; bir topluluğun Warcraft III haritasıydı",
+  "cevapSahne": 18,
+  "kapakAni": "1. sahne: kupayı kaldıran oyuncu ve dev 1 MİLYON $ yazısı"
+ },
+ "soru": {
+  "metin": "Dota'yı kim yaptı?",
+  "a": "Bir şirket",
+  "b": "Oyuncular",
+  "dogru": "b"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "muzik": "oyun",
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Salı: bir efsane oyunun daha hikâyesi",
+  "soru": "İlk Dota maçını hangi kahramanla oynadın?"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Defense_of_the_Ancients",
+   "not": "Aeon of Strife, Eul, Guinsoo, IceFrog, Warcraft III haritası (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dota_2",
+   "not": "Valve, 2010 duyuru, 2011 beta, 2013 çıkış, ücretsiz oynanış (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_International_(Dota_2)",
+   "not": "2011 Köln Gamescom, 1 milyon dolar birincilik, 2021 ödül havuzu (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Warcraft_III:_Reign_of_Chaos",
+   "not": "Blizzard, 2002, World Editor (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "A Fan Map Became a 1 Million Dollar Game",
+   "description": "The story of Dota: from the Warcraft III map editor to Dota 2 and the first International in 2011 with a 1 million dollar first prize. Who made it, a company or the players? Tell us in the comments.\n\n#dota #gamehistory #gamestories"
+  }
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; emin olunmayanlar 'denir' ile",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: motor YZ beyanını açar",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "U1": "evet: bkz. senaryo",
+  "U2": "evet: başlıklar ≤50",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: tarih ve soruyla başlar",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: oynatma listesi dolu",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2011, Köln. Bir oyun turnuvasının birincisine 1 milyon dolar verildi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyun, bir şirketin değil, oyuncuların yaptığı bir haritaydı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Peki bu harita nereden çıktı? Bir şirket mi yaptı, oyuncular mı? Cevap videonun sonunda."
+    }
+   ],
+   "kisim": "Soğuk Açılış",
+   "buyukYazi": {
+    "ust": "1 MİLYON $",
+    "alt": "2011, Köln"
+   },
+   "kalabalik": 1,
+   "aciklama": "0-4 sn: kalabalık alkışlar 4-8 sn: oyuncu kupayı kaldırır 8-12 sn: kamera kalabalığı tarar"
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Hikâye bir şirketin planıyla değil, bir oyunun içindeki küçük bir haritayla başlıyor."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bunun için önce 2002 yılına gidelim."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "O günlerde bir oyunun içinden yepyeni bir oyun türünün çıkabileceğini kimse tahmin etmiyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sahne küçüktü: birkaç bilgisayar, bir harita dosyası ve meraklı oyuncular."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncular ekranlara eğilir 4-8 sn: tarih yazısı belirir"
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2002'de Blizzard, Warcraft III adlı strateji oyununu çıkardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyunla birlikte World Editor adlı bir harita düzenleyicisi geliyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncular bu araçla kendi haritalarını, kendi kurallarını yapabiliyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yani oyunun içinde bir oyun fabrikası vardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Blizzard bu aracı oyunculara bilerek bırakmıştı; onlar da bu fırsatı sonuna kadar kullandı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kısa sürede yüzlerce özel harita ortaya çıktı."
+    }
+   ],
+   "kisim": "Bir Oyun, Bir Editör",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Bir Oyun, Bir Editör"
+   },
+   "aciklama": "0-4 sn: geliştirici bilgisayarda çalışır 4-8 sn: ekranda editör belirir 8-12 sn: harita çizilir 12-16 sn: geliştirici gülümser"
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu fikir tamamen yeni değildi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Daha eski bir strateji oyunu olan StarCraft'ta Aeon of Strife adlı bir özel harita vardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncular tek bir kahramanı yönetiyor, hatlarda ilerleyen birliklerle düşman üssüne saldırıyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sonradan MOBA denen türün ilk kıvılcımlarından biri olarak anılır."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu oyunlarda tek bir kahraman seviye atlar, yeni yetenekler öğrenir ve takım arkadaşlarıyla birlikte ilerlerdi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Fikir basitti ama oyuncuyu ekrandan kaldırmak neredeyse imkânsızdı."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici klavyede yazar 4-8 sn: haritayı gösterir 8-12 sn: parmakla hatları çizer 12-16 sn: başını sallar"
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Birileri aynı fikri Warcraft III'ün harita aracıyla yeniden kurdu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ortaya Defense of the Ancients çıktı; kısaca DotA."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "İki takım, iki üs ve kahramanlardan oluşan bir savaştı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre ilk haritayı Eul takma adlı bir oyuncu yaptı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kahramanların her birinin ayrı yetenekleri vardı; bu da her maçı bir öncekinden farklı yapıyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Haritanın adı kısa sürede oyuncular arasında dilden dile dolaştı."
+    }
+   ],
+   "aciklama": "0-4 sn: iki oyuncu karşılıklı oturur 4-8 sn: harita ekranda belirir 8-12 sn: oyuncular ekranı işaret eder 12-16 sn: takma ad yazısı belirir"
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Harita herkesin bilgisayarına kopyalanıp geliştirilebiliyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Zamanla başka yapımcılar haritayı devraldı; aralarında Guinsoo ve IceFrog takma adlı kişiler vardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Her sürümde yeni kahramanlar, yeni eşyalar ve denge ayarları geldi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Haritayı geliştirenler kimi zaman hataları düzeltiyor, kimi zaman tamamen yeni fikirler ekliyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Her yeni sürüm, oyuncuları yeniden maça davet eden küçük bir lansman gibiydi."
+    }
+   ],
+   "kisim": "Topluluğun Haritası",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "Topluluğun Haritası"
+   },
+   "aciklama": "0-4 sn: geliştirici dosyayı gönderir 4-8 sn: tasarımcı sürümü karşılaştırır 8-12 sn: ikisi listeyi gözden geçirir"
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu harita bir şirketin ürünü değildi, bir topluluğun ortak işiydi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kimse para için değil, daha iyi oynamak için uğraşıyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Forumlardan gelen önerilere göre yeni sürümler yayınlandı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu seriyi kaçırmamak için şimdi abone ol."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Birçok oyuncu bir sonraki sürümü, yeni bir oyunu bekler gibi bekliyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu bekleyiş, haritayı bir proje olmaktan çıkarıp bir kültüre dönüştürdü."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici ve tasarımcı konuşur 4-8 sn: forumdan mesajlar gelir 8-12 sn: yeni sürüm hazırlanır 12-16 sn: oyuncu başparmak gösterir"
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Haritanın yayılmasında internet kafeler ve LAN partileri büyük rol oynadı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Türkiye'de pek çok kişi arkadaşlarıyla aynı ağda maç yaptığı geceleri hatırlar."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir takımda beş kişi olurdu ve herkes ayrı bir kahramanı yönetirdi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Aynı salonda çaylar içilir, sesler yükselir, her kritik hamlede bütün masa ayağa kalkardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir kahramanın ismi bağırılır, kalabalık bir anda sessizleşirdi."
+    }
+   ],
+   "kisim": "Internet Kafe Gecesi",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "İnternet Kafe Gecesi"
+   },
+   "aciklama": "0-4 sn: oyuncular sıra sıra oturur 4-8 sn: arkadaşlar maça girer 8-12 sn: takım birbirine seslenir"
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Maçlar bir saati bulabilirdi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kimin hangi hatta duracağı, kimin hangi eşyayı alacağı önceden konuşulurdu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Tek başına parlayan oyuncu değil, uyumlu çalışan takım kazanırdı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Gece yarısına kadar süren maçlar, ertesi gün okulda ya da işte anlatılırdı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Birçok kişi için bu, oyundan çok bir arkadaşlık alışkanlığıydı."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncular tartışır 4-8 sn: plan çizilir 8-12 sn: takım zafer pozu verir"
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bazı oyuncular için Warcraft III, bu haritanın çalıştığı oyundan ibaretti denir."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yani bir hayran projesi, ana oyunun gölgesinden çıkıp kendi kitlesini kurmuştu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ama ortada hâlâ bir sorun vardı: haritanın arkasında resmi bir şirket yoktu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Haritayı yalnızca eğlence için değil, rekabet için de oynayan topluluklar oluştu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Küçük turnuvalar internet kafelerde ve arkadaş toplantılarında kuruldu."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici düşünür 4-8 sn: kitle büyür 8-12 sn: soru işareti belirir"
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Haritanın yapımcılarından IceFrog sonradan Valve ile çalışmaya başladı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Valve, Half-Life ve Steam'in arkasındaki şirketti."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "2010'da yeni bir oyun duyuruldu: Dota 2."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu adım hayranlar için tuhaf bir andı: yıllardır emek verdikleri fikir şimdi büyük bir şirketin kapısını çalıyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Şirket de topluluğun yıllarca ürettiği tecrübeyi sıfırdan kurmak yerine ona sahip çıkmak istiyordu."
+    }
+   ],
+   "kisim": "Bir Şirketin Kapısı",
+   "kart": {
+    "ust": "DÖRDÜNCÜ KISIM",
+    "alt": "Bir Şirketin Kapısı"
+   },
+   "buyukYazi": {
+    "ust": "DOTA 2",
+    "alt": "2010 duyurusu"
+   },
+   "aciklama": "0-4 sn: geliştirici toplantıya girer 4-8 sn: yönetici elini sıkar 8-12 sn: duyuru yazısı belirir"
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni oyun, eski haritanın fikrini yeni bir motorda yeniden kuruyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "2011'de sınırlı bir beta başladı, 2013'te tam sürüm çıktı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "En önemlisi, oyun Steam'de ücretsiz oynanabiliyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Böylece oyuncular, eski haritadan alıştıkları hissi daha güçlü bir altyapıyla bulacaktı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yeni oyunda grafikler, ağ bağlantısı ve takım bulma sistemi baştan yazıldı."
+    }
+   ],
+   "aciklama": "0-4 sn: ekip yeni oyunu gösterir 4-8 sn: takvim sayfaları çevrilir 8-12 sn: oyuncu yükleme ekranını izler"
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu, küçük bir hayran projesinin bağımsız bir oyuna dönüşmesi demekti."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ama asıl büyük sınav hâlâ önündeydi: insanlar bu oyunu izlemek ister miydi?"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Çünkü bir şeyi oynamak ile onu stadyum doldurarak izlemek bambaşka şeylerdi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yapımcılar bu soruya cevabı yalnızca sahada verebilirdi."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici ekrana bakar 4-8 sn: soru işareti belirir"
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Cevap, Köln'de verildi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "2011'de Valve, Gamescom fuarında The International adlı ilk turnuvasını düzenledi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Birinciye 1 milyon dolar verileceği duyuruldu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kazanan Natus Vincere adlı takım oldu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncular ve izleyiciler maçları dev bir sahnede takip etti."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Haritayı bir odada oynayanlar, şimdi aynı oyunu dev bir sahnede görüyordu."
+    }
+   ],
+   "kisim": "Köln'e Dönüş",
+   "kart": {
+    "ust": "BEŞİNCİ KISIM",
+    "alt": "Köln'e Dönüş"
+   },
+   "kalabalik": 1,
+   "aciklama": "0-4 sn: kalabalık fuarı doldurur 4-8 sn: sahne ışıkları yanar 8-12 sn: takım kupaya yürür 12-16 sn: kupa kaldırılır"
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonraki yıllarda ödül havuzu oyuncuların satın aldığı dijital içeriklerle büyüdü."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "2021'de toplam ödül havuzu 40 milyon doları aştı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu, e-spor tarihinin en büyük ödül havuzlarından biri oldu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu para yalnızca oyuncuların ya da takımların değil, bütün e-spor dünyasının dikkatini çekti."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyunun haritası olarak başlayan fikir artık milyonlarca insanın izlediği bir spor dalıydı."
+    }
+   ],
+   "kalabalik": 1,
+   "aciklama": "0-4 sn: oyuncular içerik alır 4-8 sn: grafik yükselir 8-12 sn: kalabalık alkışlar"
+  },
+  {
+   "mekan": "grafik",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Küçük bir harita editörüyle başlayan fikir, dünyanın dört bir yanında izlenen büyük finallere ulaştı."
+    }
+   ],
+   "aciklama": "0-4 sn: çizgi yukarı doğru yükselir"
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: oyuncular yaptı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Harita bir topluluğun eseriydi; şirket hikâyeye çok sonra katıldı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yani bir oyunu yalnızca satanlar değil, geliştirenler de yaratabilir."
+    }
+   ],
+   "efektler": [
+    "beyaz-cakma"
+   ],
+   "kalabalik": 1,
+   "aciklama": "0-4 sn: kupa havaya kalkar 4-8 sn: oyuncular sevinir 8-12 sn: alkış yükselir"
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bugün Dota 2'yi Steam'de ücretsiz oynayabilirsin."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Eski Warcraft III ise resmi olarak Reforged sürümüyle satılıyor."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Korsan indirme ya da yama dosyasına gerek yok; yasal yol bu kadar kolay."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu yüzden bir fikrin sahibi yalnızca onu icat eden değil, onu yıllarca büyüten topluluktur denebilir."
+    }
+   ],
+   "kisim": "Bugün",
+   "kart": {
+    "ust": "ALTINCI KISIM",
+    "alt": "Bugün"
+   },
+   "aciklama": "0-4 sn: oyuncu bilgisayarı açar 4-8 sn: mağaza ekranı belirir 8-12 sn: oyuncu başparmak gösterir"
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Eski haritalar ve yeni oyun, aynı fikirden çıktı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir topluluk bir fikri yıllarca büyüttü ve sonunda dünya sahnesine taşıdı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu hikâye bize oyunun yalnızca kutudan çıkanla sınırlı olmadığını gösteriyor."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici geriye bakar 4-8 sn: fikir ampulü yanar 8-12 sn: ekip toplanır"
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İlk Dota maçını hangi kahramanla oynadın? Yorumlara yaz."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yeni oyun hikâyelerini kaçırmamak için abone ol, takip et ve beğen; sırada başka bir efsane oyunun hikâyesi var."
+    }
+   ],
+   "kalabalik": 1,
+   "aciklama": "0-4 sn: kalabalık dağılır 4-8 sn: oyuncu el sallar"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "format": "cizim",
+ "publishAt": "2026-12-01T15:00:00.000Z",
+ "topic": "Norveç'te 1940'ta işgal altında ataşın bir arada durma simgesi olarak taşınması",
+ "title": "1940'ta Norveç'te Ataş Taşımak Cesaretti",
+ "description": "Eşyaların Hikayesi\nNorveç'te 1940'ta, işgal yıllarında yakaya ataş takmanın bir arada durma ve direniş simgesi olduğu anlatılır; sıradan bir eşya sessiz bir mesaja dönüşmüştü.\n\n#ataş #eşyalarınhikayesi #norveç",
+ "tags": [
+  "ataş",
+  "ataş hikayesi",
+  "norveç",
+  "1940",
+  "eşyaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Yakaya ataş",
+  "neden takıldı?"
+ ],
+ "rozet": "Eşyaların Hikâyesi",
+ "soru": {
+  "metin": "Ataş yakaya neden takıldı?",
+  "a": "Moda oldu",
+  "b": "Mesaj vermek için",
+  "dogru": "b"
+ },
+ "kapanis": {
+  "soru": "Sizin çekmecenizde hâlâ ataş var mı?",
+  "alt": "Yorumlara yazın"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Evdeki Eşyaların Hikayesi",
+ "ilgiliVideo": "https://youtu.be/btO8Kzwl_EU",
+ "paket": {
+  "merak": "Norveçliler yakalarına ataşı neden taktı?",
+  "cevap": "Bir arada durmanın sessiz mesajıydı",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: yakaya takılı ataş ve soru"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "In 1940 Norway, Wearing a Paperclip Took Courage",
+   "description": "Things We Use: in occupied Norway in 1940, wearing a paperclip on the collar is said to have been a quiet sign of standing together.\n\n#paperclip #history #norway"
+  }
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Paper_clip",
+   "not": "Norveç'te işgal yıllarında ataşın birlik simgesi olarak takılması (ağ erişimi olmadığından açılamadı; 'söylenir' diye sunuldu, yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://www.britannica.com/place/Norway",
+   "not": "1940'ta Norveç'in Almanya tarafından işgali (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Norveç'te 1940'ta insanlar yakalarına ataş taktı. Sence neden? Moda mıydı, mesaj mı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const a=w('yakalarına');const S=1000;ink([[420,200],[420,520],[500,590],[580,520],[580,260],[520,230],[470,260],[470,480]],{w:10,seed:S,pp:eo(pr(u,a,a+1.2))});ink(ell(500,360+Math.sin(T*2)*8,6,6,8),{close:true,fill:K.ak,w:3,seed:S+1,pp:eo(pr(u,a+.8,a+1.2))});const y=w('1940');txt(String(Math.round(1800+140*eo(pr(u,y,y+.9)))),500,110,90,{c:K.ak,a:eo(pr(u,y-.2,y+.3))});"
+  },
+  {
+   "narration": "O yıl Norveç, Almanya'nın işgali altına girdi.",
+   "ifade": "endiseli",
+   "cizim": "const a=w('işgali');const S=1100;ink(ln([360,160],[360,580],10),{w:7,seed:S,pp:eo(pr(u,a-.2,a+.4))});const wv=[];for(let i=0;i<=10;i++)wv.push([360+i*34,180+Math.sin(T*3+i*.6)*10]);ink(wv.concat([[700,330],[360,330]]),{close:true,fill:'#E6DBC4',w:6,seed:S+1,pp:eo(pr(u,a+.2,a+.8))});etk('1940 · Norveç',500,650,eo(pr(u,a,a+.6)),{size:46});"
+  },
+  {
+   "narration": "Bazı sembollerin taşınması yasaktı denir; insanlar duygularını açıkça gösteremiyordu.",
+   "ifade": "endiseli",
+   "cizim": "const a=w('yasaktı');const S=1200;const sp=eo(pr(u,a,a+.4));ink(ell(500,370,150,150,8),{close:true,fill:'#B5432F',w:8,seed:S,pp:sp});ctx.save();ctx.globalAlpha=sp;txt('DUR',500,395,86,{c:'#FBF6EA'});ctx.restore();for(let i=0;i<4;i++)ink(ln([300+i*130,570],[300+i*130,610],2),{w:5,seed:S+1+i,pp:eo(pr(u,a+.3+i*.1,a+.7+i*.1))});"
+  },
+  {
+   "narration": "Ataş ucuz ve sıradandı; kimsenin dikkatini çekmezdi. Doğru cevap: mesajdı.",
+   "ifade": "gulumsuyor",
+   "cizim": "const a=w('Doğru');const S=1300;ink([[420,200],[420,520],[500,590],[580,520],[580,260],[520,230],[470,260],[470,480]],{w:10,seed:S,pp:eo(pr(u,a,a+1.2))});ink(ell(500,360+Math.sin(T*2)*8,6,6,8),{close:true,fill:K.ak,w:3,seed:S+1,pp:eo(pr(u,a+.8,a+1.2))});etk('bir arada durmak',500,650,eo(pr(u,a,a+.6)),{size:46});"
+  },
+  {
+   "narration": "Ataşın kâğıtları bir arada tuttuğu gibi, insanların da bir arada durduğunu anlattığı söylenir.",
+   "ifade": "dusunceli",
+   "cizim": "const a=w('kâğıtları');const S=1400;for(let r=0;r<3;r++)for(let c=0;c<(3-r);c++)ink(kutu(300+c*130+r*65,480-r*105,120,100),{close:true,fill:'#EFE4CB',w:6,seed:S+r*5+c,pp:eo(pr(u,a+r*.2+c*.1,a+.6+r*.2+c*.1))});ink(ln([300,590],[720,590],6),{w:6,seed:S+30,pp:eo(pr(u,a+.5,a+1))});"
+  },
+  {
+   "narration": "Eşyaların başka hikâyeleri ilgili videoda; kaçırmamak için abone olun, takip edin.",
+   "ifade": "gulumsuyor",
+   "cizim": "const a=w('Eşyaların');const S=1500;ink([[330,230],[500,270],[670,230],[720,560],[280,560]],{close:true,fill:'#E6DBC4',w:7,seed:S,pp:eo(pr(u,a-.2,a+.6))});ink(ln([500,270],[500,560],6),{w:5,seed:S+1,pp:eo(pr(u,a+.2,a+.7))});"
+  }
+ ]
+}

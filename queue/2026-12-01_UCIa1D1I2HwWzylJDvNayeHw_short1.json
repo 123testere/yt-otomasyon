@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-01_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "publishAt": "2026-12-01T09:00:00.000Z",
+ "bolum": {
+  "no": 28,
+  "ad": "Top 3"
+ },
+ "title": "Bir Akşamda Biten 3 Efsane Oyun 🎮",
+ "ilgiliVideo": "2026-11-30_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "description": "Bir akşamda bitirebileceğin bir oyun arıyorsan şu üç oyun iyi bir başlangıç olabilir: Celeste, Inside ve Journey. Sence ilk sırada hangisi var, yorumlara yaz!\n\n#kısaoyunlar #oyunönerisi #journey #videooyunları",
+ "tags": [
+  "kısa oyunlar",
+  "journey",
+  "inside",
+  "celeste",
+  "oyun önerisi",
+  "top 3"
+ ],
+ "topic": "Bir akşamda biten üç oyun: Celeste, Inside ve Journey",
+ "soru": {
+  "metin": "Sence listenin birincisi hangisi?",
+  "a": "Journey",
+  "b": "Inside",
+  "dogru": "a"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "En İyi Oyun Listeleri",
+ "ceviriler": {
+  "en": {
+   "title": "3 Legendary Games You Can Finish in One Evening 🎮",
+   "description": "Looking for a game you can finish in one evening? Celeste, Inside and Journey are a good start. Which one is number one? Tell us in the comments!\n\n#shortgames #gamerecommendations #journey"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Bir oturuşta bitirdiğin en iyi oyun hangisiydi?"
+ },
+ "tanitim": [
+  "Kısa oyunlar",
+  "3 oyun"
+ ],
+ "paket": {
+  "merak": "Bir akşamda biten oyunlar arasında birinci hangisi?",
+  "cevap": "Birinci sırada Journey; Inside ikinci, Celeste üçüncü",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev UZUN OYUN? yazısı ve düşünen oyuncu"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Celeste_(video_game)",
+   "not": "2018 çıkış (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Inside_(video_game)",
+   "not": "Playdead, 2016 (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Journey_(2012_video_game)",
+   "not": "thatgamecompany, 2012 (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "garaj",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "UZUN OYUN?",
+    "alt": "akşamı yutmayan oyunlar"
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir akşamda biten oyun mu arıyorsun? Sence listenin birincisi hangisi: Journey mi, Inside mı? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-1,5 sn: oyuncu saate bakar. 1,5-6 sn: dev yazı kalır, oyuncu omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "siralama",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üçüncü sırada Celeste: 2018'de çıkan, bir dağa tırmanışı anlatan platform oyunu."
+    }
+   ],
+   "aciklama": "0-4 sn: Sıralama kartı belirir, üç madde sırayla gelir.",
+   "sira": {
+    "no": 3,
+    "ad": "Celeste",
+    "tur": "Platform, 2018",
+    "maddeler": [
+     "2018 çıkışlı",
+     "Tırmanış hikâyesi",
+     "Zor ama adil"
+    ]
+   }
+  },
+  {
+   "mekan": "siralama",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İkinci sırada Inside: Playdead'in 2016 çıkışlı, sözsüz anlatan karanlık oyunu."
+    }
+   ],
+   "aciklama": "0-4 sn: Sıralama kartı belirir, üç madde sırayla gelir.",
+   "sira": {
+    "no": 2,
+    "ad": "Inside",
+    "tur": "Bulmaca platform",
+    "maddeler": [
+     "2016 çıkışlı",
+     "Playdead yaptı",
+     "Konuşma yok"
+    ]
+   }
+  },
+  {
+   "mekan": "siralama",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: Journey. 2012'de çıktı; çölde, sözsüz bir yolculuğu birkaç saatte anlatır."
+    }
+   ],
+   "aciklama": "0-4 sn: Sıralama kartı belirir, üç madde sırayla gelir.",
+   "sira": {
+    "no": 1,
+    "ad": "Journey",
+    "tur": "Keşif",
+    "maddeler": [
+     "2012 çıkışlı",
+     "thatgamecompany",
+     "Kısa ve etkileyici"
+    ]
+   },
+   "efektler": [
+    "beyaz-cakma"
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "kalabalik": 1,
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Tamamı kanaldaki uzun videoda; yeni oyun hikâyelerini kaçırmamak için abone ol, takip et."
+    }
+   ],
+   "aciklama": "0-1 sn: kalabalık fuarda alkışlar. 1-5 sn: oyuncu kupayı kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  }
+ ]
+}
