@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-02_UCyLqvRzGPIsjgOvr7RUxycA_short1",
+ "channelId": "UCyLqvRzGPIsjgOvr7RUxycA",
+ "type": "short",
+ "format": "duell",
+ "publishAt": "2026-12-02T16:00:00.000Z",
+ "topic": "Wassermelonen",
+ "title": "Rate mal, wer Europas Melonen-König ist 🍉",
+ "description": "46 Länder, echte Daten, nur eine Flagge kommt durch. Wer ist der Melonen-König Europas?\n\n#flaggenduell #europa #länder #shorts",
+ "tags": [
+  "flaggenduell",
+  "europa",
+  "länder vergleich",
+  "wassermelonen",
+  "landwirtschaft",
+  "ranking",
+  "länderduell"
+ ],
+ "duell": {
+  "topicId": "wassermelonen",
+  "why": [
+   "Heiße, sonnige Sommer",
+   "Große Anbauflächen"
+  ],
+  "script": {
+   "intro": "Nur ein Land holt die Melonen-Krone. Rate mal, welches!",
+   "nodata": "19 Länder haben keine Daten und fliegen sofort raus!",
+   "rounds": "Jetzt wird gesiebt! Italien verpasst das Finale um knapp 500 Tausend Tonnen!",
+   "final": "Finale! Türkei gegen Spanien – wer holt die Melonen-Krone?",
+   "winner": "Die Türkei gewinnt! Knapp 3,2 Millionen Tonnen, mehr als zweieinhalbmal so viel wie Spanien!",
+   "why": "Warum die Türkei? Heiße, sonnige Sommer und große Anbauflächen.",
+   "table": "Damit gewinnt die Türkei auch die Saison! Welches Land hättest du getippt? Abonniere und like, damit du nichts verpasst!"
+  }
+ },
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "B"
+ }
+}

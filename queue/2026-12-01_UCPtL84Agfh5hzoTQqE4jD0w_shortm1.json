@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "format": "cizim",
+ "publishAt": "2026-12-01T11:00:00.000Z",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #10",
+ "fragman": true,
+ "derivedFrom": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Adidas ve Puma hikâyesi ön gösterimi: Dassler kardeşlerin firması ve 1948 ayrılığı",
+ "title": "Adidas ile Puma Neden Düşman Oldu?",
+ "description": "Markaların Hikâyesi #10\nAdidas ile Puma'yı iki kardeş kurdu; ama 1948'de yolları ayrıldı. Bu akşam 18:00'de kanalda tam hikâye: kardeşler hiç barıştı mı?\n\n#adidas #puma #markalarınhikayesi",
+ "tags": [
+  "adidas",
+  "puma",
+  "dassler kardeşler",
+  "adidas puma hikayesi",
+  "markaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Adidas ve Puma",
+  "kimin eseri?"
+ ],
+ "soru": {
+  "metin": "Adidas ile Puma'yı kimler kurdu?",
+  "a": "İki kardeş",
+  "b": "İki komşu",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "fragman": true,
+  "baslik": "BU AKŞAM 18:00",
+  "alt": "Uzun videoda, bu kanalda"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "paket": {
+  "merak": "Adidas ile Puma neden düşman oldu?",
+  "cevap": "İki kardeş kurdu; 1948’de yolları ayrıldı, tamamı uzun videoda",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: iki ayakkabı ve aralarında çatlak"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Adolf_Dassler",
+   "not": "1924 firma, 1948 ayrılık (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adidas",
+   "not": "Herzogenaurach merkezi (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "Why Did Adidas and Puma Become Rivals?",
+   "description": "Brand Stories #10\nTwo brothers founded Adidas and Puma, but split in 1948. The full story is on the channel tonight at 18:00.\n\n#adidas #puma #brandstory"
+  }
+ },
+ "kontrol": {
+  "O1": "evet: kendi yazımımız ve çizimimiz",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar \"anlatılır/söylenir\" diye geçti",
+  "O4": "evet: başlıktaki vaat videoda karşılanıyor",
+  "O5": "evet: YZ beyanı motor ayarında açık",
+  "O6": "evet: koşullu etkileşim yok",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: en fazla 6 etiket",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Adidas ile Puma aynı evde doğdu. Sence ikisini kimler kurdu: iki kardeş mi, iki komşu mu? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "{const a=w('Adidas');const bo=Math.sin(T*3+2230)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[290+v[0]*1.4*1,400+v[1]*1.4+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:2230,pp:eo(pr(u,a-.1,a+.7))});ink(ln([290-100*1.4*1,400+40*1.4+bo],[290+100*1.4*1,400+40*1.4+bo],4),{w:8,seed:2231,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([290+(-20+i*18)*1.4*1,400+(-50+i*12)*1.4+bo],[290+(-4+i*18)*1.4*1,400+(-34+i*12)*1.4+bo],2),{w:4,seed:2232+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('Puma');const bo=Math.sin(T*3+2237)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[710+v[0]*1.4*-1,400+v[1]*1.4+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:2237,pp:eo(pr(u,a-.1,a+.7))});ink(ln([710-100*1.4*-1,400+40*1.4+bo],[710+100*1.4*-1,400+40*1.4+bo],4),{w:8,seed:2238,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([710+(-20+i*18)*1.4*-1,400+(-50+i*12)*1.4+bo],[710+(-4+i*18)*1.4*-1,400+(-34+i*12)*1.4+bo],2),{w:4,seed:2239+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('komşu');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:2244,pp:eo(pr(u,a,a+.8))});}{const a=w('Cevap');txt('?',500,200+Math.sin(T*4)*12,160,{c:K.ak,a:eo(pr(u,a,a+.4))});}"
+  },
+  {
+   "narration": "Adolf Dassler, herkesin dediği adla Adi, ayakkabı yapmayı çok severdi.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('Adolf');const pp=eo(pr(u,a-.1,a+.6));ink(ell(260,265,33,33,16),{close:true,fill:'#EFE4CB',w:5,seed:2251,pp});ink(ln([260,298],[260,400],4),{w:6,seed:2252,pp});ink(ln([260,400],[221,505],3),{w:6,seed:2253,pp});ink(ln([260,400],[299,505],3),{w:6,seed:2254,pp});ink(ln([260,325],[326,370+Math.sin(T*4+2251)*12],3),{w:6,seed:2255,pp});ink(ln([260,325],[209,370],3),{w:6,seed:2256,pp});}{const a=w('ayakkabı');const bo=Math.sin(T*3+2258)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[650+v[0]*1.4*1,420+v[1]*1.4+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:2258,pp:eo(pr(u,a-.1,a+.7))});ink(ln([650-100*1.4*1,420+40*1.4+bo],[650+100*1.4*1,420+40*1.4+bo],4),{w:8,seed:2259,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([650+(-20+i*18)*1.4*1,420+(-50+i*12)*1.4+bo],[650+(-4+i*18)*1.4*1,420+(-34+i*12)*1.4+bo],2),{w:4,seed:2260+i,pp:eo(pr(u,a+.4,a+.9))});}etk('Adi Dassler',500,640,eo(pr(u,w('Adi')+(0),w('Adi')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "1924'te iki kardeş birlikte Gebrüder Dassler adlı ayakkabı firmasını kurdu.",
+   "ifade": "gururlu",
+   "cizim": "{const a=w('1924');txt(String(Math.round(1900+24*eo(pr(u,a,a+.9)))),500,130,96,{c:K.ak,a:eo(pr(u,a-.2,a+.3))});}{const a=w('kardeş');const pp=eo(pr(u,a-.1,a+.6));ink(ell(300,296,30.799999999999997,30.799999999999997,16),{close:true,fill:'#EFE4CB',w:5,seed:2265,pp});ink(ln([300,326.8],[300,422],4),{w:6,seed:2266,pp});ink(ln([300,422],[263.6,520],3),{w:6,seed:2267,pp});ink(ln([300,422],[336.4,520],3),{w:6,seed:2268,pp});ink(ln([300,352],[361.6,394+Math.sin(T*4+2265)*12],3),{w:6,seed:2269,pp});ink(ln([300,352],[252.4,394],3),{w:6,seed:2270,pp});}{const a=w('birlikte');const pp=eo(pr(u,a-.1,a+.6));ink(ell(450,296,30.799999999999997,30.799999999999997,16),{close:true,fill:'#EFE4CB',w:5,seed:2272,pp});ink(ln([450,326.8],[450,422],4),{w:6,seed:2273,pp});ink(ln([450,422],[413.6,520],3),{w:6,seed:2274,pp});ink(ln([450,422],[486.4,520],3),{w:6,seed:2275,pp});ink(ln([450,352],[388.4,394+Math.sin(T*4+2272)*12],3),{w:6,seed:2276,pp});ink(ln([450,352],[497.6,394],3),{w:6,seed:2277,pp});}{const a=w('firmasını');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(632,384,216,144),{close:true,fill:'#EFE4CB',w:6,seed:2279,pp});ink([[620,384],[740,312],[860,384]],{close:true,fill:'#E6DBC4',w:6,seed:2280,pp});ink(kutu(788,276,36,84),{close:true,fill:'#CFC9B8',w:5,seed:2281,pp});ink(kutu(656,420,48,48),{close:true,w:4,seed:2282,pp});ink(kutu(752,432,48,96),{close:true,fill:'#B8893B',w:4,seed:2283,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(806+Math.sin(T*2+i)*10,264-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:2284+i});ctx.restore();}}"
+  },
+  {
+   "narration": "Doğru cevap: iki kardeş. Ama 1948'de kardeşler yollarını ayırdı.",
+   "ifade": "endiseli",
+   "cizim": "txt('İKİ KARDEŞ',500,150,84,{c:K.ak,a:eo(pr(u,w('kardeş')+(-0.1),w('kardeş')+(-0.1)+0.4))});{const a=w('1948');txt(String(Math.round(1900+48*eo(pr(u,a,a+.9)))),500,260,72,{c:K.ak,a:eo(pr(u,a-.2,a+.3))});}{const a=w('kardeşler');const pp=eo(pr(u,a-.1,a+.6));ink(ell(260,399,24.200000000000003,24.200000000000003,16),{close:true,fill:'#EFE4CB',w:5,seed:2286,pp});ink(ln([260,423.2],[260,498],4),{w:6,seed:2287,pp});ink(ln([260,498],[231.4,575],3),{w:6,seed:2288,pp});ink(ln([260,498],[288.6,575],3),{w:6,seed:2289,pp});ink(ln([260,443],[211.6,476+Math.sin(T*4+2286)*12],3),{w:6,seed:2290,pp});ink(ln([260,443],[297.4,476],3),{w:6,seed:2291,pp});}{const a=w('ayırdı');const pp=eo(pr(u,a-.1,a+.6));ink(ell(740,399,24.200000000000003,24.200000000000003,16),{close:true,fill:'#EFE4CB',w:5,seed:2293,pp});ink(ln([740,423.2],[740,498],4),{w:6,seed:2294,pp});ink(ln([740,498],[711.4,575],3),{w:6,seed:2295,pp});ink(ln([740,498],[768.6,575],3),{w:6,seed:2296,pp});ink(ln([740,443],[788.4,476+Math.sin(T*4+2293)*12],3),{w:6,seed:2297,pp});ink(ln([740,443],[702.6,476],3),{w:6,seed:2298,pp});}{const a=w('yollarını');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:2300,pp:eo(pr(u,a,a+.8))});}"
+  },
+  {
+   "narration": "Şirket ikiye bölündü; çalışanlar da iki tarafa dağıldı. Peki sonunda barıştılar mı?",
+   "ifade": "merakli",
+   "cizim": "{const a=w('Şirket');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(171,432,198.00000000000003,132),{close:true,fill:'#EFE4CB',w:6,seed:2307,pp});ink([[160,432],[270,366],[380,432]],{close:true,fill:'#E6DBC4',w:6,seed:2308,pp});ink(kutu(314,333,33,77),{close:true,fill:'#CFC9B8',w:5,seed:2309,pp});ink(kutu(193,465,44,44),{close:true,w:4,seed:2310,pp});ink(kutu(281,476,44,88),{close:true,fill:'#B8893B',w:4,seed:2311,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(330.5+Math.sin(T*2+i)*10,322-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:2312+i});ctx.restore();}}{const a=w('iki');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(631,432,198.00000000000003,132),{close:true,fill:'#EFE4CB',w:6,seed:2314,pp});ink([[620,432],[730,366],[840,432]],{close:true,fill:'#E6DBC4',w:6,seed:2315,pp});ink(kutu(774,333,33,77),{close:true,fill:'#CFC9B8',w:5,seed:2316,pp});ink(kutu(653,465,44,44),{close:true,w:4,seed:2317,pp});ink(kutu(741,476,44,88),{close:true,fill:'#B8893B',w:4,seed:2318,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(790.5+Math.sin(T*2+i)*10,322-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:2319+i});ctx.restore();}}{const a=w('bölündü');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:2321,pp:eo(pr(u,a,a+.8))});}{const a=w('barıştılar');txt('?',500,280+Math.sin(T*4)*12,200,{c:K.ak,a:eo(pr(u,a,a+.4))});}"
+  },
+  {
+   "narration": "Tamamı bu akşam 18:00'de kanalda; kaçırmamak için abone olun, takip edin.",
+   "ifade": "gulumsuyor",
+   "cizim": "txt('BU AKŞAM',500,260,96,{c:K.ak,a:eo(pr(u,w('akşam')+(-0.1),w('akşam')+(-0.1)+0.4))});txt('18:00',500,400,120,{c:K.ak,a:eo(pr(u,w('18:00')+(-0.1),w('18:00')+(-0.1)+0.4))});ink(ell(500,330,300+Math.sin(T*3)*6,150,30),{w:5,c:K.ak,seed:161,pp:eo(pr(u,w(\"abone\"),w(\"abone\")+.9))});"
+  }
+ ]
+}

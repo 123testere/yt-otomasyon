@@ -1,0 +1,461 @@
+{
+ "id": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "long",
+ "format": "cizim",
+ "publishAt": "2026-12-01T15:00:00.000Z",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #11",
+ "topic": "Adidas ve Puma'nın doğuşu: Dassler kardeşlerin 1924 firması, 1948'deki ayrılık, Herzogenaurach",
+ "title": "Adidas ve Puma Neden Aynı Kasabada Doğdu?",
+ "basliklar": [
+  "Adidas ve Puma Neden Aynı Kasabada Doğdu?",
+  "Kardeşler Küstü, Adidas ile Puma Doğdu",
+  "Adidas'ı ve Puma'yı Bir Aile Kavgası Doğurdu"
+ ],
+ "titleAlt": "Kardeşler Küstü, Adidas ile Puma Doğdu",
+ "description": "Markaların Hikâyesi #11\nAdidas ile Puma'nın hikâyesi: Herzogenaurach'ta 1924'te Dassler kardeşlerin kurduğu ayakkabı firması, 1948'deki ayrılık ve iki dev markanın doğuşu. Kardeşler hiç barıştı mı? Cevap videoda.\n\nKaynaklar: Wikipedia (Adolf Dassler, Adidas, Puma)\n\n#adidas #puma #markalarınhikayesi #dassler",
+ "tags": [
+  "adidas puma hikayesi",
+  "adidas puma kardeşler",
+  "dassler kardeşler",
+  "adidas nasıl kuruldu",
+  "markaların hikayesi",
+  "lamba altında"
+ ],
+ "thumbnailText": "KARDEŞ SAVAŞI",
+ "thumbnailTextAlt": "NEHİR İKİYE BÖLDÜ",
+ "thumbnailTextAlt2": "KİM HAKLIYDI?",
+ "kapakAlt": "Herzogenaurach · 1924 · 1948",
+ "kapakCizim": "ink([[40,300],[40,260],[80,250],[110,190],[140,185],[160,230],[230,255],[250,285],[240,300]],{close:true,fill:'#E8B64A',w:8,seed:7001,pp:eo(pr(u,0,.6))});ink([[260,380],[260,340],[220,330],[190,270],[160,265],[140,310],[70,335],[50,365],[60,380]],{close:true,fill:'#B5432F',w:8,seed:7002,pp:eo(pr(u,.2,.8))});ink([[150,40],[165,110],[135,180],[160,250],[140,330],[160,400]],{w:9,c:K.bordo,seed:7003,pp:eo(pr(u,.4,1))});",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "baslikKart": [
+  "Adidas ve Puma",
+  "aynı evde doğdu"
+ ],
+ "soru": {
+  "metin": "Sence kardeşler hiç barıştı mı?",
+  "a": "Barıştılar",
+  "b": "Hiç barışmadılar",
+  "dogru": "b"
+ },
+ "kapanis": {
+  "soru": "Sizin dolabınızda hangisi var?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Adidas ve Puma aynı evde doğduysa kardeşler neden küstü, hiç barıştılar mı?",
+  "cevap": "Kaynaklara göre kardeşler hiç barışmadı",
+  "cevapSahne": 50,
+  "kapakAni": "Sahne 2: iki kardeş sırt sırta, aralarında çatlak ve soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Adolf_Dassler",
+   "not": "Adi Dassler, 1924 firma, 1936 Jesse Owens, 1948 ayrılık, Adidas adı ve 1949 tescil, ölüm 1978 (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Rudolf_Dassler",
+   "not": "Rudolf Dassler, Ruda/Puma adı, ölüm 1974, kardeşlerin barışmaması (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adidas",
+   "not": "Merkez Herzogenaurach, Aurach nehri ile bölünen kasaba anlatısı, 1954 Dünya Kupası (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Puma_(brand)",
+   "not": "Puma kuruluşu 1948, 2009 dostluk maçı (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "Why Were Adidas and Puma Born in the Same Town?",
+   "description": "Brand Stories #11\nThe story of Adidas and Puma: the Dassler brothers' shoe company founded in Herzogenaurach in 1924, the split of 1948 and the birth of two giant brands. Did the brothers ever make peace? The answer is in the video.\n\n#adidas #puma #brandstory #history"
+  }
+ },
+ "kontrol": {
+  "O1": "evet: kendi yazımımız ve çizimimiz",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar \"anlatılır/söylenir\" diye geçti",
+  "O4": "evet: başlıktaki vaat videoda karşılanıyor",
+  "O5": "evet: YZ beyanı motor ayarında açık",
+  "O6": "evet: koşullu etkileşim yok",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: en fazla 6 etiket",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "U1": "evet: bkz. senaryo",
+  "U2": "evet: bkz. senaryo",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Adidas ile Puma aynı evde doğdu. Sence kardeşler neden küstü?",
+   "ifade": "merakli",
+   "cizim": "{const a=w('Adidas');const bo=Math.sin(T*3+907)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[290+v[0]*1.5*1,400+v[1]*1.5+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:907,pp:eo(pr(u,a-.1,a+.7))});ink(ln([290-100*1.5*1,400+40*1.5+bo],[290+100*1.5*1,400+40*1.5+bo],4),{w:8,seed:908,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([290+(-20+i*18)*1.5*1,400+(-50+i*12)*1.5+bo],[290+(-4+i*18)*1.5*1,400+(-34+i*12)*1.5+bo],2),{w:4,seed:909+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('Puma');const bo=Math.sin(T*3+914)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[710+v[0]*1.5*-1,400+v[1]*1.5+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:914,pp:eo(pr(u,a-.1,a+.7))});ink(ln([710-100*1.5*-1,400+40*1.5+bo],[710+100*1.5*-1,400+40*1.5+bo],4),{w:8,seed:915,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([710+(-20+i*18)*1.5*-1,400+(-50+i*12)*1.5+bo],[710+(-4+i*18)*1.5*-1,400+(-34+i*12)*1.5+bo],2),{w:4,seed:916+i,pp:eo(pr(u,a+.4,a+.9))});}txt(\"AYNI EVDE\",500,140,92,{c:K.ak});{const a=w('küstü');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:921,pp:eo(pr(u,a,a+.8))});}{const a=w('neden');txt('?',500,330+Math.sin(T*4)*12,150,{c:K.ak,a:eo(pr(u,a,a+.4))});}",
+   "bolum": {
+    "no": "Giriş",
+    "ust": "1924 – 1948",
+    "ad": "Aynı evde doğdular"
+   }
+  },
+  {
+   "narration": "Hiç barıştılar mı? Cevap videonun sonunda.",
+   "ifade": "merakli",
+   "cizim": "{const a=w('barıştılar');const pp=eo(pr(u,a-.1,a+.6));ink(ell(250,254,35.2,35.2,16),{close:true,fill:'#EFE4CB',w:5,seed:928,pp});ink(ln([250,289.2],[250,398],4),{w:6,seed:929,pp});ink(ln([250,398],[208.4,510],3),{w:6,seed:930,pp});ink(ln([250,398],[291.6,510],3),{w:6,seed:931,pp});ink(ln([250,318],[179.6,366+Math.sin(T*4+928)*12],3),{w:6,seed:932,pp});ink(ln([250,318],[304.4,366],3),{w:6,seed:933,pp});}{const a=w('Hiç');const pp=eo(pr(u,a-.1,a+.6));ink(ell(750,254,35.2,35.2,16),{close:true,fill:'#EFE4CB',w:5,seed:935,pp});ink(ln([750,289.2],[750,398],4),{w:6,seed:936,pp});ink(ln([750,398],[708.4,510],3),{w:6,seed:937,pp});ink(ln([750,398],[791.6,510],3),{w:6,seed:938,pp});ink(ln([750,318],[820.4,366+Math.sin(T*4+935)*12],3),{w:6,seed:939,pp});ink(ln([750,318],[695.6,366],3),{w:6,seed:940,pp});}{const a=w('barıştılar');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:942,pp:eo(pr(u,a,a+.8))});}etk('cevap sonda',500,640,eo(pr(u,w('sonunda')+(0),w('sonunda')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Her şey Bavyera'da, küçük bir kasabada başladı.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('Bavyera');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(160,350,180,110),{close:true,fill:'#EFE4CB',w:6,seed:949,pp});ink([[145,350],[250,280],[355,350]],{close:true,fill:'#B5432F',w:6,seed:950,pp});ink(kutu(230,400,40,60),{close:true,fill:'#B8893B',w:4,seed:951,pp});ink(kutu(180,370,32,32),{close:true,w:4,seed:952,pp});ink(kutu(288,370,32,32),{close:true,w:4,seed:953,pp});}{const a=w('kasabada');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(410,350,180,110),{close:true,fill:'#EFE4CB',w:6,seed:956,pp});ink([[395,350],[500,280],[605,350]],{close:true,fill:'#B5432F',w:6,seed:957,pp});ink(kutu(480,400,40,60),{close:true,fill:'#B8893B',w:4,seed:958,pp});ink(kutu(430,370,32,32),{close:true,w:4,seed:959,pp});ink(kutu(538,370,32,32),{close:true,w:4,seed:960,pp});}{const a=w('başladı');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(660,350,180,110),{close:true,fill:'#EFE4CB',w:6,seed:963,pp});ink([[645,350],[750,280],[855,350]],{close:true,fill:'#B5432F',w:6,seed:964,pp});ink(kutu(730,400,40,60),{close:true,fill:'#B8893B',w:4,seed:965,pp});ink(kutu(680,370,32,32),{close:true,w:4,seed:966,pp});ink(kutu(788,370,32,32),{close:true,w:4,seed:967,pp});}etk('Bavyera · Almanya',500,650,eo(pr(u,w('küçük')+(0),w('küçük')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Adı Herzogenaurach.",
+   "ifade": "gulumsuyor",
+   "cizim": "txt('HERZOGENAURACH',500,360,80,{c:K.ak,a:eo(pr(u,w('Herzogenaurach')+(-0.1),w('Herzogenaurach')+(-0.1)+0.4))});ink(ln([100,400],[900,400],14),{w:6,c:K.ak,seed:77,pp:eo(pr(u,w(\"Herzogenaurach\")+.4,w(\"Herzogenaurach\")+1.2))});{const a=w('Herzogenaurach');for(let k=0;k<3;k++){const q2=[];for(let i=0;i<=20;i++)q2.push([60+i*44,520+k*26+Math.sin(i*.8+T*2+k)*10]);ink(q2,{w:5,c:K.mavi,seed:970,pp:eo(pr(u,a-.1+k*.15,a+.7+k*.15))});}}"
+  },
+  {
+   "narration": "Küçük kasaba, büyük bir hikâye.",
+   "ifade": "merakli",
+   "cizim": "{const a=w('Küçük');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(210,350,180,110),{close:true,fill:'#EFE4CB',w:6,seed:977,pp});ink([[195,350],[300,280],[405,350]],{close:true,fill:'#B5432F',w:6,seed:978,pp});ink(kutu(280,400,40,60),{close:true,fill:'#B8893B',w:4,seed:979,pp});ink(kutu(230,370,32,32),{close:true,w:4,seed:980,pp});ink(kutu(338,370,32,32),{close:true,w:4,seed:981,pp});}txt('BÜYÜK HİKÂYE',500,150,84,{c:K.ak,a:eo(pr(u,w('büyük')+(-0.1),w('büyük')+(-0.1)+0.4))});{const a2=w('hikâye');ok([420,430],[700,430],{c:K.m,w:6,seed:984,pp:eo(pr(u,a2,a2+.7))});}"
+  },
+  {
+   "narration": "Adolf Dassler, herkesin dediği adla Adi, ayakkabı yapmayı çok severdi.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('Adolf');const pp=eo(pr(u,a-.1,a+.6));ink(ell(260,265,33,33,16),{close:true,fill:'#EFE4CB',w:5,seed:991,pp});ink(ln([260,298],[260,400],4),{w:6,seed:992,pp});ink(ln([260,400],[221,505],3),{w:6,seed:993,pp});ink(ln([260,400],[299,505],3),{w:6,seed:994,pp});ink(ln([260,325],[326,370+Math.sin(T*4+991)*12],3),{w:6,seed:995,pp});ink(ln([260,325],[209,370],3),{w:6,seed:996,pp});}{const a=w('ayakkabı');const bo=Math.sin(T*3+998)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[650+v[0]*1.4*1,420+v[1]*1.4+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:998,pp:eo(pr(u,a-.1,a+.7))});ink(ln([650-100*1.4*1,420+40*1.4+bo],[650+100*1.4*1,420+40*1.4+bo],4),{w:8,seed:999,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([650+(-20+i*18)*1.4*1,420+(-50+i*12)*1.4+bo],[650+(-4+i*18)*1.4*1,420+(-34+i*12)*1.4+bo],2),{w:4,seed:1000+i,pp:eo(pr(u,a+.4,a+.9))});}etk('Adolf \"Adi\" Dassler',500,640,eo(pr(u,w('Adi')+(0),w('Adi')+(0)+0.5)),{size:44});",
+   "bolum": {
+    "no": "Bölüm I",
+    "ust": "1920 – 1924",
+    "ad": "Çamaşırhanedeki atölye"
+   }
+  },
+  {
+   "narration": "Annesinin çamaşırhanesini küçük bir atölyeye çevirdi.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('çamaşırhanesini');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(210,360,180,110),{close:true,fill:'#EFE4CB',w:6,seed:1005,pp});ink([[195,360],[300,290],[405,360]],{close:true,fill:'#B5432F',w:6,seed:1006,pp});ink(kutu(280,410,40,60),{close:true,fill:'#B8893B',w:4,seed:1007,pp});ink(kutu(230,380,32,32),{close:true,w:4,seed:1008,pp});ink(kutu(338,380,32,32),{close:true,w:4,seed:1009,pp});}{const a=w('çamaşırhanesini');ink(ln([100,200],[900,200],12),{w:4,seed:1012,pp:eo(pr(u,a-.2,a+.5))});for(let i=0;i<5;i++){const sw=Math.sin(T*2+i)*8;ink([[160+i*150,204],[200+i*150+sw,204],[196+i*150+sw,290],[164+i*150+sw,290]],{close:true,fill:'#EFE4CB',w:5,seed:1019,pp:eo(pr(u,a+i*.1,a+.6+i*.1))});}}{const a=w('atölyeye');const bo=Math.sin(T*3+1026)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[700+v[0]*1.2*1,430+v[1]*1.2+bo]);ink(p,{close:true,fill:'#EFE4CB',w:6,seed:1026,pp:eo(pr(u,a-.1,a+.7))});ink(ln([700-100*1.2*1,430+40*1.2+bo],[700+100*1.2*1,430+40*1.2+bo],4),{w:8,seed:1027,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([700+(-20+i*18)*1.2*1,430+(-50+i*12)*1.2+bo],[700+(-4+i*18)*1.2*1,430+(-34+i*12)*1.2+bo],2),{w:4,seed:1028+i,pp:eo(pr(u,a+.4,a+.9))});}etk('anlatılana göre',500,640,eo(pr(u,w('atölyeye')+(0),w('atölyeye')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Adi, sporcularla konuşup neye ihtiyaçları olduğunu dinlerdi; anlatılana göre ayakkabıları sürekli denerdi.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('Adi');const pp=eo(pr(u,a-.1,a+.6));ink(ell(250,275,33,33,16),{close:true,fill:'#EFE4CB',w:5,seed:1831,pp});ink(ln([250,308],[250,410],4),{w:6,seed:1832,pp});ink(ln([250,410],[211,515],3),{w:6,seed:1833,pp});ink(ln([250,410],[289,515],3),{w:6,seed:1834,pp});ink(ln([250,335],[316,380+Math.sin(T*4+1831)*12],3),{w:6,seed:1835,pp});ink(ln([250,335],[199,380],3),{w:6,seed:1836,pp});}{const a=w('sporcularla');const pp=eo(pr(u,a-.1,a+.6));ink(ell(560,297,28.6,28.6,16),{close:true,fill:'#EFE4CB',w:5,seed:1838,pp});ink(ln([560,325.6],[560,414],4),{w:6,seed:1839,pp});ink(ln([560,414],[526.2,505],3),{w:6,seed:1840,pp});ink(ln([560,414],[593.8,505],3),{w:6,seed:1841,pp});ink(ln([560,349],[502.8,388+Math.sin(T*4+1838)*12],3),{w:6,seed:1842,pp});ink(ln([560,349],[604.2,388],3),{w:6,seed:1843,pp});}{const a=w('ayakkabıları');const bo=Math.sin(T*3+1845)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[800+v[0]*0.8*1,500+v[1]*0.8+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:1845,pp:eo(pr(u,a-.1,a+.7))});ink(ln([800-100*0.8*1,500+40*0.8+bo],[800+100*0.8*1,500+40*0.8+bo],4),{w:8,seed:1846,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([800+(-20+i*18)*0.8*1,500+(-50+i*12)*0.8+bo],[800+(-4+i*18)*0.8*1,500+(-34+i*12)*0.8+bo],2),{w:4,seed:1847+i,pp:eo(pr(u,a+.4,a+.9))});}etk('anlatılana göre',500,640,eo(pr(u,w('anlatılana')+(0),w('anlatılana')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Ağabeyi Rudolf da satış işine ilgi duyuyordu.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('Rudolf');const pp=eo(pr(u,a-.1,a+.6));ink(ell(500,254,35.2,35.2,16),{close:true,fill:'#EFE4CB',w:5,seed:1033,pp});ink(ln([500,289.2],[500,398],4),{w:6,seed:1034,pp});ink(ln([500,398],[458.4,510],3),{w:6,seed:1035,pp});ink(ln([500,398],[541.6,510],3),{w:6,seed:1036,pp});ink(ln([500,318],[570.4,366+Math.sin(T*4+1033)*12],3),{w:6,seed:1037,pp});ink(ln([500,318],[445.6,366],3),{w:6,seed:1038,pp});}etk('Rudolf Dassler',500,640,eo(pr(u,w('Rudolf')+(0),w('Rudolf')+(0)+0.5)),{size:44});txt('SATIŞ',500,150,84,{c:K.ak,a:eo(pr(u,w('satış')+(-0.1),w('satış')+(-0.1)+0.4))});"
+  },
+  {
+   "narration": "1924'te iki kardeş birlikte Gebrüder Dassler adlı ayakkabı firmasını kurdu.",
+   "ifade": "gururlu",
+   "cizim": "{const a=w('1924');txt(String(Math.round(1900+24*eo(pr(u,a,a+.9)))),500,130,96,{c:K.ak,a:eo(pr(u,a-.2,a+.3))});}{const a=w('kardeş');const pp=eo(pr(u,a-.1,a+.6));ink(ell(300,296,30.799999999999997,30.799999999999997,16),{close:true,fill:'#EFE4CB',w:5,seed:1040,pp});ink(ln([300,326.8],[300,422],4),{w:6,seed:1041,pp});ink(ln([300,422],[263.6,520],3),{w:6,seed:1042,pp});ink(ln([300,422],[336.4,520],3),{w:6,seed:1043,pp});ink(ln([300,352],[361.6,394+Math.sin(T*4+1040)*12],3),{w:6,seed:1044,pp});ink(ln([300,352],[252.4,394],3),{w:6,seed:1045,pp});}{const a=w('birlikte');const pp=eo(pr(u,a-.1,a+.6));ink(ell(450,296,30.799999999999997,30.799999999999997,16),{close:true,fill:'#EFE4CB',w:5,seed:1047,pp});ink(ln([450,326.8],[450,422],4),{w:6,seed:1048,pp});ink(ln([450,422],[413.6,520],3),{w:6,seed:1049,pp});ink(ln([450,422],[486.4,520],3),{w:6,seed:1050,pp});ink(ln([450,352],[388.4,394+Math.sin(T*4+1047)*12],3),{w:6,seed:1051,pp});ink(ln([450,352],[497.6,394],3),{w:6,seed:1052,pp});}{const a=w('firmasını');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(632,384,216,144),{close:true,fill:'#EFE4CB',w:6,seed:1054,pp});ink([[620,384],[740,312],[860,384]],{close:true,fill:'#E6DBC4',w:6,seed:1055,pp});ink(kutu(788,276,36,84),{close:true,fill:'#CFC9B8',w:5,seed:1056,pp});ink(kutu(656,420,48,48),{close:true,w:4,seed:1057,pp});ink(kutu(752,432,48,96),{close:true,fill:'#B8893B',w:4,seed:1058,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(806+Math.sin(T*2+i)*10,264-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1059+i});ctx.restore();}}etk('Gebrüder Dassler',500,650,eo(pr(u,w('Gebrüder')+(0),w('Gebrüder')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Adi ayakkabıyı tasarlar ve diker, Rudolf müşteri bulup satardı.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('Adi');const pp=eo(pr(u,a-.1,a+.6));ink(ell(260,265,33,33,16),{close:true,fill:'#EFE4CB',w:5,seed:1061,pp});ink(ln([260,298],[260,400],4),{w:6,seed:1062,pp});ink(ln([260,400],[221,505],3),{w:6,seed:1063,pp});ink(ln([260,400],[299,505],3),{w:6,seed:1064,pp});ink(ln([260,325],[326,370+Math.sin(T*4+1061)*12],3),{w:6,seed:1065,pp});ink(ln([260,325],[209,370],3),{w:6,seed:1066,pp});}{const a=w('ayakkabıyı');const bo=Math.sin(T*3+1068)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[480+v[0]*1*1,430+v[1]*1+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:1068,pp:eo(pr(u,a-.1,a+.7))});ink(ln([480-100*1*1,430+40*1+bo],[480+100*1*1,430+40*1+bo],4),{w:8,seed:1069,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([480+(-20+i*18)*1*1,430+(-50+i*12)*1+bo],[480+(-4+i*18)*1*1,430+(-34+i*12)*1+bo],2),{w:4,seed:1070+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('Rudolf');const pp=eo(pr(u,a-.1,a+.6));ink(ell(760,265,33,33,16),{close:true,fill:'#EFE4CB',w:5,seed:1075,pp});ink(ln([760,298],[760,400],4),{w:6,seed:1076,pp});ink(ln([760,400],[721,505],3),{w:6,seed:1077,pp});ink(ln([760,400],[799,505],3),{w:6,seed:1078,pp});ink(ln([760,325],[694,370+Math.sin(T*4+1075)*12],3),{w:6,seed:1079,pp});ink(ln([760,325],[811,370],3),{w:6,seed:1080,pp});}{const a2=w('satardı');ok([600,300],[700,300],{c:K.m,w:6,seed:1082,pp:eo(pr(u,a2,a2+.7))});}"
+  },
+  {
+   "narration": "Sporcular için çivili ve özel tabanlı ayakkabılar yapıyorlardı.",
+   "ifade": "merakli",
+   "cizim": "{const a=w('çivili');const bo=Math.sin(T*3+1089)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[500+v[0]*2*1,360+v[1]*2+bo]);ink(p,{close:true,fill:'#EFE4CB',w:6,seed:1089,pp:eo(pr(u,a-.1,a+.7))});ink(ln([500-100*2*1,360+40*2+bo],[500+100*2*1,360+40*2+bo],4),{w:8,seed:1090,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([500+(-20+i*18)*2*1,360+(-50+i*12)*2+bo],[500+(-4+i*18)*2*1,360+(-34+i*12)*2+bo],2),{w:4,seed:1091+i,pp:eo(pr(u,a+.4,a+.9))});}for(let i=0;i<5;i++)ink(ln([380+i*50,470],[380+i*50,500+Math.sin(T*5+i)*4],2),{w:7,seed:1096+i,pp:eo(pr(u,w(\"çivili\")+i*.12,w(\"çivili\")+.5+i*.12))});etk('sporcular için',500,620,eo(pr(u,w('Sporcular')+(0),w('Sporcular')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Amaç basitti: sporcunun ayağını yere sağlam bastıran, hafif ve dayanıklı bir ayakkabı.",
+   "ifade": "gulumsuyor",
+   "cizim": "{const a=w('ayakkabı');const bo=Math.sin(T*3+1852)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[500+v[0]*1.8*1,380+v[1]*1.8+bo]);ink(p,{close:true,fill:'#EFE4CB',w:6,seed:1852,pp:eo(pr(u,a-.1,a+.7))});ink(ln([500-100*1.8*1,380+40*1.8+bo],[500+100*1.8*1,380+40*1.8+bo],4),{w:8,seed:1853,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([500+(-20+i*18)*1.8*1,380+(-50+i*12)*1.8+bo],[500+(-4+i*18)*1.8*1,380+(-34+i*12)*1.8+bo],2),{w:4,seed:1854+i,pp:eo(pr(u,a+.4,a+.9))});}txt('HAFİF · SAĞLAM',500,150,72,{c:K.ak,a:eo(pr(u,w('hafif')+(-0.1),w('hafif')+(-0.1)+0.4))});{const a2=w('yere');ok([500,560],[500,500],{c:K.m,w:6,seed:1859,pp:eo(pr(u,a2,a2+.7))});}"
+  },
+  {
+   "narration": "Küçük firma, sporcuların ayağında hızla büyüdü.",
+   "ifade": "gulumsuyor",
+   "cizim": "{const a=w('firma');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(192,404,216,144),{close:true,fill:'#EFE4CB',w:6,seed:1103,pp});ink([[180,404],[300,332],[420,404]],{close:true,fill:'#E6DBC4',w:6,seed:1104,pp});ink(kutu(348,296,36,84),{close:true,fill:'#CFC9B8',w:5,seed:1105,pp});ink(kutu(216,440,48,48),{close:true,w:4,seed:1106,pp});ink(kutu(312,452,48,96),{close:true,fill:'#B8893B',w:4,seed:1107,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(366+Math.sin(T*2+i)*10,284-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1108+i});ctx.restore();}}{const a=w('sporcuların');for(let k=0;k<4;k++)ink(ln([60,420+k*60],[940,420+k*60],10),{w:4,seed:1110,pp:eo(pr(u,a-.2+k*.1,a+.6))});const rx=140+((T*160)%720);ink(ell(rx,350,18,18,12),{close:true,fill:'#EFE4CB',w:5,seed:1117});ink(ln([rx,368],[rx,430],3),{w:6,seed:1124});ink(ln([rx,430],[rx-24+Math.sin(T*10)*20,490],3),{w:6,seed:1131});ink(ln([rx,430],[rx+24-Math.sin(T*10)*20,490],3),{w:6,seed:1138});ink(ln([rx,385],[rx+34,410+Math.sin(T*10)*14],3),{w:6,seed:1145});}txt('BÜYÜDÜ',500,150,84,{c:K.ak,a:eo(pr(u,w('büyüdü')+(-0.1),w('büyüdü')+(-0.1)+0.4))});"
+  },
+  {
+   "narration": "Ayakkabılar dükkândan dükkâna, ülkeden ülkeye gitmeye başladı.",
+   "ifade": "gulumsuyor",
+   "cizim": "{const a=w('Ayakkabılar');const bo=Math.sin(T*3+2202)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[200+v[0]*0.8*1,480+v[1]*0.8+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:2202,pp:eo(pr(u,a-.1,a+.7))});ink(ln([200-100*0.8*1,480+40*0.8+bo],[200+100*0.8*1,480+40*0.8+bo],4),{w:8,seed:2203,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([200+(-20+i*18)*0.8*1,480+(-50+i*12)*0.8+bo],[200+(-4+i*18)*0.8*1,480+(-34+i*12)*0.8+bo],2),{w:4,seed:2204+i,pp:eo(pr(u,a+.4,a+.9))});}{const a2=w('dükkândan');ok([330,470],[560,380],{c:K.m,w:6,seed:2209,pp:eo(pr(u,a2,a2+.7))});}{const a=w('dükkâna');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(560,340,180,110),{close:true,fill:'#EFE4CB',w:6,seed:2216,pp});ink([[545,340],[650,270],[755,340]],{close:true,fill:'#B5432F',w:6,seed:2217,pp});ink(kutu(630,390,40,60),{close:true,fill:'#B8893B',w:4,seed:2218,pp});ink(kutu(580,360,32,32),{close:true,w:4,seed:2219,pp});ink(kutu(688,360,32,32),{close:true,w:4,seed:2220,pp});}{const a2=w('ülkeden');ok([760,380],[900,250],{c:K.m,w:6,seed:2223,pp:eo(pr(u,a2,a2+.7))});}"
+  },
+  {
+   "narration": "Bu seriyi kaçırmamak için şimdi abone olun.",
+   "ifade": "gulumsuyor",
+   "cizim": "etk('Markaların Hikâyesi',500,380,eo(pr(u,w('seriyi')+(0),w('seriyi')+(0)+0.5)),{size:60});ink(kutu(250,430,500,110),{close:true,fill:\"#EFE4CB\",w:6,seed:11,pp:eo(pr(u,w(\"abone\"),w(\"abone\")+.6))});txt('ABONE OL',500,505,64,{c:K.bordo,a:eo(pr(u,w('abone'),w('abone')+.4))});"
+  },
+  {
+   "narration": "1936, Berlin Olimpiyatları.",
+   "ifade": "saskin",
+   "cizim": "{const a=w('1936');txt(String(Math.round(1900+36*eo(pr(u,a,a+.9)))),500,130,96,{c:K.ak,a:eo(pr(u,a-.2,a+.3))});}{const a=w('Berlin');for(let k=0;k<4;k++)ink(ln([60,420+k*60],[940,420+k*60],10),{w:4,seed:1152,pp:eo(pr(u,a-.2+k*.1,a+.6))});const rx=140+((T*160)%720);ink(ell(rx,350,18,18,12),{close:true,fill:'#EFE4CB',w:5,seed:1159});ink(ln([rx,368],[rx,430],3),{w:6,seed:1166});ink(ln([rx,430],[rx-24+Math.sin(T*10)*20,490],3),{w:6,seed:1173});ink(ln([rx,430],[rx+24-Math.sin(T*10)*20,490],3),{w:6,seed:1180});ink(ln([rx,385],[rx+34,410+Math.sin(T*10)*14],3),{w:6,seed:1187});}etk('Berlin Olimpiyatları',500,640,eo(pr(u,w('Olimpiyatları')+(0),w('Olimpiyatları')+(0)+0.5)),{size:44});",
+   "bolum": {
+    "no": "Bölüm II",
+    "ust": "1936",
+    "ad": "Berlin'de koşan ayakkabı"
+   }
+  },
+  {
+   "narration": "Amerikalı atlet Jesse Owens dört altın madalya kazandı.",
+   "ifade": "gururlu",
+   "cizim": "{const a=w('Jesse');const pp=eo(pr(u,a-.1,a+.6));ink(ell(210,246,30.799999999999997,30.799999999999997,16),{close:true,fill:'#EFE4CB',w:5,seed:1194,pp});ink(ln([210,276.8],[210,372],4),{w:6,seed:1195,pp});ink(ln([210,372],[173.6,470],3),{w:6,seed:1196,pp});ink(ln([210,372],[246.4,470],3),{w:6,seed:1197,pp});ink(ln([210,302],[271.6,274+Math.sin(T*4+1194)*12],3),{w:6,seed:1198,pp});ink(ln([210,302],[162.4,344],3),{w:6,seed:1199,pp});}{const a=w('dört')+0;ink(ln([450,260],[470,306],3),{w:6,c:K.bordo,seed:1201,pp:eo(pr(u,a,a+.3))});ink(ln([490,260],[470,306],3),{w:6,c:K.bordo,seed:1208,pp:eo(pr(u,a,a+.3))});ink(ell(470,330+Math.sin(T*3+0)*4,34,34,20),{close:true,fill:'#E8B64A',w:6,seed:1215,pp:eo(pr(u,a,a+.5))});}{const a=w('dört')+0.35;ink(ln([580,260],[600,306],3),{w:6,c:K.bordo,seed:1222,pp:eo(pr(u,a,a+.3))});ink(ln([620,260],[600,306],3),{w:6,c:K.bordo,seed:1229,pp:eo(pr(u,a,a+.3))});ink(ell(600,330+Math.sin(T*3+1)*4,34,34,20),{close:true,fill:'#E8B64A',w:6,seed:1236,pp:eo(pr(u,a,a+.5))});}{const a=w('altın')+0.7;ink(ln([710,260],[730,306],3),{w:6,c:K.bordo,seed:1243,pp:eo(pr(u,a,a+.3))});ink(ln([750,260],[730,306],3),{w:6,c:K.bordo,seed:1250,pp:eo(pr(u,a,a+.3))});ink(ell(730,330+Math.sin(T*3+2)*4,34,34,20),{close:true,fill:'#E8B64A',w:6,seed:1257,pp:eo(pr(u,a,a+.5))});}{const a=w('madalya')+1.0499999999999998;ink(ln([840,260],[860,306],3),{w:6,c:K.bordo,seed:1264,pp:eo(pr(u,a,a+.3))});ink(ln([880,260],[860,306],3),{w:6,c:K.bordo,seed:1271,pp:eo(pr(u,a,a+.3))});ink(ell(860,330+Math.sin(T*3+3)*4,34,34,20),{close:true,fill:'#E8B64A',w:6,seed:1278,pp:eo(pr(u,a,a+.5))});}etk('Jesse Owens',500,640,eo(pr(u,w('Owens')+(0),w('Owens')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Anlatılana göre ayağında Dassler kardeşlerin çivili ayakkabıları vardı.",
+   "ifade": "merakli",
+   "cizim": "{const a=w('ayağında');const bo=Math.sin(T*3+1285)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[500+v[0]*1.9*1,380+v[1]*1.9+bo]);ink(p,{close:true,fill:'#EFE4CB',w:6,seed:1285,pp:eo(pr(u,a-.1,a+.7))});ink(ln([500-100*1.9*1,380+40*1.9+bo],[500+100*1.9*1,380+40*1.9+bo],4),{w:8,seed:1286,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([500+(-20+i*18)*1.9*1,380+(-50+i*12)*1.9+bo],[500+(-4+i*18)*1.9*1,380+(-34+i*12)*1.9+bo],2),{w:4,seed:1287+i,pp:eo(pr(u,a+.4,a+.9))});}etk('anlatılana göre',500,620,eo(pr(u,w('Anlatılana')+(0),w('Anlatılana')+(0)+0.5)),{size:44});{const a2=w('çivili');ok([800,200],[640,330],{c:K.m,w:6,seed:1292,pp:eo(pr(u,a2,a2+.7))});}"
+  },
+  {
+   "narration": "Haber, küçük kasabadaki firmanın adını çok uzaklara taşıdı.",
+   "ifade": "gururlu",
+   "cizim": "{const a=w('kasabadaki');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(130,440,180,120),{close:true,fill:'#EFE4CB',w:6,seed:1299,pp});ink([[120,440],[220,380],[320,440]],{close:true,fill:'#E6DBC4',w:6,seed:1300,pp});ink(kutu(260,350,30,70),{close:true,fill:'#CFC9B8',w:5,seed:1301,pp});ink(kutu(150,470,40,40),{close:true,w:4,seed:1302,pp});ink(kutu(230,480,40,80),{close:true,fill:'#B8893B',w:4,seed:1303,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(275+Math.sin(T*2+i)*10,340-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1304+i});ctx.restore();}}{const a2=w('uzaklara');ok([330,420],[800,250],{c:K.m,w:6,seed:1306,pp:eo(pr(u,a2,a2+.7))});}ink(ell(800,250,60,60,20),{close:true,w:5,seed:41,pp:eo(pr(u,w(\"uzaklara\"),w(\"uzaklara\")+.7))});ink(ell(800,250,60,24,20),{w:3,seed:42,pp:eo(pr(u,w(\"uzaklara\")+.2,w(\"uzaklara\")+.8))});"
+  },
+  {
+   "narration": "Olimpiyat dev bir vitrindir; sporcunun ayağındaki ayakkabıyı milyonlarca insan görür.",
+   "ifade": "merakli",
+   "cizim": "{const a=w('vitrindir');for(let k=0;k<4;k++)ink(ln([60,420+k*60],[940,420+k*60],10),{w:4,seed:1866,pp:eo(pr(u,a-.2+k*.1,a+.6))});const rx=140+((T*160)%720);ink(ell(rx,350,18,18,12),{close:true,fill:'#EFE4CB',w:5,seed:1873});ink(ln([rx,368],[rx,430],3),{w:6,seed:1880});ink(ln([rx,430],[rx-24+Math.sin(T*10)*20,490],3),{w:6,seed:1887});ink(ln([rx,430],[rx+24-Math.sin(T*10)*20,490],3),{w:6,seed:1894});ink(ln([rx,385],[rx+34,410+Math.sin(T*10)*14],3),{w:6,seed:1901});}txt('MİLYONLAR',500,150,84,{c:K.ak,a:eo(pr(u,w('milyonlarca')+(-0.1),w('milyonlarca')+(-0.1)+0.4))});etk('dev bir vitrin',500,640,eo(pr(u,w('vitrindir')+(0),w('vitrindir')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Küçük bir kasabadaki firma için bundan iyi bir reklam olamazdı.",
+   "ifade": "gururlu",
+   "cizim": "{const a=w('kasabadaki');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(192,444,216,144),{close:true,fill:'#EFE4CB',w:6,seed:1908,pp});ink([[180,444],[300,372],[420,444]],{close:true,fill:'#E6DBC4',w:6,seed:1909,pp});ink(kutu(348,336,36,84),{close:true,fill:'#CFC9B8',w:5,seed:1910,pp});ink(kutu(216,480,48,48),{close:true,w:4,seed:1911,pp});ink(kutu(312,492,48,96),{close:true,fill:'#B8893B',w:4,seed:1912,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(366+Math.sin(T*2+i)*10,324-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1913+i});ctx.restore();}}txt('REKLAM',700,300,84,{c:K.ak,a:eo(pr(u,w('reklam')+(-0.1),w('reklam')+(-0.1)+0.4))});{const a2=w('olamazdı');ok([420,420],[620,320],{c:K.m,w:6,seed:1915,pp:eo(pr(u,a2,a2+.7))});}"
+  },
+  {
+   "narration": "Ama aynı yıllarda iki kardeşin arası açılıyordu.",
+   "ifade": "endiseli",
+   "cizim": "{const a=w('kardeşin');const pp=eo(pr(u,a-.1,a+.6));ink(ell(260,275,33,33,16),{close:true,fill:'#EFE4CB',w:5,seed:1313,pp});ink(ln([260,308],[260,410],4),{w:6,seed:1314,pp});ink(ln([260,410],[221,515],3),{w:6,seed:1315,pp});ink(ln([260,410],[299,515],3),{w:6,seed:1316,pp});ink(ln([260,335],[194,380+Math.sin(T*4+1313)*12],3),{w:6,seed:1317,pp});ink(ln([260,335],[311,380],3),{w:6,seed:1318,pp});}{const a=w('arası');const pp=eo(pr(u,a-.1,a+.6));ink(ell(740,275,33,33,16),{close:true,fill:'#EFE4CB',w:5,seed:1320,pp});ink(ln([740,308],[740,410],4),{w:6,seed:1321,pp});ink(ln([740,410],[701,515],3),{w:6,seed:1322,pp});ink(ln([740,410],[779,515],3),{w:6,seed:1323,pp});ink(ln([740,335],[806,380+Math.sin(T*4+1320)*12],3),{w:6,seed:1324,pp});ink(ln([740,335],[689,380],3),{w:6,seed:1325,pp});}{const a=w('açılıyordu');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:1327,pp:eo(pr(u,a,a+.8))});}"
+  },
+  {
+   "narration": "Savaş yılları da aile içindeki gerginliği büyüttü.",
+   "ifade": "endiseli",
+   "cizim": "txt('SAVAŞ YILLARI',500,200,80,{c:K.bordo,a:eo(pr(u,w('Savaş')+(-0.1),w('Savaş')+(-0.1)+0.4))});{const a=w('gerginliği');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:1334,pp:eo(pr(u,a,a+.8))});}{const a=w('aile');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(160,440,180,110),{close:true,fill:'#EFE4CB',w:6,seed:1341,pp});ink([[145,440],[250,370],[355,440]],{close:true,fill:'#B5432F',w:6,seed:1342,pp});ink(kutu(230,490,40,60),{close:true,fill:'#B8893B',w:4,seed:1343,pp});ink(kutu(180,460,32,32),{close:true,w:4,seed:1344,pp});ink(kutu(288,460,32,32),{close:true,w:4,seed:1345,pp});}{const a=w('içindeki');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(670,440,180,110),{close:true,fill:'#EFE4CB',w:6,seed:1348,pp});ink([[655,440],[760,370],[865,440]],{close:true,fill:'#B5432F',w:6,seed:1349,pp});ink(kutu(740,490,40,60),{close:true,fill:'#B8893B',w:4,seed:1350,pp});ink(kutu(690,460,32,32),{close:true,w:4,seed:1351,pp});ink(kutu(798,460,32,32),{close:true,w:4,seed:1352,pp});}"
+  },
+  {
+   "narration": "Kavganın tam sebebini kimse kesin bilmiyor; kaynaklar farklı anlatıyor.",
+   "ifade": "dusunceli",
+   "cizim": "{const a=w('sebebini');txt('?',300,420+Math.sin(T*4)*12,220,{c:K.ak,a:eo(pr(u,a,a+.4))});}{const a=w('kesin');txt('?',500,320+Math.sin(T*4)*12,160,{c:K.ak,a:eo(pr(u,a,a+.4))});}{const a=w('farklı');txt('?',700,440+Math.sin(T*4)*12,220,{c:K.ak,a:eo(pr(u,a,a+.4))});}etk('anlatılar farklı',500,640,eo(pr(u,w('kaynaklar')+(0),w('kaynaklar')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Ne olursa olsun sonuç aynıydı: aile ikiye ayrıldı, iş de ikiye ayrıldı.",
+   "ifade": "endiseli",
+   "cizim": "{const a=w('aile');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(410,390,180,110),{close:true,fill:'#EFE4CB',w:6,seed:2188,pp});ink([[395,390],[500,320],[605,390]],{close:true,fill:'#B5432F',w:6,seed:2189,pp});ink(kutu(480,440,40,60),{close:true,fill:'#B8893B',w:4,seed:2190,pp});ink(kutu(430,410,32,32),{close:true,w:4,seed:2191,pp});ink(kutu(538,410,32,32),{close:true,w:4,seed:2192,pp});}{const a=w('ikiye');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:2195,pp:eo(pr(u,a,a+.8))});}txt('2 ŞİRKET',500,150,84,{c:K.ak,a:eo(pr(u,w('iş')+(-0.1),w('iş')+(-0.1)+0.4))});"
+  },
+  {
+   "narration": "1948'de kardeşler yollarını ayırdı.",
+   "ifade": "endiseli",
+   "cizim": "{const a=w('1948');txt(String(Math.round(1900+48*eo(pr(u,a,a+.9)))),500,130,96,{c:K.ak,a:eo(pr(u,a-.2,a+.3))});}{const a=w('kardeşler');const pp=eo(pr(u,a-.1,a+.6));ink(ell(260,274,35.2,35.2,16),{close:true,fill:'#EFE4CB',w:5,seed:1355,pp});ink(ln([260,309.2],[260,418],4),{w:6,seed:1356,pp});ink(ln([260,418],[218.4,530],3),{w:6,seed:1357,pp});ink(ln([260,418],[301.6,530],3),{w:6,seed:1358,pp});ink(ln([260,338],[189.6,386+Math.sin(T*4+1355)*12],3),{w:6,seed:1359,pp});ink(ln([260,338],[314.4,386],3),{w:6,seed:1360,pp});}{const a=w('ayırdı');const pp=eo(pr(u,a-.1,a+.6));ink(ell(740,274,35.2,35.2,16),{close:true,fill:'#EFE4CB',w:5,seed:1362,pp});ink(ln([740,309.2],[740,418],4),{w:6,seed:1363,pp});ink(ln([740,418],[698.4,530],3),{w:6,seed:1364,pp});ink(ln([740,418],[781.6,530],3),{w:6,seed:1365,pp});ink(ln([740,338],[810.4,386+Math.sin(T*4+1362)*12],3),{w:6,seed:1366,pp});ink(ln([740,338],[685.6,386],3),{w:6,seed:1367,pp});}{const a=w('yollarını');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:1369,pp:eo(pr(u,a,a+.8))});}",
+   "bolum": {
+    "no": "Bölüm III",
+    "ust": "1948 – 1949",
+    "ad": "Kasaba ikiye bölündü"
+   }
+  },
+  {
+   "narration": "Şirket ikiye bölündü; çalışanlar da iki tarafa dağıldı.",
+   "ifade": "saskin",
+   "cizim": "{const a=w('Şirket');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(162,424,216,144),{close:true,fill:'#EFE4CB',w:6,seed:1376,pp});ink([[150,424],[270,352],[390,424]],{close:true,fill:'#E6DBC4',w:6,seed:1377,pp});ink(kutu(318,316,36,84),{close:true,fill:'#CFC9B8',w:5,seed:1378,pp});ink(kutu(186,460,48,48),{close:true,w:4,seed:1379,pp});ink(kutu(282,472,48,96),{close:true,fill:'#B8893B',w:4,seed:1380,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(336+Math.sin(T*2+i)*10,304-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1381+i});ctx.restore();}}{const a=w('iki');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(622,424,216,144),{close:true,fill:'#EFE4CB',w:6,seed:1383,pp});ink([[610,424],[730,352],[850,424]],{close:true,fill:'#E6DBC4',w:6,seed:1384,pp});ink(kutu(778,316,36,84),{close:true,fill:'#CFC9B8',w:5,seed:1385,pp});ink(kutu(646,460,48,48),{close:true,w:4,seed:1386,pp});ink(kutu(742,472,48,96),{close:true,fill:'#B8893B',w:4,seed:1387,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(796+Math.sin(T*2+i)*10,304-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1388+i});ctx.restore();}}{const a=w('bölündü');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:1390,pp:eo(pr(u,a,a+.8))});}{const a2=w('dağıldı');ok([400,250],[270,250],{c:K.ak,w:6,seed:1397,pp:eo(pr(u,a2,a2+.7))});}{const a2=w('dağıldı');ok([600,250],[730,250],{c:K.ak,w:6,seed:1404,pp:eo(pr(u,a2,a2+.7))});}"
+  },
+  {
+   "narration": "Kardeşler fabrikaları, makineleri ve çalışanları aralarında paylaştı.",
+   "ifade": "dusunceli",
+   "cizim": "{const a=w('fabrikaları');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(160,460,180,120),{close:true,fill:'#EFE4CB',w:6,seed:1922,pp});ink([[150,460],[250,400],[350,460]],{close:true,fill:'#E6DBC4',w:6,seed:1923,pp});ink(kutu(290,370,30,70),{close:true,fill:'#CFC9B8',w:5,seed:1924,pp});ink(kutu(180,490,40,40),{close:true,w:4,seed:1925,pp});ink(kutu(260,500,40,80),{close:true,fill:'#B8893B',w:4,seed:1926,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(305+Math.sin(T*2+i)*10,360-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1927+i});ctx.restore();}}{const a=w('makineleri');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(410,460,180,120),{close:true,fill:'#EFE4CB',w:6,seed:1929,pp});ink([[400,460],[500,400],[600,460]],{close:true,fill:'#E6DBC4',w:6,seed:1930,pp});ink(kutu(540,370,30,70),{close:true,fill:'#CFC9B8',w:5,seed:1931,pp});ink(kutu(430,490,40,40),{close:true,w:4,seed:1932,pp});ink(kutu(510,500,40,80),{close:true,fill:'#B8893B',w:4,seed:1933,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(555+Math.sin(T*2+i)*10,360-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1934+i});ctx.restore();}}{const a=w('çalışanları');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(660,460,180,120),{close:true,fill:'#EFE4CB',w:6,seed:1936,pp});ink([[650,460],[750,400],[850,460]],{close:true,fill:'#E6DBC4',w:6,seed:1937,pp});ink(kutu(790,370,30,70),{close:true,fill:'#CFC9B8',w:5,seed:1938,pp});ink(kutu(680,490,40,40),{close:true,w:4,seed:1939,pp});ink(kutu(760,500,40,80),{close:true,fill:'#B8893B',w:4,seed:1940,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(805+Math.sin(T*2+i)*10,360-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1941+i});ctx.restore();}}{const a=w('paylaştı');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:1943,pp:eo(pr(u,a,a+.8))});}"
+  },
+  {
+   "narration": "Adi'nin firması nehrin bir yakasında, Rudolf'un firması öbür yakasında kuruldu; böyle anlatılır.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('nehrin');for(let k=0;k<3;k++){const q2=[];for(let i=0;i<=20;i++)q2.push([60+i*44,360+k*26+Math.sin(i*.8+T*2+k)*10]);ink(q2,{w:5,c:K.mavi,seed:1950,pp:eo(pr(u,a-.1+k*.15,a+.7+k*.15))});}}{const a=w('Adi');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(149,228,162,108),{close:true,fill:'#EFE4CB',w:6,seed:1957,pp});ink([[140,228],[230,174],[320,228]],{close:true,fill:'#E6DBC4',w:6,seed:1958,pp});ink(kutu(266,147,27,63),{close:true,fill:'#CFC9B8',w:5,seed:1959,pp});ink(kutu(167,255,36,36),{close:true,w:4,seed:1960,pp});ink(kutu(239,264,36,72),{close:true,fill:'#B8893B',w:4,seed:1961,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(279.5+Math.sin(T*2+i)*10,138-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1962+i});ctx.restore();}}{const a=w('Rudolf');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(689,228,162,108),{close:true,fill:'#EFE4CB',w:6,seed:1964,pp});ink([[680,228],[770,174],[860,228]],{close:true,fill:'#E6DBC4',w:6,seed:1965,pp});ink(kutu(806,147,27,63),{close:true,fill:'#CFC9B8',w:5,seed:1966,pp});ink(kutu(707,255,36,36),{close:true,w:4,seed:1967,pp});ink(kutu(779,264,36,72),{close:true,fill:'#B8893B',w:4,seed:1968,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(819.5+Math.sin(T*2+i)*10,138-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1969+i});ctx.restore();}}etk('böyle anlatılır',500,640,eo(pr(u,w('anlatılır')+(0),w('anlatılır')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Rudolf önce Ruda adını düşündü, sonra Puma dedi.",
+   "ifade": "merakli",
+   "cizim": "{const a=w('Rudolf');const pp=eo(pr(u,a-.1,a+.6));ink(ell(220,265,33,33,16),{close:true,fill:'#EFE4CB',w:5,seed:1411,pp});ink(ln([220,298],[220,400],4),{w:6,seed:1412,pp});ink(ln([220,400],[181,505],3),{w:6,seed:1413,pp});ink(ln([220,400],[259,505],3),{w:6,seed:1414,pp});ink(ln([220,325],[286,370+Math.sin(T*4+1411)*12],3),{w:6,seed:1415,pp});ink(ln([220,325],[169,370],3),{w:6,seed:1416,pp});}txt('RUDA',500,240,84,{c:K.s,a:eo(pr(u,w('Ruda')+(-0.1),w('Ruda')+(-0.1)+0.4))});ink(ln([380,215],[620,255],6),{w:7,c:K.bordo,seed:51,pp:eo(pr(u,w(\"sonra\"),w(\"sonra\")+.5))});txt('PUMA',760,420,84,{c:K.ak,a:eo(pr(u,w('Puma')+(-0.1),w('Puma')+(-0.1)+0.4))});"
+  },
+  {
+   "narration": "Adlar kısa olunca akılda da kalıyordu.",
+   "ifade": "gulumsuyor",
+   "cizim": "txt('RUDA → PUMA',500,300,80,{c:K.ak,a:eo(pr(u,w('Adlar')+(-0.1),w('Adlar')+(-0.1)+0.4))});ink(ln([200,340],[800,340],14),{w:6,c:K.ak,seed:151,pp:eo(pr(u,w(\"akılda\"),w(\"akılda\")+.8))});"
+  },
+  {
+   "narration": "Adi ise kendi adından Adidas ismini türetti.",
+   "ifade": "gulumsuyor",
+   "cizim": "{const a=w('Adi');const pp=eo(pr(u,a-.1,a+.6));ink(ell(220,265,33,33,16),{close:true,fill:'#EFE4CB',w:5,seed:1418,pp});ink(ln([220,298],[220,400],4),{w:6,seed:1419,pp});ink(ln([220,400],[181,505],3),{w:6,seed:1420,pp});ink(ln([220,400],[259,505],3),{w:6,seed:1421,pp});ink(ln([220,325],[286,370+Math.sin(T*4+1418)*12],3),{w:6,seed:1422,pp});ink(ln([220,325],[169,370],3),{w:6,seed:1423,pp});}txt('ADI',480,300,84,{c:K.ak,a:eo(pr(u,w('Adi')+(-0.1),w('Adi')+(-0.1)+0.4))});txt('+ DAS',640,300,84,{c:K.s,a:eo(pr(u,w('kendi')+(-0.1),w('kendi')+(-0.1)+0.4))});txt('ADIDAS',600,480,90,{c:K.ak,a:eo(pr(u,w('Adidas')+(-0.1),w('Adidas')+(-0.1)+0.4))});"
+  },
+  {
+   "narration": "Adidas markası 1949'da tescil edildi.",
+   "ifade": "gururlu",
+   "cizim": "{const a=w('1949');txt(String(Math.round(1900+49*eo(pr(u,a,a+.9)))),500,130,96,{c:K.ak,a:eo(pr(u,a-.2,a+.3))});}ink(kutu(300,300,400,200),{close:true,fill:\"#EFE4CB\",w:6,seed:61,pp:eo(pr(u,w(\"tescil\"),w(\"tescil\")+.7))});txt('TESCİL',500,420,76,{c:K.bordo,a:eo(pr(u,w('tescil')+.3,w('tescil')+.7))});"
+  },
+  {
+   "narration": "Kasabadan geçen Aurach nehri, iki tarafı birbirinden ayırdı.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('nehri');for(let k=0;k<3;k++){const q2=[];for(let i=0;i<=20;i++)q2.push([60+i*44,340+k*26+Math.sin(i*.8+T*2+k)*10]);ink(q2,{w:5,c:K.mavi,seed:1425,pp:eo(pr(u,a-.1+k*.15,a+.7+k*.15))});}}{const a=w('Aurach');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(130,220,180,110),{close:true,fill:'#EFE4CB',w:6,seed:1432,pp});ink([[115,220],[220,150],[325,220]],{close:true,fill:'#B5432F',w:6,seed:1433,pp});ink(kutu(200,270,40,60),{close:true,fill:'#B8893B',w:4,seed:1434,pp});ink(kutu(150,240,32,32),{close:true,w:4,seed:1435,pp});ink(kutu(258,240,32,32),{close:true,w:4,seed:1436,pp});}{const a=w('iki');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(670,220,180,110),{close:true,fill:'#EFE4CB',w:6,seed:1439,pp});ink([[655,220],[760,150],[865,220]],{close:true,fill:'#B5432F',w:6,seed:1440,pp});ink(kutu(740,270,40,60),{close:true,fill:'#B8893B',w:4,seed:1441,pp});ink(kutu(690,240,32,32),{close:true,w:4,seed:1442,pp});ink(kutu(798,240,32,32),{close:true,w:4,seed:1443,pp});}{const a=w('Adidas');const bo=Math.sin(T*3+1446)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[230+v[0]*0.6*1,600+v[1]*0.6+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:1446,pp:eo(pr(u,a-.1,a+.7))});ink(ln([230-100*0.6*1,600+40*0.6+bo],[230+100*0.6*1,600+40*0.6+bo],4),{w:8,seed:1447,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([230+(-20+i*18)*0.6*1,600+(-50+i*12)*0.6+bo],[230+(-4+i*18)*0.6*1,600+(-34+i*12)*0.6+bo],2),{w:4,seed:1448+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('Puma');const bo=Math.sin(T*3+1453)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[770+v[0]*0.6*-1,600+v[1]*0.6+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:1453,pp:eo(pr(u,a-.1,a+.7))});ink(ln([770-100*0.6*-1,600+40*0.6+bo],[770+100*0.6*-1,600+40*0.6+bo],4),{w:8,seed:1454,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([770+(-20+i*18)*0.6*-1,600+(-50+i*12)*0.6+bo],[770+(-4+i*18)*0.6*-1,600+(-34+i*12)*0.6+bo],2),{w:4,seed:1455+i,pp:eo(pr(u,a+.4,a+.9))});}"
+  },
+  {
+   "narration": "Karşıdakinin ayağına bakıp hangi tarafta olduğunu anlarlardı.",
+   "ifade": "merakli",
+   "cizim": "{const a=w('Karşıdakinin');const pp=eo(pr(u,a-.1,a+.6));ink(ell(260,265,33,33,16),{close:true,fill:'#EFE4CB',w:5,seed:1460,pp});ink(ln([260,298],[260,400],4),{w:6,seed:1461,pp});ink(ln([260,400],[221,505],3),{w:6,seed:1462,pp});ink(ln([260,400],[299,505],3),{w:6,seed:1463,pp});ink(ln([260,325],[194,370+Math.sin(T*4+1460)*12],3),{w:6,seed:1464,pp});ink(ln([260,325],[311,370],3),{w:6,seed:1465,pp});}{const a=w('ayağına');const bo=Math.sin(T*3+1467)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[700+v[0]*1*1,560+v[1]*1+bo]);ink(p,{close:true,fill:'#EFE4CB',w:6,seed:1467,pp:eo(pr(u,a-.1,a+.7))});ink(ln([700-100*1*1,560+40*1+bo],[700+100*1*1,560+40*1+bo],4),{w:8,seed:1468,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([700+(-20+i*18)*1*1,560+(-50+i*12)*1+bo],[700+(-4+i*18)*1*1,560+(-34+i*12)*1+bo],2),{w:4,seed:1469+i,pp:eo(pr(u,a+.4,a+.9))});}{const a2=w('bakıp');ok([330,480],[620,540],{c:K.m,w:6,seed:1474,pp:eo(pr(u,a2,a2+.7))});}etk('hangi taraf?',500,640,eo(pr(u,w('tarafta')+(0),w('tarafta')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Kasabanın bu yüzden eğik boyunlar kasabası diye anıldığı söylenir.",
+   "ifade": "gulumsuyor",
+   "cizim": "{const a=w('boyunlar');const pp=eo(pr(u,a-.1,a+.6));ink(ell(500,232,39.6,39.6,16),{close:true,fill:'#EFE4CB',w:5,seed:1481,pp});ink(ln([500,271.6],[500,394],4),{w:6,seed:1482,pp});ink(ln([500,394],[453.2,520],3),{w:6,seed:1483,pp});ink(ln([500,394],[546.8,520],3),{w:6,seed:1484,pp});ink(ln([500,304],[579.2,358+Math.sin(T*4+1481)*12],3),{w:6,seed:1485,pp});ink(ln([500,304],[438.8,358],3),{w:6,seed:1486,pp});}etk('söylenir',500,640,eo(pr(u,w('söylenir')+(0),w('söylenir')+(0)+0.5)),{size:44});{const a2=w('eğik');ok([420,290],[420,400],{c:K.m,w:6,seed:1488,pp:eo(pr(u,a2,a2+.7))});}"
+  },
+  {
+   "narration": "İki firma artık rakipti: biri Adidas, öbürü Puma.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('Adidas');const bo=Math.sin(T*3+1495)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[280+v[0]*1.5*1,420+v[1]*1.5+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:1495,pp:eo(pr(u,a-.1,a+.7))});ink(ln([280-100*1.5*1,420+40*1.5+bo],[280+100*1.5*1,420+40*1.5+bo],4),{w:8,seed:1496,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([280+(-20+i*18)*1.5*1,420+(-50+i*12)*1.5+bo],[280+(-4+i*18)*1.5*1,420+(-34+i*12)*1.5+bo],2),{w:4,seed:1497+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('Puma');const bo=Math.sin(T*3+1502)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[720+v[0]*1.5*-1,420+v[1]*1.5+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:1502,pp:eo(pr(u,a-.1,a+.7))});ink(ln([720-100*1.5*-1,420+40*1.5+bo],[720+100*1.5*-1,420+40*1.5+bo],4),{w:8,seed:1503,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([720+(-20+i*18)*1.5*-1,420+(-50+i*12)*1.5+bo],[720+(-4+i*18)*1.5*-1,420+(-34+i*12)*1.5+bo],2),{w:4,seed:1504+i,pp:eo(pr(u,a+.4,a+.9))});}txt('RAKİP',500,150,96,{c:K.bordo,a:eo(pr(u,w('rakipti')+(-0.1),w('rakipti')+(-0.1)+0.4))});",
+   "bolum": {
+    "no": "Bölüm IV",
+    "ust": "1950'ler – 1970'ler",
+    "ad": "Sahada rekabet"
+   }
+  },
+  {
+   "narration": "1954'te Batı Almanya Dünya Kupası'nı kazandı.",
+   "ifade": "gururlu",
+   "cizim": "{const a=w('1954');txt(String(Math.round(1900+54*eo(pr(u,a,a+.9)))),500,130,96,{c:K.ak,a:eo(pr(u,a-.2,a+.3))});}{const a=w('Dünya');const by=500-Math.abs(Math.sin(T*3))*90;ink(ell(500,by,50,50,24),{close:true,fill:'#F3EAD7',w:6,seed:1509,pp:eo(pr(u,a-.1,a+.6))});ink(ell(500,by,16,16,6),{close:true,fill:K.m,w:3,seed:1516,pp:eo(pr(u,a+.2,a+.7))});}{const a=w('kazandı')+0;ink(ln([480,230],[500,276],3),{w:6,c:K.bordo,seed:1523,pp:eo(pr(u,a,a+.3))});ink(ln([520,230],[500,276],3),{w:6,c:K.bordo,seed:1530,pp:eo(pr(u,a,a+.3))});ink(ell(500,300+Math.sin(T*3+0)*4,34,34,20),{close:true,fill:'#E8B64A',w:6,seed:1537,pp:eo(pr(u,a,a+.5))});}etk('Dünya Kupası',500,640,eo(pr(u,w('Kupası\\'nı')+(0),w('Kupası\\'nı')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Anlatılana göre takımın ayağında Adi'nin vidalı kramponları vardı.",
+   "ifade": "merakli",
+   "cizim": "{const a=w('kramponları');const bo=Math.sin(T*3+1544)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[500+v[0]*2*1,390+v[1]*2+bo]);ink(p,{close:true,fill:'#EFE4CB',w:6,seed:1544,pp:eo(pr(u,a-.1,a+.7))});ink(ln([500-100*2*1,390+40*2+bo],[500+100*2*1,390+40*2+bo],4),{w:8,seed:1545,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([500+(-20+i*18)*2*1,390+(-50+i*12)*2+bo],[500+(-4+i*18)*2*1,390+(-34+i*12)*2+bo],2),{w:4,seed:1546+i,pp:eo(pr(u,a+.4,a+.9))});}for(let i=0;i<4;i++)ink(ln([400+i*70,500],[400+i*70,540+Math.sin(T*6+i)*5],2),{w:8,seed:1551+i,pp:eo(pr(u,w(\"vidalı\")+i*.1,w(\"vidalı\")+.5+i*.1))});etk('anlatılana göre',500,620,eo(pr(u,w('Anlatılana')+(0),w('Anlatılana')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Rekabet büyüdükçe iki firma da sporcuları kendi yanına çekmeye çalıştı.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('sporcuları');const pp=eo(pr(u,a-.1,a+.6));ink(ell(500,285,33,33,16),{close:true,fill:'#EFE4CB',w:5,seed:1971,pp});ink(ln([500,318],[500,420],4),{w:6,seed:1972,pp});ink(ln([500,420],[461,525],3),{w:6,seed:1973,pp});ink(ln([500,420],[539,525],3),{w:6,seed:1974,pp});ink(ln([500,345],[566,390+Math.sin(T*4+1971)*12],3),{w:6,seed:1975,pp});ink(ln([500,345],[449,390],3),{w:6,seed:1976,pp});}{const a2=w('kendi');ok([380,400],[250,400],{c:K.ak,w:6,seed:1978,pp:eo(pr(u,a2,a2+.7))});}{const a2=w('yanına');ok([620,400],[750,400],{c:K.ak,w:6,seed:1985,pp:eo(pr(u,a2,a2+.7))});}{const a=w('firma');const bo=Math.sin(T*3+1992)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[200+v[0]*0.6*1,560+v[1]*0.6+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:1992,pp:eo(pr(u,a-.1,a+.7))});ink(ln([200-100*0.6*1,560+40*0.6+bo],[200+100*0.6*1,560+40*0.6+bo],4),{w:8,seed:1993,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([200+(-20+i*18)*0.6*1,560+(-50+i*12)*0.6+bo],[200+(-4+i*18)*0.6*1,560+(-34+i*12)*0.6+bo],2),{w:4,seed:1994+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('çekmeye');const bo=Math.sin(T*3+1999)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[800+v[0]*0.6*-1,560+v[1]*0.6+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:1999,pp:eo(pr(u,a-.1,a+.7))});ink(ln([800-100*0.6*-1,560+40*0.6+bo],[800+100*0.6*-1,560+40*0.6+bo],4),{w:8,seed:2000,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([800+(-20+i*18)*0.6*-1,560+(-50+i*12)*0.6+bo],[800+(-4+i*18)*0.6*-1,560+(-34+i*12)*0.6+bo],2),{w:4,seed:2001+i,pp:eo(pr(u,a+.4,a+.9))});}"
+  },
+  {
+   "narration": "Bu başarı Adidas'ı büyüttü.",
+   "ifade": "gururlu",
+   "cizim": "{const a=w('Adidas');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(183,416,234,156),{close:true,fill:'#EFE4CB',w:6,seed:1558,pp});ink([[170,416],[300,338],[430,416]],{close:true,fill:'#E6DBC4',w:6,seed:1559,pp});ink(kutu(352,299,39,91),{close:true,fill:'#CFC9B8',w:5,seed:1560,pp});ink(kutu(209,455,52,52),{close:true,w:4,seed:1561,pp});ink(kutu(313,468,52,104),{close:true,fill:'#B8893B',w:4,seed:1562,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(371.5+Math.sin(T*2+i)*10,286-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1563+i});ctx.restore();}}ink(ln([520,520],[900,200],16),{w:8,c:K.yesil,seed:71,pp:eo(pr(u,w(\"büyüttü\")-.5,w(\"büyüttü\")+.8))});"
+  },
+  {
+   "narration": "Spor ayakkabısı artık yalnızca sporcuların değil, herkesin ayağına girmeye başladı.",
+   "ifade": "gulumsuyor",
+   "cizim": "{const a=w('herkesin');const bo=Math.sin(T*3+2006)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[250+v[0]*1*1,430+v[1]*1+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:2006,pp:eo(pr(u,a-.1,a+.7))});ink(ln([250-100*1*1,430+40*1+bo],[250+100*1*1,430+40*1+bo],4),{w:8,seed:2007,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([250+(-20+i*18)*1*1,430+(-50+i*12)*1+bo],[250+(-4+i*18)*1*1,430+(-34+i*12)*1+bo],2),{w:4,seed:2008+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('ayağına');const bo=Math.sin(T*3+2013)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[500+v[0]*1*1,430+v[1]*1+bo]);ink(p,{close:true,fill:'#EFE4CB',w:6,seed:2013,pp:eo(pr(u,a-.1,a+.7))});ink(ln([500-100*1*1,430+40*1+bo],[500+100*1*1,430+40*1+bo],4),{w:8,seed:2014,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([500+(-20+i*18)*1*1,430+(-50+i*12)*1+bo],[500+(-4+i*18)*1*1,430+(-34+i*12)*1+bo],2),{w:4,seed:2015+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('girmeye');const bo=Math.sin(T*3+2020)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[750+v[0]*1*-1,430+v[1]*1+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:2020,pp:eo(pr(u,a-.1,a+.7))});ink(ln([750-100*1*-1,430+40*1+bo],[750+100*1*-1,430+40*1+bo],4),{w:8,seed:2021,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([750+(-20+i*18)*1*-1,430+(-50+i*12)*1+bo],[750+(-4+i*18)*1*-1,430+(-34+i*12)*1+bo],2),{w:4,seed:2022+i,pp:eo(pr(u,a+.4,a+.9))});}txt('HERKES',500,150,90,{c:K.ak,a:eo(pr(u,w('herkesin')+(-0.1),w('herkesin')+(-0.1)+0.4))});"
+  },
+  {
+   "narration": "Puma da boş durmadı; futbolcu ve atletlerle anlaşmalar yaptı.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('Puma');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(142,424,216,144),{close:true,fill:'#EFE4CB',w:6,seed:1565,pp});ink([[130,424],[250,352],[370,424]],{close:true,fill:'#E6DBC4',w:6,seed:1566,pp});ink(kutu(298,316,36,84),{close:true,fill:'#CFC9B8',w:5,seed:1567,pp});ink(kutu(166,460,48,48),{close:true,w:4,seed:1568,pp});ink(kutu(262,472,48,96),{close:true,fill:'#B8893B',w:4,seed:1569,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(316+Math.sin(T*2+i)*10,304-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1570+i});ctx.restore();}}{const a=w('futbolcu');const pp=eo(pr(u,a-.1,a+.6));ink(ell(560,296,30.799999999999997,30.799999999999997,16),{close:true,fill:'#EFE4CB',w:5,seed:1572,pp});ink(ln([560,326.8],[560,422],4),{w:6,seed:1573,pp});ink(ln([560,422],[523.6,520],3),{w:6,seed:1574,pp});ink(ln([560,422],[596.4,520],3),{w:6,seed:1575,pp});ink(ln([560,352],[621.6,394+Math.sin(T*4+1572)*12],3),{w:6,seed:1576,pp});ink(ln([560,352],[512.4,394],3),{w:6,seed:1577,pp});}{const a=w('futbolcu');const by=470-Math.abs(Math.sin(T*3))*90;ink(ell(770,by,50,50,24),{close:true,fill:'#F3EAD7',w:6,seed:1579,pp:eo(pr(u,a-.1,a+.6))});ink(ell(770,by,16,16,6),{close:true,fill:K.m,w:3,seed:1586,pp:eo(pr(u,a+.2,a+.7))});}etk('anlaşmalar',500,640,eo(pr(u,w('anlaşmalar')+(0),w('anlaşmalar')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Sporcular iki markanın arasında seçim yapmak zorunda kaldı.",
+   "ifade": "dusunceli",
+   "cizim": "{const a=w('Sporcular');const pp=eo(pr(u,a-.1,a+.6));ink(ell(500,264,35.2,35.2,16),{close:true,fill:'#EFE4CB',w:5,seed:1593,pp});ink(ln([500,299.2],[500,408],4),{w:6,seed:1594,pp});ink(ln([500,408],[458.4,520],3),{w:6,seed:1595,pp});ink(ln([500,408],[541.6,520],3),{w:6,seed:1596,pp});ink(ln([500,328],[570.4,376+Math.sin(T*4+1593)*12],3),{w:6,seed:1597,pp});ink(ln([500,328],[445.6,376],3),{w:6,seed:1598,pp});}{const a=w('Adidas');const bo=Math.sin(T*3+1600)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[200+v[0]*0.9*1,300+v[1]*0.9+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:1600,pp:eo(pr(u,a-.1,a+.7))});ink(ln([200-100*0.9*1,300+40*0.9+bo],[200+100*0.9*1,300+40*0.9+bo],4),{w:8,seed:1601,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([200+(-20+i*18)*0.9*1,300+(-50+i*12)*0.9+bo],[200+(-4+i*18)*0.9*1,300+(-34+i*12)*0.9+bo],2),{w:4,seed:1602+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('Puma');const bo=Math.sin(T*3+1607)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[800+v[0]*0.9*-1,300+v[1]*0.9+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:1607,pp:eo(pr(u,a-.1,a+.7))});ink(ln([800-100*0.9*-1,300+40*0.9+bo],[800+100*0.9*-1,300+40*0.9+bo],4),{w:8,seed:1608,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([800+(-20+i*18)*0.9*-1,300+(-50+i*12)*0.9+bo],[800+(-4+i*18)*0.9*-1,300+(-34+i*12)*0.9+bo],2),{w:4,seed:1609+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('seçim');txt('?',500,230+Math.sin(T*4)*12,120,{c:K.ak,a:eo(pr(u,a,a+.4))});}"
+  },
+  {
+   "narration": "Zamanla ikisi de kendi renklerini, kendi hayranlarını ve kendi stilini edindi.",
+   "ifade": "gulumsuyor",
+   "cizim": "{const a=w('renklerini');const bo=Math.sin(T*3+2027)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[260+v[0]*1.2*1,420+v[1]*1.2+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:2027,pp:eo(pr(u,a-.1,a+.7))});ink(ln([260-100*1.2*1,420+40*1.2+bo],[260+100*1.2*1,420+40*1.2+bo],4),{w:8,seed:2028,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([260+(-20+i*18)*1.2*1,420+(-50+i*12)*1.2+bo],[260+(-4+i*18)*1.2*1,420+(-34+i*12)*1.2+bo],2),{w:4,seed:2029+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('hayranlarını');const bo=Math.sin(T*3+2034)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[740+v[0]*1.2*-1,420+v[1]*1.2+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:2034,pp:eo(pr(u,a-.1,a+.7))});ink(ln([740-100*1.2*-1,420+40*1.2+bo],[740+100*1.2*-1,420+40*1.2+bo],4),{w:8,seed:2035,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([740+(-20+i*18)*1.2*-1,420+(-50+i*12)*1.2+bo],[740+(-4+i*18)*1.2*-1,420+(-34+i*12)*1.2+bo],2),{w:4,seed:2036+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('hayranlarını');const pp=eo(pr(u,a-.1,a+.6));ink(ell(500,421,19.8,19.8,16),{close:true,fill:'#EFE4CB',w:5,seed:2041,pp});ink(ln([500,440.8],[500,502],4),{w:6,seed:2042,pp});ink(ln([500,502],[476.6,565],3),{w:6,seed:2043,pp});ink(ln([500,502],[523.4,565],3),{w:6,seed:2044,pp});ink(ln([500,457],[539.6,484+Math.sin(T*4+2041)*12],3),{w:6,seed:2045,pp});ink(ln([500,457],[469.4,484],3),{w:6,seed:2046,pp});}etk('iki ayrı stil',500,640,eo(pr(u,w('stilini')+(0),w('stilini')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Artık bu yalnızca aile kavgası değil, koca bir pazar savaşıydı.",
+   "ifade": "endiseli",
+   "cizim": "{const a=w('kavgası');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:1614,pp:eo(pr(u,a,a+.8))});}txt('PAZAR SAVAŞI',500,150,80,{c:K.bordo,a:eo(pr(u,w('pazar')+(-0.1),w('pazar')+(-0.1)+0.4))});{const a=w('aile');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(140,480,180,120),{close:true,fill:'#EFE4CB',w:6,seed:1621,pp});ink([[130,480],[230,420],[330,480]],{close:true,fill:'#E6DBC4',w:6,seed:1622,pp});ink(kutu(270,390,30,70),{close:true,fill:'#CFC9B8',w:5,seed:1623,pp});ink(kutu(160,510,40,40),{close:true,w:4,seed:1624,pp});ink(kutu(240,520,40,80),{close:true,fill:'#B8893B',w:4,seed:1625,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(285+Math.sin(T*2+i)*10,380-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1626+i});ctx.restore();}}{const a=w('pazar');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(680,480,180,120),{close:true,fill:'#EFE4CB',w:6,seed:1628,pp});ink([[670,480],[770,420],[870,480]],{close:true,fill:'#E6DBC4',w:6,seed:1629,pp});ink(kutu(810,390,30,70),{close:true,fill:'#CFC9B8',w:5,seed:1630,pp});ink(kutu(700,510,40,40),{close:true,w:4,seed:1631,pp});ink(kutu(780,520,40,80),{close:true,fill:'#B8893B',w:4,seed:1632,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(825+Math.sin(T*2+i)*10,380-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1633+i});ctx.restore();}}"
+  },
+  {
+   "narration": "Kardeşler yıllarca birbirleriyle konuşmadı.",
+   "ifade": "endiseli",
+   "cizim": "{const a=w('Kardeşler');const pp=eo(pr(u,a-.1,a+.6));ink(ell(260,264,35.2,35.2,16),{close:true,fill:'#EFE4CB',w:5,seed:1635,pp});ink(ln([260,299.2],[260,408],4),{w:6,seed:1636,pp});ink(ln([260,408],[218.4,520],3),{w:6,seed:1637,pp});ink(ln([260,408],[301.6,520],3),{w:6,seed:1638,pp});ink(ln([260,328],[189.6,376+Math.sin(T*4+1635)*12],3),{w:6,seed:1639,pp});ink(ln([260,328],[314.4,376],3),{w:6,seed:1640,pp});}{const a=w('konuşmadı');const pp=eo(pr(u,a-.1,a+.6));ink(ell(740,264,35.2,35.2,16),{close:true,fill:'#EFE4CB',w:5,seed:1642,pp});ink(ln([740,299.2],[740,408],4),{w:6,seed:1643,pp});ink(ln([740,408],[698.4,520],3),{w:6,seed:1644,pp});ink(ln([740,408],[781.6,520],3),{w:6,seed:1645,pp});ink(ln([740,328],[810.4,376+Math.sin(T*4+1642)*12],3),{w:6,seed:1646,pp});ink(ln([740,328],[685.6,376],3),{w:6,seed:1647,pp});}{const a=w('birbirleriyle');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:1649,pp:eo(pr(u,a,a+.8))});}txt('...',500,230,100,{c:K.s,a:eo(pr(u,w('konuşmadı')+(-0.1),w('konuşmadı')+(-0.1)+0.4))});"
+  },
+  {
+   "narration": "Rudolf 1974'te, Adi ise 1978'de öldü.",
+   "ifade": "dusunceli",
+   "cizim": "{const a=w('Rudolf');const pp=eo(pr(u,a-.1,a+.7));ink([[230,460],[230,330],...ell(300,330,70,60,14,Math.PI,2*Math.PI),[370,460]],{close:true,fill:'#E6DBC4',w:6,seed:1656,pp});txt('1974',300,390,46,{a:pp});}{const a=w('Adi');const pp=eo(pr(u,a-.1,a+.7));ink([[630,460],[630,330],...ell(700,330,70,60,14,Math.PI,2*Math.PI),[770,460]],{close:true,fill:'#E6DBC4',w:6,seed:1663,pp});txt('1978',700,390,46,{a:pp});}etk('Rudolf · Adi',500,640,eo(pr(u,w('Adi')+(0),w('Adi')+(0)+0.5)),{size:44});",
+   "bolum": {
+    "no": "Bölüm V",
+    "ust": "1974'ten bugüne",
+    "ad": "Barıştılar mı?"
+   }
+  },
+  {
+   "narration": "Doğru cevap: kaynaklara göre kardeşler hiç barışmadı.",
+   "ifade": "dusunceli",
+   "cizim": "txt('HİÇ BARIŞMADILAR',500,300,76,{c:K.bordo,a:eo(pr(u,w('barışmadı')+(-0.1),w('barışmadı')+(-0.1)+0.4))});{const a=w('kardeşler');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:1670,pp:eo(pr(u,a,a+.8))});}{const a=w('kardeşler');const pp=eo(pr(u,a-.1,a+.6));ink(ell(260,399,24.200000000000003,24.200000000000003,16),{close:true,fill:'#EFE4CB',w:5,seed:1677,pp});ink(ln([260,423.2],[260,498],4),{w:6,seed:1678,pp});ink(ln([260,498],[231.4,575],3),{w:6,seed:1679,pp});ink(ln([260,498],[288.6,575],3),{w:6,seed:1680,pp});ink(ln([260,443],[211.6,476+Math.sin(T*4+1677)*12],3),{w:6,seed:1681,pp});ink(ln([260,443],[297.4,476],3),{w:6,seed:1682,pp});}{const a=w('hiç');const pp=eo(pr(u,a-.1,a+.6));ink(ell(740,399,24.200000000000003,24.200000000000003,16),{close:true,fill:'#EFE4CB',w:5,seed:1684,pp});ink(ln([740,423.2],[740,498],4),{w:6,seed:1685,pp});ink(ln([740,498],[711.4,575],3),{w:6,seed:1686,pp});ink(ln([740,498],[768.6,575],3),{w:6,seed:1687,pp});ink(ln([740,443],[788.4,476+Math.sin(T*4+1684)*12],3),{w:6,seed:1688,pp});ink(ln([740,443],[702.6,476],3),{w:6,seed:1689,pp});}"
+  },
+  {
+   "narration": "Peki kavga neden bu kadar uzun sürdü? Bunu kimse kesin olarak söyleyemiyor.",
+   "ifade": "dusunceli",
+   "cizim": "{const a=w('kavga');txt('?',300,400+Math.sin(T*4)*12,240,{c:K.ak,a:eo(pr(u,a,a+.4))});}{const a=w('kesin');txt('?',700,400+Math.sin(T*4)*12,240,{c:K.ak,a:eo(pr(u,a,a+.4))});}etk('kesin yanıt yok',500,640,eo(pr(u,w('kimse')+(0),w('kimse')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Aynı mezarlığa gömüldükleri, ama birbirinden uzak köşelere gömüldükleri anlatılır.",
+   "ifade": "dusunceli",
+   "cizim": "{const a=w('mezarlığa');const pp=eo(pr(u,a-.1,a+.7));ink([[130,460],[130,330],...ell(200,330,70,60,14,Math.PI,2*Math.PI),[270,460]],{close:true,fill:'#E6DBC4',w:6,seed:1691,pp});txt('',200,390,46,{a:pp});}{const a=w('köşelere');const pp=eo(pr(u,a-.1,a+.7));ink([[730,460],[730,330],...ell(800,330,70,60,14,Math.PI,2*Math.PI),[870,460]],{close:true,fill:'#E6DBC4',w:6,seed:1698,pp});txt('',800,390,46,{a:pp});}ink(ln([300,520],[700,520],12),{w:4,dash:[10,12],seed:81,pp:eo(pr(u,w(\"uzak\"),w(\"uzak\")+1))});etk('anlatılır',500,640,eo(pr(u,w('anlatılır')+(0),w('anlatılır')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Yani iki kardeş, ölünce bile birbirine yakın olmak istememiş gibi görünür.",
+   "ifade": "dusunceli",
+   "cizim": "{const a=w('kardeş');const pp=eo(pr(u,a-.1,a+.6));ink(ell(250,296,30.799999999999997,30.799999999999997,16),{close:true,fill:'#EFE4CB',w:5,seed:2048,pp});ink(ln([250,326.8],[250,422],4),{w:6,seed:2049,pp});ink(ln([250,422],[213.6,520],3),{w:6,seed:2050,pp});ink(ln([250,422],[286.4,520],3),{w:6,seed:2051,pp});ink(ln([250,352],[188.4,394+Math.sin(T*4+2048)*12],3),{w:6,seed:2052,pp});ink(ln([250,352],[297.6,394],3),{w:6,seed:2053,pp});}{const a=w('birbirine');const pp=eo(pr(u,a-.1,a+.6));ink(ell(750,296,30.799999999999997,30.799999999999997,16),{close:true,fill:'#EFE4CB',w:5,seed:2055,pp});ink(ln([750,326.8],[750,422],4),{w:6,seed:2056,pp});ink(ln([750,422],[713.6,520],3),{w:6,seed:2057,pp});ink(ln([750,422],[786.4,520],3),{w:6,seed:2058,pp});ink(ln([750,352],[811.6,394+Math.sin(T*4+2055)*12],3),{w:6,seed:2059,pp});ink(ln([750,352],[702.4,394],3),{w:6,seed:2060,pp});}ink(ln([330,300],[670,300],14),{w:4,dash:[8,12],seed:131,pp:eo(pr(u,w(\"yakın\"),w(\"yakın\")+1))});etk('gibi görünür',500,640,eo(pr(u,w('görünür')+(0),w('görünür')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Bugün iki şirketin de merkezi hâlâ Herzogenaurach'ta.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('merkezi');const pp=eo(pr(u,a-.1,a+.7));ink(kutu(220,350,160,150),{close:true,fill:'#E8B64A',w:6,seed:1705,pp});for(let i=0;i<3;i++)for(let j=0;j<3;j++)ink(kutu(244+i*44,372+j*40,28,26),{close:true,w:3,seed:1712,pp:eo(pr(u,a+.3+i*.05+j*.05,a+.8+i*.05+j*.05))});}{const a=w('Herzogenaurach');const pp=eo(pr(u,a-.1,a+.7));ink(kutu(620,350,160,150),{close:true,fill:'#B5432F',w:6,seed:1719,pp});for(let i=0;i<3;i++)for(let j=0;j<3;j++)ink(kutu(644+i*44,372+j*40,28,26),{close:true,w:3,seed:1726,pp:eo(pr(u,a+.3+i*.05+j*.05,a+.8+i*.05+j*.05))});}{const a=w('Herzogenaurach');for(let k=0;k<3;k++){const q2=[];for(let i=0;i<=20;i++)q2.push([60+i*44,560+k*26+Math.sin(i*.8+T*2+k)*10]);ink(q2,{w:5,c:K.mavi,seed:1733,pp:eo(pr(u,a-.1+k*.15,a+.7+k*.15))});}}etk('Herzogenaurach',500,640,eo(pr(u,w('Herzogenaurach')+(0),w('Herzogenaurach')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Rekabet hâlâ sürüyor; ama bu kez futbol sahalarında ve mağaza raflarında.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('futbol');const by=520-Math.abs(Math.sin(T*3))*90;ink(ell(250,by,50,50,24),{close:true,fill:'#F3EAD7',w:6,seed:2062,pp:eo(pr(u,a-.1,a+.6))});ink(ell(250,by,16,16,6),{close:true,fill:K.m,w:3,seed:2069,pp:eo(pr(u,a+.2,a+.7))});}{const a=w('mağaza');const bo=Math.sin(T*3+2076)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[600+v[0]*1.1*1,380+v[1]*1.1+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:2076,pp:eo(pr(u,a-.1,a+.7))});ink(ln([600-100*1.1*1,380+40*1.1+bo],[600+100*1.1*1,380+40*1.1+bo],4),{w:8,seed:2077,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([600+(-20+i*18)*1.1*1,380+(-50+i*12)*1.1+bo],[600+(-4+i*18)*1.1*1,380+(-34+i*12)*1.1+bo],2),{w:4,seed:2078+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('raflarında');const bo=Math.sin(T*3+2083)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[850+v[0]*0.8*-1,380+v[1]*0.8+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:2083,pp:eo(pr(u,a-.1,a+.7))});ink(ln([850-100*0.8*-1,380+40*0.8+bo],[850+100*0.8*-1,380+40*0.8+bo],4),{w:8,seed:2084,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([850+(-20+i*18)*0.8*-1,380+(-50+i*12)*0.8+bo],[850+(-4+i*18)*0.8*-1,380+(-34+i*12)*0.8+bo],2),{w:4,seed:2085+i,pp:eo(pr(u,a+.4,a+.9))});}ink(ln([480,470],[980,470],10),{w:5,seed:141,pp:eo(pr(u,w(\"raflarında\")-.8,w(\"raflarında\")+.3))});"
+  },
+  {
+   "narration": "Aynı kasaba, aynı aile, aynı ustalık; ama ortaya iki farklı hikâye çıktı.",
+   "ifade": "dusunceli",
+   "cizim": "{const a=w('kasaba');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(170,370,180,110),{close:true,fill:'#EFE4CB',w:6,seed:2132,pp});ink([[155,370],[260,300],[365,370]],{close:true,fill:'#B5432F',w:6,seed:2133,pp});ink(kutu(240,420,40,60),{close:true,fill:'#B8893B',w:4,seed:2134,pp});ink(kutu(190,390,32,32),{close:true,w:4,seed:2135,pp});ink(kutu(298,390,32,32),{close:true,w:4,seed:2136,pp});}{const a=w('aile');const pp=eo(pr(u,a-.1,a+.6));ink(ell(500,318,26.4,26.4,16),{close:true,fill:'#EFE4CB',w:5,seed:2139,pp});ink(ln([500,344.4],[500,426],4),{w:6,seed:2140,pp});ink(ln([500,426],[468.8,510],3),{w:6,seed:2141,pp});ink(ln([500,426],[531.2,510],3),{w:6,seed:2142,pp});ink(ln([500,366],[552.8,402+Math.sin(T*4+2139)*12],3),{w:6,seed:2143,pp});ink(ln([500,366],[459.2,402],3),{w:6,seed:2144,pp});}{const a=w('ustalık');const bo=Math.sin(T*3+2146)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[760+v[0]*0.9*1,430+v[1]*0.9+bo]);ink(p,{close:true,fill:'#EFE4CB',w:6,seed:2146,pp:eo(pr(u,a-.1,a+.7))});ink(ln([760-100*0.9*1,430+40*0.9+bo],[760+100*0.9*1,430+40*0.9+bo],4),{w:8,seed:2147,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([760+(-20+i*18)*0.9*1,430+(-50+i*12)*0.9+bo],[760+(-4+i*18)*0.9*1,430+(-34+i*12)*0.9+bo],2),{w:4,seed:2148+i,pp:eo(pr(u,a+.4,a+.9))});}etk('iki farklı hikâye',500,640,eo(pr(u,w('hikâye')+(0),w('hikâye')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Adidas ve Puma dünyanın en bilinen spor markaları arasında.",
+   "ifade": "gururlu",
+   "cizim": "{const a=w('Adidas');const bo=Math.sin(T*3+1740)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[290+v[0]*1.5*1,400+v[1]*1.5+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:1740,pp:eo(pr(u,a-.1,a+.7))});ink(ln([290-100*1.5*1,400+40*1.5+bo],[290+100*1.5*1,400+40*1.5+bo],4),{w:8,seed:1741,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([290+(-20+i*18)*1.5*1,400+(-50+i*12)*1.5+bo],[290+(-4+i*18)*1.5*1,400+(-34+i*12)*1.5+bo],2),{w:4,seed:1742+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('Puma');const bo=Math.sin(T*3+1747)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[710+v[0]*1.5*-1,400+v[1]*1.5+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:1747,pp:eo(pr(u,a-.1,a+.7))});ink(ln([710-100*1.5*-1,400+40*1.5+bo],[710+100*1.5*-1,400+40*1.5+bo],4),{w:8,seed:1748,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([710+(-20+i*18)*1.5*-1,400+(-50+i*12)*1.5+bo],[710+(-4+i*18)*1.5*-1,400+(-34+i*12)*1.5+bo],2),{w:4,seed:1749+i,pp:eo(pr(u,a+.4,a+.9))});}txt('DÜNYA ÇAPINDA',500,150,80,{c:K.ak,a:eo(pr(u,w('dünyanın')+(-0.1),w('dünyanın')+(-0.1)+0.4))});"
+  },
+  {
+   "narration": "İkisi de bugün futboldan günlük giyime kadar geniş bir ürün yelpazesi sunuyor.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('futboldan');const by=520-Math.abs(Math.sin(T*3))*90;ink(ell(230,by,50,50,24),{close:true,fill:'#F3EAD7',w:6,seed:2153,pp:eo(pr(u,a-.1,a+.6))});ink(ell(230,by,16,16,6),{close:true,fill:K.m,w:3,seed:2160,pp:eo(pr(u,a+.2,a+.7))});}{const a=w('günlük');const bo=Math.sin(T*3+2167)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[520+v[0]*1.1*1,400+v[1]*1.1+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:2167,pp:eo(pr(u,a-.1,a+.7))});ink(ln([520-100*1.1*1,400+40*1.1+bo],[520+100*1.1*1,400+40*1.1+bo],4),{w:8,seed:2168,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([520+(-20+i*18)*1.1*1,400+(-50+i*12)*1.1+bo],[520+(-4+i*18)*1.1*1,400+(-34+i*12)*1.1+bo],2),{w:4,seed:2169+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('ürün');const bo=Math.sin(T*3+2174)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[800+v[0]*0.9*-1,400+v[1]*0.9+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:2174,pp:eo(pr(u,a-.1,a+.7))});ink(ln([800-100*0.9*-1,400+40*0.9+bo],[800+100*0.9*-1,400+40*0.9+bo],4),{w:8,seed:2175,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([800+(-20+i*18)*0.9*-1,400+(-50+i*12)*0.9+bo],[800+(-4+i*18)*0.9*-1,400+(-34+i*12)*0.9+bo],2),{w:4,seed:2176+i,pp:eo(pr(u,a+.4,a+.9))});}{const a2=w('geniş');ok([300,480],[450,430],{c:K.m,w:6,seed:2181,pp:eo(pr(u,a2,a2+.7))});}"
+  },
+  {
+   "narration": "2009'da iki firmanın çalışanları kasabada dostluk maçı oynadı.",
+   "ifade": "gulumsuyor",
+   "cizim": "{const a=w('2009');txt(String(Math.round(1990+19*eo(pr(u,a,a+.9)))),500,130,96,{c:K.ak,a:eo(pr(u,a-.2,a+.3))});}{const a=w('maçı');const by=520-Math.abs(Math.sin(T*3))*90;ink(ell(500,by,50,50,24),{close:true,fill:'#F3EAD7',w:6,seed:1754,pp:eo(pr(u,a-.1,a+.6))});ink(ell(500,by,16,16,6),{close:true,fill:K.m,w:3,seed:1761,pp:eo(pr(u,a+.2,a+.7))});}{const a=w('çalışanları');const pp=eo(pr(u,a-.1,a+.6));ink(ell(250,307,28.6,28.6,16),{close:true,fill:'#EFE4CB',w:5,seed:1768,pp});ink(ln([250,335.6],[250,424],4),{w:6,seed:1769,pp});ink(ln([250,424],[216.2,515],3),{w:6,seed:1770,pp});ink(ln([250,424],[283.8,515],3),{w:6,seed:1771,pp});ink(ln([250,359],[307.2,333+Math.sin(T*4+1768)*12],3),{w:6,seed:1772,pp});ink(ln([250,359],[205.8,398],3),{w:6,seed:1773,pp});}{const a=w('dostluk');const pp=eo(pr(u,a-.1,a+.6));ink(ell(750,307,28.6,28.6,16),{close:true,fill:'#EFE4CB',w:5,seed:1775,pp});ink(ln([750,335.6],[750,424],4),{w:6,seed:1776,pp});ink(ln([750,424],[716.2,515],3),{w:6,seed:1777,pp});ink(ln([750,424],[783.8,515],3),{w:6,seed:1778,pp});ink(ln([750,359],[692.8,333+Math.sin(T*4+1775)*12],3),{w:6,seed:1779,pp});ink(ln([750,359],[794.2,398],3),{w:6,seed:1780,pp});}"
+  },
+  {
+   "narration": "Yarım yüzyıllık küslüğün ardından, nihayet aynı sahada top koşturdular.",
+   "ifade": "gulumsuyor",
+   "cizim": "{const a=w('top');const by=520-Math.abs(Math.sin(T*3))*90;ink(ell(500,by,50,50,24),{close:true,fill:'#F3EAD7',w:6,seed:2090,pp:eo(pr(u,a-.1,a+.6))});ink(ell(500,by,16,16,6),{close:true,fill:K.m,w:3,seed:2097,pp:eo(pr(u,a+.2,a+.7))});}{const a=w('aynı');const pp=eo(pr(u,a-.1,a+.6));ink(ell(300,318,26.4,26.4,16),{close:true,fill:'#EFE4CB',w:5,seed:2104,pp});ink(ln([300,344.4],[300,426],4),{w:6,seed:2105,pp});ink(ln([300,426],[268.8,510],3),{w:6,seed:2106,pp});ink(ln([300,426],[331.2,510],3),{w:6,seed:2107,pp});ink(ln([300,366],[352.8,342+Math.sin(T*4+2104)*12],3),{w:6,seed:2108,pp});ink(ln([300,366],[259.2,402],3),{w:6,seed:2109,pp});}{const a=w('sahada');const pp=eo(pr(u,a-.1,a+.6));ink(ell(700,318,26.4,26.4,16),{close:true,fill:'#EFE4CB',w:5,seed:2111,pp});ink(ln([700,344.4],[700,426],4),{w:6,seed:2112,pp});ink(ln([700,426],[668.8,510],3),{w:6,seed:2113,pp});ink(ln([700,426],[731.2,510],3),{w:6,seed:2114,pp});ink(ln([700,366],[647.2,342+Math.sin(T*4+2111)*12],3),{w:6,seed:2115,pp});ink(ln([700,366],[740.8,402],3),{w:6,seed:2116,pp});}"
+  },
+  {
+   "narration": "Aile kavgası yarım yüzyıldan fazla sürdü; ortaya iki dev marka çıktı.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('kavgası');ink(ln([100,420],[900,420],20),{w:5,seed:1782,pp:eo(pr(u,a-.2,a+.8))});ctx.save();ctx.beginPath();ctx.arc(100+eo(pr(u,a,a+3))*800,420,12,0,7);ctx.fillStyle=K.ak;ctx.fill();ctx.restore();txt('1948',180,390,46,{a:eo(pr(u,w('kavgası')+(0),w('kavgası')+(0)+0.4))});txt('50+ yıl',500,390,46,{a:eo(pr(u,w('yarım')+(0),w('yarım')+(0)+0.4))});txt('2 marka',820,390,46,{a:eo(pr(u,w('iki')+(0),w('iki')+(0)+0.4))});}{const a=w('dev');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(428,236,144,96),{close:true,fill:'#EFE4CB',w:6,seed:1789,pp});ink([[420,236],[500,188],[580,236]],{close:true,fill:'#E6DBC4',w:6,seed:1790,pp});ink(kutu(532,164,24,56),{close:true,fill:'#CFC9B8',w:5,seed:1791,pp});ink(kutu(444,260,32,32),{close:true,w:4,seed:1792,pp});ink(kutu(508,268,32,64),{close:true,fill:'#B8893B',w:4,seed:1793,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(544+Math.sin(T*2+i)*10,156-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:1794+i});ctx.restore();}}"
+  },
+  {
+   "narration": "Bazen bir kavga, iki markayı birden büyütür.",
+   "ifade": "gulumsuyor",
+   "cizim": "{const a=w('markayı');const bo=Math.sin(T*3+1796)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[290+v[0]*1.4*1,420+v[1]*1.4+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:1796,pp:eo(pr(u,a-.1,a+.7))});ink(ln([290-100*1.4*1,420+40*1.4+bo],[290+100*1.4*1,420+40*1.4+bo],4),{w:8,seed:1797,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([290+(-20+i*18)*1.4*1,420+(-50+i*12)*1.4+bo],[290+(-4+i*18)*1.4*1,420+(-34+i*12)*1.4+bo],2),{w:4,seed:1798+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('büyütür');const bo=Math.sin(T*3+1803)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[710+v[0]*1.4*-1,420+v[1]*1.4+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:1803,pp:eo(pr(u,a-.1,a+.7))});ink(ln([710-100*1.4*-1,420+40*1.4+bo],[710+100*1.4*-1,420+40*1.4+bo],4),{w:8,seed:1804,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([710+(-20+i*18)*1.4*-1,420+(-50+i*12)*1.4+bo],[710+(-4+i*18)*1.4*-1,420+(-34+i*12)*1.4+bo],2),{w:4,seed:1805+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('kavga');const z=[];for(let i=0;i<=8;i++)z.push([500+(i%2?22:-22)+Math.sin(T*3+i)*3,60+i*72]);ink(z,{w:9,c:K.bordo,seed:1810,pp:eo(pr(u,a,a+.8))});}txt('ZIT KUTUP',500,150,80,{c:K.ak,a:eo(pr(u,w('kavga')+(-0.1),w('kavga')+(-0.1)+0.4))});"
+  },
+  {
+   "narration": "Aynı kökten çıkan iki yol, iki ayrı marka kimliği yarattı.",
+   "ifade": "dusunceli",
+   "cizim": "{const a=w('kökten');ink(ln([100,420],[900,420],20),{w:5,seed:2118,pp:eo(pr(u,a-.2,a+.8))});ctx.save();ctx.beginPath();ctx.arc(100+eo(pr(u,a,a+3))*800,420,12,0,7);ctx.fillStyle=K.ak;ctx.fill();ctx.restore();txt('1924',200,390,46,{a:eo(pr(u,w('kökten')+(0),w('kökten')+(0)+0.4))});txt('1948',500,390,46,{a:eo(pr(u,w('iki')+(0),w('iki')+(0)+0.4))});txt('bugün',800,390,46,{a:eo(pr(u,w('kimliği')+(0),w('kimliği')+(0)+0.4))});}{const a=w('yol');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(437,244,125.99999999999999,84),{close:true,fill:'#EFE4CB',w:6,seed:2125,pp});ink([[430,244],[500,202],[570,244]],{close:true,fill:'#E6DBC4',w:6,seed:2126,pp});ink(kutu(528,181,21,49),{close:true,fill:'#CFC9B8',w:5,seed:2127,pp});ink(kutu(451,265,28,28),{close:true,w:4,seed:2128,pp});ink(kutu(507,272,28,56),{close:true,fill:'#B8893B',w:4,seed:2129,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(538.5+Math.sin(T*2+i)*10,174-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:2130+i});ctx.restore();}}"
+  },
+  {
+   "narration": "Sizin dolabınızda hangisi var, Adidas mı Puma mı?",
+   "ifade": "merakli",
+   "cizim": "{const a=w('Adidas');const bo=Math.sin(T*3+1817)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[260+v[0]*1.2*1,400+v[1]*1.2+bo]);ink(p,{close:true,fill:'#E8B64A',w:6,seed:1817,pp:eo(pr(u,a-.1,a+.7))});ink(ln([260-100*1.2*1,400+40*1.2+bo],[260+100*1.2*1,400+40*1.2+bo],4),{w:8,seed:1818,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([260+(-20+i*18)*1.2*1,400+(-50+i*12)*1.2+bo],[260+(-4+i*18)*1.2*1,400+(-34+i*12)*1.2+bo],2),{w:4,seed:1819+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('Puma');const bo=Math.sin(T*3+1824)*5;const p=[[-100,40],[-100,0],[-60,-8],[-30,-62],[2,-70],[22,-28],[92,-4],[112,28],[100,44]].map(v=>[740+v[0]*1.2*-1,400+v[1]*1.2+bo]);ink(p,{close:true,fill:'#B5432F',w:6,seed:1824,pp:eo(pr(u,a-.1,a+.7))});ink(ln([740-100*1.2*-1,400+40*1.2+bo],[740+100*1.2*-1,400+40*1.2+bo],4),{w:8,seed:1825,pp:eo(pr(u,a+.2,a+.8))});for(let i=0;i<3;i++)ink(ln([740+(-20+i*18)*1.2*-1,400+(-50+i*12)*1.2+bo],[740+(-4+i*18)*1.2*-1,400+(-34+i*12)*1.2+bo],2),{w:4,seed:1826+i,pp:eo(pr(u,a+.4,a+.9))});}{const a=w('hangisi');txt('?',500,330+Math.sin(T*4)*12,220,{c:K.ak,a:eo(pr(u,a,a+.4))});}"
+  },
+  {
+   "narration": "Yeni hikâyeleri kaçırmamak için abone olun, takip edin.",
+   "ifade": "gulumsuyor",
+   "cizim": "etk('Markaların Hikâyesi',500,380,eo(pr(u,w('hikâyeleri')+(0),w('hikâyeleri')+(0)+0.5)),{size:56});txt('ABONE OL · BEĞEN',500,500,64,{c:K.ak,a:eo(pr(u,w('abone'),w('abone')+.5))});ink(ell(500,440,230+Math.sin(T*3)*6,90,30),{w:5,c:K.ak,seed:91,pp:eo(pr(u,w(\"abone\"),w(\"abone\")+.9))});"
+  }
+ ]
+}

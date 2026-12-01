@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-02_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "format": "cizim",
+ "publishAt": "2026-12-02T11:00:00.000Z",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #12",
+ "topic": "Anadol: Türkiye'nin ilk seri üretilen otomobili, 1966, fiberglas gövde",
+ "title": "Anadol'un Gövdesi Neden Plastikti?",
+ "description": "Markaların Hikâyesi #12\nAnadol, Türkiye'nin ilk seri üretilen otomobili olarak anılır; üretimine 1966'da Otosan'da başlandı ve gövdesi fiberglastan yapıldı.\n\nKaynaklar: Wikipedia (Anadol, Otosan)\n\n#anadol #otosan #markalarınhikayesi",
+ "tags": [
+  "anadol",
+  "anadol tarihi",
+  "otosan",
+  "fiberglas gövde",
+  "markaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Anadol'un gövdesi",
+  "neden plastik?"
+ ],
+ "soru": {
+  "metin": "Anadol’un gövdesi neyden yapıldı?",
+  "a": "Çelik",
+  "b": "Fiberglas",
+  "dogru": "b"
+ },
+ "kapanis": {
+  "soru": "Sizin ailenizde Anadol var mıydı?",
+  "alt": "Yorumlara yazın"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "paket": {
+  "merak": "Anadol'un gövdesi neyden yapıldı?",
+  "cevap": "Fiberglas (cam elyaflı plastik)",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: Anadol siluet ve soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Anadol",
+   "not": "1966 üretim, Otosan, Reliant ortaklığı, fiberglas gövde, ad Anadolu’dan (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Otosan",
+   "not": "Koç grubu şirketi Otosan (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "Why Was the Anadol Body Made of Plastic?",
+   "description": "Story of Brands #12\nThe Anadol is remembered as Turkey's first mass-produced car. Production began in 1966 at Otosan and the body was made of fibreglass.\n\n#anadol #otosan #brandstory"
+  }
+ },
+ "kontrol": {
+  "O1": "evet: kendi yazımımız ve çizimimiz",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar \"anlatılır/söylenir\" diye geçti",
+  "O4": "evet: başlıktaki vaat videoda karşılanıyor",
+  "O5": "evet: YZ beyanı motor ayarında açık",
+  "O6": "evet: koşullu etkileşim yok",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: en fazla 6 etiket",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Türkiye'nin ilk seri otomobilinin gövdesi sıradan değildi. Sence neyden yapıldı? Çelik mi, fiberglas mı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "{const a=w('otomobilinin');const pp=eo(pr(u,a-.1,a+.8));const bo=Math.sin(T*8)*2;ink([[266,430],[266,358],[374,340],[428,250],[590,250],[662,340],[743,358],[743,430]].map(v=>[v[0],v[1]+bo]),{close:true,fill:'#EFE4CB',w:6,seed:2328,pp});for(const cx of [365,644]){ink(ell(cx,430,46.800000000000004,46.800000000000004,16),{close:true,fill:K.m,w:5,seed:2329,pp});const an=T*6;ink(ln([cx-21.6*Math.cos(an),430-21.6*Math.sin(an)],[cx+21.6*Math.cos(an),430+21.6*Math.sin(an)],2),{w:3,c:K.kagit,seed:2330,pp});}}{const a=w('Sence');txt('?',500,230+Math.sin(T*4)*12,200,{c:K.ak,a:eo(pr(u,a,a+.4))});}etk('çelik mi, fiberglas mı?',500,640,eo(pr(u,w('Çelik')+(0),w('Çelik')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Anadol, Türkiye'nin ilk seri üretilen otomobili olarak anılır; üretimine 1966'da başlandı.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('1966');txt(String(Math.round(1900+66*eo(pr(u,a,a+.9)))),500,130,96,{c:K.ak,a:eo(pr(u,a-.2,a+.3))});}{const a=w('Anadol');const pp=eo(pr(u,a-.1,a+.8));const bo=Math.sin(T*8)*2;ink([[305,480],[305,420],[395,405],[440,330],[575,330],[635,405],[702.5,420],[702.5,480]].map(v=>[v[0],v[1]+bo]),{close:true,fill:'#EFE4CB',w:6,seed:2335,pp});for(const cx of [387.5,620]){ink(ell(cx,480,39,39,16),{close:true,fill:K.m,w:5,seed:2336,pp});const an=T*6;ink(ln([cx-18*Math.cos(an),480-18*Math.sin(an)],[cx+18*Math.cos(an),480+18*Math.sin(an)],2),{w:3,c:K.kagit,seed:2337,pp});}}etk('Anadol · Otosan',500,640,eo(pr(u,w('Anadol')+(0),w('Anadol')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Üretici Otosan'dı; tasarımda İngiliz Reliant firmasıyla çalışıldığı söylenir.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('Otosan');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(152,424,216,144),{close:true,fill:'#EFE4CB',w:6,seed:2342,pp});ink([[140,424],[260,352],[380,424]],{close:true,fill:'#E6DBC4',w:6,seed:2343,pp});ink(kutu(308,316,36,84),{close:true,fill:'#CFC9B8',w:5,seed:2344,pp});ink(kutu(176,460,48,48),{close:true,w:4,seed:2345,pp});ink(kutu(272,472,48,96),{close:true,fill:'#B8893B',w:4,seed:2346,pp});for(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*pp;ink(ell(326+Math.sin(T*2+i)*10,304-ph*90,14*(1+ph),10*(1+ph),12),{close:true,w:3,seed:2347+i});ctx.restore();}}{const a2=w('Reliant');ok([400,420],[640,420],{c:K.m,w:6,seed:2349,pp:eo(pr(u,a2,a2+.7))});}{const a=w('İngiliz');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(670,440,180,110),{close:true,fill:'#EFE4CB',w:6,seed:2356,pp});ink([[655,440],[760,370],[865,440]],{close:true,fill:'#B5432F',w:6,seed:2357,pp});ink(kutu(740,490,40,60),{close:true,fill:'#B8893B',w:4,seed:2358,pp});ink(kutu(690,460,32,32),{close:true,w:4,seed:2359,pp});ink(kutu(798,460,32,32),{close:true,w:4,seed:2360,pp});}etk('söylenir',500,640,eo(pr(u,w('söylenir')+(0),w('söylenir')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Doğru cevap: fiberglas. Gövde cam elyafı takviyeli plastikti.",
+   "ifade": "gururlu",
+   "cizim": "txt('FİBERGLAS',500,160,90,{c:K.ak,a:eo(pr(u,w('fiberglas')+(-0.1),w('fiberglas')+(-0.1)+0.4))});{const a=w('Gövde');const pp=eo(pr(u,a-.1,a+.8));const bo=Math.sin(T*8)*2;ink([[279,470],[279,402],[381,385],[432,300],[585,300],[653,385],[729.5,402],[729.5,470]].map(v=>[v[0],v[1]+bo]),{close:true,fill:'#CFE0D8',w:6,seed:2363,pp});for(const cx of [372.5,636]){ink(ell(cx,470,44.199999999999996,44.199999999999996,16),{close:true,fill:K.m,w:5,seed:2364,pp});const an=T*6;ink(ln([cx-20.4*Math.cos(an),470-20.4*Math.sin(an)],[cx+20.4*Math.cos(an),470+20.4*Math.sin(an)],2),{w:3,c:K.kagit,seed:2365,pp});}}etk('cam elyafı + reçine',500,640,eo(pr(u,w('elyafı')+(0),w('elyafı')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Çelik kalıplar pahalıydı; az sayıda araç için fiberglasın daha ucuz olduğu anlatılır.",
+   "ifade": "dusunceli",
+   "cizim": "{const a=w('Çelik');const q2=[];for(let i=0;i<24;i++){const an=i*Math.PI/12+T*.8,rr=i%2?70:87.5;q2.push([260+Math.cos(an)*rr,380+Math.sin(an)*rr]);}ink(q2,{close:true,fill:'#CFC9B8',w:6,seed:2370,pp:eo(pr(u,a-.1,a+.8))});}txt('PAHALI',500,200,72,{c:K.bordo,a:eo(pr(u,w('pahalıydı')+(-0.1),w('pahalıydı')+(-0.1)+0.4))});{const a=w('fiberglasın');const pp=eo(pr(u,a-.1,a+.8));const bo=Math.sin(T*8)*2;ink([[557,470],[557,426],[623,415],[656,360],[755,360],[799,415],[848.5,426],[848.5,470]].map(v=>[v[0],v[1]+bo]),{close:true,fill:'#EFE4CB',w:6,seed:2377,pp});for(const cx of [617.5,788]){ink(ell(cx,470,28.6,28.6,16),{close:true,fill:K.m,w:5,seed:2378,pp});const an=T*6;ink(ln([cx-13.200000000000001*Math.cos(an),470-13.200000000000001*Math.sin(an)],[cx+13.200000000000001*Math.cos(an),470+13.200000000000001*Math.sin(an)],2),{w:3,c:K.kagit,seed:2379,pp});}}etk('anlatılır',500,640,eo(pr(u,w('anlatılır')+(0),w('anlatılır')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Markaların büyük hikâyesi ilgili videoda; kaçırmamak için abone olun, takip edin.",
+   "ifade": "gulumsuyor",
+   "cizim": "etk('Markaların Hikâyesi',500,340,eo(pr(u,w('hikâyesi')+(0),w('hikâyesi')+(0)+0.5)),{size:56});txt('ABONE OL',500,480,80,{c:K.ak,a:eo(pr(u,w('abone'),w('abone')+.5))});ink(ell(500,440,260+Math.sin(T*3)*6,110,30),{w:5,c:K.ak,seed:171,pp:eo(pr(u,w(\"abone\"),w(\"abone\")+.9))});"
+  }
+ ]
+}

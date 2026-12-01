@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-02_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "publishAt": "2026-12-02T09:00:00.000Z",
+ "bolum": {
+  "no": 30,
+  "ad": "Top 3"
+ },
+ "title": "Çocukluğundaki Oyunları mı Özledin? 🎮",
+ "ilgiliVideo": "2026-12-01_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "description": "Çocukluğundaki internet kafe günlerini özlediysen şu üç oyun hâlâ konuşuluyor: Need for Speed Most Wanted, GTA San Andreas ve Counter-Strike. Sence listenin birincisi hangisi, yorumlara yaz!\n\n#internetkafe #nostalji #videooyunları",
+ "tags": [
+  "nostaljik oyunlar",
+  "counter-strike",
+  "gta san andreas",
+  "need for speed most wanted",
+  "internet kafe",
+  "oyun önerisi"
+ ],
+ "topic": "İnternet kafe kuşağının özlediği üç oyun: Most Wanted, San Andreas, Counter-Strike",
+ "soru": {
+  "metin": "Sence listenin birincisi hangisi?",
+  "a": "Counter-Strike",
+  "b": "San Andreas",
+  "dogru": "a"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "En İyi Oyun Listeleri",
+ "ceviriler": {
+  "en": {
+   "title": "Miss the Games from Your Childhood? 🎮",
+   "description": "If you miss the internet cafe days, these three games are still talked about: Need for Speed Most Wanted, GTA San Andreas and Counter-Strike. Which one is number one? Tell us in the comments!\n\n#nostalgia #videogames #internetcafe"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "İlk internet kafede hangi oyunu oynadın?"
+ },
+ "tanitim": [
+  "İnternet kafe",
+  "3 oyun"
+ ],
+ "paket": {
+  "merak": "İnternet kafe kuşağının özlediği oyunlar arasında birinci hangisi?",
+  "cevap": "Birinci Counter-Strike; ikinci San Andreas, üçüncü Most Wanted",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev ÖZLEDİN Mİ? yazısı ve düşünen oyuncu"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Need_for_Speed:_Most_Wanted_(2005_video_game)",
+   "not": "2005 çıkış, polis kovalamacası (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas",
+   "not": "2004 çıkış, Rockstar North, açık dünya (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Counter-Strike",
+   "not": "2000 çıkış, Valve, takım tabanlı nişancı (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: kendi yazımımız ve çizimimiz",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar \"anlatılır/söylenir\" diye geçti",
+  "O4": "evet: başlıktaki vaat videoda karşılanıyor",
+  "O5": "evet: YZ beyanı motor ayarında açık",
+  "O6": "evet: koşullu etkileşim yok",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: en fazla 6 etiket",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "oyun-salonu",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "ÖZLEDİN Mİ?",
+    "alt": "internet kafe günleri"
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Çocukluğundaki oyunları mı özledin? Sence listenin birincisi hangisi: Counter-Strike mı, San Andreas mı? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-2 sn: oyuncu kafasını sallayıp gülümser. 2-6 sn: dev yazı ekranda kalır, oyuncu düşünür.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "siralama",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üçüncü sırada Need for Speed Most Wanted: 2005'te çıkan, polis kovalamacalı yarış oyunu."
+    }
+   ],
+   "aciklama": "0-4 sn: Sıralama kartı belirir, üç madde sırayla gelir.",
+   "sira": {
+    "no": 3,
+    "ad": "Need for Speed MW",
+    "tur": "Yarış, 2005",
+    "maddeler": [
+     "2005 çıkışlı",
+     "Polis kovalamacası",
+     "Yarış oyunu"
+    ]
+   }
+  },
+  {
+   "mekan": "siralama",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İkinci sırada GTA San Andreas: 2004'te çıkan, Rockstar'ın açık dünya oyunu."
+    }
+   ],
+   "aciklama": "0-4 sn: Sıralama kartı belirir, üç madde sırayla gelir.",
+   "sira": {
+    "no": 2,
+    "ad": "GTA San Andreas",
+    "tur": "Açık dünya, 2004",
+    "maddeler": [
+     "2004 çıkışlı",
+     "Rockstar yaptı",
+     "Açık dünya"
+    ]
+   }
+  },
+  {
+   "mekan": "siralama",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: Counter-Strike. 2000'de çıktı; internet kafelerin vazgeçilmeziydi."
+    }
+   ],
+   "aciklama": "0-4 sn: Sıralama kartı belirir, üç madde sırayla gelir.",
+   "sira": {
+    "no": 1,
+    "ad": "Counter-Strike",
+    "tur": "Takım nişancısı",
+    "maddeler": [
+     "2000 çıkışlı",
+     "Valve yayınladı",
+     "Takım savaşı"
+    ]
+   },
+   "efektler": [
+    "beyaz-cakma"
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "kalabalik": 1,
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Tamamı kanaldaki uzun videoda; yeni oyun hikâyelerini kaçırmamak için abone ol, takip et."
+    }
+   ],
+   "aciklama": "0-1 sn: kalabalık fuarda alkışlar. 1-5 sn: oyuncu kupayı kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-02_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "format": "cizim",
+ "publishAt": "2026-12-02T15:00:00.000Z",
+ "topic": "Post-it'in 1968'de zayıf bir yapıştırıcı hatasından doğması, 1974 Art Fry, 1980 satış",
+ "title": "Post-it 1968'de Bir Hatadan Doğdu",
+ "description": "Eşyaların Hikayesi\nPost-it'in yapıştırıcısı 1968'de 3M'de, güçlü bir yapıştırıcı ararken yanlışlıkla bulunan zayıf bir karışımdan doğdu; ürün 1980'de satışa çıktı.\n\n#postit #3m #eşyalarınhikayesi",
+ "tags": [
+  "post-it",
+  "post-it hikayesi",
+  "spencer silver",
+  "art fry",
+  "eşyaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Post-it nasıl",
+  "bir hatadan doğdu?"
+ ],
+ "rozet": "Eşyaların Hikâyesi",
+ "soru": {
+  "metin": "Post-it'in yapıştırıcısı nasıl çıktı?",
+  "a": "Bir hatadan",
+  "b": "Planlı buluş",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin masanızda kaç tane Post-it var?",
+  "alt": "Yorumlara yazın"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Evdeki Eşyaların Hikayesi",
+ "ilgiliVideo": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "paket": {
+  "merak": "Post-it'in yapıştırıcısı nasıl ortaya çıktı?",
+  "cevap": "Güçlü yapıştırıcı arayışında çıkan zayıf bir karışım, yani bir hata",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: sarı not kâğıdı ve soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Post-it_note",
+   "not": "1968 Spencer Silver, 1974 Art Fry yer imi fikri, 1980 satış (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://www.3m.com/3M/en_US/post-it-us/",
+   "not": "3M ürün tarihi (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "The Post-it Was Born from a Mistake in 1968",
+   "description": "Story of Everyday Things\nThe Post-it adhesive came from a weak glue discovered by accident at 3M in 1968 while looking for a strong one. The product went on sale in 1980.\n\n#postit #3m #everydaystories"
+  }
+ },
+ "kontrol": {
+  "O1": "evet: kendi yazımımız ve çizimimiz",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar \"anlatılır/söylenir\" diye geçti",
+  "O4": "evet: başlıktaki vaat videoda karşılanıyor",
+  "O5": "evet: YZ beyanı motor ayarında açık",
+  "O6": "evet: koşullu etkileşim yok",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: en fazla 6 etiket",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Post-it bir hatadan doğdu. Sence nasıl? Hata mıydı, plan mı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "{const a=w('Post-it');const r=Math.sin(T*2+2384)*.05;ctx.save();ctx.translate(500,350);ctx.rotate(r);ink(kutu(-144,-144,288,288),{close:true,fill:'#F4D94E',w:6,seed:2384,pp:eo(pr(u,a-.1,a+.6))});ink(ln([-96,-64],[80,-64],6),{w:4,seed:2385,pp:eo(pr(u,a+.3,a+.8))});ink(ln([-96,0],[48,0],6),{w:4,seed:2386,pp:eo(pr(u,a+.4,a+.9))});ctx.restore();}{const a=w('Sence');txt('?',780,200+Math.sin(T*4)*12,180,{c:K.ak,a:eo(pr(u,a,a+.4))});}etk('hata mı, plan mı?',500,640,eo(pr(u,w('Hata')+(0),w('Hata')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "1968'de 3M'de kimyager Spencer Silver güçlü bir yapıştırıcı arıyordu.",
+   "ifade": "anlatiyor",
+   "cizim": "{const a=w('1968');txt(String(Math.round(1900+68*eo(pr(u,a,a+.9)))),500,130,96,{c:K.ak,a:eo(pr(u,a-.2,a+.3))});}{const a=w('Spencer');const pp=eo(pr(u,a-.1,a+.6));ink(ell(260,296,30.799999999999997,30.799999999999997,16),{close:true,fill:'#EFE4CB',w:5,seed:2391,pp});ink(ln([260,326.8],[260,422],4),{w:6,seed:2392,pp});ink(ln([260,422],[223.6,520],3),{w:6,seed:2393,pp});ink(ln([260,422],[296.4,520],3),{w:6,seed:2394,pp});ink(ln([260,352],[321.6,394+Math.sin(T*4+2391)*12],3),{w:6,seed:2395,pp});ink(ln([260,352],[212.4,394],3),{w:6,seed:2396,pp});}ink(kutu(520,330,260,180),{close:true,fill:\"#EFE4CB\",w:6,seed:181,pp:eo(pr(u,w(\"yapıştırıcı\")-.5,w(\"yapıştırıcı\")+.5))});etk('güçlü yapıştırıcı',500,640,eo(pr(u,w('güçlü')+(0),w('güçlü')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "Ortaya çıkan karışım çok zayıftı; yapışıyor ama kolayca sökülüyordu.",
+   "ifade": "saskin",
+   "cizim": "{const a=w('yapışıyor');const r=Math.sin(T*2+2398)*.05;ctx.save();ctx.translate(350,380);ctx.rotate(r);ink(kutu(-108,-108,216,216),{close:true,fill:'#F4D94E',w:6,seed:2398,pp:eo(pr(u,a-.1,a+.6))});ink(ln([-72,-48],[60,-48],6),{w:4,seed:2399,pp:eo(pr(u,a+.3,a+.8))});ink(ln([-72,0],[36,0],6),{w:4,seed:2400,pp:eo(pr(u,a+.4,a+.9))});ctx.restore();}{const a2=w('sökülüyordu');ok([450,300],[700,200],{c:K.bordo,w:6,seed:2405,pp:eo(pr(u,a2,a2+.7))});}{const a=w('sökülüyordu');const r=Math.sin(T*2+2412)*.05;ctx.save();ctx.translate(760,230);ctx.rotate(r);ink(kutu(-72,-72,144,144),{close:true,fill:'#F4D94E',w:6,seed:2412,pp:eo(pr(u,a-.1,a+.6))});ink(ln([-48,-32],[40,-32],6),{w:4,seed:2413,pp:eo(pr(u,a+.3,a+.8))});ink(ln([-48,0],[24,0],6),{w:4,seed:2414,pp:eo(pr(u,a+.4,a+.9))});ctx.restore();}"
+  },
+  {
+   "narration": "Doğru cevap: bir hatadan. Yıllarca ne işe yarayacağı bilinmedi.",
+   "ifade": "dusunceli",
+   "cizim": "txt('BİR HATA',500,200,96,{c:K.bordo,a:eo(pr(u,w('hata')+(-0.1),w('hata')+(-0.1)+0.4))});{const a=w('bilinmedi');txt('?',500,500+Math.sin(T*4)*12,200,{c:K.ak,a:eo(pr(u,a,a+.4))});}etk('ne işe yarar?',500,640,eo(pr(u,w('yarayacağı')+(0),w('yarayacağı')+(0)+0.5)),{size:44});"
+  },
+  {
+   "narration": "1974'te Art Fry, ilahi kitabında yer imi düşmesin diye bu yapıştırıcıyı denedi.",
+   "ifade": "gulumsuyor",
+   "cizim": "{const a=w('1974');txt(String(Math.round(1900+74*eo(pr(u,a,a+.9)))),500,130,96,{c:K.ak,a:eo(pr(u,a-.2,a+.3))});}{const a=w('kitabında');const pp=eo(pr(u,a-.1,a+.6));ink(kutu(190,360,110,140),{close:true,fill:'#EFE4CB',w:6,seed:2419,pp});ink(kutu(300,360,110,140),{close:true,fill:'#E6DBC4',w:6,seed:2426,pp});for(let i=0;i<4;i++)ink(ln([210,390+i*25],[280,390+i*25],4),{w:3,seed:2433,pp:eo(pr(u,a+.3+i*.1,a+.8+i*.1))});}{const a=w('yapıştırıcıyı');const r=Math.sin(T*2+2440)*.05;ctx.save();ctx.translate(650,430);ctx.rotate(r);ink(kutu(-81,-81,162,162),{close:true,fill:'#F4D94E',w:6,seed:2440,pp:eo(pr(u,a-.1,a+.6))});ink(ln([-54,-36],[45,-36],6),{w:4,seed:2441,pp:eo(pr(u,a+.3,a+.8))});ink(ln([-54,0],[27,0],6),{w:4,seed:2442,pp:eo(pr(u,a+.4,a+.9))});ctx.restore();}"
+  },
+  {
+   "narration": "Ürün 1980'de Post-it adıyla satışa çıktı. Başka hikâyeler ilgili videoda; kaçırmamak için abone olun, takip edin.",
+   "ifade": "gururlu",
+   "cizim": "{const a=w('1980');txt(String(Math.round(1900+80*eo(pr(u,a,a+.9)))),500,130,96,{c:K.ak,a:eo(pr(u,a-.2,a+.3))});}{const a=w('Post-it');const r=Math.sin(T*2+2447)*.05;ctx.save();ctx.translate(500,430);ctx.rotate(r);ink(kutu(-117,-117,234,234),{close:true,fill:'#F4D94E',w:6,seed:2447,pp:eo(pr(u,a-.1,a+.6))});ink(ln([-78,-52],[65,-52],6),{w:4,seed:2448,pp:eo(pr(u,a+.3,a+.8))});ink(ln([-78,0],[39,0],6),{w:4,seed:2449,pp:eo(pr(u,a+.4,a+.9))});ctx.restore();}txt('ABONE OL',500,640,60,{c:K.ak,a:eo(pr(u,w('abone'),w('abone')+.5))});"
+  }
+ ]
+}
