@@ -303,7 +303,7 @@
       "gorselStil": "YZ görsel – sinematik",
       "cocukIcerigi": false,
       "ekTalimat": null,
-      "videoSayisi": 2,
+      "videoSayisi": 3,
       "dersler": []
     },
     "oynatmaListeleri": [
@@ -319,6 +319,7 @@
       "baslangic": "2026-11-26T00:27:01.605Z"
     },
     "recentTitles": [
+      "What If You Fell Through the Earth?",
       "What If the Moon Vanished Tonight? 🌙",
       "What If Earth Stopped for 1 Second?"
     ],
@@ -464,11 +465,10 @@
       "subtitleColor": "beyaz",
       "long": {
         "days": [
-          1,
-          4
+          0
         ],
         "time": "18:00",
-        "minutes": 5
+        "minutes": 12
       },
       "shorts": {
         "times": [
@@ -491,10 +491,11 @@
         "yorumCevap": false
       },
       "dizi": "zincirli",
-      "diziDerleme": 0,
       "diziFragman": false,
       "masterV4": true,
-      "masterV4Not": "Master Prompt v4 (2026-11-23) geçerli: routine/MASTER-v4.md. Her senaryoda kaynaklar, kontrol listesi; uzunda 3 başlık (≤50) + 3 kapak yazısı + oynatmaListesi; Shorts başlığı ≤40 ve ilgiliVideo."
+      "masterV4Not": "Master Prompt v4 (2026-11-23) geçerli: routine/MASTER-v4.md. Her senaryoda kaynaklar, kontrol listesi; uzunda 3 başlık (≤50) + 3 kapak yazısı + oynatmaListesi; Shorts başlığı ≤40 ve ilgiliVideo.",
+      "diziShorts": "mini",
+      "diziDerleme": null
     },
     "brief": {
       "format": "dizi",
@@ -658,6 +659,7 @@
       "baslangic": "2026-11-26T19:40:43.761Z"
     },
     "recentTitles": [
+      "Çocukluğundaki Oyunları mı Özledin? 🎮",
       "Oyuncuların Haritası 1 Milyon Dolara Ulaştı",
       "Bir Akşamda Biten 3 Efsane Oyun 🎮",
       "Age of Empires II Neden 27 Yıldır Ölmüyor?",
@@ -809,6 +811,8 @@
       "baslangic": "2026-11-26T19:40:43.761Z"
     },
     "recentTitles": [
+      "Bu Video Neden 0 Kez İzlendi?",
+      "Kanallarım Neden İzlenmiyor? Denetçi Kurdum",
       "Aynı Video Facebook’ta 6 Kat İzlendi: Neden?",
       "Claude 27 Günde 181 Video Yükledi: Gerçek Sonuç",
       "Ekransız Yapay Zekâ Cihazı mı Geliyor? Nothing 8 Aralık'ta ⚡",
@@ -986,7 +990,12 @@
         "seconds": 45,
         "source": "bagimsiz",
         "speechRate": "+20%",
-        "dongu": false
+        "dongu": false,
+        "days": [
+          2,
+          4,
+          6
+        ]
       },
       "privacy": "public",
       "aiDisclosure": true,
@@ -1016,22 +1025,19 @@
         "sayfa": "Lamba Altinda ",
         "enabled": true
       },
+      "v4Bekleme": false,
       "seri": {
         "id": "markalar",
         "ad": "Markaların Hikâyesi",
         "uzun": true,
         "shortsGunleri": [
-          0,
           1,
-          2,
           3,
-          4,
           5,
-          6
+          0
         ],
-        "shortsSaat": "14:00"
-      },
-      "v4Bekleme": false
+        "shortsSaat": "18:00"
+      }
     },
     "brief": {
       "format": "belgesel",
@@ -1062,6 +1068,9 @@
       "baslangic": "2026-11-19T22:11:58.161Z"
     },
     "recentTitles": [
+      "Post-it 1968'de Bir Hatadan Doğdu",
+      "Anadol'un Gövdesi Neden Plastikti?",
+      "Adidas ile Puma Neden Düşman Oldu?",
       "1940'ta Norveç'te Ataş Taşımak Cesaretti",
       "Otis 1854'te Halatı Kestirdi",
       "Samsung Önce Ne Satıyordu?",
@@ -1268,7 +1277,13 @@
           "08:00"
         ],
         "seconds": 45,
-        "source": "bagimsiz"
+        "source": "bagimsiz",
+        "days": [
+          1,
+          3,
+          5,
+          0
+        ]
       },
       "privacy": "public",
       "aiDisclosure": true,
@@ -1310,6 +1325,7 @@
       "baslangic": "2026-11-21T18:02:05.496Z"
     },
     "recentTitles": [
+      "Rate mal, wer Europas Melonen-König ist 🍉",
       "Duell 29/30: Wer erntet die meisten Walnüsse? Morgen Finale 🌰",
       "Duell 28/30: Wer erntet die meisten Aprikosen? 🍑",
       "Duell 27/30: Wer erntet die meisten Erdbeeren? 🍓",
@@ -1345,23 +1361,23 @@
     "league": {
       "calendarStart": "2026-11-03",
       "season": 1,
-      "lastMatch": 29,
+      "lastMatch": 30,
       "table": [
         {
           "name": "Türkei",
-          "points": 207
+          "points": 217
         },
         {
           "name": "Spanien",
-          "points": 119
+          "points": 126
         },
         {
           "name": "Ukraine",
-          "points": 106
+          "points": 107
         },
         {
           "name": "Italien",
-          "points": 95
+          "points": 100
         },
         {
           "name": "Frankreich",
@@ -1377,7 +1393,7 @@
         },
         {
           "name": "Griechenland",
-          "points": 39
+          "points": 43
         },
         {
           "name": "Portugal",
