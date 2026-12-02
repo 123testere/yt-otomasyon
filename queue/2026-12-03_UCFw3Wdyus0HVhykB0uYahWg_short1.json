@@ -1,0 +1,227 @@
+{
+ "id": "2026-12-03_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-03T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "ilgiliVideo": "2026-11-16_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 10,
+  "ad": "Toros'un Bedeli"
+ },
+ "muzik": "gizemli",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Toros'un sırrı",
+  "Reddedilen emir"
+ ],
+ "title": "Toros Hangi Emri Reddetti?",
+ "description": "Toros, gençliğinde Sungur'un birliğinde bir emri reddetti ve bedelini ağır ödedi. Hangi emir olduğunu bu kısa sahnede bul; tamamı kanaldaki Zincirli 6. bölümde. (Kurgu animasyon dizi)\nSen olsan emre uyar mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "toros",
+  "tek göz"
+ ],
+ "topic": "Zincirli 6. bölüm kesiti: Toros gençken hangi emri reddetti ve bedeli ne oldu",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Tamamı kanalda: Zincirli · Bölüm 6",
+  "soru": "Sen olsan emre uyar mıydın?"
+ },
+ "soru": {
+  "metin": "Toros hangi emri reddetti?",
+  "a": "Köy yakmayı",
+  "b": "Kervan basmayı",
+  "dogru": "a"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Which Order Did Toros Refuse?",
+   "description": "In his youth, Toros refused an order in Sungur's band and paid a heavy price. Find out which order in this short scene; the full story is in Chained episode 6 on the channel. (Fictional animated series)\nWould you have obeyed? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Toros hangi emri reddetti?",
+  "cevap": "Bir köyü yakma emrini; bedeli gözü ve özgürlüğü",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: Toros'un göz bandı yakın planda"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar söylenir diye geçti",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "zindan",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "TEK GÖZ",
+    "alt": "Toros'un sırrı"
+   },
+   "yakinPlan": [
+    {
+     "id": "toros",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 1,
+     "sure": 2.4,
+     "zoom": 3
+    }
+   ],
+   "aciklama": "0-3 sn: Toros göz bandına dokunur. 3-6 sn: Arın ona dikkatle bakar.",
+   "kadraj": [
+    {
+     "id": "toros",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Toros'un tek gözü bir emirle gitti. Sence hangi emirle?"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "aciklama": "0-3 sn: Toros duvara bakar. 3-6 sn: eliyle uzakları işaret eder.",
+   "kadraj": [
+    {
+     "id": "toros",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "endiseli"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "toros",
+     "metin": "Sungur'la aynı birlikteydik. Bir gün bana bir köye gitmemi söylediler."
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "aciklama": "0-3 sn: Toros başını iki yana sallar. 3-6 sn: Arın yutkunur.",
+   "kadraj": [
+    {
+     "id": "toros",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "korku",
+     "ifade": "saskin"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "toros",
+     "metin": "Yapmadım. Gözümü ve özgürlüğümü bunun için verdim."
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "aciklama": "0-3 sn: Arın Toros'a yaklaşır. 3-6 sn: Toros hafifçe gülümser.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.45,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "toros",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: köy yakmayı. Toros emre uymadı, bedelini zincirle ödedi.",
+     "once": 0.4
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "aciklama": "0-3 sn: Arın kelepçesine bakar. 3-6 sn: başını kaldırır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen olsan emre uyar mıydın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ]
+  }
+ ]
+}

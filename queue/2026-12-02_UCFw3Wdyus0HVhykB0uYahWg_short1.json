@@ -1,0 +1,240 @@
+{
+ "id": "2026-12-02_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-02T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "ilgiliVideo": "2026-11-08_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 10,
+  "ad": "Yarım Bilezik"
+ },
+ "muzik": "gizemli",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Yarım bilezik",
+  "Sungur'un şartı"
+ ],
+ "title": "Bileziğin Yarısı 15 Yıl Sonra Geldi",
+ "description": "Sungur, Su'nun bileziğinin yarısını Arın'a gösterdi ve bir şart koştu. Şartın ne olduğunu bu kısa sahnede bul; hikâyenin tamamı kanaldaki Zincirli 3. bölümde. (Kurgu animasyon dizi)\nSen olsan ne yapardın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "yarım bilezik",
+  "sungur"
+ ],
+ "topic": "Zincirli 3. bölüm kesiti: Sungur Su'nun bileziğinin yarısını gösterip şart koşar",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Tamamı kanalda: Zincirli · Bölüm 3",
+  "soru": "Sen olsan kardeşin için yerde kalır mıydın?"
+ },
+ "soru": {
+  "metin": "Sungur ne istedi?",
+  "a": "Yere düşmesini",
+  "b": "Kılıcını bırakmasını",
+  "dogru": "a"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Half a Bracelet, 15 Years Later",
+   "description": "Sungur showed Arin half of his sister's bracelet and named a price. Find out what it was in this short scene; the full story is in Chained episode 3 on the channel. (Fictional animated series)\nWhat would you do? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Sungur bileziğin karşılığında ne istedi?",
+  "cevap": "Arın'ın bir sonraki dövüşte yere düşüp kalkmaması",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: Sungur'un elinde yarım bilezik"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar söylenir diye geçti",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "zindan",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "YARIM BİLEZİK",
+    "alt": "15 yıl sonra"
+   },
+   "yakinPlan": [
+    {
+     "id": "sungur",
+     "hedef": "bilek",
+     "satir": 0,
+     "sn": 0.8,
+     "sure": 2.4,
+     "zoom": 3.2
+    }
+   ],
+   "aciklama": "0-2 sn: Sungur avucunu açar, yarım bilezik parlar. 2-6 sn: Arın bileziğe bakar.",
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "goster",
+     "ifade": "gulumsuyor",
+     "takilar": [
+      "yarim-bilezik"
+     ]
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "korku",
+     "ifade": "saskin"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur'un avucunda kız kardeşimin bileziği duruyordu. Sence ne istedi?"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "aciklama": "0-3 sn: Sungur Arın'a doğru eğilir. 3-6 sn: Arın yumruğunu sıkar.",
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "supheli"
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "kizgin"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "sungur",
+     "metin": "Bir sonraki dövüşte yere düşeceksin ve kalkmayacaksın."
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "aciklama": "0-3 sn: Toros hücre parmaklığının ardından Arın'a bakar. 3-6 sn: Arın başını eğer.",
+   "kadraj": [
+    {
+     "id": "toros",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "uzgun"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "toros",
+     "metin": "Ben sana kalkmamayı öğretmedim."
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "aciklama": "0-3 sn: Sungur bileziği kapatıp çıkar. 3-6 sn: Arın tek başına kalır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.45,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "sungur",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: yere düşüp kalkmamak. Kardeşim için kendi yenilgimi satacaktım.",
+     "once": 0.4
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "bilek",
+     "satir": 0,
+     "sn": 0.5,
+     "sure": 2.2,
+     "zoom": 3.2
+    }
+   ],
+   "aciklama": "0-3 sn: Arın kelepçeli bileğine bakar. 3-6 sn: yavaşça başını kaldırır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "goster",
+     "ifade": "dusunceli"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen olsan kardeşin için yerde kalır mıydın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "format": "cizim",
+ "rozet": "Eşyaların Hikâyesi",
+ "oynatmaListesi": "Evdeki Eşyaların Hikayesi",
+ "id": "2026-12-03_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "publishAt": "2026-12-03T15:00:00.000Z",
+ "topic": "Saat ibrelerinin güneş saatinin gölgesi yüzünden sağa dönmesi",
+ "title": "Saat Neden Sağa Doğru Döner?",
+ "description": "Saat ibrelerinin sağa dönmesi, güneş saatinin gölgesinin kuzey yarımkürede izlediği yöne dayandırılır; mekanik saatlerin bu yönü taklit ettiği söylenir.\n\n#saat #güneşsaati #eşyalarınhikayesi",
+ "tags": [
+  "saat",
+  "güneş saati",
+  "saat yönü",
+  "eşyaların hikayesi",
+  "lamba altında",
+  "neden"
+ ],
+ "baslikKart": [
+  "Saat neden",
+  "sağa doğru döner?"
+ ],
+ "soru": {
+  "metin": "Saat neden sağa dönüyor?",
+  "a": "Güneş saati",
+  "b": "Rastgele seçildi",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin ilk saatiniz hangisiydi?",
+  "alt": "Yorumlara yazın"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "ilgiliVideo": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "paket": {
+  "merak": "Saat ibreleri neden sağa dönüyor?",
+  "cevap": "Güneş saatinin gölgesinin yönü taklit edildi, denir",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: saat kadranı ve büyük soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Sundial",
+   "not": "kuzey yarımkürede gölge saat yönünde kayar (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Clock",
+   "not": "saat yönünün güneş saatinden geldiği anlatılır; kesin olmadığı için 'derler' denildi (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "Why Do Clock Hands Turn Clockwise?",
+   "description": "Clock hands are said to turn clockwise because a sundial's shadow moves that way in the northern hemisphere; early mechanical clocks are said to have copied it.\n\n#clock #sundial #everydaystories"
+  }
+ },
+ "kontrol": {
+  "O1": "evet: kendi yazımımız ve çizimimiz",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar \"anlatılır/söylenir\" diye geçti",
+  "O4": "evet: başlıktaki vaat videoda karşılanıyor",
+  "O5": "evet: YZ beyanı motor ayarında açık",
+  "O6": "evet: koşullu etkileşim yok",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: en fazla 6 etiket",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Saatin ibreleri hep sağa döner. Sence neden? Güneş saati mi, yoksa rastgele bir seçim mi? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "{const b=eo(pr(u,0,.7));ink(ell(500,330,200,200,40),{close:true,fill:'#FBF6EA',w:7,seed:31,pp:b});for(let i=0;i<12;i++){const a=i/12*6.283;ink(ln([500+Math.sin(a)*176,330-Math.cos(a)*176],[500+Math.sin(a)*194,330-Math.cos(a)*194],2),{w:4,seed:40+i,pp:eo(pr(u,.2+i*.03,.6+i*.03))});}const h=T*.9;ink(ln([500,330],[500+Math.sin(h)*120,330-Math.cos(h)*120],6),{w:8,seed:60,pp:b});ink(ln([500,330],[500+Math.sin(h/12)*80,330-Math.cos(h/12)*80],4),{w:9,seed:61,pp:b});const s=w('neden');txt('?',820,160+Math.sin(T*4)*12,180,{c:K.ak,a:eo(pr(u,s,s+.4))});const g=w('güneş');etk('güneş saati mi?',250,640,eo(pr(u,g,g+.5)),{size:44});const r=w('rastgele');etk('rastgele mi?',750,640,eo(pr(u,r,r+.5)),{size:44});}"
+  },
+  {
+   "narration": "Mekanik saatlerden önce zamanı gölge gösteriyordu: güneş saati.",
+   "ifade": "anlatiyor",
+   "cizim": "{const g=w('gölge');const sun=eo(pr(u,0,.6));ctx.save();ctx.globalAlpha=sun;ink(ell(200,150,50,50,24),{close:true,fill:'#F4D94E',w:6,seed:71});for(let i=0;i<8;i++){const a=i/8*6.283;ink(ln([200+Math.cos(a)*66,150+Math.sin(a)*66],[200+Math.cos(a)*90,150+Math.sin(a)*90],2),{w:4,seed:72+i});}ctx.restore();ink(ell(500,500,300,90,40),{close:true,fill:'#EFE4CB',w:6,seed:80,pp:eo(pr(u,.2,.9))});ink(ln([500,500],[500,330],3),{w:10,seed:81,pp:eo(pr(u,.4,1))});const p=eo(pr(u,g,g+1.6));ink(ln([500,500],[500+130*p,500+30*p],4),{w:8,c:K.s,seed:82,pp:1});etk('güneş saati',500,640,eo(pr(u,w('güneş'),w('güneş')+.5)),{size:44});}"
+  },
+  {
+   "narration": "Kuzey yarımkürede güneş gün boyunca soldan sağa gider; gölge de saat yönünde kayar.",
+   "ifade": "anlatiyor",
+   "cizim": "{const g=w('soldan');const t=eo(pr(u,g,g+2.6));const ang=3.14-t*3.14;const sx=500+Math.cos(ang)*300,sy=330-Math.sin(ang)*200;ink(ln([200,380],[800,380],20),{w:4,seed:90,pp:eo(pr(u,0,.6))});ink(ell(sx,sy,36,36,20),{close:true,fill:'#F4D94E',w:6,seed:91});ok([300,470],[700,470],{c:K.ak,w:7,seed:92,pp:eo(pr(u,w('sağa'),w('sağa')+.8))});etk('doğu',200,350,eo(pr(u,.3,.8)),{size:40});etk('batı',800,350,eo(pr(u,.3,.8)),{size:40});etk('gölge de saat yönünde',500,620,eo(pr(u,w('gölge'),w('gölge')+.5)),{size:44});}"
+  },
+  {
+   "narration": "Doğru cevap: güneş saati. Mekanik saatleri yapanlar bu yönü taklit etti, derler.",
+   "ifade": "dusunceli",
+   "cizim": "{const a=w('Doğru');txt('GÜNEŞ SAATİ',500,170,90,{c:K.bordo,a:eo(pr(u,a,a+.4))});const b=eo(pr(u,w('taklit')-.2,w('taklit')+.8));ink(ell(300,430,110,110,30),{close:true,fill:'#FBF6EA',w:6,seed:100,pp:b});ink(ln([300,430],[300+Math.sin(T*1.2)*80,430-Math.cos(T*1.2)*80],4),{w:7,seed:101,pp:b});ok([430,430],[560,430],{c:K.ak,w:7,seed:102,pp:b});ink(ell(700,430,110,50,24),{close:true,fill:'#EFE4CB',w:6,seed:103,pp:b});ink(ln([700,430],[700+60*Math.sin(T*1.2),430+20*Math.sin(T*1.2)],3),{w:7,seed:104,pp:b});}"
+  },
+  {
+   "narration": "Yani ibre, yüzyıllar önceki bir gölgenin yolunu izliyor.",
+   "ifade": "gulumsuyor",
+   "cizim": "{const a=w('yüzyıllar');ink(ln([100,380],[900,380],24),{w:4,seed:110,pp:eo(pr(u,0,.8))});for(const [x,y,l,k] of [[200,'tarih','gölge',0],[800,'bugün','ibre',1]]){const q=eo(pr(u,.4+k*1.4,1+k*1.4));ctx.save();ctx.globalAlpha=q;ctx.beginPath();ctx.arc(x,380,18,0,7);ctx.fillStyle=k?K.ak:K.s;ctx.fill();ctx.restore();etk(l,x,300,q,{size:44});}const m=eo(pr(u,a,a+1.4));ok([240,440],[760,440],{c:K.ak,w:7,seed:111,pp:m});etk('aynı yön',500,560,m,{size:48});}"
+  },
+  {
+   "narration": "Tamamı ilgili videoda; kaçırmamak için abone olun, takip edin.",
+   "ifade": "gururlu",
+   "cizim": "{const a=w('ilgili');ink(kutu(300,200,400,280),{close:true,fill:'#EFE4CB',w:6,seed:120,pp:eo(pr(u,0,.6))});ink(ell(500,340,60,60,24),{close:true,fill:'#FBF6EA',w:6,seed:121,pp:eo(pr(u,.3,.9))});ink(ln([500,340],[500+Math.sin(T*2)*40,340-Math.cos(T*2)*40],4),{w:7,seed:122,pp:eo(pr(u,.4,1))});etk('tamamı ilgili videoda',500,600,eo(pr(u,a,a+.5)),{size:44});txt('ABONE OL',500,150,60,{c:K.ak,a:eo(pr(u,w('abone'),w('abone')+.5))});}"
+  }
+ ]
+}

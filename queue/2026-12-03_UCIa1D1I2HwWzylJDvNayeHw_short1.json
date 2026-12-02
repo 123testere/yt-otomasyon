@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-03_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "publishAt": "2026-12-03T09:00:00.000Z",
+ "bolum": {
+  "no": 31,
+  "ad": "Top 3"
+ },
+ "title": "Sevgilinle Oynanacak En İyi 3 Oyun 🎮",
+ "ilgiliVideo": "2026-12-01_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "description": "Sevgilinle birlikte oynayacak oyun arıyorsan şu üç oyun iki kişilik oynanışıyla biliniyor: Portal 2, Overcooked ve It Takes Two. Sence listenin birincisi hangisi, yorumlara yaz!\n\n#kooperatif #ikikişilikoyun #videooyunları",
+ "tags": [
+  "ikili oyunlar",
+  "it takes two",
+  "overcooked",
+  "portal 2",
+  "kooperatif oyun",
+  "oyun önerisi"
+ ],
+ "topic": "Sevgiliyle oynanacak üç kooperatif oyun: Portal 2, Overcooked, It Takes Two",
+ "soru": {
+  "metin": "Sence listenin birincisi hangisi?",
+  "a": "It Takes Two",
+  "b": "Overcooked",
+  "dogru": "a"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "En İyi Oyun Listeleri",
+ "ceviriler": {
+  "en": {
+   "title": "Top 3 Games to Play With Your Partner 🎮",
+   "description": "Looking for something to play together? These three are known for two-player play: Portal 2, Overcooked and It Takes Two. Which one is number one? Tell us in the comments!\n\n#coop #twoplayer #videogames"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "İlk birlikte oynadığın oyun hangisiydi?"
+ },
+ "tanitim": [
+  "Birlikte oyun",
+  "3 oyun"
+ ],
+ "paket": {
+  "merak": "Birlikte oynanacak oyunlar arasında birinci hangisi?",
+  "cevap": "Birinci It Takes Two; ikinci Overcooked, üçüncü Portal 2",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev SEVGİLİNLE yazısı ve düşünen oyuncu"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Portal_2",
+   "not": "2011 çıkış, Valve, iki kişilik kooperatif bölümleri (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Overcooked_(video_game)",
+   "not": "2016 çıkış, Ghost Town Games, aynı ekranda kooperatif mutfak oyunu (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)",
+   "not": "2021 çıkış, Hazelight, yalnız iki kişiyle oynanır, The Game Awards 2021 yılın oyunu (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: kendi yazımımız ve çizimimiz",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar \"anlatılır/söylenir\" diye geçti",
+  "O4": "evet: başlıktaki vaat videoda karşılanıyor",
+  "O5": "evet: YZ beyanı motor ayarında açık",
+  "O6": "evet: koşullu etkileşim yok",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: en fazla 6 etiket",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "oyun-salonu",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "SEVGİLİNLE",
+    "alt": "oynayacak oyun mu arıyorsun?"
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sevgilinle oynayacak oyun mu arıyorsun? Sence birincisi hangisi: It Takes Two mu, Overcooked mu? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-2 sn: oyuncu kafasını sallayıp gülümser. 2-6 sn: dev yazı ekranda kalır, oyuncu düşünür.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "siralama",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üçüncü sırada Portal 2: Valve'in 2011 çıkışlı bulmaca oyunu, iki kişilik kooperatif bölümleri var."
+    }
+   ],
+   "aciklama": "0-4 sn: Sıralama kartı belirir, üç madde sırayla gelir.",
+   "sira": {
+    "no": 3,
+    "ad": "Portal 2",
+    "tur": "Bulmaca, 2011",
+    "maddeler": [
+     "2011 çıkışlı",
+     "Valve yaptı",
+     "İki kişilik bölümler"
+    ]
+   }
+  },
+  {
+   "mekan": "siralama",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İkinci sırada Overcooked: 2016'da çıkan, aynı ekranda oynanan mutfak kaosu."
+    }
+   ],
+   "aciklama": "0-4 sn: Sıralama kartı belirir, üç madde sırayla gelir.",
+   "sira": {
+    "no": 2,
+    "ad": "Overcooked",
+    "tur": "Mutfak kaosu, 2016",
+    "maddeler": [
+     "2016 çıkışlı",
+     "Aynı ekranda oynanır",
+     "Mutfak kaosu"
+    ]
+   }
+  },
+  {
+   "mekan": "siralama",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: It Takes Two. 2021'de çıktı, yalnız iki kişiyle oynanıyor ve yılın oyunu ödülü aldı."
+    }
+   ],
+   "aciklama": "0-4 sn: Sıralama kartı belirir, üç madde sırayla gelir.",
+   "sira": {
+    "no": 1,
+    "ad": "It Takes Two",
+    "tur": "Kooperatif macera, 2021",
+    "maddeler": [
+     "2021 çıkışlı",
+     "Yalnız iki kişiyle",
+     "Yılın oyunu ödüllü"
+    ]
+   },
+   "efektler": [
+    "beyaz-cakma"
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "kalabalik": 1,
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Tamamı kanaldaki uzun videoda; yeni oyun hikâyelerini kaçırmamak için abone ol, takip et."
+    }
+   ],
+   "aciklama": "0-1 sn: kalabalık fuarda alkışlar. 1-5 sn: oyuncu kupayı kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  }
+ ]
+}
