@@ -7,6 +7,13 @@ import { hizliKelime } from './hizli.js';
 import { v4Kanal } from './master-v4.js';
 
 // Shorts günleri (Master v4 S5: Shorts ≤ uzun video): shorts.days yoksa her gün
+// Uzun video günü: long.days + isteğe bağlı long.haftaAraligi (2 = iki haftada bir; long.baslangic referans tarihiyle aynı hafta paritesi)
+const uzunGunu = (s, date) => {
+  if (!s.long?.days?.includes(weekday(date))) return false;
+  const n = s.long.haftaAraligi; if (!n || n <= 1) return true;
+  const ref = Date.parse(`${s.long.baslangic ?? '2026-12-15'}T12:00:00Z`), d = Date.parse(`${date}T12:00:00Z`);
+  const hafta = Math.round((d - ref) / (7 * 864e5)); return ((hafta % n) + n) % n === 0;
+};
 const shortsGunu = (s, date) => !Array.isArray(s.shorts?.days) || s.shorts.days.includes(weekday(date));
 import { addDays, dateInTz, weekday, zonedToUtc } from './time.js';
 import { DONE_DIR, FAILED_DIR, QUEUE_DIR } from './paths.js';
@@ -40,7 +47,7 @@ function diziSlotlari(channel, dates) {
   // Bağımsız Shorts (ör. her gün Top 5 listesi): her Shorts saatinde ayrı bir video, bölüme bağlı değil.
   if (s.diziShorts === 'bagimsiz' || s.diziShorts === 'mini') {
     for (const date of dates) {
-      if (s.long.days.includes(weekday(date))) slots.push({ type: 'long', idx: 1, date, time: s.long.time });
+      if (uzunGunu(s, date)) slots.push({ type: 'long', idx: 1, date, time: s.long.time });
       if (shortsGunu(s, date)) [...s.shorts.times].sort().forEach((time, i) => slots.push({ type: 'short', idx: i + 1, date, time }));
     }
     return slots;
@@ -48,16 +55,16 @@ function diziSlotlari(channel, dates) {
   for (const date of dates) {
     // Haftalık "Tek Parça": son 7 günün bölümleri tek videoda (ses önbellekten, kredi harcamaz)
     if (Number.isInteger(s.diziDerleme) && weekday(date) === s.diziDerleme) slots.push({ type: 'long', idx: 2, date, time: s.long.time, derleme: true });
-    if (s.long.days.includes(weekday(date)) && !dolu.has(`long:${date}`)) slots.push({ type: 'long', idx: 1, date, time: s.long.time });
+    if (uzunGunu(s, date) && !dolu.has(`long:${date}`)) slots.push({ type: 'long', idx: 1, date, time: s.long.time });
     // Fragman: bölümden bir gün önce, gelecek bölümün merak uyandıran anları (sonu verilmez)
     const yarin = addDays(date, 1);
-    if (s.diziFragman !== false && s.long.days.includes(weekday(yarin))) {
+    if (s.diziFragman !== false && uzunGunu(s, yarin)) {
       // İki Shorts saati varsa kesit ilkinde, fragman ikincisinde (ör. 12:00 kesit, 21:00 fragman)
       const saatler = [...s.shorts.times].sort();
       slots.push({ type: 'short', idx: 2, date, time: saatler[1] ?? saatler[0], kaynak: `${yarin}_${channel.id}_long1`, fragman: true });
     }
     const dun = addDays(date, -1);
-    if (s.long.days.includes(weekday(dun)) && !dolu.has(`short:${date}`)) {
+    if (uzunGunu(s, dun) && !dolu.has(`short:${date}`)) {
       slots.push({ type: 'short', idx: 1, date, time: [...s.shorts.times].sort()[0], kaynak: `${dun}_${channel.id}_long1` });
     }
   }
@@ -69,7 +76,7 @@ function slotsFor(channel, dates, now) {
   const dizi = s.contentFormat === 'dizi';
   const slots = dizi ? diziSlotlari(channel, dates) : [];
   for (const date of dizi ? [] : dates) {
-    if (s.long.days.includes(weekday(date))) {
+    if (uzunGunu(s, date)) {
       slots.push({ type: 'long', idx: 1, date, time: s.long.time });
     }
     if (shortsGunu(s, date)) [...s.shorts.times].sort().forEach((time, i) => slots.push({ type: 'short', idx: i + 1, date, time }));
