@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { CONFIG_DIR, DONE_DIR, QUEUE_DIR, ROOT } from './lib/paths.js';
-import { KAPAK_ALAN, cizimHatasi } from '../../shared/cizim.js';
+import { KAPAK_ALAN, cizimHatasi, detayHatalari as cizimDetayHatalari } from '../../shared/cizim.js';
 import { deneyHatalari } from './lib/deney.js';
 import { HIZLI_CUMLE, HIZLI_DIZI_HIZ, anlatimMetinleri, cagriEksigi, cumleSay } from './lib/hizli.js';
 import { haberLinkleri } from './lib/haberler.js';
@@ -78,6 +78,8 @@ function cizimErrors(job) {
     if (s.cizim !== undefined) {
       const err = cizimHatasi(s.cizim);
       if (err) errors.push(`sahne ${i + 1} cizim: ${err}`);
+      // Detay standardı (2026-12-02): yeni senaryolarda; kapanış/çağrı sahnesi muaf
+      else if (!job.eskiCizim && !/abone|takip|subscribe/i.test(s.narration ?? '')) for (const d of cizimDetayHatalari(s.cizim, s.narration)) errors.push(`sahne ${i + 1} cizim: ${d}`);
     } else if (!(str(s.visual?.query, 80) && str(s.visual?.prompt, 300))) {
       errors.push(`sahne ${i + 1}: cizim ya da visual {query, prompt} olmalı`);
     }
