@@ -15,7 +15,13 @@
  "anlatici": {
   "id": "anlatici",
   "ses": {
-   "klon": true
+   "eleven": "qLnVd55Hf2R5L8dmdHoH",
+   "speed": 0.93,
+   "ayar": {
+    "stability": 0.42,
+    "similarity_boost": 0.85,
+    "style": 0.3
+   }
   }
  },
  "karakterler": {
@@ -101,7 +107,14 @@
   "Özellikler ve rakamlar doğrulanabilir olmalı (çıkış yılı, tür, ücretsiz olup olmadığı). Emin olmadığın rakamı yazma; rakam yerine nitelik yaz ('Ortak oyun', 'Açık dünya'). muzik ve muzikSeviye yazma (dizi varsayılanı kullanılır).",
   "Başlık: sorunu söyleyen soru ya da iddia, ≤60 karakter, sonunda 🎮 (ör. 'Arkadaşlarınla Oynayacak Oyun Bulamıyor musun? 🎮'); açıklamanın ilk satırı 3 oyunun adını içersin (aramada bulunur) ve izleyiciye soru sorsun.",
   "UZUN VİDEO (type long, haftada 2: Salı ve Cuma 18:00) = EFSANE OYUNLAR: insanların bugün hâlâ ARADIĞI tek bir eski oyun, 8-10 dakika (yatay). Kanalın izleyicisi aramadan geliyor ('cs 1.5 nasıl indirilir', 'age of empires 2 indir', 'pes yama'; kitle 25-44 yaş erkek, internet kafe kuşağı). Öncelik: Counter-Strike 1.5/1.6, Age of Empires 2, PES 6, GTA San Andreas, GTA Vice City, Half-Life, Warcraft 3 ve DotA, Need for Speed Most Wanted, The Sims, Metin2, Knight Online, Silkroad Online, Red Alert 2, Max Payne, Call of Duty 2, Mount & Blade. Aynı oyunu tekrarlama (done/ ve recentTitles). Korsan indirme, crack, yama dosyası anlatma; bugün oynamak için yalnız resmi/yasal yolları söyle (Steam, resmi sürüm, Definitive Edition). Yapı (kisim ile 5 bölüm): 1) 'Soğuk Açılış': oyunla ilgili en şaşırtıcı an + videonun tek sorusu (cevabı son bölümde); 2) 'Doğuş': kim, nerede, hangi yıl, hangi fikirle; 3) 'Türkiye'de Efsane': internet kafe/LAN kültürü, neden herkes oynadı; 4) 'Patlama ve Kriz': doğrulanabilir rakamlar buyukYazi ile ('grafik' mekânı + veri), yaşadığı kriz; 5) 'Bugün': neden hâlâ oynanıyor, bugün yasal olarak nasıl oynanır, açılış sorusunun cevabı. Her kısmın ilk sahnesinde kisim ve kart. Kapanış: 'fuar', kişisel nostalji sorusu + 'serinin devamı için abone ol ve beğen' + sıradaki oyun ('Cuma: Age of Empires 2'). 'hiz': 1.12. Toplam kelime targetWords ±%15 (8-10 dk için ~1.000-1.250 kelime), 40-60 sahne; kısa video YAZMA. Başlık: ÜNLÜ OYUNUN ADI EN BAŞTA + merak uyandıran SORU, ≤50 karakter, ek yok (ör. 'Counter-Strike 1.6 Neden Hâlâ Ölmedi?', 'Age of Empires 2 Neden Hâlâ Oynanıyor?', 'PES 6 Neden Hâlâ Efsane?'). basliklar/titleAlt'ın üçü de soru kalıbında ve oyun adıyla başlar. oynatmaListesi 'Efsane Oyunlar'. Açıklamanın ilk satırı oyunun adıyla başlayan arama cümlesi (ör. 'Counter-Strike 1.6 bugün nasıl oynanır, neden hâlâ bu kadar sevilir?'). thumbnailText ≤3 kelime, soru ya da merak (ör. 'HÂLÂ OYNANIYOR?', 'NEDEN ÖLMEDİ?'), kapak {sahne: karakterlerin sağ yarıda durduğu dramatik bir sahne}. thumbnailTextAlt ve thumbnailTextAlt2 zorunlu (3 kapak testi). Uzun videoda Top 10/sıralama yapma.",
-  "ÖN GÖSTERİM YOK (2026-11-29 kararı): uzun video günleri dahil bütün Shorts hızlı Shorts kuralıyla yazılır: oyuncunun SORUNU + onu çözen 3 oyun ('…oyun mu arıyorsun?' kalıbı). En iyi çalışanlar bir DURUM/SORUN söyleyenler ('Oyun Oynamaya Vaktin mi Yok?', 'Bilgisayarın Eski, Oyun mu Açılmıyor?', 'Telefonda Zaman Çalan En İyi 5 Oyun', 'Bedava Oynayabileceğin En İyi 5 Oyun': ~1.000 izlenme); sadece tür söyleyenler ('Yarış Oyunu mu Arıyorsun?', 'Kafanı Yoracak 3 Bulmaca Oyunu': 4-100) tutmadı. Tür yerine izleyicinin durumunu yaz (vakit, para, eski PC, telefon, arkadaş, sıkılma, rahatlama)."
+  "ÖN GÖSTERİM YOK (2026-11-29 kararı): uzun video günleri dahil bütün Shorts hızlı Shorts kuralıyla yazılır: oyuncunun SORUNU + onu çözen 3 oyun ('…oyun mu arıyorsun?' kalıbı). En iyi çalışanlar bir DURUM/SORUN söyleyenler ('Oyun Oynamaya Vaktin mi Yok?', 'Bilgisayarın Eski, Oyun mu Açılmıyor?', 'Telefonda Zaman Çalan En İyi 5 Oyun', 'Bedava Oynayabileceğin En İyi 5 Oyun': ~1.000 izlenme); sadece tür söyleyenler ('Yarış Oyunu mu Arıyorsun?', 'Kafanı Yoracak 3 Bulmaca Oyunu': 4-100) tutmadı. Tür yerine izleyicinin durumunu yaz (vakit, para, eski PC, telefon, arkadaş, sıkılma, rahatlama).",
+  "ARKA PLAN (kullanıcı kuralı 2026-12-02, doğrulayıcı reddeder): HER VİDEO İÇİN YENİ MEKÂN ÇİZ. Uzun videoda en az 2, Shorts'ta en az 1 yeni mekânı `mekanlar/<ad>.json` olarak kodla çiz (routine/bolumler/dizi.md 'Yeni mekân çizmek'); ad o videoya özgü ve daha önce hiç kullanılmamış olsun (ör. '1999-lan-partisi', 'col-kasabasi-gece', 'ortacag-pazari-sabah', 'stadyum-tribun-yagmur', 'eski-yazilim-ofisi-1998'). Mekân konunun dönemini ve atmosferini anlatır; oyunun kendi haritasını, logosunu, karakterini, ekran görüntüsünü çizme. Ayrıntılı çiz: ön/arka plan derinliği, ışık kaynağı, en az 5 nesne, hareketli öğe. Hazır mekânlar (garaj, ofis, oyun-salonu, fuar, grafik, siralama, internet-kafe, oyun-odasi, piksel-dunya, neon-sehir, kale, espor-arena, oyun-magazasi, sokak-gece) yeni çizilenlerle karışık kullanılır; uzun videoda en az 5 farklı mekân ve hiçbir mekân sahnelerin %35'inden fazlası değil. Aynı mekânı art arda 3'ten fazla sahnede tutma."
  ],
- "rozetNo": false
+ "rozetNo": false,
+ "mekanCesitlilik": {
+  "yeniUzun": 2,
+  "yeniShorts": 1,
+  "maksPay": 0.35,
+  "enAzFarkli": 5
+ }
 }

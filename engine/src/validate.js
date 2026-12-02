@@ -169,6 +169,26 @@ function diziErrors(job, slot) {
   if (slot?.dizi && job.dizi !== slot.dizi) errors.push(`bu kanalın dizisi "${slot.dizi}": dizi = "${slot.dizi}" olmalı`);
   const scenes = Array.isArray(job.scenes) ? job.scenes : [];
   if (!scenes.length) errors.push('scenes boş olamaz');
+  // Arka plan çeşitliliği (diziler/<dizi>.json → mekanCesitlilik; Burak 2026-12-02): her videoya yeni çizilmiş mekân,
+  // tek mekân sahnelerin belli payını geçmez. Yalnız yeni senaryolarda (slot varken), derlemede değil.
+  const mc = dizi.mekanCesitlilik;
+  if (mc && slot && !job.derleme && scenes.length) {
+    const ozel = [...new Set(scenes.map((s) => s.mekan).filter((m) => typeof m === 'string' && !DIZI_MEKANLAR.includes(m)))];
+    const eski = new Set();
+    if (fs.existsSync(DONE_DIR)) for (const f of fs.readdirSync(DONE_DIR)) {
+      if (!f.endsWith('.json') || f === `${job.id}.json`) continue;
+      try { const d = JSON.parse(fs.readFileSync(path.join(DONE_DIR, f), 'utf8')); if (d.dizi === job.dizi) for (const s of d.scenes ?? []) if (!DIZI_MEKANLAR.includes(s.mekan)) eski.add(s.mekan); } catch { /* bozuk dosya */ }
+    }
+    const yeni = ozel.filter((m) => !eski.has(m));
+    const gerek = job.type === 'long' ? mc.yeniUzun ?? 2 : mc.yeniShorts ?? 1;
+    if (yeni.length < gerek) errors.push(`arka plan: bu videoya özel en az ${gerek} YENİ mekân çiz (mekanlar/<ad>.json, daha önce kullanılmamış ad; şu an ${yeni.length}${ozel.length > yeni.length ? `, tekrar edilenler: ${ozel.filter((m) => eski.has(m)).join(', ')}` : ''}). Konuya özgü yer: oyunun geçtiği dönem/atmosfer; oyunun kendi haritası, logosu, karakteri çizilmez.`);
+    if (job.type === 'long') {
+      const say = {}; for (const s of scenes) say[s.mekan] = (say[s.mekan] ?? 0) + 1;
+      const fazla = Object.entries(say).filter(([, n]) => n / scenes.length > (mc.maksPay ?? 0.35));
+      if (fazla.length) errors.push(`arka plan: bir mekân sahnelerin en fazla %${Math.round((mc.maksPay ?? 0.35) * 100)}'inde olabilir (${fazla.map(([m, n]) => `${m} ${n}/${scenes.length}`).join(', ')})`);
+      if (Object.keys(say).length < (mc.enAzFarkli ?? 5)) errors.push(`arka plan: uzun videoda en az ${mc.enAzFarkli ?? 5} farklı mekân olmalı (şu an ${Object.keys(say).length})`);
+    }
+  }
   scenes.forEach((sc, i) => {
     const e = (m) => errors.push(`sahne ${i + 1}: ${m}`);
     const nSatir = Array.isArray(sc.satirlar) ? sc.satirlar.length : 0;
