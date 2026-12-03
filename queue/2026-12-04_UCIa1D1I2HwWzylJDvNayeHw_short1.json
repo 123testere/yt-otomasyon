@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-04_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "publishAt": "2026-12-04T09:00:00.000Z",
+ "bolum": {
+  "no": 32,
+  "ad": "Top 3"
+ },
+ "title": "Kendi Dünyanı Kurmak mı İstiyorsun?",
+ "ilgiliVideo": "2026-12-04_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "description": "Kendi dünyanı kurmak istiyorsan şu üç oyun bunun için biliniyor: Terraria, Minecraft ve Stardew Valley. Sence hangisini tek kişi yaptı? Yorumlara yaz!\n\n#oyunönerisi #minecraft #stardewvalley",
+ "tags": [
+  "kendi dünyanı kur",
+  "stardew valley",
+  "minecraft",
+  "terraria",
+  "oyun önerisi",
+  "inşa oyunları"
+ ],
+ "topic": "Kendi dünyanı kurmak isteyenler için üç oyun: Terraria, Minecraft, Stardew Valley",
+ "soru": {
+  "metin": "Sence hangisini tek kişi yaptı?",
+  "a": "Stardew Valley",
+  "b": "Terraria",
+  "dogru": "a"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "En İyi Oyun Listeleri",
+ "ceviriler": {
+  "en": {
+   "title": "Want to Build Your Own World?",
+   "description": "Want to build your own world? These three games are known for it: Terraria, Minecraft and Stardew Valley. Which one was made by a single person? Tell us in the comments!\n\n#gaming #minecraft #stardewvalley"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN DÜNYAN?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "İlk inşa ettiğin şey ne oldu?"
+ },
+ "tanitim": [
+  "Kendi dünyan",
+  "3 oyun"
+ ],
+ "paket": {
+  "merak": "Hangi oyunu tek kişi yaptı?",
+  "cevap": "Stardew Valley; Eric Barone tek başına geliştirdi",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev KENDİ DÜNYAN yazısı ve düşünen oyuncu"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Stardew_Valley",
+   "not": "2016 çıkış, Eric Barone tek başına geliştirdi (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Minecraft",
+   "not": "Tam sürüm 2011, sınırsız blok dünyası (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Terraria",
+   "not": "2011 çıkış, 2D kazı ve inşa oyunu, ortak oynanış (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında",
+  "O5": "evet: motor YZ beyanını açar",
+  "O12": "evet: en fazla 6 etiket"
+ },
+ "scenes": [
+  {
+   "mekan": "maket-atolyesi-gece",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "KENDİ DÜNYAN",
+    "alt": "kurmak ister misin?"
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kendi dünyanı kurmak mı istiyorsun? Bu üç oyun tam bunun için. Sence hangisini tek kişi yaptı? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu maket kasabaya bakar, elini çenesine götürür. 3-7 sn: dev yazı ekranda kalır, oyuncu başını sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "siralama",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üçüncü sırada Terraria: 2011'de çıkan, kazıp inşa ettiğin iki boyutlu bir macera."
+    }
+   ],
+   "aciklama": "0-5 sn: sıralama kartı belirir, üç madde sırayla gelir.",
+   "sira": {
+    "no": 3,
+    "ad": "Terraria",
+    "tur": "2D macera ve inşa",
+    "maddeler": [
+     "2011 çıkışlı",
+     "Kaz, inşa et, savaş",
+     "Arkadaşlarla ortak"
+    ]
+   }
+  },
+  {
+   "mekan": "siralama",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İkinci sırada Minecraft: sınırsız blok dünyası, hayal ettiğin her şeyi yapabilirsin."
+    }
+   ],
+   "aciklama": "0-5 sn: sıralama kartı belirir, üç madde sırayla gelir.",
+   "sira": {
+    "no": 2,
+    "ad": "Minecraft",
+    "tur": "Blok dünyası",
+    "maddeler": [
+     "2011 tam sürüm",
+     "Sınırsız yaratıcılık",
+     "Ortak sunucular"
+    ]
+   }
+  },
+  {
+   "mekan": "siralama",
+   "efektler": [
+    "beyaz-cakma"
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Birinci sırada Stardew Valley! Doğru cevap bu: oyunu yıllarca tek bir kişi, Eric Barone geliştirdi."
+    }
+   ],
+   "aciklama": "0-6 sn: sıralama kartı beyaz çakmayla belirir, üç madde sırayla gelir.",
+   "sira": {
+    "no": 1,
+    "ad": "Stardew Valley",
+    "tur": "Çiftlik kurma",
+    "maddeler": [
+     "2016 çıkışlı",
+     "Tek kişi yaptı",
+     "Kendi çiftliğin"
+    ]
+   }
+  },
+  {
+   "mekan": "fuar",
+   "kalabalik": 1,
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kendi dünyan hangisi, yorumlara yaz; yeni listeler için abone ol, takip et ve beğen!"
+    }
+   ],
+   "aciklama": "0-3 sn: kalabalık alkışlar, oyuncu kupayı kaldırır. 3-6 sn: el sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  }
+ ]
+}

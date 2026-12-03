@@ -1,0 +1,304 @@
+{
+ "id": "2026-12-04_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-04T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "ilgiliVideo": "2026-11-07_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 10,
+  "ad": "Üç Saniye"
+ },
+ "muzik": "epik",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "40 dövüş",
+  "Üç saniye"
+ ],
+ "title": "40 Dövüş Yenilmeyen Dev Yere Düştü",
+ "description": "Kırk dövüştür yenilmeyen dev Kargan, Arın'ı bitirmek üzereyken üç saniyede ne oldu? Bu kısa sahnede cevabı bul. (Kurgu animasyon dizi)\nSen olsan bağışlar mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arena",
+  "kargan"
+ ],
+ "topic": "Zincirli kesiti: Arın, Kargan'a karşı arenada son saniyede nasıl kurtuldu",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan bağışlar mıydın?"
+ },
+ "soru": {
+  "metin": "Arın o üç saniyede ne yaptı?",
+  "a": "Zinciri fırlattı",
+  "b": "Kılıcı bıraktı",
+  "dogru": "a"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "The 40-Fight Giant Fell",
+   "description": "Kargan, the giant unbeaten in forty fights, was about to finish Arin. What happened in three seconds? Find out in this short scene. (Fictional animated series)\nWould you have spared him? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Arın o üç saniyede ne yaptı?",
+  "cevap": "Zinciri fırlatıp Kargan'ı devirdi, sonra bağışladı",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: yerde Arın, kılıç kaldırmış dev"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil"
+ },
+ "scenes": [
+  {
+   "mekan": "arena",
+   "kisim": "Kanca",
+   "kalabalik": 1,
+   "efektler": [
+    "agir-cekim"
+   ],
+   "buyukYazi": {
+    "ust": "40 DÖVÜŞ",
+    "alt": "yenilmeyen dev"
+   },
+   "aciklama": "0-3 sn: Arın yerde yatar, Kargan kılıcı başının üstüne kaldırır. 3-7 sn: kalabalık nefesini tutar, ağır çekimde kılıç titrer.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.45,
+     "yon": -1,
+     "poz": "yerde",
+     "ifade": "korkmus"
+    },
+    {
+     "id": "kargan",
+     "x": 0.27,
+     "yon": 1,
+     "esya": "kilic",
+     "poz": "kilic-kaldir",
+     "ifade": "kizgin"
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.12,
+     "aci": 1.5
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kılıç tam başımın üstündeydi. Kırk dövüştür yenilmeyen dev beni bitirmek üzereydi. Sence ben ne yaptım?"
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "aciklama": "0-3 sn: Kargan gülümseyerek kılıcı hâlâ havada tutar. 3-6 sn: Arın gözlerini ondan ayırmaz.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.45,
+     "yon": -1,
+     "poz": "yerde",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "kargan",
+     "x": 0.27,
+     "yon": 1,
+     "esya": "kilic",
+     "poz": "kilic-kaldir",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "kargan",
+     "metin": "Kalk bakalım, demircinin oğlu!",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "efektler": [
+    "agir-cekim"
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.5,
+     "sure": 2.5,
+     "zoom": 3
+    }
+   ],
+   "aciklama": "0-3 sn: Arın'ın gözü babasının sesine kayar, nefesi yavaşlar. 3-6 sn: Kargan kılıcı savurmaya hazırlanır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.45,
+     "yon": -1,
+     "poz": "yerde",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "kargan",
+     "x": 0.27,
+     "yon": 1,
+     "esya": "kilic",
+     "poz": "kilic-kaldir",
+     "ifade": "kizgin"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "demir",
+     "metin": "Herkes en çok, kazandığını sandığı an açık verir."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir… İki…"
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "efektler": [
+    "beyaz-cakma"
+   ],
+   "aciklama": "0-1 sn: Arın hızla doğrulur. 1-2,5 sn: zinciri Kargan'a fırlatır. 2,5-5 sn: dev dengesini yitirip dizlerinin üstüne çöker, kılıcı elinden düşer.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": -1,
+     "poz": "yerde",
+     "ifade": "kizgin",
+     "adimlar": [
+      {
+       "sn": 0.2,
+       "poz": "kalk",
+       "x": 0.52
+      },
+      {
+       "sn": 1,
+       "poz": "saldir"
+      }
+     ]
+    },
+    {
+     "id": "kargan",
+     "x": 0.27,
+     "yon": 1,
+     "esya": "kilic",
+     "poz": "kilic-kaldir",
+     "ifade": "saskin",
+     "adimlar": [
+      {
+       "sn": 1.8,
+       "poz": "dus",
+       "esya": null,
+       "darbe": true
+      },
+      {
+       "sn": 2.6,
+       "poz": "diz-cok"
+      }
+     ]
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.1,
+     "aci": 1.5,
+     "ucus": {
+      "x0": 0.27,
+      "sn0": 1.8,
+      "sn1": 2.6
+     }
+    }
+   ],
+   "zincir": {
+    "a": "arin",
+    "b": "kargan",
+    "sn": 1.0
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: zinciri fırlattım. Dev dengesini yitirdi, kılıcı elinden düştü.",
+     "once": 0.4
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "aciklama": "0-3 sn: Arın Kargan'ın yanına yürür, kılıcı yere bırakır. 3-6 sn: Kargan şaşkın bakar. 6-9 sn: Arın başını kaldırır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "kargan",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "diz-cok",
+     "ifade": "saskin"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ona zarar vermedim, bağışladım. Sen olsan bağışlar mıydın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ]
+  }
+ ]
+}

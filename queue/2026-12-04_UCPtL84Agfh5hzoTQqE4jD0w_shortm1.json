@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-04_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "format": "cizim",
+ "publishAt": "2026-12-04T15:00:00.000Z",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #12",
+ "topic": "IKEA: 1943 İsveç, Ingvar Kamprad, ilk ürünler küçük eşyalar, mobilya 1948",
+ "title": "IKEA 1943'te Mobilya Satmıyordu",
+ "description": "Markaların Hikâyesi #12\nIKEA, 1943'te İsveç'te 17 yaşındaki Ingvar Kamprad tarafından kuruldu; ilk ürünleri mobilya değil kalem, cüzdan gibi küçük eşyalardı, mobilya 1948'de listeye girdi.\n\nKaynaklar: Wikipedia (IKEA, Ingvar Kamprad)\n\n#ikea #ingvarkamprad #markalarınhikayesi",
+ "tags": [
+  "ikea",
+  "ikea tarihi",
+  "ingvar kamprad",
+  "markaların hikayesi",
+  "lamba altında",
+  "marka hikayeleri"
+ ],
+ "baslikKart": [
+  "IKEA mobilya",
+  "satmıyordu"
+ ],
+ "soru": {
+  "metin": "IKEA'nın ilk ürünleri neydi?",
+  "a": "Kalem, cüzdan",
+  "b": "Kanepe, dolap",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Evinizde ilk IKEA eşyanız neydi?",
+  "alt": "Yorumlara yazın"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "paket": {
+  "merak": "IKEA'nın ilk ürünleri neydi?",
+  "cevap": "Kalem ve cüzdan gibi küçük eşyalar; mobilya 1948",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: İsveç çiftliği, 1943 yazısı ve soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/IKEA",
+   "not": "1943 kuruluş, Ingvar Kamprad, ad: Ingvar Kamprad Elmtaryd Agunnaryd, ilk ürünler küçük eşyalar, mobilya 1948 (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ingvar_Kamprad",
+   "not": "Doğum 1926, 17 yaşında kuruş, Småland, Elmtaryd çiftliği (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "IKEA Did Not Sell Furniture in 1943",
+   "description": "Story of Brands #12\nIKEA was founded in 1943 in Sweden by 17-year-old Ingvar Kamprad. Its first products were small items like pens and wallets; furniture joined the range in 1948.\n\n#ikea #brandstory #ingvarkamprad"
+  }
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar söylenir diye geçti",
+  "O12": "evet: en fazla 6 etiket"
+ },
+ "scenes": [
+  {
+   "narration": "IKEA 1943'te mobilya satmıyordu. Sence ilk ürünleri neydi? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const ev=(x,y,s)=>{golge(()=>dolgu([[x,y],[x+240*s,y],[x+240*s,y-120*s],[x,y-120*s]],['#c04a36','#8a2c20'],{w:2}));dolgu([[x-14*s,y-120*s],[x+120*s,y-210*s],[x+254*s,y-120*s]],['#5a4a44','#2a2220'],{w:2});dolgu([[x+20*s,y-90*s],[x+80*s,y-90*s],[x+80*s,y-45*s],[x+20*s,y-45*s]],['#fff8e6','#d8cfae'],{w:2});dolgu([[x+160*s,y],[x+205*s,y],[x+205*s,y-80*s],[x+160*s,y-80*s]],['#7a5a3a','#4a3322'],{w:2});ink(ln([x+50*s,y-90*s],[x+50*s,y-45*s],4),{w:2,c:'#8a7a5a'});ink(ln([x+20*s,y-67*s],[x+80*s,y-67*s],4),{w:2,c:'#8a7a5a'});};zemin('gok');kamera(1+.06*eo(pr(u,0,6)));\nctx.fillStyle=grad(0,470,0,700,['#6f9a4a','#44692f']);ctx.fillRect(0,470,W,230);\nev(150,500,1.5);bayrak('se',560,250,1.1);ink(ln([552,250],[552,500],10),{w:5,c:'#6a5a4a'});\nconst a=w('1943');sayac(1943,500,110,92,a,a+.9,{c:K.ak,a:eo(pr(u,0,.4))});\nconst m=w('mobilya');const d=eo(pr(u,m,m+.5));\nctx.save();ctx.globalAlpha=d;dolgu([[620,560],[860,560],[860,500],[830,470],[650,470],[620,500]],['#9a6a4a','#6a4430'],{w:3});dolgu([[610,560],[640,560],[640,590],[610,590]],['#4a3322','#2a1c12'],{w:2});dolgu([[840,560],[870,560],[870,590],[840,590]],['#4a3322','#2a1c12'],{w:2});ctx.restore();\nconst s=w('satmıyordu');damga('MOBİLYA DEĞİL',740,420,eo(pr(u,s,s+.35)),{size:48});\ntabanGolge(740,592,130);\nconst q=w('neydi');txt('?',300,640,150,{c:K.lamba,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});\nparcacik('yaprak',{adet:14,a:.7});"
+  },
+  {
+   "narration": "Kurucusu Ingvar Kamprad 17 yaşındaydı ve İsveç'te bir çiftlikte yaşıyordu.",
+   "ifade": "anlatiyor",
+   "cizim": "const ev=(x,y,s)=>{golge(()=>dolgu([[x,y],[x+240*s,y],[x+240*s,y-120*s],[x,y-120*s]],['#c04a36','#8a2c20'],{w:2}));dolgu([[x-14*s,y-120*s],[x+120*s,y-210*s],[x+254*s,y-120*s]],['#5a4a44','#2a2220'],{w:2});dolgu([[x+20*s,y-90*s],[x+80*s,y-90*s],[x+80*s,y-45*s],[x+20*s,y-45*s]],['#fff8e6','#d8cfae'],{w:2});dolgu([[x+160*s,y],[x+205*s,y],[x+205*s,y-80*s],[x+160*s,y-80*s]],['#7a5a3a','#4a3322'],{w:2});ink(ln([x+50*s,y-90*s],[x+50*s,y-45*s],4),{w:2,c:'#8a7a5a'});ink(ln([x+20*s,y-67*s],[x+80*s,y-67*s],4),{w:2,c:'#8a7a5a'});};zemin('gok');kamera(1.12-.06*eo(pr(u,0,5)));\nctx.fillStyle=grad(0,480,0,700,['#6f9a4a','#3f622d']);ctx.fillRect(0,480,W,220);\nev(520,520,1.3);\nconst p=eo(pr(u,w('Kurucusu'),w('Kurucusu')+.6));ctx.save();ctx.globalAlpha=p;golge(()=>{dolgu([[250,610],[330,610],[340,470],[240,470]],['#3f6fa8','#274870'],{w:3});ink(ell(290,430,38,42,16),{close:true,fill:'#f0cfa8',w:4,seed:3});dolgu([[250,428],[290,380],[332,428],[290,410]],['#7a5a2a','#4a3318'],{w:3});});ctx.restore();\nink(ln([245,500],[205,570+Math.sin(T*4)*8],6),{w:12,c:'#3f6fa8',pp:p});ink(ln([335,500],[375,560-Math.sin(T*4)*8],6),{w:12,c:'#3f6fa8',pp:p});\ntabanGolge(290,614,60);\nconst k=w('17');sayac(17,290,330,88,k,k+.8,{c:K.ak,a:eo(pr(u,k-.1,k+.3)),ek:' yaş'});\nconst sw=w('İsveç');kart(560,60,380,100,{a:eo(pr(u,sw,sw+.4)),c:'#2b5fd9'});if(u>sw){bayrak('se',580,75,.8);txt('İSVEÇ',810,128,44,{c:'#fff',w:900,a:eo(pr(u,sw,sw+.4))});}\netk('1943 · Småland',770,660,eo(pr(u,.2,.8)),{size:40});isik(500,0,500,{a:.3});parcacik('toz',{adet:18,a:.5});"
+  },
+  {
+   "narration": "Adı da baş harflerinden doğdu: Ingvar Kamprad, çiftliği Elmtaryd, köyü Agunnaryd.",
+   "ifade": "gururlu",
+   "cizim": "zemin('kagit');kamera(1+.04*eo(pr(u,0,5)));isik(500,30,520,{a:.35});\nconst L=[['I','Ingvar',130,'#2b5fd9'],['K','Kamprad',130,'#d9a82b'],['E','Elmtaryd',130,'#c04a36'],['A','Agunnaryd',130,'#3f8a4a']];\nL.forEach(([h,ad,_,renk],i)=>{const x=110+i*220,t0=w(ad)-.2,a=eo(pr(u,t0,t0+.5)),zy=(1-a)*-60;\n ctx.save();ctx.translate(0,zy);ctx.globalAlpha=a;golge(()=>dolgu([[x,150],[x+170,150],[x+170,360],[x,360]],[renk,'#222'],{w:4}));txt(h,x+85,325,190,{c:'#fff',w:900});\n kart(x-8,400,186,80,{a:1,c:renk});txt(ad,x+85,455,ad.length>8?29:34,{c:'#fff',w:700});ctx.restore();\n if(a>.9)parilti([[x,150],[x+170,150]],{w:6});});\nink(ln([110,560],[890,560],24),{w:5,c:K.ak,pp:eo(pr(u,w('baş'),w('Agunnaryd')))});\nconst rb=eo(pr(u,w('baş'),w('baş')+.6));ctx.save();ctx.globalAlpha=rb;golge(()=>{dolgu([[330,40],[670,40],[700,75],[670,110],[330,110],[300,75]],['#f4e9d2','#d8c8a0'],{w:3});});txt('MARKA ADI',500,92,44,{c:K.ak,w:900});ctx.restore();\ndolgu([[60,600],[140,600],[140,540],[60,540]],['#c04a36','#8a2c20'],{w:2});dolgu([[50,540],[100,495],[150,540]],['#5a4a44','#2a2220'],{w:2});dolgu([[860,600],[940,600],[940,540],[860,540]],['#8a9a6a','#5a6a3a'],{w:2});tabanGolge(500,600,420,18,.15);etk('baş harfler → marka adı',500,640,eo(pr(u,.4,1)),{size:42});\nparcacik('toz',{adet:16,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: kalem ve cüzdan gibi küçük eşyalar. Mobilya henüz yoktu.",
+   "ifade": "gulumsuyor",
+   "cizim": "zemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(160,30,560,{a:.5});\nconst k=eo(pr(u,w('kalem'),w('kalem')+.6)),c=eo(pr(u,w('cüzdan'),w('cüzdan')+.6)),e=eo(pr(u,w('eşyalar'),w('eşyalar')+.5));\nctx.save();ctx.translate(0,(1-k)*-80);ctx.globalAlpha=k;ctx.rotate(-.25);const kalem=[[200,420],[560,400],[600,420],[560,440],[200,440]];golge(()=>dolgu(kalem,['#f2c230','#b88a12'],{w:3}));dolgu([[560,400],[600,420],[560,440]],['#e8cfa0','#b89a68'],{w:2});dolgu([[585,413],[600,420],[585,427]],['#2a2a2a','#000'],{w:1});metal([[200,420],[225,420],[225,440],[200,440]],{w:10});ctx.restore();\nctx.save();ctx.globalAlpha=c;ctx.translate(0,(1-c)*60);golge(()=>dolgu([[580,470],[880,470],[880,640],[580,640]],['#7a4a2a','#4a2c18'],{w:4}));ink(ln([590,500],[870,500],10),{w:3,c:'#c8a060'});dolgu([[780,535],[880,535],[880,585],[780,585]],['#6a3c20','#3a2010'],{w:3});ink(ell(830,560,10,10,10),{close:true,fill:'#d9b34a',w:2});ctx.restore();\nctx.save();ctx.globalAlpha=e;golge(()=>dolgu([[220,520],[440,520],[440,650],[220,650]],['#c8a878','#8a6a42'],{w:4}));dolgu([[240,540],[420,540],[420,630],[240,630]],['#e8f0f4','#a8c0cc'],{w:2});ink(ln([240,630],[330,570],8),{w:3,c:'#4a7a4a'});ctx.restore();\ntabanGolge(400,650,230);\nconst a=eo(pr(u,w('Doğru'),w('Doğru')+.3));kart(180,40,640,100,{fill:'rgba(20,40,20,.92)',c:'#3fd16a',lw:6,a});txt('A · KALEM VE CÜZDAN',500,105,44,{c:'#fff',w:900,a});\nif(k>.9)parilti([[200,420],[560,400]],{w:8});parcacik('kivilcim',{adet:10,a:.5});"
+  },
+  {
+   "narration": "Mobilya listeye ancak 1948'de girdi.",
+   "ifade": "anlatiyor",
+   "cizim": "zemin('belge');kamera(1+.04*eo(pr(u,0,4)));\ntxt('KATALOG',500,100,56,{c:'#3a2410',w:700});ink(ln([120,150],[880,150],20),{w:3,c:'#6b4a25',pp:eo(pr(u,0,.7))});\nink(ln([160,400],[840,400],24),{w:5,c:K.ak,pp:eo(pr(u,0,1.2))});\nconst y=w('1948');for(const [x,yl] of [[220,'1943'],[780,'1948']]){ctx.save();ctx.beginPath();ctx.arc(x,400,16,0,7);ctx.fillStyle=K.ak;ctx.fill();ctx.restore();txt(yl,x,350,64,{c:'#6b4a25',a:eo(pr(u,.3,.8))});}\nsayac(1948,780,300,0,y,y+.8,{a:0});\nctx.save();ctx.translate(0,(1-eo(pr(u,w('Mobilya'),w('Mobilya')+.7)))*-120);ctx.globalAlpha=eo(pr(u,w('Mobilya'),w('Mobilya')+.5));\ngolge(()=>{dolgu([[700,560],[880,560],[880,530],[700,530]],['#a87a52','#6e4a30'],{w:3});dolgu([[700,530],[720,430],[740,430],[740,530]],['#a87a52','#6e4a30'],{w:3});dolgu([[710,560],[730,560],[730,620],[710,620]],['#6e4a30','#3e2818'],{w:2});dolgu([[850,560],[870,560],[870,620],[850,620]],['#6e4a30','#3e2818'],{w:2});});ctx.restore();\ndolgu([[200,520],[330,520],[330,480],[200,480]],['#e8d8a8','#b89a58'],{w:3,a:.9});ink(ln([210,500],[320,500],6),{w:3,c:'#8a6a38'});tabanGolge(790,622,110);\netk('kalem · cüzdan · çerçeve',270,600,eo(pr(u,.6,1.2)),{size:36});etk('ilk mobilya',790,660,eo(pr(u,w('Mobilya')+.4,w('Mobilya')+.9)),{size:40});parcacik('toz',{adet:12,a:.4});"
+  },
+  {
+   "narration": "Demek ki IKEA, mobilya satmayan bir markayla yola çıktı. Kaçırmamak için abone olun, takip edin.",
+   "ifade": "gulumsuyor",
+   "cizim": "zemin('masa');isik(500,40,560,{a:.45});const ik=w('IKEA');txt('?',500,420,260,{c:K.ak,a:eo(pr(u,ik,ik+.4))*(.6+.4*Math.sin(T*4))});"
+  }
+ ]
+}

@@ -1,0 +1,1201 @@
+{
+ "id": "2026-12-04_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "long",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "hiz": 1.12,
+ "publishAt": "2026-12-04T15:00:00.000Z",
+ "bolum": {
+  "no": 33,
+  "ad": "Mount & Blade"
+ },
+ "tanitim": [
+  "Ortaçağ efsanesi",
+  "Kimin eseri?",
+  "Uzun bekleyiş"
+ ],
+ "title": "Mount & Blade Neden Hâlâ Oynanıyor?",
+ "basliklar": [
+  "Mount & Blade Neden Hâlâ Oynanıyor?",
+  "Mount & Blade'i Hangi Ülke Yaptı?",
+  "Mount & Blade'in Devamı Neden Yıllar Aldı?"
+ ],
+ "titleAlt": "Mount & Blade'i Hangi Ülke Yaptı?",
+ "topic": "Mount & Blade'in hikâyesi: Ankara'daki küçük stüdyodan Bannerlord'a",
+ "description": "Mount & Blade bugün nasıl oynanır, neden yıllardır bu kadar sevilir? 2008'de çıkan ortaçağ oyununun, Warband'ın ve Bannerlord'un hikâyesi. Sence bu oyunu hangi ülke yaptı? Cevap videoda.\n\n#mountandblade #efsaneoyunlar #oyunhikayeleri",
+ "tags": [
+  "mount and blade",
+  "warband",
+  "bannerlord",
+  "taleworlds",
+  "efsane oyunlar",
+  "oyun hikayeleri"
+ ],
+ "thumbnailText": "ANKARA'DAN ÇIKTI",
+ "thumbnailTextAlt": "10 YIL BEKLEDİK",
+ "thumbnailTextAlt2": "KİM YAPTI?",
+ "kapak": {
+  "sahne": 0,
+  "sn": 2
+ },
+ "kapaklar": [
+  {
+   "sahne": 0,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 20,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 30,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "kilic-kaldir",
+     "ifade": "kizgin",
+     "esya": "kilic",
+     "olcek": 1.8
+    }
+   ]
+  }
+ ],
+ "paket": {
+  "merak": "Bu ortaçağ oyununu hangi ülkenin stüdyosu yaptı?",
+  "cevap": "Türkiye; Ankara'daki TaleWorlds",
+  "cevapSahne": 21,
+  "kapakAni": "1. sahne: kaleye bakan oyuncu ve dev ON YIL yazısı"
+ },
+ "soru": {
+  "metin": "Sence bu oyunu hangi ülke yaptı?",
+  "a": "Türkiye",
+  "b": "İsveç",
+  "dogru": "a"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "muzik": "oyun",
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Salı: bir efsane oyunun daha hikâyesi",
+  "soru": "Mount & Blade'de ilk hangi orduyu kurdun?"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mount_%26_Blade",
+   "not": "2008 çıkış, Calradia, yön tabanlı savaş, Warband 2010, mod topluluğu (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/TaleWorlds_Entertainment",
+   "not": "Ankara merkezli stüdyo, kurucular Armağan Yavuz ve İpek Yavuz (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mount_%26_Blade_II:_Bannerlord",
+   "not": "2012 civarı duyuru, 2020 erken erişim, 2022 1.0 sürümü, Steam (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "Why Is Mount & Blade Still Played?",
+   "description": "The story of Mount & Blade: the medieval sandbox from a small Ankara studio, Warband and the long wait for Bannerlord. Which country made it? Tell us in the comments.\n\n#mountandblade #gamehistory #gamestories"
+  }
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: en fazla 6 etiket",
+  "U1": "evet: bkz. senaryo",
+  "U3": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; emin olunmayanlar 'söylenir/kaynaklara göre' ile",
+  "O5": "evet: motor YZ beyanını açar",
+  "U2": "evet: başlıklar ≤50",
+  "U4": "evet: vaatle başlar",
+  "U9": "evet: oynatma listesi dolu"
+ },
+ "scenes": [
+  {
+   "mekan": "ortacag-kasaba-sabah",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir ortaçağ oyunu on yıl boyunca bırakılmadı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Elinde kılıç, altında at, önünde bir kale vardı ve hikâyeyi oyuncunun kendisi yazıyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sence bu oyunu hangi ülkenin stüdyosu yaptı? Türkiye mi, İsveç mi? Cevap videonun ikinci yarısında."
+    }
+   ],
+   "aciklama": "0-3 sn: kasabada sabah ışığı, bayrak dalgalanır. 3-7 sn: dev yazı ekranda kalır, oyuncu uzaktan kaleye bakar. 7-10 sn: kamera kaleye yaklaşır.",
+   "kisim": "Soğuk Açılış",
+   "buyukYazi": {
+    "ust": "ON YIL",
+    "alt": "bırakılmayan oyun"
+   },
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "sokak-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Gerçek hayatta bir oyun yapmak, çoğu zaman gece yarısı yanan tek bir ışıkla başlar."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kimi zaman bir sorun çıkar, kimi zaman bir fikir kısa sürede masaya yatırılır."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu oyunun hikâyesi de öyle başladı: sessiz bir odada, sabırlı bir ekiple."
+    }
+   ],
+   "aciklama": "0-4 sn: sokakta pencereden ışık sızar. 4-8 sn: oyuncu pencereye bakar. 8-12 sn: kamera pencereden içeri girer.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "kale",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Önce oyunun nasıl başladığına bakalım, çünkü ipuçları orada gizli."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kalbimiz yerinde kalsın, çünkü bu hikâyede hem tatlı sürprizler hem de uzun bekleyişler var."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu düşünür, iki yöne bakar. 4-8 sn: parmağıyla iki seçeneği gösterir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Hadi başa saralım ve işin mutfağına bakalım."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyunu bir şirket binası değil, küçük bir ekibin hayali doğurdu."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici bilgisayarın başına geçer. 4-8 sn: ekranda boş bir proje açılır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2000'li yıllarda küçük bir ekip büyük bir fikrin peşindeydi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre bütçe sınırlıydı; ama hayal büyüktü: ortaçağda geçen, savaşı gerçekten hissettiren bir oyun."
+    }
+   ],
+   "aciklama": "0-4 sn: gece stüdyosunda ekip beyaz tahtaya bakar. 4-8 sn: tasarımcı bir şema çizer. 8-12 sn: geliştirici başını sallar.",
+   "kisim": "Bir Fikir, Bir Motor",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Bir Fikir, Bir Motor"
+   },
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ekip hazır bir oyun motoru kullanmak yerine kendi motorunu yazmayı seçti."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu daha zordu ama oyunun her ayrıntısını kendi ellerinde tutmalarını sağlıyordu."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici klavyede hızlı yazar. 4-8 sn: ekranda satırlar akar. 8-12 sn: tasarımcı omzunun üstünden bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Fikir şuydu: Aynı oyunda hem atlı bir savaşçı, hem tüccar, hem de ordu kuran bir komutan olacaksın."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kahraman önceden yazılmış bir karakter değil, senin yarattığın biriydi."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici üç kısa poz gösterir: savaşçı, tüccar, komutan. 4-8 sn: tasarımcı başını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ortacag-kasaba-sabah",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kasabaya girdiğinde tezgâhlar kurulmuş, tüccarlar mal pazarlıyor, köylüler yolda ürün taşıyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu dünyada herkesin bir işi, herkesin bir çıkarı vardı ve sen bunların ortasındaydın."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu pazara yürür. 4-8 sn: tezgâhın önünde durup bakar. 8-12 sn: bir tüccarla anlaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "yuru",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Başlangıçta tek başına yola çıkarsın: elinde küçük bir kese, sırtında basit bir zırh."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sonra birkaç yoldaş toplarsın, onları eğitirsin ve zamanla küçük bir birlik ordu hâline gelir."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Her seçim oyunun akışını değiştirir; bu yüzden hiçbir iki hikâye birbirinin aynısı olmaz."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu kesesini sallar. 4-8 sn: yanına yoldaşlar gelir. 8-12 sn: grup yola çıkar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "yuru",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "kale",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Hikâye Calradia adlı hayali bir kıtada geçiyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Krallıklar birbiriyle savaşır, yollarda haydutlar dolaşır, köylüler ve kasabalar el değiştirirdi."
+    }
+   ],
+   "aciklama": "0-4 sn: harita yazısı belirir. 4-8 sn: iki ordu karşı karşıya gelir. 8-12 sn: yolda bir kervan geçer.",
+   "kalabalik": 0.5
+  },
+  {
+   "mekan": "maket-atolyesi-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Savaşlarda ise en özel yenilik vuruşun yönüydü."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kılıcı yukarıdan, sağdan ya da soldan sallayabiliyor, rakibinin kalkanına göre karar veriyordun."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu kılıcı yukarı kaldırır. 4-8 sn: sağa, sonra sola savurur. 8-12 sn: karşısındaki kalkanını kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "patron",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "blok",
+     "ifade": "saskin",
+     "esya": "kalkan"
+    }
+   ]
+  },
+  {
+   "mekan": "maket-atolyesi-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kuşatma savaşlarında kuleler yapılır, merdivenler dayanır, kapı kırılırdı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir kalenin duvarına tırmanmak ya da kapıyı yıkmak, oyunun en heyecan veren anlarındandı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ve her kuşatma, ekibin kendi motoruyla çizilmişti."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu maket kalenin önünde durur. 4-8 sn: merdiveni dayar. 8-12 sn: kapıyı iter.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "it",
+     "ifade": "kizgin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "At üstünde mızrakla koşarken hız ve ağırlık gerçekten hissediliyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Düşmanın arasından geçip atını çevirmek, oyunun en çok konuşulan anlarından biriydi."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu atla koşar gibi hızlanır. 4-8 sn: mızrağı öne uzatır. 8-12 sn: geri dönüp kolunu kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "saldir",
+     "ifade": "kizgin"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2008'de oyun sonunda çıktı: Mount and Blade."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Grafikleri o günün büyük yapımları kadar parlak değildi; ama oynayanlar bir şeyi hemen fark etti: kimse aynı hikâyeyi yaşamıyordu."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncular ekrana eğilir. 4-8 sn: ekranda ad yazısı belirir. 8-12 sn: oyuncu arkadaşına dönüp bir şey anlatır.",
+   "buyukYazi": {
+    "ust": "2008",
+    "alt": "Mount & Blade"
+   },
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ekip oyunu piyasaya çıkarırken büyük bir yayıncı desteğine sahip değildi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu yüzden her satış, ekibin sonraki adımı demekti; oyunun yaşaması topluluğun ilgisine bağlıydı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bunu bilen ekip, oyuncularla sürekli konuşuyor, yorumlarını dinliyordu."
+    }
+   ],
+   "aciklama": "0-4 sn: tasarımcı yorum listesini okur. 4-8 sn: geliştirici not alır. 8-12 sn: ikisi birlikte gülümser.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Reklam kampanyaları kısıtlıydı; oyun daha çok ağızdan ağıza yayıldı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Biri bir akşam kendi ordusunu kurmayı anlatıyor, öteki ertesi gün aynı oyunu açıyordu."
+    }
+   ],
+   "aciklama": "0-4 sn: iki oyuncu kapıda konuşur. 4-8 sn: biri gülümseyerek ekranı gösterir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Birkaç yıl içinde oyunun adı oyun fuarlarında ve forumlarda sık sık anılır oldu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncular savaş hikâyelerini yazıyor, kendi ordularının resimlerini paylaşıyor, yeni haritaları konuşuyordu."
+    }
+   ],
+   "aciklama": "0-4 sn: kalabalık toplanır. 4-8 sn: oyuncu elinde ekranı gösterir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 0.8
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunun en büyük gücü ise topluluktu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncular oyunun dosyalarını açıp yeni haritalar, yeni askerler ve tamamen yeni dönemler ekledi."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu bilgisayarda dosya açar. 4-8 sn: ekrana yeni bir harita gelir. 8-12 sn: başka bir oyuncu askerler ekler.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2010'da Warband adlı devam sürümü geldi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Çok oyunculu mod, onlarca oyuncunun aynı kalede kıyasıya savaşmasına izin veriyordu."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici ve tasarımcı el sıkışır. 4-8 sn: ekranda kalabalık bir sunucu belirir.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "sokak-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kısa sürede dünyanın dört yanında bu oyunu konuşan, mod yapan, forumlarda strateji tartışan binlerce kişi vardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Peki bu ekip aslında neredendi?"
+    }
+   ],
+   "aciklama": "0-4 sn: gece sokakta oyuncu telefona bakar. 4-8 sn: omzunun üstünde bir soru işareti belirir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "ortacag-kasaba-sabah",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: Türkiye. Oyunun arkasında Ankara'da kurulu TaleWorlds Entertainment var."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre stüdyoyu Armağan Yavuz ve İpek Yavuz adlı çift kurdu."
+    }
+   ],
+   "aciklama": "0-4 sn: dev yazı Ankara belirir, oyuncu zafer pozu verir. 4-8 sn: bayrak dalgalanır. 8-12 sn: kamera kaleye yaklaşır.",
+   "kisim": "Doğru Cevap: Türkiye",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "Doğru Cevap: Türkiye"
+   },
+   "buyukYazi": {
+    "ust": "ANKARA",
+    "alt": "doğru cevap: Türkiye"
+   },
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Türkiye'deki oyuncular için bu ayrı bir gurur kaynağıydı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Dünyanın birçok ülkesinde oynanan, ortaçağ türüne yeni bir soluk getiren bir oyun, kendi ülkelerinde yapılıyordu."
+    }
+   ],
+   "aciklama": "0-4 sn: kalabalık alkışlar. 4-8 sn: oyuncu elini kalbine koyar. 8-12 sn: kamera kalabalığı tarar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Türkiye'deki internet kafelerde ve evlerde oyuncular kale kuşatıp atlı baskın yaptı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Osmanlı temalı modları da dahil, birçok oyuncu oyunu kendi hayalindeki döneme taşımak istedi."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncular ekran başında. 4-8 sn: ekranda kale kuşatması görünür. 8-12 sn: biri heyecanla kalkar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yabancı oyun dünyasında Türk stüdyoların adı o dönem pek duyulmazdı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu oyun, yerli yapımların da dünya çapında ilgi görebileceğini gösteren örneklerden biri sayılır."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu ekran başında hayranlıkla bakar. 4-8 sn: başka bir oyuncu başparmak gösterir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu başarı beklentiyi de büyüttü."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ekip daha büyük, daha cilalı bir devam oyunu hazırlamaya başladı."
+    }
+   ],
+   "aciklama": "0-4 sn: tasarımcı yeni bir taslak asar. 4-8 sn: geliştirici sevinerek tahtaya yaklaşır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu devam oyununun adı Bannerlord'du."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "İlk duyuruların 2012 civarında yapıldığı söylenir ve oyuncular o günden beri sabırsızlıkla bekledi."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici afişi asar. 4-8 sn: oyuncular heyecanla izler.",
+   "kisim": "Uzun Bekleyiş",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "Uzun Bekleyiş"
+   },
+   "buyukYazi": {
+    "ust": "BANNERLORD",
+    "alt": "büyük devam"
+   },
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yıllar geçti, takvim sayfaları döküldü."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncular arada gelen küçük görüntülerle idare etti; her yeni video forumlarda günlerce konuşuldu."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu takvimden bir sayfa koparır. 4-8 sn: bir video izler, heyecanlanır. 8-12 sn: yine bekler.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "sokak-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bazen bekleyiş sabrı yoruyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yine de kimse oyunu unutmadı; çünkü eski oyun hâlâ oynanıyor ve modlanıyordu."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu sokakta yürür. 4-8 sn: telefonuna bakıp gülümser.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "yuru",
+     "ifade": "endiseli"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2020'de Bannerlord erken erişimle oyunculara açıldı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu, yıllık hayallerin gerçek bir oyuna dönüştüğü andı; ama oyun hâlâ bitmemişti."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici yeni sürümü yayınlar. 4-8 sn: ekranda 2020 yazısı belirir.",
+   "buyukYazi": {
+    "ust": "2020",
+    "alt": "erken erişim"
+   },
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu bekleyiş sırasında oyuncular boş durmadı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Eski oyunu yeniden oynayan, yeni modlar deneyen, tartışma videoları çekenler vardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Böylece oyun, yeni sürüm gelmeden bile yaşamaya devam etti."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu eski oyunu açar. 4-8 sn: arkadaşıyla modları kıyaslar. 8-12 sn: ikisi gülüşür.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Erken erişim, oyunun hatalarının ve eksiklerinin oyuncularla birlikte düzeltilmesi demekti."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bazı oyuncular sabırla destek verdi, bazıları ise daha çok içerik bekledi."
+    }
+   ],
+   "aciklama": "0-4 sn: tasarımcı hata listesine bakar. 4-8 sn: geliştirici düzeltir. 8-12 sn: oyuncu kararsız kalır.",
+   "kadraj": [
+    {
+     "id": "gelistirici-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2022'de Bannerlord'un 1.0 sürümü çıktı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Duyurudan tam sürüme geçen yaklaşık on yıl, oyun dünyasında uzun bir bekleyiş olarak anılır."
+    }
+   ],
+   "aciklama": "0-4 sn: kalabalık alkışlar. 4-8 sn: ekranda 2022 yazısı belirir.",
+   "buyukYazi": {
+    "ust": "2022",
+    "alt": "1.0 sürümü"
+   },
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "maket-atolyesi-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bannerlord'un yolu kolay olmadı; ama oyunun kalbi aynı kaldı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yine kendi ordunu kurup kasabalar fethedebiliyor, yine kendi hikâyeni yazabiliyordun."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu maket kasabasını inceler. 4-8 sn: küçük bir bayrak diker.",
+   "kisim": "Bugün",
+   "kart": {
+    "ust": "DÖRDÜNCÜ KISIM",
+    "alt": "Bugün"
+   },
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki bugün bu oyunları nasıl oynarsın?"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Mount and Blade serisi Steam gibi resmi mağazalarda satılıyor. Korsan indirme ya da yama dosyalarına gerek yok."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu mağaza ekranını açar. 4-8 sn: sepete ekler. 8-12 sn: başparmağını kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Modlar bu oyunları yıllardır yaşatıyor."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yeni dönemler, yeni haritalar, yeni savaşlar oyuncu topluluğunun elinden çıkmaya devam ediyor."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu mod listesini kaydırır. 4-8 sn: yeni bir harita yüklenir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "kale",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun neden hâlâ oynanıyor? Çünkü kimse aynı hikâyeyi iki kez yaşamıyor."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bugün bir köylüsün, yarın bir komutan; belki de bir kralın en güvendiği."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu üç farklı pozda belirir. 4-8 sn: kılıcı kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "kilic-kaldir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    }
+   ],
+   "kalabalik": 0.4
+  },
+  {
+   "mekan": "ortacag-kasaba-sabah",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Açılışta sorduğumuz sorunun cevabı buydu: Türkiye'den çıkan bir oyun, dünyayı yıllarca kaleler ve atlarla meşgul etti."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Küçük bir ekibin hayali, büyük bir topluluğun hikâyesine dönüştü."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu kasabaya bakar. 4-8 sn: kamera yavaşça geri çekilir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen bu oyunun hangi sürümüyle tanıştın? Yorumlara yaz."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yeni oyun hikâyelerini kaçırmamak için abone ol, takip et ve beğen; sırada başka bir efsane oyun var."
+    }
+   ],
+   "aciklama": "0-4 sn: kalabalık dağılır. 4-8 sn: oyuncu el sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 1
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-04_UCyLqvRzGPIsjgOvr7RUxycA_short1",
+ "channelId": "UCyLqvRzGPIsjgOvr7RUxycA",
+ "type": "short",
+ "format": "duell",
+ "publishAt": "2026-12-04T05:00:00.000Z",
+ "topic": "Zitronen",
+ "title": "Kein Land erntet mehr Zitronen als dieses 🍋",
+ "description": "46 Länder, echte Daten, nur eine Flagge kommt durch. Wer presst Europas meiste Zitronen aus?\n\n#flaggenduell #europa #länder #shorts",
+ "tags": ["flaggenduell", "europa", "länder vergleich", "zitronen", "landwirtschaft", "ranking", "länderduell"],
+ "duell": {
+  "topicId": "zitronen",
+  "why": ["Milde, sonnige Küstenregionen", "Lange Anbautradition"],
+  "script": {
+   "intro": "Über 1,7 Millionen Tonnen Zitronen! Aber von wem?",
+   "nodata": "33 Länder haben keine Daten und fliegen sofort raus!",
+   "rounds": "Italien schafft es nicht ins Finale, rund 490 Tausend Tonnen fehlen!",
+   "final": "Finale! Türkei gegen Spanien, wer ist der Zitronen-König?",
+   "winner": "Die Türkei gewinnt! Fast doppelt so viel wie Spanien, über 1,7 Millionen Tonnen!",
+   "why": "Der Grund? Milde, sonnige Küstenregionen und eine lange Anbautradition.",
+   "table": "Hättest du das getippt? Schreib es in die Kommentare, abonniere und like für das nächste Duell!"
+  }
+ },
+ "deney": {"id": "yayin-saati", "kol": "A"}
+}
