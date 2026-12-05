@@ -1,0 +1,10 @@
+﻿import fs from 'fs';
+import { sahneKur } from './src/tevhid60.mjs';
+const words = JSON.parse(fs.readFileSync('public/data/words.json', 'utf8'));
+const L = JSON.parse(fs.readFileSync('public/data/lines.json', 'utf8'));
+const { ops, sesler } = sahneKur(words, L.lines);
+const cues = [];
+for (const o of ops) if (['cizgi', 'tara', 'yazi'].includes(o.k) && !o.kalemsiz) cues.push({ t: +o.a.toFixed(3), type: 'kalem', dur: Math.max(0.15, +o.s.toFixed(3)), gain: o.k === 'tara' ? 0.7 : 1 });
+cues.push(...sesler);
+fs.writeFileSync('public/data/cues.json', JSON.stringify({ duration: L.duration, cues }));
+console.log('işlem', ops.length, 'efekt', cues.length, 'süre', L.duration);
