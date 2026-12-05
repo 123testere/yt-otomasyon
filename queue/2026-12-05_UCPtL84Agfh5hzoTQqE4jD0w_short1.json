@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-05_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "publishAt": "2026-12-05T15:00:00.000Z",
+ "rozet": "Eşyaların Hikâyesi",
+ "oynatmaListesi": "Evdeki Eşyaların Hikayesi",
+ "topic": "İlk diş fırçalarının kılı: Çin'de domuz kılı, 1938'de naylon",
+ "title": "İlk Diş Fırçasının Kılı Neydi?",
+ "description": "Eşyaların Hikayesi\nDiş fırçası bugün naylon kıllıdır; ilk fırçaların kılı ise Çin'de yaklaşık 1498'de domuz kılıydı, naylon kıl 1938'de geldi.\n\nKaynaklar: Wikipedia (Toothbrush)\n\n#dişfırçası #eşyalarınhikayesi #icat",
+ "tags": [
+  "diş fırçası",
+  "diş fırçası tarihi",
+  "domuz kılı",
+  "naylon",
+  "eşyaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "İlk diş fırçasının",
+  "kılı neydi?"
+ ],
+ "soru": {
+  "metin": "İlk fırça kılı neydi?",
+  "a": "Domuz kılı",
+  "b": "Naylon",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin çekmecenizde kaç diş fırçası var?",
+  "alt": "Yorumlara yazın"
+ },
+ "ilgiliVideo": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "paket": {
+  "merak": "İlk diş fırçasının kılı neydi?",
+  "cevap": "Domuz kılı; naylon kıl 1938",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: modern fırça, NAYLON ve DOMUZ KILI kartları, soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Toothbrush",
+   "not": "yaklaşık 1498 Çin domuz kılı fırça; 1938 naylon kıl DuPont (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "What Were the First Toothbrush Bristles?",
+   "description": "Story of Everyday Things\nToday's toothbrush has nylon bristles; the first ones, made in China around 1498, used hog hair. Nylon arrived in 1938.\n\n#toothbrush #history"
+  }
+ },
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "format": "cizim",
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar 'söylenir' diye geçti"
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "A"
+ },
+ "scenes": [
+  {
+   "narration": "Diş fırçasının ilk kılı neydi? Sence naylon mu, yoksa domuz kılı mı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const FIR=(x,y,s,a,renk,kil,p)=>{const P=(px,py)=>{const dx=px*s,dy=py*s;return [x+dx*Math.cos(a)-dy*Math.sin(a),y+dx*Math.sin(a)+dy*Math.cos(a)];};\ngolge(()=>{dolgu([P(0,-14),P(250,-14),P(250,14),P(0,14)],[renk[0],renk[1]],{w:3});dolgu([P(250,-12),P(345,-12),P(345,12),P(250,12)],[renk[0],renk[1]],{w:3});});\nink(ln(P(20,0),P(220,0),8),{w:2,c:'#ffffff55',pp:1,seed:5});\nconst n=Math.round(8*(p===undefined?1:p));for(let i=0;i<n;i++){ink(ln(P(258+i*10.5,-12),P(258+i*10.5,-44),4),{w:5,c:kil,seed:20+i});}};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(150,30,560,{a:.5});\nconst b=eo(pr(u,0,.6));ctx.save();ctx.globalAlpha=b;FIR(300,400,1.5,-.2+Math.sin(T*1.5)*.04,['#6fb7e8','#2f78b0'],'#ffffff');ctx.restore();\ntabanGolge(520,520,260);\nconst n=w('naylon'),d=w('domuz');\nkart(60,60,360,110,{a:eo(pr(u,n,n+.4)),c:'#2b5fd9'});txt('NAYLON',240,132,48,{c:'#fff',w:900,a:eo(pr(u,n,n+.4))});\nkart(580,60,360,110,{a:eo(pr(u,d,d+.4)),c:'#8a4a2a'});txt('DOMUZ KILI',760,132,44,{c:'#fff',w:900,a:eo(pr(u,d,d+.4))});\nconst q=w('Cevap');txt('?',820,520,200,{c:K.ak,a:eo(pr(u,.3,.7))*(.6+.4*Math.sin(T*5))});\ndolgu([[60,600],[210,600],[210,520],[60,520]],['#e8f0f4','#a8c0cc'],{w:3});ink(ln([70,545],[200,545],6),{w:3,c:'#6a8a9a'});parcacik('toz',{adet:12,a:.4});"
+  },
+  {
+   "narration": "Yaklaşık 1498'de Çin'de bambu sapa domuz kılı bağlanmış bir fırça yapıldığı söylenir.",
+   "ifade": "anlatiyor",
+   "cizim": "const FIR=(x,y,s,a,renk,kil,p)=>{const P=(px,py)=>{const dx=px*s,dy=py*s;return [x+dx*Math.cos(a)-dy*Math.sin(a),y+dx*Math.sin(a)+dy*Math.cos(a)];};\ngolge(()=>{dolgu([P(0,-14),P(250,-14),P(250,14),P(0,14)],[renk[0],renk[1]],{w:3});dolgu([P(250,-12),P(345,-12),P(345,12),P(250,12)],[renk[0],renk[1]],{w:3});});\nink(ln(P(20,0),P(220,0),8),{w:2,c:'#ffffff55',pp:1,seed:5});\nconst n=Math.round(8*(p===undefined?1:p));for(let i=0;i<n;i++){ink(ln(P(258+i*10.5,-12),P(258+i*10.5,-44),4),{w:5,c:kil,seed:20+i});}};\nzemin('belge');kamera(1+.04*eo(pr(u,0,5)));\ntxt('ÇİN',500,100,60,{c:'#3a2410',w:700});ink(ln([120,140],[880,140],20),{w:3,c:'#6b4a25',pp:eo(pr(u,0,.7))});\nconst y=w('1498');sayac(1498,500,250,90,y-.6,y+.8,{c:K.ak});\nbayrak('cn',60,170,.9);\nconst bs=w('bambu');const t1=eo(pr(u,bs,bs+.7));ctx.save();ctx.globalAlpha=t1;\nfor(let i=0;i<5;i++){dolgu([[220+i*12,520],[560+i*12,505],[560+i*12,535],[220+i*12,550]].map(([a,b])=>[a,b-i*0]),['#d9c27a','#a88c3a'],{w:2});}\nfor(let j=0;j<4;j++)ink(ln([300+j*70,508],[300+j*70,542],3),{w:4,c:'#7a6226',seed:60+j});ctx.restore();\nconst dz=w('domuz');const t2=eo(pr(u,dz,dz+.6));ctx.save();ctx.globalAlpha=t2;dolgu([[560,505],[690,500],[690,540],[560,535]],['#e8dcc0','#b8a888'],{w:2});for(let i=0;i<9;i++)ink(ln([568+i*13,505],[565+i*13,452-Math.sin(T*3+i)*3],3),{w:5,c:'#3a2a20',seed:70+i});ctx.restore();\ntabanGolge(450,552,260);cizgiEtiket('domuz kılı',[640,470],[760,380],eo(pr(u,dz+.3,dz+.9)),{});etk('bambu sap',320,610,eo(pr(u,bs+.3,bs+.9)),{size:40});parcacik('toz',{adet:14,a:.4});"
+  },
+  {
+   "narration": "Doğal kıllar nemli kalır, çabuk yıpranırdı; o yüzden fırçalar sık sık yenilenirdi, derler.",
+   "ifade": "dusunceli",
+   "cizim": "const FIR=(x,y,s,a,renk,kil,p)=>{const P=(px,py)=>{const dx=px*s,dy=py*s;return [x+dx*Math.cos(a)-dy*Math.sin(a),y+dx*Math.sin(a)+dy*Math.cos(a)];};\ngolge(()=>{dolgu([P(0,-14),P(250,-14),P(250,14),P(0,14)],[renk[0],renk[1]],{w:3});dolgu([P(250,-12),P(345,-12),P(345,12),P(250,12)],[renk[0],renk[1]],{w:3});});\nink(ln(P(20,0),P(220,0),8),{w:2,c:'#ffffff55',pp:1,seed:5});\nconst n=Math.round(8*(p===undefined?1:p));for(let i=0;i<n;i++){ink(ln(P(258+i*10.5,-12),P(258+i*10.5,-44),4),{w:5,c:kil,seed:20+i});}};\nzemin('atolye');kamera(1.08-.04*eo(pr(u,0,5)));isik(500,40,520,{a:.4});\nink(ln([120,150],[880,150],20),{w:6,c:'#5a4a3a',pp:eo(pr(u,0,.6))});\nfor(let i=0;i<4;i++){const e=eo(pr(u,.2+i*.25,.8+i*.25));ctx.save();ctx.globalAlpha=e;FIR(210+i*190,160,1.0,1.45+Math.sin(T*1.5+i)*.03,['#c8b078','#8a7440'],'#4a3a2a',e);ctx.restore();ink(ln([210+i*190,150],[210+i*190,170],3),{w:3,c:'#5a4a3a'});}\nconst n=w('nemli');ctx.save();ctx.globalAlpha=eo(pr(u,n,n+.5));for(let i=0;i<6;i++){const yy=420+((T*80+i*45)%140);ctx.beginPath();ctx.ellipse(250+i*100,yy,9,14,0,0,7);ctx.fillStyle='#7ab8e8';ctx.fill();}ctx.restore();\nconst y=w('yıpranırdı');ink(ln([300,610],[700,590],12),{w:7,c:K.bordo,seed:90,pp:eo(pr(u,y,y+.6))});damga('YIPRANIR',500,520,eo(pr(u,y,y+.4)),{size:56});\ndolgu([[100,560],[260,560],[260,650],[100,650]],['#c8a878','#8a6a42'],{w:4});tabanGolge(180,650,100);parcacik('kabarcik',{adet:12,a:.5});"
+  },
+  {
+   "narration": "Doğru cevap: domuz kılı. Naylon kıllı fırça ancak 1938'de, ABD'de DuPont firmasıyla geldi.",
+   "ifade": "gulumsuyor",
+   "cizim": "const FIR=(x,y,s,a,renk,kil,p)=>{const P=(px,py)=>{const dx=px*s,dy=py*s;return [x+dx*Math.cos(a)-dy*Math.sin(a),y+dx*Math.sin(a)+dy*Math.cos(a)];};\ngolge(()=>{dolgu([P(0,-14),P(250,-14),P(250,14),P(0,14)],[renk[0],renk[1]],{w:3});dolgu([P(250,-12),P(345,-12),P(345,12),P(250,12)],[renk[0],renk[1]],{w:3});});\nink(ln(P(20,0),P(220,0),8),{w:2,c:'#ffffff55',pp:1,seed:5});\nconst n=Math.round(8*(p===undefined?1:p));for(let i=0;i<n;i++){ink(ln(P(258+i*10.5,-12),P(258+i*10.5,-44),4),{w:5,c:kil,seed:20+i});}};\nzemin('belge');kamera(1+.05*eo(pr(u,0,6)));isik(160,30,520,{a:.4});\nconst a=eo(pr(u,w('Doğru'),w('Doğru')+.3));kart(180,40,640,100,{fill:'rgba(20,40,20,.92)',c:'#3fd16a',lw:6,a});txt('A · DOMUZ KILI',500,105,46,{c:'#fff',w:900,a});\nconst y=w('1938');sayac(1938,500,260,92,y-.7,y+.8,{c:K.ak});\nbayrak('us',70,190,.9);\nconst nz=w('Naylon');const e=eo(pr(u,nz,nz+.7));ctx.save();ctx.globalAlpha=e;FIR(300,480,1.6,-.12,['#6fb7e8','#2f78b0'],'#ffffff');ctx.restore();tabanGolge(560,540,260);\nkart(560,570,380,90,{a:eo(pr(u,w('DuPont'),w('DuPont')+.4)),c:'#3a5a8a'});txt('DuPont · ABD',750,630,40,{c:'#fff',w:700,a:eo(pr(u,w('DuPont'),w('DuPont')+.4))});\nparilti([[300,480],[620,455]],{w:6});parcacik('kivilcim',{adet:10,a:.5});"
+  },
+  {
+   "narration": "Yani her sabah elinize aldığınız fırça, bir zamanlar hayvan kılıydı.",
+   "ifade": "merakli",
+   "cizim": "const FIR=(x,y,s,a,renk,kil,p)=>{const P=(px,py)=>{const dx=px*s,dy=py*s;return [x+dx*Math.cos(a)-dy*Math.sin(a),y+dx*Math.sin(a)+dy*Math.cos(a)];};\ngolge(()=>{dolgu([P(0,-14),P(250,-14),P(250,14),P(0,14)],[renk[0],renk[1]],{w:3});dolgu([P(250,-12),P(345,-12),P(345,12),P(250,12)],[renk[0],renk[1]],{w:3});});\nink(ln(P(20,0),P(220,0),8),{w:2,c:'#ffffff55',pp:1,seed:5});\nconst n=Math.round(8*(p===undefined?1:p));for(let i=0;i<n;i++){ink(ln(P(258+i*10.5,-12),P(258+i*10.5,-44),4),{w:5,c:kil,seed:20+i});}};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,20,540,{a:.5});\nconst h1=eo(pr(u,w('sabah'),w('sabah')+.6));\ndolgu([[620,330],[860,330],[860,620],[620,620]],['#e8f0f4','#a8c0cc'],{w:4});ink(ln([620,380],[860,380],8),{w:3,c:'#7a9aaa'});\nctx.save();ctx.globalAlpha=eo(pr(u,0,.5));FIR(160,520,1.1,-.6,['#c8b078','#8a7440'],'#3a2a20');ctx.restore();\nconst t=w('hayvan');ctx.save();ctx.globalAlpha=eo(pr(u,w('elinize'),w('elinize')+.5));FIR(700,470,1.1,-1.15,['#6fb7e8','#2f78b0'],'#ffffff');ctx.restore();\nok([260,450],[520,350],{c:K.ak,w:7,seed:92,pp:eo(pr(u,w('bir'),w('bir')+.8))});\netk('eskiden',200,640,eo(pr(u,.4,1)),{size:42});etk('bugün',740,660,eo(pr(u,w('elinize'),w('elinize')+.6)),{size:42});\ntxt('1498 → 1938',500,150,70,{c:K.ak,a:eo(pr(u,t,t+.5))});dolgu([[80,600],[420,600],[420,640],[80,640]],['#c8a878','#8a6a42'],{w:3});kart(60,40,300,90,{a:eo(pr(u,.3,.8)),c:'#8a4a2a'});tabanGolge(240,580,200);parcacik('toz',{adet:12,a:.4});"
+  },
+  {
+   "narration": "Tamamı ilgili videoda; kaçırmamak için abone olun, takip edin.",
+   "ifade": "gulumsuyor",
+   "cizim": "zemin('masa');isik(500,40,560,{a:.45});const ik=w('Tamamı');txt('?',500,420,260,{c:K.ak,a:eo(pr(u,ik,ik+.4))*(.6+.4*Math.sin(T*4))});"
+  }
+ ]
+}

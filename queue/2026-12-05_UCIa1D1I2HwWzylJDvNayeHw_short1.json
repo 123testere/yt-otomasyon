@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-05_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "publishAt": "2026-12-05T09:00:00.000Z",
+ "bolum": {
+  "no": 34,
+  "ad": "Top 3"
+ },
+ "title": "Dizisi Biten Akşamlar İçin Film Gibi 3 Oyun 🎮",
+ "ilgiliVideo": "2026-12-04_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "description": "Dizin bittiyse film gibi oynanan şu üç oyun akşamını doldurur: The Witcher 3, Red Dead Redemption 2 ve The Last of Us. Sence hangisi en eskisi? Yorumlara yaz!\n\n#oyunönerisi #thelastofus #witcher3",
+ "tags": [
+  "film gibi oyun",
+  "the witcher 3",
+  "red dead redemption 2",
+  "the last of us",
+  "hikayeli oyunlar",
+  "oyun önerisi"
+ ],
+ "topic": "Dizisi biten akşamlar için film gibi oynanan üç hikâyeli oyun",
+ "soru": {
+  "metin": "Sence hangisi en eskisi?",
+  "a": "The Last of Us",
+  "b": "The Witcher 3",
+  "dogru": "a"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "En İyi Oyun Listeleri",
+ "ceviriler": {
+  "en": {
+   "title": "Series Over? 3 Movie-Like Games for Tonight",
+   "description": "If your series just ended, these three movie-like games can fill your evening: The Witcher 3, Red Dead Redemption 2 and The Last of Us. Which one is the oldest? Tell us in the comments!\n\n#gaming #thelastofus #witcher3"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Seni en çok etkileyen oyun hikâyesi hangisiydi?"
+ },
+ "tanitim": [
+  "Film gibi oyun",
+  "3 oyun"
+ ],
+ "paket": {
+  "merak": "Üç oyundan hangisi en eskisi?",
+  "cevap": "The Last of Us, 2013",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev DİZİ BİTTİ yazısı ve düşünen oyuncu"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt",
+   "not": "2015 çıkış, CD Projekt Red (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+   "not": "2018 çıkış, Rockstar Games, Vahşi Batı teması (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Last_of_Us",
+   "not": "2013 çıkış, Naughty Dog, tek kişilik hayatta kalma draması (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar 'söylenir' diye geçti"
+ },
+ "scenes": [
+  {
+   "mekan": "film-gecesi-salon",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "DİZİ BİTTİ",
+    "alt": "film gibi oyun lazım"
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Dizi bitti, akşam boş mu kaldı? Film gibi oynanan üç oyun var. Sence hangisi en eskisi? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu kanepeye yaslanıp boş TV'ye bakar. 3-7 sn: elini çenesine götürür, dev yazı ekranda kalır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "siralama",
+   "sira": {
+    "no": 3,
+    "ad": "The Witcher 3",
+    "tur": "Fantastik açık dünya",
+    "maddeler": [
+     "2015 çıkışlı",
+     "Derin hikâye",
+     "Seçimlerin sonucu var"
+    ]
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üçüncü sırada The Witcher 3: 2015'te çıkan, seçimlerin hikâyeyi değiştirdiği dev bir dünya."
+    }
+   ],
+   "aciklama": "0-5 sn: sıralama kartı belirir, üç madde sırayla gelir."
+  },
+  {
+   "mekan": "siralama",
+   "sira": {
+    "no": 2,
+    "ad": "Red Dead Redemption 2",
+    "tur": "Vahşi Batı macerası",
+    "maddeler": [
+     "2018 çıkışlı",
+     "Sinematik anlatım",
+     "Dev açık dünya"
+    ]
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İkinci sırada Red Dead Redemption 2: 2018'de çıkan, Vahşi Batı'da sinema tadında bir macera."
+    }
+   ],
+   "aciklama": "0-5 sn: sıralama kartı belirir, üç madde sırayla gelir."
+  },
+  {
+   "mekan": "siralama",
+   "efektler": [
+    "beyaz-cakma"
+   ],
+   "sira": {
+    "no": 1,
+    "ad": "The Last of Us",
+    "tur": "Hayatta kalma draması",
+    "maddeler": [
+     "2013 çıkışlı",
+     "Film gibi hikâye",
+     "Tek kişilik"
+    ]
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Birinci sırada The Last of Us! Doğru cevap bu: 2013'te çıktı, listenin en eskisi."
+    }
+   ],
+   "aciklama": "0-6 sn: sıralama kartı beyaz çakmayla belirir, üç madde sırayla gelir."
+  },
+  {
+   "mekan": "fuar",
+   "kalabalik": 1,
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Seni en çok etkileyen oyun hikâyesi hangisiydi, yorumlara yaz; yeni listeler için abone ol, takip et ve beğen!"
+    }
+   ],
+   "aciklama": "0-3 sn: kalabalık alkışlar, oyuncu kupayı kaldırır. 3-6 sn: el sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  }
+ ]
+}

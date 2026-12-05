@@ -1,0 +1,1419 @@
+{
+ "id": "2026-12-06_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "long",
+ "publishAt": "2026-12-06T15:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "kurgu": true,
+ "bolum": {
+  "no": 11,
+  "ad": "Zehir"
+ },
+ "tanitim": [
+  "Zindana giden tepsi",
+  "İki yarım bilezik",
+  "Dökülmeyen şişe"
+ ],
+ "title": "Su Şişeyi Yemeğe Neden Katmadı?",
+ "titleAlt": "Su Yemeğe Ne Katmadı? Zindanda Birleşen Yarım Bilezik",
+ "basliklar": [
+  "Su Şişeyi Yemeğe Neden Katmadı?",
+  "İki Yarım Bilezik Zindanda Birleşti | Zincirli 11",
+  "Sungur'un Şişesi Zindana Girdi | Zincirli 11"
+ ],
+ "description": "Su, Sungur'un verdiği şişeyle zindana yemek götürür ama içindekini yemeğe katmaz. Neden? İki yarım bileziğin birleştiği gece, Zincirli 11. bölümde (kurgu animasyon dizi).\nSence Su şişeyi neden dökmedi? Yorumlara yaz.\n\n#zincirli #animasyon #dizi",
+ "tags": [
+  "zincirli",
+  "animasyon dizi",
+  "çöp adam animasyon",
+  "gladyatör hikayesi",
+  "su ve arın",
+  "bölüm bölüm"
+ ],
+ "topic": "Su zindana şişeyle yemek getirir, iki yarım bilezik birleşir",
+ "thumbnailText": "ŞİŞEDE NE VAR?",
+ "thumbnailTextAlt": "YARIM BİLEZİK",
+ "thumbnailTextAlt2": "KATMADI",
+ "kapak": {
+  "sahne": 24,
+  "sn": 1.5
+ },
+ "kapaklar": [
+  {
+   "sahne": 24,
+   "sn": 1.5,
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.82,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor",
+     "olcek": 1.8
+    },
+    {
+     "id": "su-genc",
+     "x": 0.6,
+     "yon": 1,
+     "poz": "korku",
+     "ifade": "korkmus",
+     "esya": "sise",
+     "olcek": 1.7
+    }
+   ]
+  },
+  {
+   "sahne": 10,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "goster",
+     "ifade": "uzgun",
+     "olcek": 1.8
+    },
+    {
+     "id": "arin",
+     "x": 0.6,
+     "yon": 1,
+     "poz": "goster",
+     "ifade": "saskin",
+     "olcek": 1.7,
+     "takilar": [
+      "kelepce",
+      "yarim-bilezik"
+     ]
+    }
+   ]
+  },
+  {
+   "sahne": 14,
+   "sn": 1.5,
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.82,
+     "yon": -1,
+     "poz": "tut",
+     "ifade": "korkmus",
+     "esya": "sise",
+     "olcek": 1.8
+    },
+    {
+     "id": "arin",
+     "x": 0.6,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "olcek": 1.7
+    }
+   ]
+  }
+ ],
+ "paket": {
+  "merak": "Su, Sungur'un verdiği şişeyi yemeğe neden katmadı?",
+  "cevap": "Karşısındaki mahkûm onun abisiydi",
+  "cevapSahne": 18,
+  "kapakAni": "Sungur'un gülümsemesi ve Su'nun elindeki şişe"
+ },
+ "soru": {
+  "metin": "Su şişeyi neden katmadı?",
+  "a": "Korktu",
+  "b": "O, abisiydi",
+  "dogru": "b"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "muzik": "gizemli",
+ "muzikSeviye": 0.1,
+ "kapanis": {
+  "baslik": "DEVAMI",
+  "sonraki": "Bölüm 12: Pazarlık — Sungur ne duydu?",
+  "soru": "Sence Sungur ne yapacak?"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Why Didn't Su Put the Bottle in the Food?",
+   "description": "Su carries a bottle from Sungur and a tray of food to the dungeon, but she never adds it. Why? The night two half bracelets join, in Chained episode 11. (Fictional animated series)\nWhy do you think she did not pour it? Tell us in the comments.\n\n#chained #animation #series"
+  }
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "U1": "evet: bkz. senaryo",
+  "U2": "evet: bkz. senaryo",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil"
+ },
+ "scenes": [
+  {
+   "mekan": "zindan",
+   "kisim": "Soğuk Açılış",
+   "buyukYazi": {
+    "ust": "ŞİŞEDE NE VAR?",
+    "alt": "bu gece zindanda"
+   },
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "muzik": "gizemli",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şişeyi yemeğe katsaydı, hepimiz biterdik."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Katmadı. Sence neden? Korktuğu için mi, yoksa karşısında abisini gördüğü için mi?",
+     "once": 0.3
+    }
+   ],
+   "aciklama": "0-3 sn: Su tepsiyle kapıdan girer, beline bağlı şişe sallanır. 3-6 sn: Arın yerinden doğrulur. 6-9 sn: Su şişeye bakıp yutkunur.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "tut",
+     "ifade": "korkmus",
+     "esya": "tepsi",
+     "hareket": {
+      "x0": 1.05,
+      "x1": 0.7,
+      "sure": 2
+     }
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "sise",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üç gün önce arenada kralın karşısında diz çökmüş, dilek hakkımı kullanmıştım."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kral gülümsedi, Sungur ise bana bakmadı bile. Sungur'un bakmadığı yerde her zaman bir plan olurdu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kalabalık adımı haykırırken bir şampiyon olarak değil, zincirli bir adam olarak ayaktaydım."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ben de o gün şampiyonun yemeğinin neden o kadar geç geleceğini sorgulamamıştım bile."
+    }
+   ],
+   "aciklama": "0-3 sn: Arın kumda dimdik durur, kalabalık alkışlar. 3-7 sn: kral locadan elini kaldırır. 7-11 sn: Sungur başını çevirip gölgeye çekilir.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "kule-ic",
+   "kisim": "Sungur'un Şişesi",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Sungur'un Şişesi"
+   },
+   "yakinPlan": [
+    {
+     "id": "sungur",
+     "hedef": "el",
+     "satir": 1,
+     "sn": 0.2,
+     "sure": 2.5,
+     "zoom": 3.2
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir önceki akşam Sungur kız kardeşime bir şişe uzatmıştı."
+    },
+    {
+     "kim": "sungur",
+     "metin": "Şampiyonun yemeğine kat. Tek damla yeter.",
+     "ifade": "supheli"
+    },
+    {
+     "kim": "su-genc",
+     "metin": "Efendim, bu ne için?",
+     "ifade": "korkmus"
+    },
+    {
+     "kim": "sungur",
+     "metin": "Soru sorma. Kat.",
+     "once": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kapının ardında çıt çıkmadı; yalnızca kendi nefesini duydu ve titreyen elini yumruk yaptı."
+    }
+   ],
+   "aciklama": "0-3 sn: Sungur cebinden şişeyi çıkarır. 3-7 sn: Su'ya uzatır, Su geri çekilir. 7-11 sn: Sungur elini sıkıca kapatır.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "korkmus"
+    },
+    {
+     "id": "sungur",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "supheli",
+     "esya": "sise"
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "su-damlasi",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "mekan": "mahzen",
+   "yakinPlan": [
+    {
+     "id": "su-genc",
+     "hedef": "el",
+     "satir": 0,
+     "sn": 0.8,
+     "sure": 2.5,
+     "zoom": 3.4
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Mutfağın karanlık koridorunda şişenin kapağını araladı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Keskin, ağır bir koku burnunu yaktı."
+    },
+    {
+     "kim": "su-genc",
+     "metin": "Bu iyilik için verilmemiş.",
+     "ifade": "korkmus"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "On beş yıl susmayı öğrenmişti. Ama abisinin tabağına bilmediği bir şey katmayı hiç öğrenmedi."
+    }
+   ],
+   "aciklama": "0-3 sn: Su duvara yaslanıp kapağı açar. 3-6 sn: yüzünü buruşturup uzaklaştırır. 6-10 sn: şişeyi göğsüne bastırır.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "tut",
+     "ifade": "korkmus",
+     "esya": "sise"
+    }
+   ]
+  },
+  {
+   "mekan": "ev-ic",
+   "kisim": "Yarımlar",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "Yarımlar"
+   },
+   "yakinPlan": [
+    {
+     "x": 0.55,
+     "hedef": "el",
+     "satir": 1,
+     "sn": 0.3,
+     "sure": 2.5,
+     "zoom": 3
+    }
+   ],
+   "anilan": {
+    "bilezik": "zindanda değil; Arın çocukluk anısını anlatıyor"
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Babam demirciydi. Bir akşam bakır bileziği örsün üstüne koydu."
+    },
+    {
+     "kim": "demir",
+     "metin": "Birini sana, birini Su'ya veriyorum. Ayrılsanız da bulursunuz birbirinizi.",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "O akşam çekicin sesini hâlâ duyarım."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Aç karnımız sabrımızı da yemişti; ama saraydaki sessizlik her zamankinden daha tuhaftı."
+    }
+   ],
+   "aciklama": "0-3 sn: Demir bileziği örse koyar. 3-6 sn: çekici indirir, bilezik ikiye ayrılır. 6-10 sn: iki çocuğa birer yarım uzatır.",
+   "kadraj": [
+    {
+     "id": "demir",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "it",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "arin-cocuk",
+     "x": 0.25,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "su",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ev-ic",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sarayın mutfağından zindana giden yol uzundu, her köşede bir muhafız vardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Su tepsiyi iki eliyle tuttu, çünkü Sungur'un gözü o gece her kapının ardındaydı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Şişe belinde bir taş gibi ağırlaştı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Su taşıyan kızın yürüyüşünü tanımıştım bile, ama adımı ağzıma alamadım."
+    }
+   ],
+   "aciklama": "0-3 sn: Su dar koridorda yürür, tepsiyi dengeler. 3-6 sn: bir muhafızın yanından geçerken nefesini tutar. 6-10 sn: şişeyi eliyle yoklar.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "tut",
+     "ifade": "korkmus",
+     "esya": "tepsi",
+     "hareket": {
+      "x0": -0.1,
+      "x1": 0.5,
+      "sure": 4
+     }
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "sise",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "O gece zindan kapısında iki muhafız nöbet tutuyordu."
+    },
+    {
+     "kim": "muhafiz",
+     "metin": "Şampiyonun yemeği mi? Çabuk ol.",
+     "ifade": "supheli"
+    },
+    {
+     "kim": "su-genc",
+     "metin": "Efendim, yalnızca tepsi.",
+     "ifade": "korkmus"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Uzun koridorların soğuk taşı ayaklarının altında ses çıkarmasın diye ucuna basarak yürüyordu."
+    }
+   ],
+   "aciklama": "0-3 sn: iki muhafız kapının önünde dikilir. 3-6 sn: Su tepsiyle gelir, durur. 6-9 sn: muhafızlar yana çekilir.",
+   "kadraj": [
+    {
+     "id": "muhafiz",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.42,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": "kilic"
+    },
+    {
+     "id": "su-genc",
+     "x": 0.78,
+     "yon": -1,
+     "poz": "tut",
+     "ifade": "korkmus",
+     "esya": "tepsi",
+     "hareket": {
+      "x0": 1.1,
+      "x1": 0.78,
+      "sure": 2
+     }
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "kisim": "Zindan Kapısı",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "Zindan Kapısı"
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Aynı saatlerde zindanda ben ve Kargan karnımız aç, uykusuz bekliyorduk."
+    },
+    {
+     "kim": "kargan",
+     "metin": "Toros olsaydı ne derdi sence?",
+     "ifade": "dusunceli"
+    },
+    {
+     "kim": "arin",
+     "metin": "Son kez kalkıp kalkmadığına bakar, derdi.",
+     "ifade": "dusunceli"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Hocamın hücresi hâlâ bomboştu. Boşluğu sesi doldurdu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Zindanın nemli taşları o an bana hiç olmadığı kadar sıcak geldi."
+    }
+   ],
+   "aciklama": "0-3 sn: Arın duvara yaslanıp oturur. 3-6 sn: Kargan boş hücreye bakar. 6-10 sn: ikisi de sessizce başını eğer.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "kargan",
+     "x": 0.25,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kapı arkasından kilitlendi. Kargan başını kaldırdı, ben doğruldum."
+    },
+    {
+     "kim": "kargan",
+     "metin": "Gece yemeği mi? Bu sarayda iyilik bedelsiz gelmez.",
+     "ifade": "supheli"
+    },
+    {
+     "kim": "arin",
+     "metin": "Dur. Önce kimin getirdiğine bakalım.",
+     "ifade": "supheli"
+    }
+   ],
+   "aciklama": "0-3 sn: Su tepsiyi tutarak içeri girer, arkada kapı kapanır. 3-6 sn: Kargan ayağa kalkar. 6-9 sn: Arın elini kaldırıp onu durdurur.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "tut",
+     "ifade": "korkmus",
+     "esya": "tepsi"
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli"
+    },
+    {
+     "id": "kargan",
+     "x": 0.1,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "yakinPlan": [
+    {
+     "id": "su-genc",
+     "hedef": "bilek",
+     "satir": 1,
+     "sn": 0.5,
+     "sure": 3,
+     "zoom": 3.4
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "su-genc",
+     "metin": "Abi... Sessiz ol. Duvarların kulağı var.",
+     "ifade": "fisilti"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Tepsiyi yere bıraktığında bileğindeki bakır ışıkta parladı."
+    },
+    {
+     "kim": "arin",
+     "metin": "Babamın bileziği.",
+     "ifade": "saskin",
+     "once": 0.5
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kapının önünde nöbet tutan muhafızlar bizi duyabilirdi; bu yüzden her kelimeyi bir hazine gibi tarttık."
+    }
+   ],
+   "aciklama": "0-3 sn: Su tepsiyi yere koyar. 3-6 sn: bileğini kaldırıp gösterir. 6-9 sn: Arın bir adım atar, nefesi kesilir.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "goster",
+     "ifade": "fisilti"
+    },
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "kargan",
+     "x": 0.12,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "tepsi",
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "yakinPlan": [
+    {
+     "x": 0.53,
+     "hedef": "el",
+     "satir": 1,
+     "sn": 0.2,
+     "sure": 3,
+     "zoom": 3.6
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Koynumdan, on beş yıl sakladığım yarım bileziği çıkardım."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "İki parça ışıkta yan yana geldi, kenarları birbirine oturdu."
+    },
+    {
+     "kim": "su-genc",
+     "metin": "Bulduk.",
+     "ifade": "uzgun"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Odanın bir köşesinde su damlası düşüyor, her damla kalbimizin atışını sayıyordu."
+    }
+   ],
+   "aciklama": "0-3 sn: Arın koynundan bileziği çıkarır. 3-6 sn: iki eli birbirine yaklaştırır. 6-9 sn: parçalar birleşir, ikisi de susar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.45,
+     "yon": 1,
+     "poz": "goster",
+     "ifade": "dusunceli",
+     "takilar": [
+      "kelepce",
+      "yarim-bilezik"
+     ]
+    },
+    {
+     "id": "su-genc",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "goster",
+     "ifade": "uzgun"
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "su-damlasi",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Su bana on beş yılı üç cümlede anlattı."
+    },
+    {
+     "kim": "su-genc",
+     "metin": "Sabah su taşıdım, öğlen yer sildim, geceleri bileziğe baktım.",
+     "ifade": "uzgun"
+    },
+    {
+     "kim": "su-genc",
+     "metin": "Bir gün kapı açılır, birisi adımı çağırır, diye bekledim.",
+     "ifade": "uzgun"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "O kapı bu gece açılmıştı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ellerimiz o kadar sıkı kenetlenmişti ki bilezik avucumuzda iz bıraktı."
+    }
+   ],
+   "aciklama": "0-3 sn: Su yere çömelir. 3-7 sn: avucuyla yeri siler gibi hareket yapar. 7-11 sn: başını kaldırıp Arın'a bakar.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "egil",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "arin",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "satirlar": [
+    {
+     "kim": "su-genc",
+     "metin": "Seni öldü sandım. On beş yıl.",
+     "ifade": "uzgun"
+    },
+    {
+     "kim": "arin",
+     "metin": "Ben de seni, Su. Ben de.",
+     "ifade": "uzgun"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kargan sırtını döndü. Zindanda o an kimse konuşmadı."
+    }
+   ],
+   "aciklama": "0-3 sn: Su gözlerini siler. 3-6 sn: Arın elini omzuna koyar. 6-9 sn: Kargan yüzünü duvara çevirir.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "arin",
+     "x": 0.42,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "kargan",
+     "x": 0.12,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Mum alevi titredi, gölgemiz duvarda uzadı. Aramızdaki mesafe on beş yıl kadar uzundu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Birbirimize ilk bakışta sarılmadık. İkimiz de korkuyorduk, çünkü zindanın duvarlarında sevinç bile suç sayılırdı."
+    },
+    {
+     "kim": "su-genc",
+     "metin": "Burada sevinemeyiz abi. Sevinmek dikkat çeker.",
+     "ifade": "fisilti"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "O an anladım: bir yarım bilezik bile on beş yıllık yalnızlığı eritebilirdi."
+    }
+   ],
+   "aciklama": "0-4 sn: mum alevi titrer, iki gölge duvarda uzar. 4-8 sn: Su kapıya bakar. 8-12 sn: Arın sesini kısarak yaklaşır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "su-genc",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "fisilti"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "kisim": "Dökülmeyen Şişe",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "Dökülmeyen Şişe"
+   },
+   "nesneler": [
+    {
+     "tip": "tepsi",
+     "x": 0.5
+    },
+    {
+     "tip": "su-damlasi",
+     "x": 0.9
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "su-genc",
+     "hedef": "el",
+     "satir": 0,
+     "sn": 0.5,
+     "sure": 3,
+     "zoom": 3.4
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "su-genc",
+     "metin": "Sungur bunu verdi. Yemeğine kat, dedi.",
+     "ifade": "fisilti",
+     "once": 0.5
+    },
+    {
+     "kim": "arin",
+     "metin": "İçinde ne var?",
+     "ifade": "supheli"
+    },
+    {
+     "kim": "su-genc",
+     "metin": "Bilmiyorum. Kokusu ağır. Ama katmadım.",
+     "ifade": "korkmus"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Şişe elimden ele geçti; kimse tek yudum içmedi, kimse tek damla dökmedi."
+    }
+   ],
+   "aciklama": "0-3 sn: Su şişeyi belinden çıkarır. 3-6 sn: Arın'a uzatır. 6-10 sn: Arın şişeyi alıp ışığa tutar.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "tut",
+     "ifade": "korkmus",
+     "esya": "sise"
+    },
+    {
+     "id": "arin",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "nesneler": [
+    {
+     "tip": "sise",
+     "x": 0.58
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur şampiyonun sofrasına bir şey koydurmak istiyordu."
+    },
+    {
+     "kim": "arin",
+     "metin": "Yarın ayağa kalkamayan şampiyonu kimse sormaz.",
+     "ifade": "kizgin"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kralın kupası bir şampiyonla, Sungur'un planı ise sessizlikle yürürdü."
+    }
+   ],
+   "aciklama": "0-3 sn: Arın yumruğunu sıkar. 3-6 sn: şişeye bakar. 6-10 sn: Kargan omzuna elini koyar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.42,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "kargan",
+     "x": 0.22,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "su-genc",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "korkmus"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "nesneler": [
+    {
+     "tip": "sise",
+     "x": 0.55
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kargan eğilip şişeye burnunu yaklaştırdı, hemen geri çekildi."
+    },
+    {
+     "kim": "kargan",
+     "metin": "Bunu bir tilkiye bile vermem.",
+     "ifade": "kizgin"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sungur yalnız bir yemek değil, bir sessizlik istiyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yarım bilezik hâlâ bileğimde, ama artık onu tek başıma taşımıyordum."
+    }
+   ],
+   "aciklama": "0-3 sn: Kargan şişeye eğilir. 3-5 sn: yüzünü buruşturup geri çekilir. 5-9 sn: Arın şişeyi yavaşça yere koyar.",
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.2,
+     "yon": 1,
+     "poz": "egil",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "arin",
+     "x": 0.45,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "su-genc",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "korkmus"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "satirlar": [
+    {
+     "kim": "arin",
+     "metin": "Dökme. Zeminde koku kalır, Sungur fark eder.",
+     "ifade": "supheli"
+    },
+    {
+     "kim": "su-genc",
+     "metin": "O zaman dolu götürürüm. Bahanem gerçek: korktum.",
+     "ifade": "korkmus"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: o, abisiydi. Abisinin tabağına bilmediği bir şey katmazdı; kardeşimdi.",
+     "once": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kapıdan çıkarken arkasına dönüp bana baktı; gözleri bana bir şey söylüyordu ama duymak zorunda kalmadım, anlamıştım."
+    }
+   ],
+   "aciklama": "0-3 sn: Arın elini kaldırıp şişeye uzanan Su'yu durdurur. 3-6 sn: Su şişeyi alıp sıkıca tutar. 6-11 sn: Arın başını sallar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "supheli"
+    },
+    {
+     "id": "su-genc",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "tut",
+     "ifade": "korkmus",
+     "esya": "sise"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "nesneler": [
+    {
+     "tip": "ekmek",
+     "x": 0.31
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yemeği Kargan'la bölüştük. Su'nun gözleri üzerimizdeydi."
+    },
+    {
+     "kim": "kargan",
+     "metin": "Yarın yaşarsak, borcum büyük.",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "kim": "arin",
+     "metin": "Yarın hep birlikte yaşarız.",
+     "ifade": "dusunceli"
+    }
+   ],
+   "aciklama": "0-3 sn: iki adam yerde oturup ekmeği böler. 3-6 sn: Su kapıya yaklaşır. 6-9 sn: dönüp ikisine bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "kargan",
+     "x": 0.22,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "su-genc",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur'u tanırdım. Bir kez tuzağa düşüren, ikinciyi beklemeden aklını kullanırdı."
+    },
+    {
+     "kim": "arin",
+     "metin": "Şişe dolu dönerse Sungur sana ne yapar?",
+     "ifade": "supheli"
+    },
+    {
+     "kim": "su-genc",
+     "metin": "Bana bir şey yapmaz. Çünkü yarın sabaha kadar korkacağım, o da bunu sever.",
+     "ifade": "uzgun"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kız kardeşim on beş yılda öğrendiği tek şeyi, sessiz kalmayı, bana ders gibi anlattı."
+    }
+   ],
+   "aciklama": "0-4 sn: Arın Su'nun karşısına geçer. 4-8 sn: Su başını eğer. 8-13 sn: Arın omzuna dokunur.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli"
+    },
+    {
+     "id": "su-genc",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "sise",
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "yakinPlan": [
+    {
+     "x": 0.51,
+     "hedef": "el",
+     "satir": 0,
+     "sn": 1,
+     "sure": 3,
+     "zoom": 3.6
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Giderken bileziği yeniden ikiye ayırdık. Biri bende kaldı, biri onda."
+    },
+    {
+     "kim": "su-genc",
+     "metin": "Biri yakalanırsa öteki bilecek.",
+     "ifade": "fisilti"
+    },
+    {
+     "kim": "arin",
+     "metin": "Seni bulacağım. Söz.",
+     "ifade": "dusunceli"
+    }
+   ],
+   "aciklama": "0-3 sn: Arın bileziği ikiye ayırır. 3-6 sn: yarımlardan birini Su'ya uzatır. 6-9 sn: Su avucunu kapatır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.42,
+     "yon": 1,
+     "poz": "goster",
+     "ifade": "dusunceli",
+     "takilar": [
+      "kelepce",
+      "yarim-bilezik"
+     ]
+    },
+    {
+     "id": "su-genc",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "goster",
+     "ifade": "uzgun"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "satirlar": [
+    {
+     "kim": "kargan",
+     "metin": "Sungur öğrenirse onu ilk o kaybeder.",
+     "ifade": "supheli"
+    },
+    {
+     "kim": "arin",
+     "metin": "Biliyorum. Bu yüzden kılıcımı bir saniye bile bırakmayacağım.",
+     "ifade": "kizgin"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kargan bana ilk kez bir dost gibi baktı."
+    }
+   ],
+   "aciklama": "0-3 sn: Kargan Su'nun çıktığı kapıya bakar. 3-6 sn: Arın dikilir. 6-9 sn: ikisi kapıya yönelir.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.45,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "kargan",
+     "x": 0.25,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli"
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.5,
+     "aci": 1.5
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "yakinPlan": [
+    {
+     "id": "su-genc",
+     "hedef": "yuz",
+     "satir": 1,
+     "sn": 0.2,
+     "sure": 2.5,
+     "zoom": 2.6
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kapı açıldığında Su'nun elleri titremiyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Hayatında ilk kez titremiyordu.",
+     "once": 0.6
+    },
+    {
+     "kim": "muhafiz",
+     "metin": "Çabuk, tepsiyi al!",
+     "ifade": "kizgin"
+    }
+   ],
+   "aciklama": "0-3 sn: kapı gıcırdayarak açılır. 3-6 sn: Su şişeyi beline bağlayıp yürür. 6-9 sn: muhafız onu dışarı iter.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "yuru",
+     "ifade": "notr",
+     "esya": "sise",
+     "hareket": {
+      "x0": 0.55,
+      "x1": 1.1,
+      "sure": 3
+     }
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.85,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "kizgin"
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "tepsi",
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "mekan": "mahzen",
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "kisim": "Karanlıktaki Yüz",
+   "kart": {
+    "ust": "DÖRDÜNCÜ KISIM",
+    "alt": "Karanlıktaki Yüz"
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Koridorun sonunda biri karanlıkta duvara yaslanmıştı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kapının ardında kimse yok sanmıştık. Yanılmışız.",
+     "once": 0.5
+    }
+   ],
+   "aciklama": "0-3 sn: Su kapıdan çıkar. 3-6 sn: duvarın gölgesinde bir silüet kıpırdar. 6-9 sn: ışık yüzüne vurur.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "korkmus"
+    },
+    {
+     "id": "sungur",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "mahzen",
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "yakinPlan": [
+    {
+     "id": "sungur",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.5,
+     "sure": 3,
+     "zoom": 2.8
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "sungur",
+     "metin": "Yarım bilezik. Demek buluştunuz.",
+     "ifade": "gulumsuyor",
+     "once": 0.7
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sungur her şeyi duymuştu.",
+     "once": 0.6
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Karanlığın içinden gelen o gülümseme zindanın bütün sessizliğinden daha ağırdı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Şişedeki şey neydi, Sungur ne yapacak? Cevap yeni bölümde. Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "aciklama": "0-3 sn: Sungur yavaşça gülümser. 3-6 sn: Su geri çekilir, şişeyi sıkar. 6-10 sn: ışık söner, yalnız gülümseme kalır.",
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "su-genc",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "korku",
+     "ifade": "korkmus",
+     "esya": "sise"
+    }
+   ]
+  }
+ ]
+}

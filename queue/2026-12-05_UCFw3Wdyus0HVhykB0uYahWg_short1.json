@@ -1,0 +1,248 @@
+{
+ "id": "2026-12-05_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-05T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "ilgiliVideo": "2026-11-30_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 10,
+  "ad": "Akıl Hocası"
+ },
+ "muzik": "epik",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Kılıç kumda",
+  "Hocaya karşı"
+ ],
+ "title": "Kılıcı Neden Kuma Bıraktı?",
+ "description": "Arın arenada hocası Toros'un karşısında kılıcını kuma bıraktı. Neden? Cevap bu kısa sahnede. (Kurgu animasyon dizi)\nSen olsan hocana kılıç kaldırır mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arena",
+  "toros"
+ ],
+ "topic": "Zincirli kesiti: Arın arenada hocasına kılıç kaldırmaz",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan kılıç kaldırır mıydın?"
+ },
+ "soru": {
+  "metin": "Arın kılıcı neden bıraktı?",
+  "a": "Korktu",
+  "b": "Hocası için",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Why Did He Drop the Sword in the Sand?",
+   "description": "Arin dropped his sword on the arena sand in front of his teacher Toros. Why? Find out in this short scene. (Fictional animated series)\nWould you raise your sword against your teacher? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Arın kılıcını neden kuma bıraktı?",
+  "cevap": "Hocası Toros'a vuramazdı",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: kılıç kumda, Arın ve Toros karşı karşıya"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil"
+ },
+ "scenes": [
+  {
+   "mekan": "arena",
+   "buyukYazi": {
+    "ust": "KILIÇ KUMDA",
+    "alt": "neden bıraktı?"
+   },
+   "kalabalik": 1,
+   "efektler": [
+    "agir-cekim"
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.5,
+     "sure": 2.5,
+     "zoom": 2.8
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kılıcımı kumun üstüne bıraktım. Sence neden? Korktuğum için mi, yoksa karşımdaki hocam olduğu için mi? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-3 sn: Arın kılıcını yere indirir. 3-6 sn: kalabalık nefesini tutar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": "kilic"
+    },
+    {
+     "id": "toros",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.55,
+     "aci": 1.5
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "toros",
+     "metin": "Kaldır kılıcını evlat. Kalabalık seni izliyor.",
+     "ifade": "supheli"
+    }
+   ],
+   "aciklama": "0-3 sn: Toros kılıcını kaldırır, Arın'a bakar. 3-6 sn: Arın başını sallar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "toros",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "supheli",
+     "esya": "kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.55,
+     "aci": 1.5
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "arin",
+     "metin": "Sana vuramam hocam. Seni kazanmak için kaybetmem.",
+     "ifade": "uzgun"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kalabalık sustu.",
+     "once": 0.4
+    }
+   ],
+   "aciklama": "0-3 sn: Arın geri çekilir. 3-6 sn: kalabalık sessizce ayağa kalkar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "toros",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "saskin",
+     "esya": "kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.55,
+     "aci": 1.5
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: hocam için. Ona karşı kazanılacak bir zafer yoktu; ondan öğrendiğim her şeyi kılıcımla yok etmek istemedim."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sen olsan hocana kılıç kaldırır mıydın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "aciklama": "0-3 sn: Toros kılıcını indirir, hafifçe gülümser. 3-7 sn: Arın başını eğer.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "toros",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  }
+ ]
+}

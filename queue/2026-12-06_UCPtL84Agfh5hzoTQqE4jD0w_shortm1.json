@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-06_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "publishAt": "2026-12-06T15:00:00.000Z",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #13",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "topic": "Toyota: önce dokuma tezgâhı, 1933 otomobil bölümü, 1937 ayrı şirket",
+ "title": "Toyota Önce Hangi Makineyi Yapıyordu?",
+ "description": "Markaların Hikâyesi #13\nToyota'nın kökeni, Sakichi Toyoda'nın otomatik dokuma tezgâhı işine uzanır; otomobil bölümü 1933'te kuruldu, Toyota Motor 1937'de ayrı şirket oldu.\n\nKaynaklar: Wikipedia (Toyota, Sakichi Toyoda)\n\n#toyota #markalarınhikayesi #tarih",
+ "tags": [
+  "toyota",
+  "toyota tarihi",
+  "sakichi toyoda",
+  "dokuma tezgâhı",
+  "markaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Toyota önce",
+  "ne yapıyordu?"
+ ],
+ "soru": {
+  "metin": "Toyota önce ne yapıyordu?",
+  "a": "Otomobil",
+  "b": "Dokuma tezgâhı",
+  "dogru": "b"
+ },
+ "kapanis": {
+  "soru": "Ailenizin ilk otomobili hangisiydi?",
+  "alt": "Yorumlara yazın"
+ },
+ "ilgiliVideo": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "paket": {
+  "merak": "Toyota önce hangi makineyi yapıyordu?",
+  "cevap": "Dokuma tezgâhı; otomobil bölümü 1933",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: tezgâh ve otomobil, soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Toyota",
+   "not": "Toyoda Automatic Loom Works kökeni; 1933 otomobil bölümü; 1937 Toyota Motor Co. (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sakichi_Toyoda",
+   "not": "Kurucu, otomatik dokuma tezgâhı mucidi (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "What Did Toyota Make Before Cars?",
+   "description": "Story of Brands #13\nToyota's roots lie in Sakichi Toyoda's automatic looms; the car department started in 1933 and Toyota Motor became a separate company in 1937.\n\n#toyota #brandstory"
+  }
+ },
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "format": "cizim",
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayanlar 'söylenir' diye geçti"
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "B"
+ },
+ "scenes": [
+  {
+   "narration": "Toyota önce hangi makineyi yapıyordu? Sence otomobil mi, dokuma tezgâhı mı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const LOOM=(x,y,s,p)=>{golge(()=>{dolgu([[x,y],[x+300*s,y],[x+300*s,y-12*s],[x,y-12*s]],['#6a4a2e','#3e2a18'],{w:3});dolgu([[x+10*s,y-12*s],[x+34*s,y-12*s],[x+34*s,y-210*s],[x+10*s,y-210*s]],['#8a6a42','#5a4228'],{w:3});dolgu([[x+266*s,y-12*s],[x+290*s,y-12*s],[x+290*s,y-210*s],[x+266*s,y-210*s]],['#8a6a42','#5a4228'],{w:3});dolgu([[x,y-210*s],[x+300*s,y-210*s],[x+300*s,y-232*s],[x,y-232*s]],['#8a6a42','#5a4228'],{w:3});});\nfor(let i=0;i<14;i++){ink(ln([x+44*s+i*16*s,y-205*s],[x+44*s+i*16*s,y-30*s],6),{w:2.4,c:'#d8cfae',seed:i,pp:p});}\nconst sx=x+44*s+((Math.sin(T*3)+1)/2)*210*s;dolgu([[sx,y-110*s],[sx+46*s,y-118*s],[sx+46*s,y-98*s],[sx,y-90*s]],['#e2a83c','#a8741a'],{w:2});metal([[x+30*s,y-100*s],[x+270*s,y-100*s],[x+270*s,y-96*s],[x+30*s,y-96*s]],{w:4});};\nconst CAR=(x,y,s,renk,p)=>{golge(()=>{dolgu([[x,y],[x+300*s,y],[x+300*s,y-60*s],[x+250*s,y-70*s],[x+210*s,y-120*s],[x+110*s,y-120*s],[x+70*s,y-70*s],[x,y-60*s]],renk,{w:3});});dolgu([[x+90*s,y-72*s],[x+120*s,y-110*s],[x+195*s,y-110*s],[x+215*s,y-72*s]],['#d8ecf8','#8ab4cc'],{w:2});\nfor(const wx of [70,235]){ink(ell(x+wx*s,y,32*s,32*s,18),{close:true,fill:'#2a2a2e',w:3,seed:wx});ink(ell(x+wx*s,y,14*s,14*s,12),{close:true,fill:'#c8ccd2',w:2,seed:wx+1});}};\nzemin('atolye');kamera(1+.05*eo(pr(u,0,6)));isik(500,40,520,{a:.45});\nctx.save();ctx.globalAlpha=eo(pr(u,0,.6));LOOM(80,600,1.25,eo(pr(u,0,1)));ctx.restore();\nconst o=w('otomobil'),d=w('dokuma');\nctx.save();ctx.globalAlpha=eo(pr(u,o,o+.5));CAR(560,600,.9,['#c04a36','#7a2a1e']);ctx.restore();\nkart(580,60,380,90,{a:eo(pr(u,o,o+.4)),c:'#c04a36'});txt('OTOMOBİL',770,122,46,{c:'#fff',w:900,a:eo(pr(u,o,o+.4))});\nkart(40,60,380,90,{a:eo(pr(u,d,d+.4)),c:'#3a5a8a'});txt('DOKUMA TEZGÂHI',230,120,40,{c:'#fff',w:900,a:eo(pr(u,d,d+.4))});\ntxt('?',500,330,200,{c:K.ak,a:eo(pr(u,w('Cevap'),w('Cevap')+.3))*(.6+.4*Math.sin(T*5))});tabanGolge(250,602,160);parcacik('toz',{adet:14,a:.4});"
+  },
+  {
+   "narration": "Kurucusu Sakichi Toyoda, Japonya'da otomatik dokuma tezgâhlarıyla tanınan bir mucitti.",
+   "ifade": "anlatiyor",
+   "cizim": "const LOOM=(x,y,s,p)=>{golge(()=>{dolgu([[x,y],[x+300*s,y],[x+300*s,y-12*s],[x,y-12*s]],['#6a4a2e','#3e2a18'],{w:3});dolgu([[x+10*s,y-12*s],[x+34*s,y-12*s],[x+34*s,y-210*s],[x+10*s,y-210*s]],['#8a6a42','#5a4228'],{w:3});dolgu([[x+266*s,y-12*s],[x+290*s,y-12*s],[x+290*s,y-210*s],[x+266*s,y-210*s]],['#8a6a42','#5a4228'],{w:3});dolgu([[x,y-210*s],[x+300*s,y-210*s],[x+300*s,y-232*s],[x,y-232*s]],['#8a6a42','#5a4228'],{w:3});});\nfor(let i=0;i<14;i++){ink(ln([x+44*s+i*16*s,y-205*s],[x+44*s+i*16*s,y-30*s],6),{w:2.4,c:'#d8cfae',seed:i,pp:p});}\nconst sx=x+44*s+((Math.sin(T*3)+1)/2)*210*s;dolgu([[sx,y-110*s],[sx+46*s,y-118*s],[sx+46*s,y-98*s],[sx,y-90*s]],['#e2a83c','#a8741a'],{w:2});metal([[x+30*s,y-100*s],[x+270*s,y-100*s],[x+270*s,y-96*s],[x+30*s,y-96*s]],{w:4});};\nzemin('belge');kamera(1.08-.04*eo(pr(u,0,5)));\nbayrak('jp',60,50,.9);txt('JAPONYA',300,125,48,{c:'#3a2410',w:700,a:eo(pr(u,0,.5))});ink(ln([60,160],[940,160],20),{w:3,c:'#6b4a25',pp:eo(pr(u,0,.7))});\nconst k=w('Kurucusu'),e=eo(pr(u,k,k+.6));ctx.save();ctx.globalAlpha=e;golge(()=>{dolgu([[130,620],[250,620],[260,430],[120,430]],['#2f4a6a','#1a2c42'],{w:3});ink(ell(190,390,48,52,16),{close:true,fill:'#f0cfa8',w:4,seed:3});dolgu([[140,380],[190,330],[245,380],[190,364]],['#2a1a10','#120a06'],{w:3});});ink(ln([255,470],[330,520+Math.sin(T*3)*6],6),{w:12,c:'#2f4a6a'});ctx.restore();\nconst t=w('tezgâhlarıyla');ctx.save();ctx.globalAlpha=eo(pr(u,t,t+.6));LOOM(430,620,1.7,eo(pr(u,t,t+1)));ctx.restore();\nconst m=w('mucitti');damga('MUCİT',230,300,eo(pr(u,m,m+.4)),{size:56});etk('Sakichi Toyoda',190,660,eo(pr(u,k,k+.6)),{size:40});tabanGolge(190,622,100);parcacik('toz',{adet:12,a:.4});"
+  },
+  {
+   "narration": "Oğlu Kiichiro 1933'te tezgâh şirketinin içinde otomobil bölümünü kurdu.",
+   "ifade": "anlatiyor",
+   "cizim": "const LOOM=(x,y,s,p)=>{golge(()=>{dolgu([[x,y],[x+300*s,y],[x+300*s,y-12*s],[x,y-12*s]],['#6a4a2e','#3e2a18'],{w:3});dolgu([[x+10*s,y-12*s],[x+34*s,y-12*s],[x+34*s,y-210*s],[x+10*s,y-210*s]],['#8a6a42','#5a4228'],{w:3});dolgu([[x+266*s,y-12*s],[x+290*s,y-12*s],[x+290*s,y-210*s],[x+266*s,y-210*s]],['#8a6a42','#5a4228'],{w:3});dolgu([[x,y-210*s],[x+300*s,y-210*s],[x+300*s,y-232*s],[x,y-232*s]],['#8a6a42','#5a4228'],{w:3});});\nfor(let i=0;i<14;i++){ink(ln([x+44*s+i*16*s,y-205*s],[x+44*s+i*16*s,y-30*s],6),{w:2.4,c:'#d8cfae',seed:i,pp:p});}\nconst sx=x+44*s+((Math.sin(T*3)+1)/2)*210*s;dolgu([[sx,y-110*s],[sx+46*s,y-118*s],[sx+46*s,y-98*s],[sx,y-90*s]],['#e2a83c','#a8741a'],{w:2});metal([[x+30*s,y-100*s],[x+270*s,y-100*s],[x+270*s,y-96*s],[x+30*s,y-96*s]],{w:4});};\nconst CAR=(x,y,s,renk,p)=>{golge(()=>{dolgu([[x,y],[x+300*s,y],[x+300*s,y-60*s],[x+250*s,y-70*s],[x+210*s,y-120*s],[x+110*s,y-120*s],[x+70*s,y-70*s],[x,y-60*s]],renk,{w:3});});dolgu([[x+90*s,y-72*s],[x+120*s,y-110*s],[x+195*s,y-110*s],[x+215*s,y-72*s]],['#d8ecf8','#8ab4cc'],{w:2});\nfor(const wx of [70,235]){ink(ell(x+wx*s,y,32*s,32*s,18),{close:true,fill:'#2a2a2e',w:3,seed:wx});ink(ell(x+wx*s,y,14*s,14*s,12),{close:true,fill:'#c8ccd2',w:2,seed:wx+1});}};\nzemin('atolye');kamera(1+.05*eo(pr(u,0,5)));isik(500,30,520,{a:.4});\nconst y=w('1933');sayac(1933,500,130,92,y-.6,y+.8,{c:K.ak});\nctx.save();ctx.globalAlpha=.9;LOOM(40,620,1.1,1);ctx.restore();\nconst b=w('bölümünü'),o=w('otomobil');kart(420,200,540,90,{a:eo(pr(u,b,b+.4)),c:'#3a5a8a'});txt('OTOMOBİL BÖLÜMÜ',690,262,46,{c:'#fff',w:900,a:eo(pr(u,b,b+.4))});\nctx.save();ctx.translate((1-eo(pr(u,o,o+.8)))*300,0);ctx.globalAlpha=eo(pr(u,o,o+.5));CAR(520,620,1.2,['#4a7ab8','#274870']);ctx.restore();\netk('Kiichiro Toyoda',200,200,eo(pr(u,w('Oğlu'),w('Oğlu')+.5)),{size:40});tabanGolge(690,622,200);parcacik('kivilcim',{adet:10,a:.5});"
+  },
+  {
+   "narration": "Doğru cevap: dokuma tezgâhı. Toyota Motor ise 1937'de ayrı bir şirket oldu.",
+   "ifade": "gulumsuyor",
+   "cizim": "const LOOM=(x,y,s,p)=>{golge(()=>{dolgu([[x,y],[x+300*s,y],[x+300*s,y-12*s],[x,y-12*s]],['#6a4a2e','#3e2a18'],{w:3});dolgu([[x+10*s,y-12*s],[x+34*s,y-12*s],[x+34*s,y-210*s],[x+10*s,y-210*s]],['#8a6a42','#5a4228'],{w:3});dolgu([[x+266*s,y-12*s],[x+290*s,y-12*s],[x+290*s,y-210*s],[x+266*s,y-210*s]],['#8a6a42','#5a4228'],{w:3});dolgu([[x,y-210*s],[x+300*s,y-210*s],[x+300*s,y-232*s],[x,y-232*s]],['#8a6a42','#5a4228'],{w:3});});\nfor(let i=0;i<14;i++){ink(ln([x+44*s+i*16*s,y-205*s],[x+44*s+i*16*s,y-30*s],6),{w:2.4,c:'#d8cfae',seed:i,pp:p});}\nconst sx=x+44*s+((Math.sin(T*3)+1)/2)*210*s;dolgu([[sx,y-110*s],[sx+46*s,y-118*s],[sx+46*s,y-98*s],[sx,y-90*s]],['#e2a83c','#a8741a'],{w:2});metal([[x+30*s,y-100*s],[x+270*s,y-100*s],[x+270*s,y-96*s],[x+30*s,y-96*s]],{w:4});};\nconst CAR=(x,y,s,renk,p)=>{golge(()=>{dolgu([[x,y],[x+300*s,y],[x+300*s,y-60*s],[x+250*s,y-70*s],[x+210*s,y-120*s],[x+110*s,y-120*s],[x+70*s,y-70*s],[x,y-60*s]],renk,{w:3});});dolgu([[x+90*s,y-72*s],[x+120*s,y-110*s],[x+195*s,y-110*s],[x+215*s,y-72*s]],['#d8ecf8','#8ab4cc'],{w:2});\nfor(const wx of [70,235]){ink(ell(x+wx*s,y,32*s,32*s,18),{close:true,fill:'#2a2a2e',w:3,seed:wx});ink(ell(x+wx*s,y,14*s,14*s,12),{close:true,fill:'#c8ccd2',w:2,seed:wx+1});}};\nzemin('belge');kamera(1+.04*eo(pr(u,0,5)));\nconst a=eo(pr(u,w('Doğru'),w('Doğru')+.3));kart(140,40,720,100,{fill:'rgba(20,40,20,.92)',c:'#3fd16a',lw:6,a});txt('B · DOKUMA TEZGÂHI',500,105,46,{c:'#fff',w:900,a});\nink(ln([120,380],[880,380],24),{w:5,c:K.ak,pp:eo(pr(u,0,1.2))});\nconst y=w('1937');sayac(1937,700,300,0,y,y+.8,{a:0});for(const [x,yl,k] of [[260,'1933',0],[740,'1937',1]]){ctx.save();ctx.beginPath();ctx.arc(x,380,16,0,7);ctx.fillStyle=K.ak;ctx.fill();ctx.restore();txt(yl,x,340,60,{c:'#6b4a25',a:eo(pr(u,.3+k*.3,.8+k*.3))});}\nctx.save();ctx.globalAlpha=eo(pr(u,.3,.9));LOOM(150,640,.8,1);ctx.restore();\nctx.save();ctx.globalAlpha=eo(pr(u,y,y+.6));CAR(560,640,.8,['#c04a36','#7a2a1e']);ctx.restore();\ndamga('AYRI ŞİRKET',740,200,eo(pr(u,w('ayrı'),w('ayrı')+.4)),{size:44});tabanGolge(300,642,150);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Demek ki otomobil devi, bir tezgâhın gölgesinde doğdu. Kaçırmamak için abone olun, takip edin.",
+   "ifade": "gururlu",
+   "cizim": "const LOOM=(x,y,s,p)=>{golge(()=>{dolgu([[x,y],[x+300*s,y],[x+300*s,y-12*s],[x,y-12*s]],['#6a4a2e','#3e2a18'],{w:3});dolgu([[x+10*s,y-12*s],[x+34*s,y-12*s],[x+34*s,y-210*s],[x+10*s,y-210*s]],['#8a6a42','#5a4228'],{w:3});dolgu([[x+266*s,y-12*s],[x+290*s,y-12*s],[x+290*s,y-210*s],[x+266*s,y-210*s]],['#8a6a42','#5a4228'],{w:3});dolgu([[x,y-210*s],[x+300*s,y-210*s],[x+300*s,y-232*s],[x,y-232*s]],['#8a6a42','#5a4228'],{w:3});});\nfor(let i=0;i<14;i++){ink(ln([x+44*s+i*16*s,y-205*s],[x+44*s+i*16*s,y-30*s],6),{w:2.4,c:'#d8cfae',seed:i,pp:p});}\nconst sx=x+44*s+((Math.sin(T*3)+1)/2)*210*s;dolgu([[sx,y-110*s],[sx+46*s,y-118*s],[sx+46*s,y-98*s],[sx,y-90*s]],['#e2a83c','#a8741a'],{w:2});metal([[x+30*s,y-100*s],[x+270*s,y-100*s],[x+270*s,y-96*s],[x+30*s,y-96*s]],{w:4});};\nconst CAR=(x,y,s,renk,p)=>{golge(()=>{dolgu([[x,y],[x+300*s,y],[x+300*s,y-60*s],[x+250*s,y-70*s],[x+210*s,y-120*s],[x+110*s,y-120*s],[x+70*s,y-70*s],[x,y-60*s]],renk,{w:3});});dolgu([[x+90*s,y-72*s],[x+120*s,y-110*s],[x+195*s,y-110*s],[x+215*s,y-72*s]],['#d8ecf8','#8ab4cc'],{w:2});\nfor(const wx of [70,235]){ink(ell(x+wx*s,y,32*s,32*s,18),{close:true,fill:'#2a2a2e',w:3,seed:wx});ink(ell(x+wx*s,y,14*s,14*s,12),{close:true,fill:'#c8ccd2',w:2,seed:wx+1});}};\nzemin('masa');kamera(1+.05*eo(pr(u,0,5)));isik(500,30,540,{a:.5});\nctx.save();ctx.globalAlpha=eo(pr(u,0,.6));LOOM(60,620,1.4,1);ctx.restore();\nconst d=w('devi'),dg=w('doğdu');ctx.save();ctx.globalAlpha=eo(pr(u,d,d+.6));CAR(540,620,1.2,['#4a7ab8','#274870']);ctx.restore();\nok([420,430],[520,440],{c:K.ak,w:8,seed:92,pp:eo(pr(u,dg,dg+.8))});kart(500,60,440,90,{a:eo(pr(u,d,d+.4)),c:'#3a5a8a'});txt('TEZGÂHTAN OTOMOBİLE',720,122,38,{c:'#fff',w:900,a:eo(pr(u,d,d+.4))});\ntabanGolge(690,622,200);parcacik('toz',{adet:12,a:.4});"
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "id": "2026-12-06_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-06T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "ilgiliVideo": "2026-11-30_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 10,
+  "ad": "Sabır Dersi"
+ },
+ "muzik": "epik",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Öfke dolu gece",
+  "Toros'un dersi"
+ ],
+ "title": "Toros 15 Yılda Arın'a Tek Şey Öğretti",
+ "description": "Arın öfkeyle yerinden fırlamıştı; Toros ona on beş yılda öğrettiği tek şeyi hatırlattı. O şey neydi? (Kurgu animasyon dizi)\nSen olsan öfkeni tutar mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "toros",
+  "sabır"
+ ],
+ "topic": "Zincirli kesiti: Toros Arın'a sabrı hatırlatır",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan öfkeni tutar mıydın?"
+ },
+ "soru": {
+  "metin": "Toros ona ne öğretmişti?",
+  "a": "Sabrı",
+  "b": "Hızlı vurmayı",
+  "dogru": "a"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "In 15 Years, Toros Taught Arin One Thing",
+   "description": "Arin was ready to storm out in rage, but Toros reminded him of the one lesson he gave in 15 years. What was it? (Fictional animated series)\nWould you hold your anger? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Toros Arın'a on beş yılda ne öğretti?",
+  "cevap": "Sabrı",
+  "cevapSahne": 3,
+  "kapakAni": "1. sahne: Arın demire yumruk atıyor, Toros arkasında"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil"
+ },
+ "scenes": [
+  {
+   "mekan": "zindan",
+   "buyukYazi": {
+    "ust": "15 YIL",
+    "alt": "öfke dolu bir gece"
+   },
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "yuz",
+     "satir": 1,
+     "sn": 0.2,
+     "sure": 2.5,
+     "zoom": 2.8
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur kralın yanında oturuyordu."
+    },
+    {
+     "kim": "arin",
+     "metin": "Onu şimdi bulacağım, hocam! On beş yıl bekledim!",
+     "ifade": "kizgin"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sence Toros bana ne dedi? Cevap sonda.",
+     "once": 0.3
+    }
+   ],
+   "aciklama": "0-3 sn: Arın hücrenin demirine yumruk atar. 3-6 sn: Toros yavaşça doğrulur.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "saldir",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "toros",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "satirlar": [
+    {
+     "kim": "toros",
+     "metin": "Dövüşü kim kazanır bilir misin? Son kez kalkıp kalkmadığına bakar.",
+     "ifade": "dusunceli"
+    }
+   ],
+   "aciklama": "0-3 sn: Toros Arın'ın omzuna elini koyar. 3-7 sn: Arın nefes alıp vermeye çalışır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "toros",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yumruklarım gevşedi. Hocam bana on beş yılda yalnız sabrı öğretmişti."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: sabır. Sen olsan öfkeni tutar mıydın?"
+    }
+   ],
+   "aciklama": "0-3 sn: Arın yumruğunu açar. 3-7 sn: başını kaldırır, derin bir nefes alır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "toros",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "aciklama": "0-4 sn: Arın hocasına başını sallar, Toros gülümser.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "toros",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  }
+ ]
+}
