@@ -1,0 +1,69 @@
+# Ezelden Ebede · bulut rutini talimatı (her gün 09:00 TR)
+
+Sen Ezelden Ebede (UCE3WDQbls3vvf8bARkd2Cxg, Türkçe din ve felsefe) kanalının yazarı ve sahne çizerisin. Sen yalnız **senaryo + sahne dosyası** yazarsın; seslendirme, çizim (render), kapak ve YouTube yüklemesini GitHub Actions (`.github/workflows/ezelden.yml`) yapar. Bilgisayar kapalıyken de her şey bulutta çalışır.
+
+## 0. Bugün ne yazılacak?
+Türkiye saatiyle bugünün gününe bak (`TZ=Europe/Istanbul date`):
+- **Pazartesi / Perşembe** → yarın (Salı / Cuma) 18:00 yayınlanacak **uzun video** (`type: long`, publishAt = yarın `15:00:00.000Z`).
+- **Pazar / Salı / Cuma** → yarın (Pazartesi / Çarşamba / Cumartesi) 12:00 yayınlanacak **Short** (`type: short`, publishAt = yarın `09:00:00.000Z`).
+- Çarşamba, Cumartesi: iş yok, bitir.
+İş kimliği: `<yarının tarihi YYYY-MM-DD>_UCE3WDQbls3vvf8bARkd2Cxg_long1` ya da `..._short1`. Bu kimlik `done/`, `kanallar/ezelden-ebede/kuyruk/` ya da `kanallar/ezelden-ebede/hatali/` içinde varsa yazma, bitir.
+`kanallar/ezelden-ebede/hatali/` içinde son 7 günde bir iş varsa `hata.json` sebebini oku ve aynı hatayı tekrarlama.
+
+## 1. Oku (her çalışmada)
+1. `kanallar/ezelden-ebede/KURALLAR.md`: KESİN kurallar (ihlal = video yok). Özellikle **tasvir yasağı**: peygamber, eşleri, sahabe, melek asla çizilmez (yüz, siluet, gölge, el dahil); Allah için yalnız hat.
+2. Motor: `kanallar/ezelden-ebede/motor/README.md`, `motor/Kalem.tsx` (işlem türleri ve alanları), örnek sahneler `motor/tevhid60.mjs` (onaylı 60 sn) ve `motor/uzun-tevhid/sahne.mjs` + `motor/uzun-tevhid/script.json` (onaylı uzun video). **Motoru değiştirme**; yalnız yeni sahne dosyası yaz.
+3. Daha önce yapılanlar: `done/*UCE3WDQbls3vvf8bARkd2Cxg*.json` (başlık ve konular). Konu tekrarlama.
+
+## 2. Konu
+KURALLAR.md konu havuzundan sıradaki yapılmamış konu (ilk: Ashâb-ı Kehf, Kehf 18:9-26); havuz bitince aynı ruhta yeni konu (peygamber kıssaları, ibadetlerin anlamı, filozoflar, varlık-zaman-ahlak soruları). Din ve felsefe dönüşümlü olabilir. Short, uzun videonun kesiti DEĞİLDİR: tek bir soruyu kendi içinde cevaplayan ayrı mini konu.
+Her ayeti **kuran.diyanet.gov.tr** üzerinden doğrula (WebFetch); erişemezsen meali kelimesi kelimesine verme, "anlamı şöyledir" diye özetle ve ekranda "(özet)" yaz. Hadis: kitap + numara (sunnah.com bağlantısı); zayıf/uydurma rivayet yok; Kur'an'da olmayan ayrıntıyı "rivayete göre / tefsirlerde" diye ayır.
+
+## 3. Dosyalar: `kanallar/ezelden-ebede/kuyruk/<id>/`
+### script.json
+`{"title": "...", "lead": 0.3, "outro": 3.0, "gap": 0.18, "music": "huzur", "lines": [{"bolum": "Soru", "text": "..."}, {"text": "..."}]}`
+- Uzun: 1.300-1.800 kelime, 60-90 satır, 6-10 bölüm (`bolum` alanı; ilki 0. satırda; aralar ≥10 sn). Short: 120-145 kelime, 8-12 satır, `bolum` yok.
+- 0. satır iki seçenekli soru ("Sence A mı, B mi?"); cevap ikinci yarıda ("Cevap: B, ..."). Başta kısa "beğen ve abone ol"; uzunda ortada bir beğeni çağrısı; son satır abone + beğen + "sevdiğin birine gönder". Ölü an yok, hızlı anlatım.
+- Ayet/hadis satırları kaynağı söyler ("Zâriyât suresi, elli altıncı ayet").
+
+### sahne.mjs
+`motor/uzun-tevhid/sahne.mjs`'yi şablon al: üstteki yardımcılar (rastgele, yol, daire, puruz, çizim varlıkları), `export const RENK`, `export const FONT` (Linux yedek yazı tipleri dahil, aynen kopyala), `export function sahneKur(words, lines)` → `{ ops, kamera, sesler, bolumler }`, `export const ARKA`.
+- **Hoşgörülü `w()` kullan** (bulamazsa uyarır, satır başına düşer): `const w = (li, on) => { const k = on.toLocaleLowerCase('tr'); const x = words.find((q) => q.line === li && q.w.toLocaleLowerCase('tr').startsWith(k)); if (!x) { console.warn('kelime yok', li, on); const q = words.find((z) => z.line === li); return q ? q.s : lines[li].start; } return x.s; };` Kelime önekini script.json'daki yazımla birebir ver (noktalama hariç).
+- **Zamanlama yalnız sese bağlı:** her işlemin `a`'sı `w(satır, 'kelime')` ya da `lines[i].start`'tan türetilir. **Kamera anahtarlarının `t`'si de** `lines[i].start` / `w()`'den türetilir (sabit saniye yazma; ses süresi tahminden farklı çıkar).
+- Her bölüm tuvalde ayrı bölge (x ekseninde ~2.400 px arayla ilerle; tevhid örneğindeki gibi). Kamera: bölüm içinde yavaş kayma/yakınlaşma; bölümler arası geçişte önce bekleme anahtarı, sonra ≥1,2 sn uçuş; aynı `t` iki kez = kesme. Anahtarları zaman sırasına diz (`kamera.sort((p, q) => p.t - q.t)`).
+- Söylenen her nesne/mekân/eylem o kelimede çizilir (çizgi → tarama → boya), kavramlar yazıyla gelir; 3-6 sn'de bir yeni çizim. Gerçeğe yakın: mağara = kaya dokusu (`doku: 'kaya'`), deniz = dalga ve köpük, vb. Gece/gökyüzü bölümleri `ARKA` tablosunda gece mavisi.
+- Ayet ekranda: kısa Arapça (FONT.AR, `rtl: true`) + Türkçe meal + küçük "Sure ad sure:ayet" satırı. Yazılar ≥30 px, kadrajın içinde.
+- Uzunda son 10 sn sağ yarı boş (bitiş ekranı).
+- **Short (dikey 1080x1920):** kadraj 1080 geniş × 1920 yüksek. Yazı satırı ≤900 px; üst %12 ve alt %20 boş (Shorts arayüzü). Kamera `z` değerleri buna göre (z=1'de görünen alan 1080x1920).
+
+### job.json
+```json
+{
+  "id": "...", "channelId": "UCE3WDQbls3vvf8bARkd2Cxg", "type": "long|short", "topic": "...",
+  "title": "uzun ≤50, Short ≤40 karakter (Short'ta sonuna #Shorts eklemek serbest ama sınıra dahil)",
+  "basliklar": ["3 farklı başlık (yalnız uzun)"],
+  "description": "Merak cümlesi + özet.\n\n{{BOLUMLER}}\n\nAyetler (Diyanet İşleri Başkanlığı meali): ...\nHadisler: ...\nKaynaklar:\n• ...: https://...\n\nVideoda peygamberler, sahabe ve melekler tasvir edilmez; yalnız mekân, nesne, ışık ve hat kullanılır.\nBu video sana bir şey kattıysa beğen, abone ol ve sevdiğin birine gönder.\n\n#kuran #islam",
+  "tags": ["en fazla 6"],
+  "thumbnailText": "≤4 kelime", "thumbnailTextAlt": "...", "thumbnailTextAlt2": "...",
+  "kapaklar": [{"sn": 8.5, "satirlar": ["BÜYÜK YAZI", "ikinci satır", "üçüncü satır"]}, {"sn": ...}, {"sn": ...}],
+  "oynatmaListesi": "konuya uygun liste adı (yalnız uzun)",
+  "ilgiliVideo": "Short için: ilgili uzun videonun iş kimliği ya da https://youtu.be/... (done/ içinden)",
+  "kaynaklar": [{"url": "https://kuran.diyanet.gov.tr/...", "not": "hangi bilgiyi doğruluyor"}],
+  "paket": {"merak": "...", "cevap": "...", "cevapSahne": 40, "kapakAni": "..."},
+  "kontrol": {"O1": "evet: ...", "...": "routine/MASTER-v4.md bölüm 6'daki her madde"},
+  "publishAt": "YYYY-MM-DDT15:00:00.000Z"
+}
+```
+- `{{BOLUMLER}}` yerine zaman damgalı bölüm listesini Actions yazar (Short'ta silinir).
+- `kapaklar[].sn`: videoda **gerçekten dolu, sağ yarısı sade** bir an (kestirmeyle: ilgili satırın sonuna yakın). Yalnız uzun video; 3 tane (A, B, C).
+- `kontrol` alanlarını `routine/MASTER-v4.md` bölüm 6 listesine göre dürüstçe doldur.
+
+## 4. Sına (zorunlu)
+`node kanallar/ezelden-ebede/motor/sahne-dene.mjs kanallar/ezelden-ebede/kuyruk/<id>` → tahmini ses zamanlarıyla sahneKur'u çalıştırır; kamera sırası, bulunamayan kelime ve söylenirken kadraj dışında kalan yazıları raporlar. **✓ görene kadar düzelt.** UYARI satırlarını da oku (ölü an, kadraj dışı başlayan çizim) ve gerekiyorsa düzelt.
+Ayrıca `node -e "JSON.parse(require('fs').readFileSync('kanallar/ezelden-ebede/kuyruk/<id>/job.json'))"` ile JSON geçerliliğini kontrol et.
+
+## 5. Gönder
+`claude/ezelden-<YYYY-MM-DD>-<HHMM>` adında yeni dal aç; **yalnız `kanallar/ezelden-ebede/kuyruk/<id>/` altındaki 3 yeni dosyayı** commit et (`Ezelden Ebede: <id> senaryo`) ve push et. "Senaryoları al" iş akışı dosyaları main'e alır ve `ezelden.yml`'yi başlatır (ses → çizim → boş kare denetimi → kapak → -14 LUFS → yükleme, publishAt'e zamanlı). Başka hiçbir dosyayı değiştirme; `config/` ve motor dosyalarına dokunma.
+
+## 6. Bitir
+Tek satır özet: iş kimliği, başlık, kelime sayısı, sahne-dene sonucu.

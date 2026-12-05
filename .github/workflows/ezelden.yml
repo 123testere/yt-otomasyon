@@ -86,6 +86,7 @@ jobs:
               node "$M/hazirla.mjs" "$Q" "$P"
               mkdir -p "$DEPO/kalem-ses/$id" && ln -sfn "$DEPO/kalem-ses/$id" "$P/ses"
               cd "$P" && node ses.mjs && node cues.mjs && python tools/audio/mix.py public
+              node "$M/sahne-dene.mjs" "$Q" "$P" || echo "::warning::$id: gerçek ses zamanlarıyla kadraj uyarısı (yukarıdaki HATA satırları)"
             ) || sonuc="ses/sahne hatası"
             echo "::endgroup::"
             if [ "$sonuc" = tamam ]; then
