@@ -1,0 +1,143 @@
+name: Ezelden Ebede (Kalem) üret ve yükle
+
+# Bulut rutini kanallar/ezelden-ebede/kuyruk/<id>/ (job.json, script.json, sahne.mjs) yazar; "Senaryoları al" main'e alır
+# ve bu iş akışını başlatır. Bilgisayar kapalıyken de çalışır.
+on:
+  push:
+    branches: [main]
+    paths: ['kanallar/ezelden-ebede/kuyruk/**']
+  schedule:
+    - cron: '17 */3 * * *' # yarım kalan iş varsa
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ezelden
+  cancel-in-progress: false
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kuyrukta iş var mı?
+        id: check
+        run: |
+          ids=$(ls -d kanallar/ezelden-ebede/kuyruk/*/ 2>/dev/null | xargs -r -n1 basename | sort | tr '\n' ' ')
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
+          echo "Kuyruk: ${ids:-boş}"
+      - if: steps.check.outputs.ids != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            engine/package-lock.json
+            remotion/package-lock.json
+      - if: steps.check.outputs.ids != ''
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - if: steps.check.outputs.ids != ''
+        uses: actions/cache@v4
+        with:
+          path: kalem-ses
+          key: kalem-ses-${{ github.run_id }}
+          restore-keys: kalem-ses-
+      - if: steps.check.outputs.ids != ''
+        name: Araçlar ve yazı tipleri
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-hosny-amiri fonts-texgyre fonts-urw-base35 > /dev/null
+          mkdir -p ~/.local/share/fonts
+          curl -sSL -o ~/.local/share/fonts/Caveat.ttf "https://github.com/google/fonts/raw/main/ofl/caveat/Caveat%5Bwght%5D.ttf"
+          fc-cache -f > /dev/null
+          fc-list | grep -iE "caveat|amiri|pagella" | head -5
+          pip install -q numpy scipy pillow
+          (cd engine && npm ci)
+          (cd remotion && npm ci && npx remotion browser ensure)
+      - if: steps.check.outputs.ids != ''
+        name: İşleri üret ve yükle
+        env:
+          DEPO: ${{ github.workspace }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TV_CLIENT_ID: ${{ secrets.YT_TV_CLIENT_ID }}
+          YT_TV_CLIENT_SECRET: ${{ secrets.YT_TV_CLIENT_SECRET }}
+          IDS: ${{ steps.check.outputs.ids }}
+        run: |
+          set -o pipefail
+          M="$DEPO/kanallar/ezelden-ebede/motor"
+          git config user.name "otomasyon-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for id in $IDS; do
+            Q="$DEPO/kanallar/ezelden-ebede/kuyruk/$id"
+            P="$DEPO/remotion/kalem-is/$id"
+            echo "::group::$id hazırla + ses"
+            sonuc=tamam
+            (
+              set -e
+              node "$M/hazirla.mjs" "$Q" "$P"
+              mkdir -p "$DEPO/kalem-ses/$id" && ln -sfn "$DEPO/kalem-ses/$id" "$P/ses"
+              cd "$P" && node ses.mjs && node cues.mjs && python tools/audio/mix.py public
+            ) || sonuc="ses/sahne hatası"
+            echo "::endgroup::"
+            if [ "$sonuc" = tamam ]; then
+              echo "::group::$id çizim"
+              (cd "$DEPO/remotion" && npx remotion render "kalem-is/$id/src/index.tsx" Kalem "kalem-is/$id/out/ders.mp4" --public-dir="kalem-is/$id/public" --crf=20 --concurrency=4 --log=error) || sonuc="çizim hatası"
+              echo "::endgroup::"
+            fi
+            if [ "$sonuc" = tamam ]; then
+              python "$M/kontrol.py" "$P/out/ders.mp4" 3 | tee "$P/out/kontrol.json" || sonuc="boş kare (kamera boşlukta): $(cat "$P/out/kontrol.json" | python -c 'import json,sys;print(json.load(sys.stdin)["bos"])')"
+            fi
+            if [ "$sonuc" = tamam ] && [ "$(node -p "require('$Q/job.json').type")" = long ]; then
+              i=0; for x in A B C; do
+                sn=$(node -p "require('$Q/job.json').kapaklar[$i].sn"); kare=$(node -p "Math.round($sn*30)")
+                (cd "$DEPO/remotion" && npx remotion still "kalem-is/$id/src/index.tsx" Kalem "kalem-is/$id/out/kk-$x.png" --frame=$kare --scale=2 --public-dir="kalem-is/$id/public" --log=error) || sonuc="kapak karesi hatası"
+                i=$((i+1))
+              done
+              [ "$sonuc" = tamam ] && { python "$M/kapak.py" "$P" "$Q/job.json" || sonuc="kapak hatası"; }
+            fi
+            if [ "$sonuc" = tamam ]; then
+              node "$M/yukle.mjs" "$P" "$Q/job.json" || sonuc="yükleme ön denetimi"
+            fi
+            deneme=$(node -p "require('$Q/job.json').deneme===true")
+            if [ "$sonuc" = tamam ] && [ "$deneme" != true ]; then
+              node "$M/yukle.mjs" "$P" "$Q/job.json" yukle || sonuc="yükleme hatası"
+            fi
+            if [ "$sonuc" = tamam ] && [ "$deneme" = true ]; then
+              echo "Deneme işi: yüklenmedi, video çıktı olarak saklandı."
+              git rm -rq "kanallar/ezelden-ebede/kuyruk/$id" && git commit -qm "Ezelden Ebede: deneme $id tamam"
+              for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+              continue
+            fi
+            if [ "$sonuc" = tamam ]; then
+              git rm -rq "kanallar/ezelden-ebede/kuyruk/$id"
+              git add "done/$id.json"
+              git commit -qm "Ezelden Ebede: $id yüklendi"
+            else
+              echo "::error::$id: $sonuc"
+              mkdir -p kanallar/ezelden-ebede/hatali
+              git mv "kanallar/ezelden-ebede/kuyruk/$id" "kanallar/ezelden-ebede/hatali/$id"
+              echo "{\"sebep\": \"$sonuc\", \"run\": \"$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID\"}" > "kanallar/ezelden-ebede/hatali/$id/hata.json"
+              git add kanallar/ezelden-ebede/hatali
+              git commit -qm "Ezelden Ebede: $id üretilemedi ($sonuc)"
+              (cd engine && node -e "import('./src/lib/notify.js').then(m=>m.notify({level:'error',title:'Ezelden Ebede video üretilemedi',body:process.argv[1],channelId:'UCE3WDQbls3vvf8bARkd2Cxg'}))" "$id: $sonuc") || true
+            fi
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          done
+      - if: always() && steps.check.outputs.ids != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: ezelden-cikti
+          path: |
+            remotion/kalem-is/*/out/kontrol.json
+            remotion/kalem-is/*/out/kapak-*.jpg
+            remotion/kalem-is/*/out/ders.mp4
+          retention-days: 7

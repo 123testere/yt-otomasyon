@@ -1,13 +1,13 @@
 import fs from 'fs';import {execFileSync} from 'child_process';
-const K='C:/Users/DeliKurt/Desktop/otomasyon ile videolar yayınlama';
-process.env.ELEVENLABS_API_KEY=fs.readFileSync(K+'/secrets/elevenlabs-key','utf8').trim();
+const K=process.env.DEPO||'C:/Users/DeliKurt/Desktop/otomasyon ile videolar yayınlama';
+process.env.ELEVENLABS_API_KEY||=fs.readFileSync(K+'/secrets/elevenlabs-key','utf8').trim();
 const {elevenScene}=await import((await import('url')).pathToFileURL(K+'/engine/src/pipeline/elevenlabs.js').href);
-const S=JSON.parse(fs.readFileSync('public/script.json'));fs.mkdirSync('ses',{recursive:true});
+const S=JSON.parse(fs.readFileSync('public/script.json'));fs.mkdirSync('ses',{recursive:true});fs.mkdirSync('public/data',{recursive:true});
 let t=S.lead;const lines=[],words=[],chunks=[];const SR=48000;const sus=(s)=>Buffer.alloc(Math.round(s*SR)*2);chunks.push(sus(t));
 for(const [i,l] of S.lines.entries()){
  const f=`ses/${i}.json`;let r=fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):null;
  if(r?.text!==l.text){const x=await elevenScene(l.text,{voiceId:'qLnVd55Hf2R5L8dmdHoH',speed:1.12,voiceSettings:{stability:.42,similarity_boost:.85,style:.3}},`ses/${i}.mp3`);r={text:l.text,words:x.words};fs.writeFileSync(f,JSON.stringify(r));}
- execFileSync(process.env.FFM,['-y','-v','error','-i',`ses/${i}.mp3`,'-ar',String(SR),'-ac','1',`ses/${i}.wav`]);
+ execFileSync(process.env.FFM||'ffmpeg',['-y','-v','error','-i',`ses/${i}.mp3`,'-ar',String(SR),'-ac','1',`ses/${i}.wav`]);
  const w=fs.readFileSync(`ses/${i}.wav`);let b=w.subarray(w.indexOf('data')+8);
  const son=r.words.at(-1),bas=r.words[0];const a=Math.max(0,Math.round((bas.t-.05)*SR))*2,z=Math.min(b.length,Math.round((son.t+son.d+.2)*SR)*2);b=b.subarray(a,z);
  const kay=a/2/SR,d=b.length/2/SR;const tok=l.text.split(/\s+/);if(tok.length!==r.words.length)console.log('FARK',i);

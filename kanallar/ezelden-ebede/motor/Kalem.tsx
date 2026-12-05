@@ -198,8 +198,8 @@ export const Kalem = ({ lines, words }: { lines: Ln[]; words: Wd[] }) => {
     <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: 'absolute' }}>
       <Dolmakalem x={kx} y={ky} aci={kaci} kalk={kalk} />
     </svg>
-    {bolum && <div style={{ position: 'absolute', left: 48, top: 36, fontFamily: "'Palatino Linotype', serif", fontWeight: 700, letterSpacing: 4, fontSize: 24, color: gece ? '#e6c46c' : '#8b2a1e', opacity: eo((t - bolum.t) / 0.6) }}>{bolum.metin}</div>}
-    <div style={{ position: 'absolute', right: 48, top: 36, fontFamily: "'Palatino Linotype', serif", fontWeight: 700, letterSpacing: 6, fontSize: 22, color: gece ? 'rgba(239,227,196,.7)' : 'rgba(43,31,22,.6)' }}>EZELDEN EBEDE</div>
+    {bolum && <div style={{ position: 'absolute', left: 48, top: 36, fontFamily: "'Palatino Linotype', 'TeX Gyre Pagella', P052, serif", fontWeight: 700, letterSpacing: 4, fontSize: 24, color: gece ? '#e6c46c' : '#8b2a1e', opacity: eo((t - bolum.t) / 0.6) }}>{bolum.metin}</div>}
+    <div style={{ position: 'absolute', right: 48, top: 36, fontFamily: "'Palatino Linotype', 'TeX Gyre Pagella', P052, serif", fontWeight: 700, letterSpacing: 6, fontSize: 22, color: gece ? 'rgba(239,227,196,.7)' : 'rgba(43,31,22,.6)' }}>EZELDEN EBEDE</div>
     {yaziGor && <div style={{ position: 'absolute', left: 0, right: 0, bottom: 34, display: 'flex', justifyContent: 'center' }}>
       <div style={{ background: 'rgba(16,12,9,0.72)', borderRadius: 14, padding: '8px 22px', fontFamily: "'Segoe UI', sans-serif", fontWeight: 600, fontSize: 38, color: '#f4ead2' }}>
         {grup.map((x, j) => <span key={j} style={{ color: x === aw[cur] ? '#f0c96a' : undefined, marginRight: 10 }}>{x.w}</span>)}

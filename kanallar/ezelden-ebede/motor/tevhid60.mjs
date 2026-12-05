@@ -5,9 +5,9 @@
 
 export const RENK = { M: '#2b1f16', A: '#b9862a', K: '#8b2a1e', GM: '#efe3c4', GA: '#e6c46c', GS: '#9fb0c8' };
 export const FONT = {
-  S: "'Palatino Linotype', Palatino, Georgia, serif",
-  E: "'Segoe Print', 'Ink Free', cursive",
-  AR: "'Adobe Naskh Medium', 'Adobe Naskh', 'Adobe Arabic', 'Traditional Arabic', serif",
+  S: "'Palatino Linotype', Palatino, 'TeX Gyre Pagella', P052, Georgia, serif",
+  E: "'Segoe Print', 'Ink Free', Caveat, cursive",
+  AR: "'Adobe Naskh Medium', 'Adobe Naskh', 'Adobe Arabic', 'Traditional Arabic', Amiri, serif",
 };
 const { M, A, K, GM, GA, GS } = RENK;
 
