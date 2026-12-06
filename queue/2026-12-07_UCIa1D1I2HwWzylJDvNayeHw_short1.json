@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-07_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "publishAt": "2026-12-07T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "bolum": {
+  "no": 35,
+  "ad": "Top 3"
+ },
+ "ilgiliVideo": "2026-12-04_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "title": "Kendi Çiftliğini mi Kurmak İstiyorsun? 🎮",
+ "description": "Kendi çiftliğini kurmak istiyorsan şu üç oyuna bak: Stardew Valley, Animal Crossing New Horizons ve Farming Simulator 22. Sence hangisini tek kişi yaptı? Yorumlara yaz!\n\n#çiftlikoyunu #stardewvalley #oyunönerisi",
+ "tags": [
+  "çiftlik oyunları",
+  "stardew valley",
+  "animal crossing new horizons",
+  "farming simulator 22",
+  "oyun önerisi",
+  "rahatlatıcı oyunlar"
+ ],
+ "topic": "Kendi çiftliğini kurmak isteyenler için üç oyun",
+ "soru": {
+  "metin": "Sence hangisini tek kişi yaptı?",
+  "a": "Stardew Valley",
+  "b": "Farming Simulator 22",
+  "dogru": "a"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "En İyi Oyun Listeleri",
+ "ceviriler": {
+  "en": {
+   "title": "Want to Build Your Own Farm? 🎮",
+   "description": "If you want to build your own farm, check out these three games: Stardew Valley, Animal Crossing New Horizons and Farming Simulator 22. Which one was made by a single person? Tell us in the comments!\n\n#farminggames #stardewvalley #gaming"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "İlk çiftliğini hangi oyunda kurdun?"
+ },
+ "tanitim": [
+  "Çiftlik oyunları",
+  "3 oyun"
+ ],
+ "paket": {
+  "merak": "Üç çiftlik oyunundan hangisini tek kişi yaptı?",
+  "cevap": "Stardew Valley",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev ÇİFTLİK Mİ? yazısı ve düşünen oyuncu"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Stardew_Valley",
+   "not": "2016 çıkış; Eric Barone tarafından tek başına geliştirildi (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons",
+   "not": "2020 çıkış, Nintendo Switch (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Farming_Simulator_22",
+   "not": "2021 çıkış, Giants Software, çok oyunculu mod (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; yalnız çıkış yılı ve geliştirici bilgisi kullanıldı"
+ },
+ "scenes": [
+  {
+   "mekan": "ciftlik-sabah",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "ÇİFTLİK Mİ?",
+    "alt": "kendi çiftliğini kur"
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Çiftlik oyunlarından biri tek kişinin eseri. Kendi çiftliğini mi kurmak istiyorsun? Sence hangisi? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu bilgisayar başında çenesini tutar. 3-8 sn: dev yazı ekranda kalır, oyuncu başını kaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "siralama",
+   "sira": {
+    "no": 3,
+    "ad": "Farming Simulator 22",
+    "tur": "Çiftçilik simülasyonu",
+    "maddeler": [
+     "2021 çıkışlı",
+     "Gerçekçi makineler",
+     "Çok oyunculu"
+    ]
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üçüncü sırada Farming Simulator 22: 2021'de çıkan, gerçekçi traktörlerle dolu bir çiftçilik simülasyonu."
+    }
+   ],
+   "aciklama": "0-5 sn: sıralama kartı belirir, üç madde sırayla gelir."
+  },
+  {
+   "mekan": "siralama",
+   "sira": {
+    "no": 2,
+    "ad": "Animal Crossing",
+    "tur": "Ada hayatı simülasyonu",
+    "maddeler": [
+     "2020 çıkışlı",
+     "Switch'e özel",
+     "Adanı sen süslersin"
+    ]
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İkinci sırada Animal Crossing New Horizons: 2020'de Switch'e çıkan, kendi adanı kurduğun sakin bir oyun."
+    }
+   ],
+   "aciklama": "0-5 sn: sıralama kartı belirir, üç madde sırayla gelir."
+  },
+  {
+   "mekan": "siralama",
+   "sira": {
+    "no": 1,
+    "ad": "Stardew Valley",
+    "tur": "Çiftlik hayatı RPG",
+    "maddeler": [
+     "2016 çıkışlı",
+     "Tek kişi geliştirdi",
+     "Köy hayatı ve macera"
+    ]
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Birinci sırada Stardew Valley! Doğru cevap bu: 2016'da çıktı ve baştan sona tek kişi geliştirdi."
+    }
+   ],
+   "aciklama": "0-6 sn: sıralama kartı beyaz çakmayla belirir, üç madde sırayla gelir.",
+   "efektler": [
+    "beyaz-cakma"
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "kalabalik": 1,
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Senin ilk çiftliğin hangi oyundaydı, yorumlara yaz; yeni listeler için abone ol, takip et ve beğen!"
+    }
+   ],
+   "aciklama": "0-3 sn: kalabalık alkışlar, oyuncu kupayı kaldırır. 3-6 sn: el sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-07_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-07T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #14",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Pepsi: 1893 Brad'in İçeceği, 1898'de Pepsi Kola adı",
+ "title": "Pepsi'nin İlk Adı Neydi?",
+ "description": "Markaların Hikâyesi #14\nPepsi'nin ilk adı Brad's Drink, yani Brad'in İçeceği idi; 1893'te eczacı Caleb Bradham tarafından yapıldı, 1898'de adı Pepsi Kola oldu.\n\nKaynaklar: Wikipedia (Pepsi, Caleb Bradham)\n\n#pepsi #markalarınhikayesi #tarih",
+ "tags": [
+  "pepsi",
+  "pepsi tarihi",
+  "caleb bradham",
+  "brad's drink",
+  "markaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Pepsi'nin ilk adı",
+  "neydi?"
+ ],
+ "soru": {
+  "metin": "Pepsi'nin ilk adı neydi?",
+  "a": "Brad'in İçeceği",
+  "b": "Bradham Kolası",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin evde ilk hangi gazlı içecek açılırdı?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Pepsi'nin ilk adı neydi?",
+  "cevap": "Brad'in İçeceği; 1898'de Pepsi Kola",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: Pepsi şişesi, iki ad kartı ve soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pepsi",
+   "not": "1893 Brad's Drink, 1898 Pepsi-Cola adı, dispepsi kökeni söylentisi (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Caleb_Bradham",
+   "not": "Kuzey Karolina'da eczacı, içeceğin yaratıcısı (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "What Was Pepsi's First Name?",
+   "description": "Story of Brands #14\nPepsi was first called Brad's Drink; pharmacist Caleb Bradham made it in 1893 and it was renamed Pepsi-Cola in 1898.\n\n#pepsi #brandstory"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; dispepsi kökeni 'söylenir' diye geçti"
+ },
+ "scenes": [
+  {
+   "narration": "Pepsi'nin ilk adı Pepsi değildi. Sence neydi: Brad'in İçeceği mi, Bradham Kolası mı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const BOT=(x,y,s,lab,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+70*s,y],[x+74*s,y-150*s],[x+50*s,y-190*s],[x+50*s,y-250*s],[x+20*s,y-250*s],[x+20*s,y-190*s],[x-4*s,y-150*s]],['#7a4a2a','#2e1a0c'],{w:3});});\nmetal([[x+18*s,y-250*s],[x+52*s,y-250*s],[x+52*s,y-264*s],[x+18*s,y-264*s]],{w:3});\ndolgu([[x,y-60*s],[x+70*s,y-60*s],[x+72*s,y-130*s],[x-2*s,y-130*s]],['#f4ead2','#d8c8a0'],{w:2});\nif(lab)txt(lab,x+35*s,y-86*s,15*s,{c:K.bordo,w:900});ctx.restore();};\nconst GLS=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+90*s,y],[x+100*s,y-150*s],[x-10*s,y-150*s]],['#d8ecf8','#8ab4cc'],{w:3});});dolgu([[x+6*s,y-6*s],[x+84*s,y-6*s],[x+92*s,y-110*s],[x-2*s,y-110*s]],['#8a4a22','#3a1e0c'],{w:1});for(let i=0;i<5;i++)ink(ell(x+20*s+i*14*s,y-20*s-((T*40+i*30)%90)*s,3*s,3*s,6),{close:true,fill:'#f0d8b0',w:1.5,seed:i});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,30,560,{a:.5});\nconst p=w('Pepsi'),c=w('Cevap');BOT(150,600,1.5,'PEPSİ',eo(pr(u,0,.6)));GLS(430,600,1.3,eo(pr(u,.3,.9)));\nctx.save();ctx.globalAlpha=eo(pr(u,w('Brad'),w('Brad')+.5));kart(560,170,380,110,{a:1,c:'#b5432f'});txt('BRAD\\'İN İÇECEĞİ',750,240,40,{c:'#fff',w:900});ctx.restore();\nctx.save();ctx.globalAlpha=eo(pr(u,w('Bradham'),w('Bradham')+.5));kart(560,310,380,110,{a:1,c:'#3a5a8a'});txt('BRADHAM KOLASI',750,380,38,{c:'#fff',w:900});ctx.restore();\ndamga('İLK AD?',230,150,eo(pr(u,p,p+.5)),{size:60});txt('?',500,520,170,{c:K.ak,a:eo(pr(u,c,c+.3))*(.6+.4*Math.sin(T*5))});tabanGolge(190,602,110);parcacik('kabarcik',{adet:12,a:.5});"
+  },
+  {
+   "narration": "1893'te Kuzey Karolina'da Caleb Bradham adlı bir eczacı, dükkânında yeni bir içecek karıştırdı.",
+   "ifade": "anlatiyor",
+   "cizim": "const BOT=(x,y,s,lab,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+70*s,y],[x+74*s,y-150*s],[x+50*s,y-190*s],[x+50*s,y-250*s],[x+20*s,y-250*s],[x+20*s,y-190*s],[x-4*s,y-150*s]],['#7a4a2a','#2e1a0c'],{w:3});});\nmetal([[x+18*s,y-250*s],[x+52*s,y-250*s],[x+52*s,y-264*s],[x+18*s,y-264*s]],{w:3});\ndolgu([[x,y-60*s],[x+70*s,y-60*s],[x+72*s,y-130*s],[x-2*s,y-130*s]],['#f4ead2','#d8c8a0'],{w:2});\nif(lab)txt(lab,x+35*s,y-86*s,15*s,{c:K.bordo,w:900});ctx.restore();};\nconst GLS=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+90*s,y],[x+100*s,y-150*s],[x-10*s,y-150*s]],['#d8ecf8','#8ab4cc'],{w:3});});dolgu([[x+6*s,y-6*s],[x+84*s,y-6*s],[x+92*s,y-110*s],[x-2*s,y-110*s]],['#8a4a22','#3a1e0c'],{w:1});for(let i=0;i<5;i++)ink(ell(x+20*s+i*14*s,y-20*s-((T*40+i*30)%90)*s,3*s,3*s,6),{close:true,fill:'#f0d8b0',w:1.5,seed:i});ctx.restore();};\nzemin('atolye');kamera(1.08-.04*eo(pr(u,0,6)));isik(780,90,480,{a:.45});\nbayrak('us',60,50,.9);const y=w('1893');sayac(1893,640,120,76,y,y+1.2);\nfor(let r=0;r<3;r++){ink(ln([60,250+r*95],[470,250+r*95],10),{w:6,c:'#5a3a1e',pp:eo(pr(u,r*.2,.8))});for(let j=0;j<5;j++)dolgu([[80+j*78,244+r*95],[130+j*78,244+r*95],[130+j*78,190+r*95],[80+j*78,190+r*95]],[['#e2a83c','#a8741a'],['#4a9a6a','#1e5a3a'],['#c04a36','#7a2a1e']][(j+r)%3],{w:2});}\ndolgu([[40,640],[960,640],[960,540],[40,540]],['#8a6a42','#4a3220'],{w:4});\nconst e=w('eczacı'),ic=w('içecek');ctx.save();ctx.globalAlpha=eo(pr(u,e,e+.6));golge(()=>{dolgu([[620,540],[740,540],[730,380],[630,380]],['#f4f0e6','#cfc8b4'],{w:3});ink(ell(680,340,46,50,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[640,320],[680,285],[722,320],[680,308]],['#3a2418','#1a0e08'],{w:3});});ink(ln([735,440],[800,500+Math.sin(T*4)*8],6),{w:12,c:'#f4f0e6'});ctx.restore();\nctx.save();ctx.globalAlpha=eo(pr(u,ic,ic+.5));GLS(780,545,1,1);ctx.restore();etk('Caleb Bradham',680,610,eo(pr(u,w('Caleb'),w('Caleb')+.5)),{size:38});tabanGolge(680,542,80);parcacik('toz',{adet:12,a:.4});"
+  },
+  {
+   "narration": "Dükkânında sattığı bu içeceğe önce Brad'in İçeceği adını verdi.",
+   "ifade": "gulumsuyor",
+   "cizim": "const BOT=(x,y,s,lab,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+70*s,y],[x+74*s,y-150*s],[x+50*s,y-190*s],[x+50*s,y-250*s],[x+20*s,y-250*s],[x+20*s,y-190*s],[x-4*s,y-150*s]],['#7a4a2a','#2e1a0c'],{w:3});});\nmetal([[x+18*s,y-250*s],[x+52*s,y-250*s],[x+52*s,y-264*s],[x+18*s,y-264*s]],{w:3});\ndolgu([[x,y-60*s],[x+70*s,y-60*s],[x+72*s,y-130*s],[x-2*s,y-130*s]],['#f4ead2','#d8c8a0'],{w:2});\nif(lab)txt(lab,x+35*s,y-86*s,15*s,{c:K.bordo,w:900});ctx.restore();};\nconst GLS=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+90*s,y],[x+100*s,y-150*s],[x-10*s,y-150*s]],['#d8ecf8','#8ab4cc'],{w:3});});dolgu([[x+6*s,y-6*s],[x+84*s,y-6*s],[x+92*s,y-110*s],[x-2*s,y-110*s]],['#8a4a22','#3a1e0c'],{w:1});for(let i=0;i<5;i++)ink(ell(x+20*s+i*14*s,y-20*s-((T*40+i*30)%90)*s,3*s,3*s,6),{close:true,fill:'#f0d8b0',w:1.5,seed:i});ctx.restore();};\nzemin('belge');kamera(1+.05*eo(pr(u,0,5)));isik(500,40,520,{a:.4});\nconst d=w('Dükkânında'),a=w('adını');dolgu([[120,600],[880,600],[880,520],[120,520]],['#8a6a42','#4a3220'],{w:4});\nctx.save();ctx.globalAlpha=eo(pr(u,d,d+.5));GLS(190,520,1.5,1);ctx.restore();\nctx.save();ctx.globalAlpha=eo(pr(u,w('içeceğe'),w('içeceğe')+.6));BOT(480,520,1.1,'',1);ctx.restore();\nconst k=eo(pr(u,a,a+.6));ctx.save();ctx.globalAlpha=k;ctx.translate(500,230);ctx.rotate(-.04+Math.sin(T*2)*.02);kart(-290,-70,580,140,{a:1,c:'#f4ead2'});ink(kutu(-280,-60,560,120),{w:3,c:K.bordo,seed:4});txt('BRAD\\'İN İÇECEĞİ',0,18,52,{c:K.bordo,w:900});ctx.restore();\ndamga('İLK AD',800,150,eo(pr(u,a,a+.5)),{size:50});ok([500,310],[500,420],{pp:eo(pr(u,a,a+.8)),c:K.ak,w:6,seed:2});tabanGolge(240,522,120);parcacik('kabarcik',{adet:10,a:.5});"
+  },
+  {
+   "narration": "Doğru cevap: Brad'in İçeceği. 1898'de adı Pepsi Kola oldu.",
+   "ifade": "gururlu",
+   "cizim": "const BOT=(x,y,s,lab,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+70*s,y],[x+74*s,y-150*s],[x+50*s,y-190*s],[x+50*s,y-250*s],[x+20*s,y-250*s],[x+20*s,y-190*s],[x-4*s,y-150*s]],['#7a4a2a','#2e1a0c'],{w:3});});\nmetal([[x+18*s,y-250*s],[x+52*s,y-250*s],[x+52*s,y-264*s],[x+18*s,y-264*s]],{w:3});\ndolgu([[x,y-60*s],[x+70*s,y-60*s],[x+72*s,y-130*s],[x-2*s,y-130*s]],['#f4ead2','#d8c8a0'],{w:2});\nif(lab)txt(lab,x+35*s,y-86*s,15*s,{c:K.bordo,w:900});ctx.restore();};\nconst GLS=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+90*s,y],[x+100*s,y-150*s],[x-10*s,y-150*s]],['#d8ecf8','#8ab4cc'],{w:3});});dolgu([[x+6*s,y-6*s],[x+84*s,y-6*s],[x+92*s,y-110*s],[x-2*s,y-110*s]],['#8a4a22','#3a1e0c'],{w:1});for(let i=0;i<5;i++)ink(ell(x+20*s+i*14*s,y-20*s-((T*40+i*30)%90)*s,3*s,3*s,6),{close:true,fill:'#f0d8b0',w:1.5,seed:i});ctx.restore();};\nzemin('masa');kamera(1.06-.04*eo(pr(u,0,5)));isik(500,40,560,{a:.5});\nconst dc=w('Doğru'),y=w('1898'),pk=w('Pepsi');BOT(120,600,1.6,'BRAD',1);\nctx.save();ctx.globalAlpha=eo(pr(u,pk,pk+.6));BOT(600,600,1.6,'PEPSİ',1);ctx.restore();\nok([330,420],[580,420],{pp:eo(pr(u,y-.2,y+.5)),c:K.ak,w:7,seed:3});sayac(1898,700,150,86,y,y+1.2);\nkart(80,100,300,90,{a:eo(pr(u,dc,dc+.4)),c:'#4a9a6a'});txt('DOĞRU',230,162,46,{c:'#fff',w:900,a:eo(pr(u,dc,dc+.4))});damga('PEPSİ KOLA',720,300,eo(pr(u,pk,pk+.5)),{size:44});tabanGolge(160,602,120);parcacik('kivilcim',{adet:10,a:.5});"
+  },
+  {
+   "narration": "Söylenir ki ad, hazımsızlık anlamına gelen dispepsiden türedi.",
+   "ifade": "dusunceli",
+   "cizim": "const BOT=(x,y,s,lab,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+70*s,y],[x+74*s,y-150*s],[x+50*s,y-190*s],[x+50*s,y-250*s],[x+20*s,y-250*s],[x+20*s,y-190*s],[x-4*s,y-150*s]],['#7a4a2a','#2e1a0c'],{w:3});});\nmetal([[x+18*s,y-250*s],[x+52*s,y-250*s],[x+52*s,y-264*s],[x+18*s,y-264*s]],{w:3});\ndolgu([[x,y-60*s],[x+70*s,y-60*s],[x+72*s,y-130*s],[x-2*s,y-130*s]],['#f4ead2','#d8c8a0'],{w:2});\nif(lab)txt(lab,x+35*s,y-86*s,15*s,{c:K.bordo,w:900});ctx.restore();};\nconst GLS=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+90*s,y],[x+100*s,y-150*s],[x-10*s,y-150*s]],['#d8ecf8','#8ab4cc'],{w:3});});dolgu([[x+6*s,y-6*s],[x+84*s,y-6*s],[x+92*s,y-110*s],[x-2*s,y-110*s]],['#8a4a22','#3a1e0c'],{w:1});for(let i=0;i<5;i++)ink(ell(x+20*s+i*14*s,y-20*s-((T*40+i*30)%90)*s,3*s,3*s,6),{close:true,fill:'#f0d8b0',w:1.5,seed:i});ctx.restore();};\nzemin('belge');kamera(1+.05*eo(pr(u,0,5)));isik(500,30,500,{a:.4});\nconst s=w('Söylenir'),hz=w('hazımsızlık'),dp=w('dispepsiden');\nctx.save();ctx.globalAlpha=eo(pr(u,s,s+.5));golge(()=>{dolgu([[110,560],[330,560],[320,330],[120,330]],['#e9c9a2','#c49a6e'],{w:3});dolgu([[160,330],[280,330],[300,230],[140,230]],['#e9c9a2','#c49a6e'],{w:3});});ink(ell(220,440,70,90,18),{close:true,fill:'#e88a7a',w:4,seed:2});ctx.restore();\nfor(let i=0;i<5;i++){ctx.save();ctx.globalAlpha=eo(pr(u,hz,hz+.5))*.8;ink(ell(220+Math.sin(T*6+i)*14,430+i*8,10+i*3,4,8),{c:K.bordo,w:3,seed:i});ctx.restore();}\netk('hazımsızlık',220,620,eo(pr(u,hz,hz+.5)),{size:44});\nctx.save();ctx.globalAlpha=eo(pr(u,dp,dp+.6));kart(480,200,460,110,{a:1,c:'#f4ead2'});ink(kutu(490,210,440,90),{w:3,c:K.bordo,seed:6});txt('DİSPEPSİ',710,276,56,{c:K.bordo,w:900});ctx.restore();\nok([480,260],[360,430],{pp:eo(pr(u,dp,dp+.8)),c:K.ak,w:6,seed:1});BOT(620,620,1.2,'PEPSİ',eo(pr(u,w('türedi'),w('türedi')+.6)));tabanGolge(220,562,120);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Demek ki dev bir marka, bir eczane tezgâhında doğdu. Tamamı ilgili videoda; abone olun, takip edin.",
+   "ifade": "gururlu",
+   "cizim": "const BOT=(x,y,s,lab,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+70*s,y],[x+74*s,y-150*s],[x+50*s,y-190*s],[x+50*s,y-250*s],[x+20*s,y-250*s],[x+20*s,y-190*s],[x-4*s,y-150*s]],['#7a4a2a','#2e1a0c'],{w:3});});\nmetal([[x+18*s,y-250*s],[x+52*s,y-250*s],[x+52*s,y-264*s],[x+18*s,y-264*s]],{w:3});\ndolgu([[x,y-60*s],[x+70*s,y-60*s],[x+72*s,y-130*s],[x-2*s,y-130*s]],['#f4ead2','#d8c8a0'],{w:2});\nif(lab)txt(lab,x+35*s,y-86*s,15*s,{c:K.bordo,w:900});ctx.restore();};\nconst GLS=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+90*s,y],[x+100*s,y-150*s],[x-10*s,y-150*s]],['#d8ecf8','#8ab4cc'],{w:3});});dolgu([[x+6*s,y-6*s],[x+84*s,y-6*s],[x+92*s,y-110*s],[x-2*s,y-110*s]],['#8a4a22','#3a1e0c'],{w:1});for(let i=0;i<5;i++)ink(ell(x+20*s+i*14*s,y-20*s-((T*40+i*30)%90)*s,3*s,3*s,6),{close:true,fill:'#f0d8b0',w:1.5,seed:i});ctx.restore();};\nzemin('atolye');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,40,560,{a:.5});\ndolgu([[40,640],[960,640],[960,520],[40,520]],['#8a6a42','#4a3220'],{w:4});\nconst dv=w('dev'),ec=w('eczane');BOT(140,520,1.5,'PEPSİ',eo(pr(u,0,.6)));GLS(420,520,1.3,eo(pr(u,dv,dv+.5)));\nfor(let r=0;r<2;r++){ink(ln([560,270+r*100],[940,270+r*100],10),{w:6,c:'#5a3a1e',pp:eo(pr(u,ec,ec+.6))});for(let j=0;j<4;j++)dolgu([[580+j*88,264+r*100],[630+j*88,264+r*100],[630+j*88,210+r*100],[580+j*88,210+r*100]],[['#e2a83c','#a8741a'],['#4a9a6a','#1e5a3a']][(j+r)%2],{w:2});}\ndamga('ECZANE',760,150,eo(pr(u,ec,ec+.5)),{size:56});tabanGolge(190,522,110);parcacik('kabarcik',{adet:10,a:.5});"
+  }
+ ]
+}

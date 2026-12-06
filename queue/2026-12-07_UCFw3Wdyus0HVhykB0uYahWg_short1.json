@@ -1,0 +1,308 @@
+{
+ "id": "2026-12-07_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-07T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "ilgiliVideo": "2026-12-06_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 11,
+  "ad": "Merdivendeki Kız"
+ },
+ "muzik": "gizemli",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Taş merdiven",
+  "Yarım bilezik"
+ ],
+ "title": "Merdivendeki Kız Neden Donup Kaldı?",
+ "description": "Taş merdivende su taşıyan bir kız, Arın'ı görünce donup kaldı. Neden? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan kızın peşinden koşar mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "yarım bilezik",
+  "arın"
+ ],
+ "topic": "Zincirli kesiti: merdivende yarım bilezikli kız",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan kızın peşinden koşar mıydın?"
+ },
+ "soru": {
+  "metin": "Kız neden donup kaldı?",
+  "a": "Zinciri gördü",
+  "b": "Abisini tanıdı",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Why Did the Girl on the Stairs Freeze?",
+   "description": "A girl carrying water on a stone staircase froze when she saw Arin. Why? Find out in the video. (Fictional animated series)\nWould you chase after her? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Merdivendeki kız Arın'ı görünce neden donup kaldı?",
+  "cevap": "Abisini tanıdı",
+  "cevapSahne": 5,
+  "kapakAni": "1. sahne: Arın merdivende, kız testiyle karşısında, bilekte yarım bilezik"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil"
+ },
+ "scenes": [
+  {
+   "mekan": "merdiven",
+   "buyukYazi": {
+    "ust": "YARIM BİLEZİK",
+    "alt": "merdivende bir kız"
+   },
+   "sure": 6,
+   "aciklama": "0-2 sn: Arın taş merdivenden iner, karşısında testili kız belirir. 2-6 sn: kız donup kalır, testi elinde titrer.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bileğinde yarım bir bilezik vardı. Kız beni görünce donup kaldı. Sence neden?"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null,
+     "hareket": {
+      "x0": 0.85,
+      "x1": 0.72,
+      "sure": 1.5,
+      "dogrusal": true,
+      "y0": -0.242,
+      "y1": -0.2
+     }
+    },
+    {
+     "id": "su-genc",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "korku",
+     "ifade": "korkmus",
+     "esya": "testi",
+     "y": -0.06
+    }
+   ]
+  },
+  {
+   "mekan": "merdiven",
+   "sure": 6,
+   "aciklama": "0-3 sn: kız iki elle testiyi tutar. 3-6 sn: testi titrer, su taşa dökülür.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Locanın altındaki taş merdivende karşıma su taşıyan genç bir kız çıktı. Testi titredi, su taşa döküldü."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null,
+     "y": -0.2
+    },
+    {
+     "id": "su-genc",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "korku",
+     "ifade": "korkmus",
+     "esya": "testi",
+     "y": -0.06
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "su-birikintisi",
+     "x": 0.34,
+     "satir": 0,
+     "gorun": 3,
+     "y": -0.06
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "su-genc",
+     "hedef": "el",
+     "satir": 0,
+     "sn": 2.5,
+     "sure": 2.5,
+     "zoom": 3
+    }
+   ]
+  },
+  {
+   "mekan": "merdiven",
+   "sure": 6,
+   "aciklama": "0-3 sn: kız Arın'ın bileğindeki kırık zincire bakar. 3-6 sn: Arın kızın bileğindeki yarım bileziği görür.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Önce bileğimdeki kırık zincire baktı. Ben de onun bileğindeki yarım bakır bileziği gördüm."
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "su-genc",
+     "hedef": "bilek",
+     "satir": 0,
+     "sn": 2.5,
+     "sure": 2.5,
+     "zoom": 3.4
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "goster",
+     "ifade": "saskin",
+     "esya": null,
+     "y": -0.2
+    },
+    {
+     "id": "su-genc",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "goster",
+     "ifade": "saskin",
+     "esya": null,
+     "y": -0.06,
+     "takilar": [
+      "yarim-bilezik"
+     ]
+    }
+   ]
+  },
+  {
+   "mekan": "merdiven",
+   "sure": 7,
+   "aciklama": "0-3 sn: Arın elini uzatır. 3-7 sn: kız geri çekilir, karanlığa koşar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Babam bileziği ikiye bölmüştü, yarısı kız kardeşimdeydi. Dur dedim, cevap vermeden karanlığa koştu."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "saskin",
+     "esya": null,
+     "y": -0.2
+    },
+    {
+     "id": "su-genc",
+     "x": 0.3,
+     "yon": -1,
+     "poz": "kos",
+     "ifade": "korkmus",
+     "esya": null,
+     "y": -0.06,
+     "takilar": [
+      "yarim-bilezik"
+     ],
+     "hareket": {
+      "x0": 0.3,
+      "x1": -0.2,
+      "sure": 3,
+      "kos": true
+     }
+    }
+   ]
+  },
+  {
+   "mekan": "merdiven",
+   "sure": 6,
+   "aciklama": "0-3 sn: Arın yarım bileziğin gittiği yöne bakar. 3-6 sn: derin bir nefes alır.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: abisini tanımıştı. Sen olsan peşinden koşar mıydın?"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.55,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null,
+     "y": -0.2
+    }
+   ]
+  },
+  {
+   "mekan": "merdiven",
+   "sure": 5,
+   "aciklama": "0-5 sn: Arın karanlığa bakar, sonra izleyiciye döner.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.55,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": null,
+     "y": -0.2
+    }
+   ]
+  }
+ ]
+}
