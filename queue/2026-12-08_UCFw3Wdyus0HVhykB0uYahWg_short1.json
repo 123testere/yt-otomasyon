@@ -1,0 +1,293 @@
+{
+ "id": "2026-12-08_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-08T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 11,
+  "ad": "Yarım Bilezik"
+ },
+ "muzik": "gizemli",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Zindan pazarlığı",
+  "Yarım bilezik"
+ ],
+ "title": "Yarım Bilezik İçin 1 Yenilgi İstediler",
+ "description": "Zindanda Kara Sungur, Arın'a yarım bakır bilezik gösterdi ve karşılığında tek şey istedi. Sence ne? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan kız kardeşin için yere düşer miydin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "yarım bilezik",
+  "arın"
+ ],
+ "topic": "Zincirli kesiti: Sungur'un yarım bilezik pazarlığı",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan yere düşer miydin?",
+  "a": "Düşerdim",
+  "b": "Düşmezdim"
+ },
+ "soru": {
+  "metin": "Sungur karşılığında ne istedi?",
+  "a": "Kılıcını",
+  "b": "Yenilgisini",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "They Asked for 1 Defeat for Half a Bracelet",
+   "description": "In the dungeon, Black Sungur showed Arin half a copper bracelet and asked for one thing in return. What? Find out in the video. (Fictional animated series)\nWould you fall for your sister? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Sungur yarım bileziğin karşılığında ne istedi?",
+  "cevap": "Yenilgisini: yere düşüp kalkmamasını",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: Sungur bileziği kaldırmış, Arın zincirli"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil"
+ },
+ "scenes": [
+  {
+   "mekan": "zindan",
+   "buyukYazi": {
+    "ust": "YARIM BİLEZİK",
+    "alt": "zindanda bir pazarlık"
+   },
+   "sure": 6,
+   "aciklama": "0-2 sn: Sungur zindan kapısında belirir, bileziği kaldırır. 2-6 sn: Arın zincirli elini kaldırıp bakar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bakır bilezik gözümün önünde parlıyordu. Sence Sungur karşılığında ne istedi?"
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "sungur",
+     "hedef": "bilek",
+     "satir": 0,
+     "sn": 1.5,
+     "sure": 2.5,
+     "zoom": 3.2
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "goster",
+     "ifade": "gulumsuyor",
+     "esya": null,
+     "takilar": [
+      "yarim-bilezik"
+     ]
+    },
+    {
+     "id": "arin",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Sungur bileziği Arın'ın yüzüne yaklaştırır. 3-6 sn: Arın gözünü bilekten ayıramaz.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kara Sungur bileziği gösterdi ve fısıldadı: Kız kardeşin yaşıyor."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "goster",
+     "ifade": "fisilti",
+     "esya": null,
+     "takilar": [
+      "yarim-bilezik"
+     ]
+    },
+    {
+     "id": "arin",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Arın elini bileziğe doğru uzatır. 3-6 sn: Sungur bileziği geri çeker, Arın'ın kelepçesi sallanır.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Elimi uzattım. Bilezik geri çekildi, zincir bileğimde ağırlaştı."
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "bilek",
+     "satir": 0,
+     "sn": 2,
+     "sure": 2.5,
+     "zoom": 3.2
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "goster",
+     "ifade": "supheli",
+     "esya": null,
+     "takilar": [
+      "yarim-bilezik"
+     ]
+    },
+    {
+     "id": "arin",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "goster",
+     "ifade": "endiseli",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 7,
+   "aciklama": "0-3 sn: Sungur kollarını kavuşturur. 3-7 sn: Arın dişini sıkarak başını eğer.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: yenilgisini. Beni bir sonraki dövüşte yere düşürmek, kalkmamamı istiyordu."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "eller-belde",
+     "ifade": "gulumsuyor",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "kizgin",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Sungur karanlığa yürür. 3-6 sn: Arın tek başına kalır, bileğine bakar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen olsan kız kardeşin için yere düşer miydin?"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.55,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.3,
+     "yon": -1,
+     "poz": "yuru",
+     "ifade": "gulumsuyor",
+     "esya": null,
+     "hareket": {
+      "x0": 0.3,
+      "x1": -0.2,
+      "sure": 3
+     }
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 5,
+   "aciklama": "0-5 sn: Arın karanlığa bakar, sonra izleyiciye döner.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.55,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ]
+  }
+ ]
+}

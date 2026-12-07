@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-08_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-08T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #15",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Gillette: 1903'te atılabilir jiletli makine, ilk yıl 51 makine ve 168 jilet",
+ "title": "Gillette İlk Yıl Kaç Jilet Sattı?",
+ "description": "Markaların Hikâyesi #15\nGillette'in atılabilir jiletli tıraş makinesi 1903'te satışa çıktı; ilk yıl yalnızca 51 makine ve 168 jilet satıldığı söylenir.\n\nKaynaklar: Wikipedia (Gillette, King C. Gillette)\n\n#gillette #markalarınhikayesi #tarih",
+ "tags": [
+  "gillette",
+  "gillette tarihi",
+  "king gillette",
+  "jilet",
+  "markaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Gillette ilk yıl",
+  "kaç jilet sattı?"
+ ],
+ "soru": {
+  "metin": "İlk yıl kaç makine sattı?",
+  "a": "51",
+  "b": "5.100",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin evde ilk tıraş makinesi kimindi?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Gillette ilk yıl kaç tıraş makinesi sattı?",
+  "cevap": "51 makine, 168 jilet",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: makine, jilet ve 51 ile 5.100 kartları"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Gillette_(brand)",
+   "not": "1903 satışa çıkış, ilk yıl 51 makine ve 168 jilet satıldığı anlatılır (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/King_C._Gillette",
+   "not": "atılabilir jilet fikrinin sahibi (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "How Many Razors Did Gillette Sell in Year One?",
+   "description": "Story of Brands #15\nGillette's disposable-blade razor went on sale in 1903; it is said only 51 razors and 168 blades sold in the first year.\n\n#gillette #brandstory"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "B"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; rakamlar 'söylenir' diye geçti"
+ },
+ "scenes": [
+  {
+   "narration": "Gillette ilk yıl kaç tıraş makinesi sattı? Sence 51 mi, 5.100 mü? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const RZR=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x+36*s,y],[x+52*s,y],[x+50*s,y-200*s],[x+38*s,y-200*s]],['#8a5a32','#3e2512'],{w:3});metal([[x,y-200*s],[x+90*s,y-200*s],[x+90*s,y-226*s],[x,y-226*s]],{w:3});});dolgu([[x+4*s,y-204*s],[x+86*s,y-204*s],[x+86*s,y-212*s],[x+4*s,y-212*s]],['#f4f4f8','#9aa0b0'],{w:1.5});parilti([[x+4*s,y-226*s],[x+90*s,y-226*s]]);ctx.restore();};\nconst BLD=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);metal([[-44*s,-12*s],[44*s,-12*s],[44*s,12*s],[-44*s,12*s]],{w:2.5});ink(kutu(-14*s,-5*s,28*s,10*s),{close:true,fill:'#2e2e38',w:2,seed:7});ink(ln([-44*s,0],[44*s,0],4),{w:1.2,c:'#ffffffaa',seed:3});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,40,560,{a:.5});\nconst g=w('Gillette'),c=w('Cevap');RZR(150,600,1.6,eo(pr(u,0,.6)));BLD(560,500+Math.sin(T*3)*6,1.6,eo(pr(u,.3,.9)),-.15);\nctx.save();ctx.globalAlpha=eo(pr(u,w('51'),w('51')+.5));kart(660,150,260,110,{a:1,c:'#b5432f'});txt('51',790,230,70,{c:'#fff',w:900});ctx.restore();\nctx.save();ctx.globalAlpha=eo(pr(u,w('5.100'),w('5.100')+.5));kart(660,290,260,110,{a:1,c:'#3a5a8a'});txt('5.100',790,370,64,{c:'#fff',w:900});ctx.restore();\ndamga('İLK YIL?',230,130,eo(pr(u,g,g+.5)),{size:62});txt('?',460,330,150,{c:K.ak,a:eo(pr(u,c,c+.3))*(.6+.4*Math.sin(T*5))});tabanGolge(195,602,110);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "1903'te King Gillette, ucuz ve atılabilir jiletli tıraş makinesini satışa çıkardı.",
+   "ifade": "anlatiyor",
+   "cizim": "const RZR=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x+36*s,y],[x+52*s,y],[x+50*s,y-200*s],[x+38*s,y-200*s]],['#8a5a32','#3e2512'],{w:3});metal([[x,y-200*s],[x+90*s,y-200*s],[x+90*s,y-226*s],[x,y-226*s]],{w:3});});dolgu([[x+4*s,y-204*s],[x+86*s,y-204*s],[x+86*s,y-212*s],[x+4*s,y-212*s]],['#f4f4f8','#9aa0b0'],{w:1.5});parilti([[x+4*s,y-226*s],[x+90*s,y-226*s]]);ctx.restore();};\nconst BLD=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);metal([[-44*s,-12*s],[44*s,-12*s],[44*s,12*s],[-44*s,12*s]],{w:2.5});ink(kutu(-14*s,-5*s,28*s,10*s),{close:true,fill:'#2e2e38',w:2,seed:7});ink(ln([-44*s,0],[44*s,0],4),{w:1.2,c:'#ffffffaa',seed:3});ctx.restore();};\nzemin('atolye');kamera(1.08-.04*eo(pr(u,0,6)));isik(780,90,480,{a:.45});\nconst y=w('1903'),k=w('Gillette'),j=w('jiletli');sayac(1903,160,120,80,y,y+1.2);bayrak('us',760,50,.8);\ndolgu([[40,640],[960,640],[960,540],[40,540]],['#8a6a42','#4a3220'],{w:4});\nfor(let r=0;r<2;r++)for(let i=0;i<6;i++)dolgu([[70+i*140,520-r*90],[190+i*140,520-r*90],[190+i*140,450-r*90],[70+i*140,450-r*90]],[['#e8dcc0','#bfae88'],['#cbd5e0','#8a98ac']][(i+r)%2],{w:2});\nctx.save();ctx.globalAlpha=eo(pr(u,k,k+.6));golge(()=>{dolgu([[400,540],[520,540],[510,330],[410,330]],['#f4f0e6','#cfc8b4'],{w:3});ink(ell(460,290,50,54,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[418,262],[460,236],[506,262],[460,254]],['#3a2418','#1a0e08'],{w:3});dolgu([[430,300],[490,300],[480,336],[440,336]],['#3a2418','#1a0e08'],{w:2});});ctx.restore();\nctx.save();ctx.globalAlpha=eo(pr(u,j,j+.6));RZR(600,540,1.1,1);for(let i=0;i<3;i++)BLD(820,380+i*26-((T*20+i*10)%6),.9,1,Math.sin(T*2+i)*.05);ctx.restore();\netk('King C. Gillette',460,610,eo(pr(u,k,k+.5)),{size:38});tabanGolge(460,542,90);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "İlk yıl yalnızca 51 makine ve 168 jilet sattığı söylenir.",
+   "ifade": "dusunceli",
+   "cizim": "const RZR=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x+36*s,y],[x+52*s,y],[x+50*s,y-200*s],[x+38*s,y-200*s]],['#8a5a32','#3e2512'],{w:3});metal([[x,y-200*s],[x+90*s,y-200*s],[x+90*s,y-226*s],[x,y-226*s]],{w:3});});dolgu([[x+4*s,y-204*s],[x+86*s,y-204*s],[x+86*s,y-212*s],[x+4*s,y-212*s]],['#f4f4f8','#9aa0b0'],{w:1.5});parilti([[x+4*s,y-226*s],[x+90*s,y-226*s]]);ctx.restore();};\nconst BLD=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);metal([[-44*s,-12*s],[44*s,-12*s],[44*s,12*s],[-44*s,12*s]],{w:2.5});ink(kutu(-14*s,-5*s,28*s,10*s),{close:true,fill:'#2e2e38',w:2,seed:7});ink(ln([-44*s,0],[44*s,0],4),{w:1.2,c:'#ffffffaa',seed:3});ctx.restore();};\nzemin('belge');kamera(1+.05*eo(pr(u,0,5)));isik(500,40,520,{a:.4});\nconst a=w('51'),b=w('168');dolgu([[100,600],[900,600],[900,520],[100,520]],['#8a6a42','#4a3220'],{w:4});\nconst n=Math.round(51*eo(pr(u,a,a+1.4))),m=Math.round(168*eo(pr(u,b,b+1.6)));\nctx.save();ctx.globalAlpha=eo(pr(u,0,.5));RZR(150,520,1.2,1);ctx.restore();\nfor(let i=0;i<9;i++){ctx.save();ctx.globalAlpha=eo(pr(u,.2+i*.15,.7+i*.15));BLD(560+(i%3)*110,420-Math.floor(i/3)*60,.8,1,Math.sin(T*2+i)*.06);ctx.restore();}\nkart(80,70,340,150,{a:1,c:'#f4ead2'});ink(kutu(90,80,320,130),{w:3,c:K.bordo,seed:4});txt(String(n),250,170,86,{c:K.bordo,w:900});etk('makine',250,205,eo(pr(u,a,a+.5)),{size:36});\nkart(560,70,340,150,{a:1,c:'#f4ead2'});ink(kutu(570,80,320,130),{w:3,c:K.mavi,seed:5});txt(String(m),730,170,86,{c:K.mavi,w:900});etk('jilet',730,205,eo(pr(u,b,b+.5)),{size:36});\ntabanGolge(200,522,100);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: 51. Sonraki yıllarda satışlar on binlere çıktı, derler.",
+   "ifade": "gulumsuyor",
+   "cizim": "const RZR=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x+36*s,y],[x+52*s,y],[x+50*s,y-200*s],[x+38*s,y-200*s]],['#8a5a32','#3e2512'],{w:3});metal([[x,y-200*s],[x+90*s,y-200*s],[x+90*s,y-226*s],[x,y-226*s]],{w:3});});dolgu([[x+4*s,y-204*s],[x+86*s,y-204*s],[x+86*s,y-212*s],[x+4*s,y-212*s]],['#f4f4f8','#9aa0b0'],{w:1.5});parilti([[x+4*s,y-226*s],[x+90*s,y-226*s]]);ctx.restore();};\nconst BLD=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);metal([[-44*s,-12*s],[44*s,-12*s],[44*s,12*s],[-44*s,12*s]],{w:2.5});ink(kutu(-14*s,-5*s,28*s,10*s),{close:true,fill:'#2e2e38',w:2,seed:7});ink(ln([-44*s,0],[44*s,0],4),{w:1.2,c:'#ffffffaa',seed:3});ctx.restore();};\nzemin('masa');kamera(1.06-.04*eo(pr(u,0,6)));isik(500,50,560,{a:.45});\nconst c=w('51'),s=w('on');const bars=[[80,.15],[250,.32],[420,.6],[590,1]];\nfor(let i=0;i<4;i++){const hh=eo(pr(u,s+i*.3,s+i*.3+.8))*bars[i][1]*380;dolgu([[bars[i][0],620],[bars[i][0]+130,620],[bars[i][0]+130,620-Math.max(hh,6)],[bars[i][0],620-Math.max(hh,6)]],[['#e2a83c','#a8741a'],['#4a9a6a','#1e5a3a']][i%2],{w:3});}\nctx.save();ctx.globalAlpha=eo(pr(u,c,c+.4));kart(60,70,330,130,{a:1,c:'#b5432f'});txt('51 makine',225,150,52,{c:'#fff',w:900});ctx.restore();\ndamga('İLK YIL',760,130,eo(pr(u,c,c+.5)),{size:50});ok([700,150],[700,300],{pp:eo(pr(u,s,s+.8)),c:K.ak,w:6,seed:2});\nfor(let i=0;i<3;i++)BLD(820,260+i*40,.7,eo(pr(u,s+.4,s+1)),Math.sin(T*3+i)*.08);tabanGolge(500,622,300);parcacik('kivilcim',{adet:10,a:.5});"
+  },
+  {
+   "narration": "Yani her sabah elinize aldığınız jilet, tek yılda yalnızca 168 tane sattığı bir fikirden doğdu.",
+   "ifade": "merakli",
+   "cizim": "const RZR=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x+36*s,y],[x+52*s,y],[x+50*s,y-200*s],[x+38*s,y-200*s]],['#8a5a32','#3e2512'],{w:3});metal([[x,y-200*s],[x+90*s,y-200*s],[x+90*s,y-226*s],[x,y-226*s]],{w:3});});dolgu([[x+4*s,y-204*s],[x+86*s,y-204*s],[x+86*s,y-212*s],[x+4*s,y-212*s]],['#f4f4f8','#9aa0b0'],{w:1.5});parilti([[x+4*s,y-226*s],[x+90*s,y-226*s]]);ctx.restore();};\nconst BLD=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);metal([[-44*s,-12*s],[44*s,-12*s],[44*s,12*s],[-44*s,12*s]],{w:2.5});ink(kutu(-14*s,-5*s,28*s,10*s),{close:true,fill:'#2e2e38',w:2,seed:7});ink(ln([-44*s,0],[44*s,0],4),{w:1.2,c:'#ffffffaa',seed:3});ctx.restore();};\nzemin('atolye');kamera(1+.05*eo(pr(u,0,6)));isik(500,40,560,{a:.5});\nconst y=w('sabah'),e=w('elinize'),f=w('168');dolgu([[100,620],[900,620],[900,540],[100,540]],['#8a6a42','#4a3220'],{w:4});\nctx.save();ctx.globalAlpha=eo(pr(u,0,.5));golge(()=>{dolgu([[600,540],[720,540],[710,380],[610,380]],['#f4f0e6','#cfc8b4'],{w:3});ink(ell(660,340,46,50,16),{close:true,fill:'#f0cfa8',w:4,seed:5});});ctx.restore();\nctx.save();ctx.globalAlpha=eo(pr(u,e,e+.6));RZR(300+Math.sin(T*2)*6,540,1.2,1);ctx.restore();\nfor(let i=0;i<6;i++)BLD(180+i*28,500-i*4,.5,eo(pr(u,f,f+.6)),.4);\nconst q=eo(pr(u,w('fikirden'),w('fikirden')+.5));ctx.save();ctx.globalAlpha=q;txt('168',500,200,130,{c:K.ak});ctx.restore();etk('ilk yılın jileti',500,250,q,{size:38});\nink(ell(660,340,60,66,16,0,6.3),{w:3,c:K.s,pp:eo(pr(u,y,y+1)),seed:8});tabanGolge(300,542,100);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Tamamı ilgili videoda; kaçırmamak için abone olun, takip edin.",
+   "ifade": "gulumsuyor",
+   "cizim": "const RZR=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x+36*s,y],[x+52*s,y],[x+50*s,y-200*s],[x+38*s,y-200*s]],['#8a5a32','#3e2512'],{w:3});metal([[x,y-200*s],[x+90*s,y-200*s],[x+90*s,y-226*s],[x,y-226*s]],{w:3});});dolgu([[x+4*s,y-204*s],[x+86*s,y-204*s],[x+86*s,y-212*s],[x+4*s,y-212*s]],['#f4f4f8','#9aa0b0'],{w:1.5});parilti([[x+4*s,y-226*s],[x+90*s,y-226*s]]);ctx.restore();};\nconst BLD=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);metal([[-44*s,-12*s],[44*s,-12*s],[44*s,12*s],[-44*s,12*s]],{w:2.5});ink(kutu(-14*s,-5*s,28*s,10*s),{close:true,fill:'#2e2e38',w:2,seed:7});ink(ln([-44*s,0],[44*s,0],4),{w:1.2,c:'#ffffffaa',seed:3});ctx.restore();};\nzemin('masa');isik(500,40,560,{a:.45});const ik=w('Tamamı');txt('?',500,420,260,{c:K.ak,a:eo(pr(u,ik,ik+.4))*(.6+.4*Math.sin(T*4))});"
+  }
+ ]
+}

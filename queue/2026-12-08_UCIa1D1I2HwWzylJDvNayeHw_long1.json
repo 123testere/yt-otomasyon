@@ -1,0 +1,1646 @@
+{
+ "id": "2026-12-08_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "long",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "hiz": 1.12,
+ "publishAt": "2026-12-08T15:00:00.000Z",
+ "bolum": {
+  "no": 36,
+  "ad": "Half-Life"
+ },
+ "tanitim": [
+  "Konuşmayan kahraman",
+  "Rakibin motoru",
+  "Mod doğdu"
+ ],
+ "title": "Half-Life Hangi Motorla Yapıldı?",
+ "basliklar": [
+  "Half-Life Hangi Motorla Yapıldı?",
+  "Half-Life'ın Kahramanı Neden Konuşmaz?",
+  "Half-Life'ı Eski Microsoftçular mı Yaptı?"
+ ],
+ "titleAlt": "Half-Life'ın Kahramanı Neden Konuşmaz?",
+ "topic": "Half-Life'ın hikâyesi: Valve'in doğuşu, Quake motoru ve Counter-Strike modu",
+ "description": "Half-Life bugün nasıl oynanır, hangi motorla yapıldı ve neden hâlâ konuşuluyor? Valve'in ilk oyununun 1998'den bugüne hikâyesi. Sence bu oyunun motoru sıfırdan mı yazıldı? Cevap videoda.\n\n#halflife #efsaneoyunlar #oyunhikayeleri",
+ "tags": [
+  "half-life",
+  "valve",
+  "counter-strike",
+  "quake motoru",
+  "efsane oyunlar",
+  "oyun hikayeleri"
+ ],
+ "thumbnailText": "HANGİ MOTOR?",
+ "thumbnailTextAlt": "HİÇ KONUŞMAZ",
+ "thumbnailTextAlt2": "KİM YAPTI?",
+ "kapak": {
+  "sahne": 0,
+  "sn": 2
+ },
+ "kapaklar": [
+  {
+   "sahne": 0,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 20,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 12,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa",
+     "olcek": 1.8
+    }
+   ]
+  }
+ ],
+ "soru": {
+  "metin": "Half-Life'ın motoru nereden geldi?",
+  "a": "Sıfırdan yazıldı",
+  "b": "Başka oyundan alındı",
+  "dogru": "b"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "muzik": "oyun",
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Cuma: bir efsane oyunun daha hikâyesi",
+  "soru": "Half-Life'ı ya da bir modunu ilk nerede oynadın?"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Half-Life_(video_game)",
+   "not": "19 Kasım 1998 çıkış, Sierra yayıncı, Quake motorundan türeyen GoldSrc, ara sahnesiz anlatım, sessiz kahraman (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Valve_Corporation",
+   "not": "1996 kuruluş (Gabe Newell, Mike Harrington), Steam 2003, Half-Life 2 2004, Episode Two 2007, Alyx 2020 (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Counter-Strike",
+   "not": "1999'da Minh Le ve Jess Cliffe'in Half-Life modu, 2000'de Valve'e geçiş (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Black_Mesa_(video_game)",
+   "not": "hayran yapımı yeniden yapım, 2020 tam sürüm (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "What Engine Was Half-Life Built On?",
+   "description": "How to play Half-Life today, what engine it was built on and why it is still talked about: the story of Valve's first game from 1998. Was its engine written from scratch? Find out in the video.\n\n#halflife #gamehistory #gamestories"
+  }
+ },
+ "paket": {
+  "merak": "Half-Life'ın motoru sıfırdan mı yazıldı, başka oyundan mı alındı?",
+  "cevap": "Başka oyundan: Quake motoru, değiştirilerek",
+  "cevapSahne": 32,
+  "kapakAni": "1. sahne: oyuncu şaşkın, dev HİÇ KONUŞMAZ yazısı"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "U1": "evet: bkz. senaryo",
+  "U2": "evet: bkz. senaryo",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; emin olunmayanlar 'kaynaklara göre' ile",
+  "O12": "evet: en fazla 6 etiket"
+ },
+ "scenes": [
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Gordon Freeman hiç konuşmaz."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yine de Half-Life, 1998'de oyun dünyasını değiştirdi. Sence bu oyunun motoru sıfırdan mı yazıldı, yoksa başka bir oyundan mı alındı? Cevap videonun ikinci yarısında."
+    }
+   ],
+   "aciklama": "0-3 sn: ofiste oyuncu ekrana bakar, dev yazı belirir. 3-8 sn: oyuncu şaşkınlıkla ekranı işaret eder. 8-12 sn: kamera yavaşça yaklaşır.",
+   "kisim": "Soğuk Açılış",
+   "buyukYazi": {
+    "ust": "HİÇ KONUŞMAZ",
+    "alt": "Gordon Freeman"
+   },
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun bir trenle başlıyordu. Bir deney ters gidiyor ve oyuncu, felaketin tam ortasında kalıyordu."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu koltukta öne eğilir. 3-7 sn: korkmuş yüzle ekrana bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "korku",
+     "ifade": "korkmus"
+    }
+   ]
+  },
+  {
+   "mekan": "eski-yazilim-ofisi-1998",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir soru daha: iki eski Microsoft çalışanı, sıfırdan bir oyun şirketi kurarsa ne olur?"
+    }
+   ],
+   "aciklama": "0-3 sn: iki geliştirici beyaz tahtanın önünde durur. 3-6 sn: biri tahtayı işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "1996'da Gabe Newell ve Mike Harrington, Valve adında küçük bir şirket kurdu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "İkisi de daha önce yıllarca Microsoft'ta çalışmıştı."
+    }
+   ],
+   "aciklama": "0-4 sn: iki kişi garajda el sıkışır. 4-9 sn: biri kutuyu masaya koyar. 9-12 sn: ikisi birlikte gülümser.",
+   "kisim": "Doğuş",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Doğuş"
+   },
+   "buyukYazi": {
+    "ust": "1996",
+    "alt": "Valve kuruldu"
+   },
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Hedefleri büyüktü: yalnızca ateş eden değil, bir hikâyesi olan bir oyun yapmak."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ekip küçüktü ama fikirler büyüktü."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici düşünür. 4-8 sn: parmağını kaldırıp fikri söyler. 8-11 sn: arkadaşı başını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunu yayımlamak için Sierra adlı bir yayıncıyla anlaştılar."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yani Valve'in ilk oyunu, başkasının kapısından dünyaya çıkacaktı."
+    }
+   ],
+   "aciklama": "0-4 sn: iki kişi masada kâğıt imzalar. 4-9 sn: yönetici elini uzatır. 9-12 sn: geliştirici elini sıkar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.55,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "eski-yazilim-ofisi-1998",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir oyunun motoru, yani grafiği ve fiziği çalıştıran yazılım, işin en zor kısmıdır."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Valve bu işi nasıl çözdü? Cevabı biraz sonra vereceğiz."
+    }
+   ],
+   "aciklama": "0-4 sn: monitörde satırlar akar. 4-8 sn: geliştirici başını tutar. 8-11 sn: ekrana yaklaşır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "endiseli"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ekip günlerce aynı bölümü deneyip siliyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre oyunun ilk halini beğenmeyip büyük kısmını yeniden yaptılar."
+    }
+   ],
+   "aciklama": "0-5 sn: geliştirici klavyede hızla yazar. 5-10 sn: ekrandaki satırı siler. 10-13 sn: tasarımcı omzunun üstünden bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Tasarımın merkezinde tek fikir vardı: oyuncu hikâyeyi film izler gibi değil, içinde yaşayarak görsün."
+    }
+   ],
+   "aciklama": "0-4 sn: tasarımcı elini ekrana doğru uzatır. 4-8 sn: geliştirici başını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunda ara sahne yok. Kamera hiçbir an oyuncunun gözünden ayrılmıyor."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bilim insanları ve güvenlik görevlileri sana yolda konuşuyor, hikâye sen yürürken akıyor."
+    }
+   ],
+   "aciklama": "0-5 sn: oyuncu ileri yürür. 5-10 sn: yanından geçen iki kişi ona bir şey söyler. 10-14 sn: oyuncu dönüp onlara bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "yuru",
+     "ifade": "notr",
+     "hareket": {
+      "x0": 0.25,
+      "x1": 0.5,
+      "sure": 3
+     }
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncu, Black Mesa adlı bir araştırma tesisinde çalışan Gordon Freeman'ı oynuyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Freeman bir teorik fizikçiydi; elinde silah değil, bir iş kıyafeti vardı. Bu da ona sıradan bir kahraman değil, yanlış yerde bulunan bir bilim insanı havası veriyordu."
+    }
+   ],
+   "aciklama": "0-5 sn: oyuncu bilim insanı gibi önlük giyer. 5-10 sn: ekrana dikkatle bakar. 10-17 sn: omzunu silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunun ilk bölümü bile bir tanıtım gibi değil, bir iş günü gibi geçiyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Tramvayla tesise girersin, koridorlarda insanlar işine bakar, ve sen, hiçbir şeyin ters gideceğini bilmeden, deneyin başına geçersin."
+    }
+   ],
+   "aciklama": "0-5 sn: oyuncu masaya yürür. 5-10 sn: iki çalışan yanından geçer. 10-17 sn: oyuncu önündeki düğmeye bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.55,
+     "yon": 1,
+     "poz": "yuru",
+     "ifade": "notr",
+     "hareket": {
+      "x0": 0.3,
+      "x1": 0.55,
+      "sure": 3
+     }
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.85,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Elinde bir levye var. İlk silahın bu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sonra tabanca gelecek, sonra daha fazlası. Ama yaratıklar kafana yapışmaya çalışıyor, kolay değil."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu levyeyi sallar. 4-9 sn: geri çekilir. 9-13 sn: yeniden saldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "kilic-savur",
+     "ifade": "kizgin",
+     "esya": "tahta-kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Düşman yalnızca yaratıklar değildi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Olayı örtbas etmeye gelen askerler de oyuncunun peşindeydi."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu geri bakar. 4-9 sn: siluet askerler yaklaşır. 9-12 sn: oyuncu koşmaya hazırlanır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "korku",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "patron",
+     "x": 0.25,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "kizgin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Silahlar da birer araç gibiydi: levye, tabanca, pompalı tüfek."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Her biri belli bir düşmana karşı işe yarıyordu, ve cephane azaldığında oyuncu nasıl savaşacağını yeniden düşünmek zorunda kalıyordu."
+    }
+   ],
+   "aciklama": "0-5 sn: oyuncu cephane sayar. 5-10 sn: boş çantaya bakar. 10-17 sn: levyeyi yeniden eline alır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "endiseli",
+     "esya": "tahta-kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Askerlerin davranışı da konuşuldu. Gruplar halinde hareket ediyor, oyuncuyu çevirmeye çalışıyor, geri çekilip yeniden saldırıyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "O dönem için bu, düşmanların sadece ileri koşmadığı anlamına geliyordu."
+    }
+   ],
+   "aciklama": "0-5 sn: iki geliştirici birlikte ekranı izler. 5-10 sn: biri hareketi parmağıyla gösterir. 10-17 sn: ikisi birbirine döner.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunun sonlarında oyuncu, Xen adlı başka bir dünyaya geçiyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Orada yerçekimi farklıydı, manzara tanıdık değildi, ve Half-Life bir bilim kurgu masalına dönüşüyordu."
+    }
+   ],
+   "aciklama": "0-5 sn: oyuncu ekrana şaşkın bakar. 5-10 sn: elini ileri uzatır. 10-17 sn: yavaşça geri çekilir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Finalde gizemli, takım elbiseli bir adam beliriyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ona G-Man deniyordu. Oyuncuya bir iş teklif ediyor ve soruları cevapsız bırakıp kayboluyordu."
+    }
+   ],
+   "aciklama": "0-5 sn: takım elbiseli siluet belirir. 5-10 sn: oyuncuya bir şey söyler. 10-17 sn: siluet kaybolur.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "patron",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "fisilti"
+    }
+   ]
+  },
+  {
+   "mekan": "eski-yazilim-ofisi-1998",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Half-Life, 19 Kasım 1998'de çıktı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Eleştirmenlerin övgüsüyle, sıradan bir ilk oyun olmaktan hızla çıktı."
+    }
+   ],
+   "aciklama": "0-4 sn: ofiste takvim yaprağı çevrilir. 4-9 sn: ekip alkışlar. 9-12 sn: geliştirici zafer pozu verir.",
+   "buyukYazi": {
+    "ust": "19 KASIM 1998",
+    "alt": "Half-Life çıktı"
+   },
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonra bir şey oldu: oyuncular, Half-Life'a kendi yaptıkları değişiklikleri eklemeye başladı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu değişikliklere mod denir."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu monitöre bakar. 4-9 sn: ekranı işaret eder. 9-13 sn: yanındaki arkadaşı gülümser.",
+   "kisim": "Türkiye'de Efsane",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "Türkiye'de Efsane"
+   },
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.85,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "mahalle-kafe-yagmurlu-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "1999'da iki genç oyuncu, Minh Le ve Jess Cliffe, Half-Life için Counter-Strike adlı bir mod geliştirmeye başladı."
+    }
+   ],
+   "aciklama": "0-5 sn: iki genç kafede monitörün başında. 5-10 sn: biri fare ile oynatır, öteki not alır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "mahalle-kafe-yagmurlu-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Valve bu modu fark etti ve 2000'de geliştiricileri ekibine kattı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Counter-Strike, Half-Life'ın doğurduğu en ünlü oyun oldu."
+    }
+   ],
+   "aciklama": "0-5 sn: yönetici içeri girer. 5-10 sn: ikisiyle el sıkışır. 10-14 sn: ikisi sevinçle bakışır.",
+   "buyukYazi": {
+    "ust": "2000",
+    "alt": "Valve modu aldı"
+   },
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.85,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Türkiye'de internet kafe kuşağı sabahlara kadar bu modu oynadı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Çoğu kişi farkında bile değildi: ekrandaki oyun Half-Life'ın motoruyla çalışıyordu."
+    }
+   ],
+   "aciklama": "0-5 sn: kafede iki oyuncu aynı ekrana kilitlenir. 5-10 sn: biri tezgâha çay ister. 10-15 sn: ikisi ekrana yeniden döner.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "mahalle-kafe-yagmurlu-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Çay bardakları masalarda soğur, kafenin dışında yağmur yağardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "İçeride herkes tek bir şeyi bekliyordu: sıradaki tur."
+    }
+   ],
+   "aciklama": "0-5 sn: pencereden yağmur görünür. 5-10 sn: oyuncu çay bardağını masaya koyar. 10-13 sn: ekrana eğilir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.85,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "mahalle-kafe-yagmurlu-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kafede kimse oyunun nereden geldiğini sormazdı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sorulan tek şey, bu turu kimin kazandığı ve kimin ödeyeceği çaydı."
+    }
+   ],
+   "aciklama": "0-5 sn: iki oyuncu sinirli ve gülerek tartışır. 5-10 sn: biri çayı ısmarlar. 10-16 sn: ikisi tokalaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Half-Life'ın kendi çok oyunculu modu da vardı, ama asıl kalabalığı toplayan, bu modlar oldu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sebep basitti: kurallar basitti, turlar kısaydı, ve herkes bir sonraki turu istiyordu."
+    }
+   ],
+   "aciklama": "0-5 sn: oyuncu ekranı gösterir. 5-10 sn: arkadaşı kısa bir tur oynar. 10-17 sn: ikisi birlikte sevinir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Team Fortress Classic ve Day of Defeat gibi başka modlar da aynı yoldan çıktı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yani Half-Life bir oyun olmaktan çok, bir temel hâline geldi."
+    }
+   ],
+   "aciklama": "0-5 sn: oyuncu iki parmağıyla iki ekranı gösterir. 5-10 sn: arkadaşı başını sallar. 10-13 sn: ikisi yan yana durur.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Başka şirketler de Half-Life üzerine oyun yaptı. Gearbox adlı ekip 1999'da Opposing Force, 2001'de Blue Shift ek oyunlarını çıkardı."
+    }
+   ],
+   "aciklama": "0-5 sn: mağaza rafında iki oyun kutusu belirir. 5-10 sn: oyuncu birini eline alır. 10-14 sn: kutuya dikkatle bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": "disket"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Half-Life'ın ardından yeni bir akım başladı: oyunların kendi modlarını destekleyen araçlar sunması."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bunun sonucunda oyuncular, sadece oynayan değil, aynı zamanda oyun yapan kişilere dönüşebiliyordu."
+    }
+   ],
+   "aciklama": "0-5 sn: oyuncu raftan bir kutu alır. 5-10 sn: kutuyu çevirip arkasına bakar. 10-17 sn: gülümseyip başını kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": "disket"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bugünün ünlü oyunlarından bazıları da böyle başladı: küçük bir ekip, bir fikir, ve bir mod."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Valve bu yolu gören ilk şirketlerden biriydi."
+    }
+   ],
+   "aciklama": "0-5 sn: ekip garajda toplanır. 5-10 sn: biri fikri çizer. 10-17 sn: hepsi masaya eğilir.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki bu temel nereden geliyordu?"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Motoru Valve mi yazmıştı, yoksa başka bir yerden mi gelmişti? Cevap geliyor."
+    }
+   ],
+   "aciklama": "0-4 sn: fuarda kalabalık dönüp bakar. 4-9 sn: oyuncu düşünceli yürür. 9-13 sn: sorgulayan bakışla durur.",
+   "kalabalik": 1,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "supheli"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: başka bir oyundan."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Valve, id Software'in Quake motorunu lisansladı ve onu baştan sona değiştirdi."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici ekranda bir dosya açar. 4-9 sn: satırları değiştirir. 9-13 sn: tasarımcı onaylar.",
+   "kisim": "Patlama ve Kriz",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "Patlama ve Kriz"
+   },
+   "buyukYazi": {
+    "ust": "QUAKE MOTORU",
+    "alt": "lisanslandı ve değiştirildi"
+   },
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Quake motoru, id Software'in 1996'daki oyununun kalbiydi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Valve, bu temeli alıp kendi ihtiyaçlarına göre yeniden şekillendirdi; çünkü tek bir fikri vardı: hikâye oyuncuyu hiçbir an oyundan koparmasın."
+    }
+   ],
+   "aciklama": "0-5 sn: ekranda bir motor şeması belirir. 5-10 sn: geliştirici bölümleri değiştirir. 10-17 sn: tasarımcı yeni hâli onaylar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre karakter animasyonlarını da kendileri geliştirdi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu yeni hâle sonradan GoldSrc adı verildi."
+    }
+   ],
+   "aciklama": "0-5 sn: geliştirici ekranda hareketli bir figür çalıştırır. 5-10 sn: figür yürür. 10-13 sn: ikisi başını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yani Half-Life'ın temeli bir rakipten gelmişti, ama ortaya çıkan oyun ona hiç benzemiyordu."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici iki parçayı karşılaştırır. 4-8 sn: omzunu silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "espor-arena",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonraki yıllarda Counter-Strike turnuvaları büyüdü."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Salonlar doldu, takımlar sahneye çıktı."
+    }
+   ],
+   "aciklama": "0-5 sn: arenada ışıklar yanar. 5-10 sn: kalabalık el çırpar. 10-14 sn: oyuncu kupayı kaldırır.",
+   "kalabalik": 1,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2003'te Valve, Steam adlı bir dağıtım sistemi çıkardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Başta oyunları kendiliğinden güncel tutmak için tasarlanmıştı."
+    }
+   ],
+   "aciklama": "0-4 sn: yönetici ekranı gösterir. 4-9 sn: geliştirici tuşa basar. 9-13 sn: ekranda güncelleme çubuğu dolar.",
+   "buyukYazi": {
+    "ust": "2003",
+    "alt": "Steam çıktı"
+   },
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.55,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2004'te Half-Life 2 çıktı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyunu açmak için Steam hesabı gerekiyordu ve bu, oyuncular arasında büyük tartışma yarattı."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu kutuyu açar. 4-9 sn: bilgisayar hesap ister. 9-14 sn: oyuncu kaşlarını çatar.",
+   "buyukYazi": {
+    "ust": "2004",
+    "alt": "Half-Life 2"
+   },
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "kizgin",
+     "esya": "disket"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Tartışmaya rağmen oyun çok övüldü."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ama asıl soru başka bir yerdeydi: hikâyenin devamı nerede?"
+    }
+   ],
+   "aciklama": "0-5 sn: kalabalık alkışlar. 5-10 sn: oyuncu elini havaya kaldırır. 10-13 sn: omzunu silker.",
+   "kalabalik": 1,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "supheli"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2007'de Episode Two çıktı. Sonra hikâye, yarım kalmış bir kapı gibi duruyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Üçüncü bölüm yıllarca gelmedi."
+    }
+   ],
+   "aciklama": "0-5 sn: geliştirici kapıyı yarı açar. 5-10 sn: içeri bakar. 10-13 sn: kapıyı yine kapatır.",
+   "buyukYazi": {
+    "ust": "2007",
+    "alt": "Episode Two"
+   },
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "uzgun"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncular buna gülerek karşılık verdi. Half-Life 3 ifadesi, çıkmayan oyunlar için bir şakaya dönüştü."
+    }
+   ],
+   "aciklama": "0-4 sn: oyuncu gülümser. 4-9 sn: arkadaşıyla göz kırpar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "espor-arena",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2020'de Valve, Half-Life: Alyx'i yayımladı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu oyun sanal gerçeklik gözlüğüyle oynanıyordu ve ilk iki oyunun arasında geçiyordu."
+    }
+   ],
+   "aciklama": "0-5 sn: oyuncu gözlüğü takar. 5-10 sn: etrafa bakar. 10-14 sn: şaşkınlıkla elini uzatır.",
+   "buyukYazi": {
+    "ust": "2020",
+    "alt": "Half-Life: Alyx"
+   },
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "sokak-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Eski oyunların yeni bilgisayarlarda çalışması her zaman kolay olmadı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu yüzden onları canlı tutan topluluklar çok önemliydi."
+    }
+   ],
+   "aciklama": "0-5 sn: oyuncu eski kasayı taşır. 5-10 sn: birine uzatır. 10-13 sn: ikisi el sıkışır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "tasi",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki bugün Half-Life'ı nasıl oynarsın?"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "En doğru yol, oyunu Steam'den resmî olarak almak. Korsan kopya aramana gerek yok."
+    }
+   ],
+   "aciklama": "0-5 sn: oyuncu ekrana bakar, Steam açar. 5-10 sn: parmağıyla oyunu seçer. 10-14 sn: başını sallar.",
+   "kisim": "Bugün",
+   "kart": {
+    "ust": "DÖRDÜNCÜ KISIM",
+    "alt": "Bugün"
+   },
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2023'te oyunun yirmi beşinci yılı için Valve bir güncelleme yayımladı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyunun sahibi olanlar bunu kendiliğinden aldı."
+    }
+   ],
+   "aciklama": "0-5 sn: ekranda güncelleme belirir. 5-10 sn: oyuncu sevinçle yumruğunu sıkar. 10-13 sn: arkadaşına döner.",
+   "buyukYazi": {
+    "ust": "2023",
+    "alt": "25. yıl güncellemesi"
+   },
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.85,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "mahalle-kafe-yagmurlu-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Black Mesa adlı bir hayran ekibi de oyunu baştan yeniden yaptı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu proje 2020'de tamamlandı ve Steam üzerinden oynanabiliyor."
+    }
+   ],
+   "aciklama": "0-5 sn: ekip monitörün başında çalışır. 5-10 sn: biri sevinçle ayağa kalkar. 10-14 sn: ötekiler alkışlar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "eski-yazilim-ofisi-1998",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Half-Life hâlâ konuşuluyor, çünkü hikâyeyi oyuncunun yürüyüşüne yedirmenin yolunu gösterdi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Birçok geliştirici bunu örnek aldı."
+    }
+   ],
+   "aciklama": "0-5 sn: geliştirici tahtaya ok çizer. 5-10 sn: tasarımcı notları okur. 10-14 sn: ikisi gülümser.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Counter-Strike gibi modlardan doğan oyunlar da bunun en büyük kanıtı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir modun, koca bir oyun türünü başlatması mümkün."
+    }
+   ],
+   "aciklama": "0-5 sn: rafta oyun kutuları yan yana. 5-10 sn: oyuncu birini seçer. 10-13 sn: kasaya gider.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "tasi",
+     "ifade": "gulumsuyor",
+     "esya": "disket"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Gordon Freeman ise hâlâ konuşmuyor."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kimilerine göre bunun nedeni, oyuncunun kendisini onun yerine koyabilmesi."
+    }
+   ],
+   "aciklama": "0-5 sn: geliştirici sessizce dudağına parmak götürür. 5-10 sn: tasarımcı gülümser.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Half-Life'ı bugün oynarken bile, o dönem için ne kadar cesur olduğunu hissedersin."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Düşük çözünürlüklü görüntülerin arkasında, kesintisiz anlatan bir hikâye var."
+    }
+   ],
+   "aciklama": "0-5 sn: oyuncu ekrana dönüp bakar. 5-10 sn: başını sallar. 10-17 sn: yavaşça gülümser.",
+   "kalabalik": 1,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Valve'in ilk oyunu bir rakibin motoruyla başladı ama kendi yolunu çizdi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Küçük bir ekip, aldığı temeli bambaşka bir yere taşıdı."
+    }
+   ],
+   "aciklama": "0-5 sn: ekip masada çalışır. 5-10 sn: biri sonucu gösterir. 10-14 sn: hep birlikte gülümserler.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen Half-Life'ı ya da ona dayanan bir modu ilk nerede oynadın? Yorumlara yaz."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yeni oyun hikâyelerini kaçırmamak için abone ol, takip et ve beğen. Cuma günü bir efsane oyunun daha hikâyesi seni bekliyor."
+    }
+   ],
+   "aciklama": "0-5 sn: kalabalık dağılır. 5-10 sn: oyuncu el sallar. 10-15 sn: kupayı kaldırır.",
+   "kalabalik": 1,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  }
+ ]
+}
