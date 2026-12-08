@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import { google } from 'googleapis';
 import { nicheOf } from '../lib/options.js';
+import { ortaklikEkle } from "../lib/ortaklik.js";
 
 export class QuotaError extends Error {}
 export class AuthError extends Error {}
@@ -65,7 +66,7 @@ export async function upload({ secret, job, settings, videoPath, thumbnailPath, 
   }
 
   const hashtags = [settings.hashtags?.trim(), job.type === 'short' ? '#shorts' : ''].filter(Boolean).join(' ');
-  const description = withCredits([job.description.trim(), hashtags].filter(Boolean).join('\n\n'), credits, settings.language);
+  const description = withCredits([ortaklikEkle(job.description, settings.language), hashtags].filter(Boolean).join('\n\n'), credits, settings.language);
 
   let videoId;
   try {

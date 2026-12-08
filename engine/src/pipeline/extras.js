@@ -7,6 +7,7 @@ import { Readable } from 'node:stream';
 import { google } from 'googleapis';
 import { alignWords } from './subtitles.js';
 import { authFor } from './youtube.js';
+import { ortaklikEkle } from "../lib/ortaklik.js";
 
 const GIRIS = { tr: 'Giriş', de: 'Einleitung', en: 'Intro', es: 'Introducción' };
 const MIN_BOLUM_SN = 10;
@@ -112,7 +113,7 @@ export async function uploadExtras({ secret, job, settings, videoId, srt, hashta
         id: videoId,
         localizations: Object.fromEntries(ceviriler.map(([dil, c]) => [dil, {
           title: c.title.trim().slice(0, 100),
-          description: [c.description.trim(), hashtags].filter(Boolean).join('\n\n').slice(0, 4900),
+          description: [ortaklikEkle(c.description, dil), hashtags].filter(Boolean).join('\n\n').slice(0, 4900),
         }])),
       },
     }));

@@ -153,3 +153,6 @@ Sistem her videonun izlenme, tıklanma ve izleyici tutma verisini ölçer; kanal
 
 - `queue/` dışındaki dosyalara dokunma, `config/` dosyalarını değiştirme.
 - Başka kanalların veya gerçek kişilerin içeriğini kopyalama; telifli şarkı sözü, film repliği veya kitap paragrafı kullanma.
+
+## ElevenLabs bağlantısı
+**ElevenLabs ortaklık bağlantısı (kullanıcı kuralı 2026-12-08):** Her videonun açıklamasına https://try.elevenlabs.io/65kv3z6h7oo7 bağlantısı yükleme sırasında motor tarafından kendiliğinden eklenir (engine/src/lib/ortaklik.js). Açıklamaya elle yazmana gerek yok; açıklamadan çıkarma ve başka bir ElevenLabs bağlantısı yazma.
