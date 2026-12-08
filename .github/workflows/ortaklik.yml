@@ -1,0 +1,32 @@
+name: Eski videolara ElevenLabs bağlantısı
+
+# Kullanıcı kararı 2026-12-08: eski videoların açıklamasına ortaklık bağlantısı. videos.update 50 kota birimi tuttuğu için
+# her gün YouTube kotası sıfırlanmadan hemen önce (11:00 TR) kalan payla bir parti yapılır; bitince kendiliğinden boş geçer.
+on:
+  schedule:
+    - cron: '15 7 * * *' # 10:15 TR
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'En fazla kaç video'
+        default: '120'
+
+jobs:
+  ekle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: engine/package-lock.json
+      - run: cd engine && npm ci
+      - run: node engine/src/ortaklik-eski.js yap ${{ github.event.inputs.limit || '120' }}
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TV_CLIENT_ID: ${{ secrets.YT_TV_CLIENT_ID }}
+          YT_TV_CLIENT_SECRET: ${{ secrets.YT_TV_CLIENT_SECRET }}
