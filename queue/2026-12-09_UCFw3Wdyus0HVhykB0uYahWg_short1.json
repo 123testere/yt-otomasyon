@@ -1,0 +1,272 @@
+{
+ "id": "2026-12-09_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-09T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 11,
+  "ad": "Kargan'ın Sessizliği"
+ },
+ "ilgiliVideo": "2026-12-06_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "duygusal",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Zincirli iki adam",
+  "Dev neden sustu"
+ ],
+ "title": "Yenilmez Dev Zincirde Neden Sustu?",
+ "description": "Yenilmez dev Kargan zincirin başında bir anda sustu. Sence neden? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan zincirdeki yoldaşının yanında durur muydun? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "kargan",
+  "arın"
+ ],
+ "topic": "Zincirli kesiti: Kargan'ın zincirde sustuğu an",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan yanında durur muydun?",
+  "a": "Dururdum",
+  "b": "Durmazdım"
+ },
+ "soru": {
+  "metin": "Kargan neden sustu?",
+  "a": "Korktu",
+  "b": "Hatırladı",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Why Did the Unbeaten Giant Go Silent in Chains?",
+   "description": "The unbeaten giant Kargan suddenly went silent at the end of the chain. Why? Find out in the video. (Fictional animated series)\nWould you stand by the man chained next to you? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Yenilmez dev Kargan zincirde neden sustu?",
+  "cevap": "Çocukken satıldığı günü hatırladı",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: Kargan başı eğik, Arın bileğine bakıyor"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil"
+ },
+ "scenes": [
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Kargan başını eğer, zincir yere sarkar. 3-6 sn: Arın bileğindeki kelepçeye bakar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yenilmez dev Kargan zincirde sustu. Sence neden?"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "uzgun",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "goster",
+     "ifade": "endiseli",
+     "esya": null
+    }
+   ],
+   "buyukYazi": {
+    "ust": "KARGAN SUSTU",
+    "alt": "yenilmez dev"
+   },
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "bilek",
+     "satir": 0,
+     "sn": 3,
+     "sure": 2.5,
+     "zoom": 3.2
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Arın zincire elini atar. 3-6 sn: Kargan eğilir, yumruğunu sıkar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Arın zincirin ucunu tuttu. Kargan başını eğdi, elleri yumruk oldu."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "endiseli",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "egil",
+     "ifade": "uzgun",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 5,
+   "aciklama": "0-3 sn: Kargan yere bakarak fısıldar. 3-5 sn: Arın şaşkınlıkla ona döner.",
+   "satirlar": [
+    {
+     "kim": "kargan",
+     "metin": "Beni de çocukken böyle zincirleyip sattılar.",
+     "ifade": "fisilti",
+     "once": 0.4
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "fisilti",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Kargan başını kaldırır. 3-6 sn: Arın omzuna elini koyar gibi yaklaşır.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: hatırladı. Dev, satıldığı günü hatırlamıştı."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "uzgun",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 7,
+   "aciklama": "0-3 sn: ikisi yan yana oturur. 3-7 sn: Arın izleyiciye döner.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "O geceden sonra zincir bizi ayırmadı, birleştirdi. Sen olsan yanında durur muydun?"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 5,
+   "aciklama": "0-5 sn: Arın karanlığa bakar, sonra izleyiciye döner.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.55,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ]
+  }
+ ]
+}

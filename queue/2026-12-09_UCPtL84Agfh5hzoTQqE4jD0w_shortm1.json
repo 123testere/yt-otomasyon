@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-09_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-09T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #16",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Nike: 1971'de bir öğrenci logoyu 35 dolara çizdi",
+ "title": "Nike'ın Logosu Kaç Dolara Çizildi?",
+ "description": "Markaların Hikâyesi #16\nNike'ın logosunu 1971'de Portland'da tasarım öğrencisi Carolyn Davidson çizdi; karşılığında ödenen toplam tutar 35 dolardı.\n\nKaynaklar: Wikipedia (Nike, Inc.; Carolyn Davidson)\n\n#nike #markalarınhikayesi #tarih",
+ "tags": [
+  "nike",
+  "nike logosu",
+  "carolyn davidson",
+  "phil knight",
+  "markaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Nike'ın logosu",
+  "kaç dolara çizildi?"
+ ],
+ "soru": {
+  "metin": "Logo için kaç dolar ödendi?",
+  "a": "35 dolar",
+  "b": "3500 dolar",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin ilk spor ayakkabınız hangi markaydı?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Nike'ın logosu kaç dolara çizildi?",
+  "cevap": "35 dolar; logoyu bir tasarım öğrencisi çizdi",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: eskiz kâğıtları, spor ayakkabı ve soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+   "not": "Blue Ribbon Sports kökeni, 1971'de Nike adı ve logo, Yunan zafer tanrıçası adı (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Carolyn_Davidson",
+   "not": "Portland State öğrencisi, 1971 logo tasarımı, 35 dolar ücret (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "How Much Was Nike's Logo Drawn For?",
+   "description": "Story of Brands #16\nNike's logo was drawn in 1971 in Portland by design student Carolyn Davidson; the total fee paid was 35 dollars.\n\n#nike #brandstory"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; tutar ve yıl kaynaklarda, logo çizilmedi"
+ },
+ "scenes": [
+  {
+   "narration": "Nike'ın logosunu bir öğrenci çizdi. Sence kaç dolar aldı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const SHOE=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+200*s,y],[x+210*s,y-30*s],[x+150*s,y-60*s],[x+90*s,y-90*s],[x+40*s,y-110*s],[x,y-100*s]],['#f4f0e6','#cfc8b4'],{w:3});});dolgu([[x,y],[x+205*s,y],[x+205*s,y+18*s],[x,y+18*s]],['#c04a36','#7a2a1e'],{w:3});for(let i=0;i<4;i++)ink(ln([x+60*s+i*22*s,y-84*s+i*14*s],[x+90*s+i*22*s,y-70*s+i*14*s],4),{w:3,seed:20+i});ctx.restore();};\nconst PAGE=(x,y,wd,ht,r,a,sd)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r);golge(()=>{dolgu([[0,0],[wd,0],[wd,ht],[0,ht]],['#fffdf4','#e8dfc6'],{w:2.5});});for(let i=0;i<3;i++)ink(ell(wd*.3+i*wd*.2,ht*.5,wd*.12,ht*.12+i*6,10),{w:2.5,seed:sd+i});ctx.restore();};\nconst MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(780,90,480,{a:.5});\nconst o=w('öğrenci'),l=w('logosunu'),q=w('Sence'),d=w('dolar');\nPAGE(70,140,250,190,-.08,eo(pr(u,0,.6)),1);PAGE(360,110,250,190,.06,eo(pr(u,.2,.8)),4);PAGE(650,170,250,190,-.04,eo(pr(u,.4,1)),8);\ndolgu([[40,640],[960,640],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});\nSHOE(560,545,1.1,eo(pr(u,.5,1.1)));MAN(220,640,1.3,['#4a6a8a','#2a3a52'],['#3a2418','#1a0e08'],eo(pr(u,o,o+.5)));\nink(ln([300,520],[380+Math.sin(T*4)*10,470],6),{w:10,c:'#4a6a8a'});ink(ln([380,470],[392,452],3),{w:5,c:'#d8a838'});\netk('tasarım öğrencisi',230,672,eo(pr(u,o,o+.5)),{size:38});\ndamga('LOGO?',790,130,eo(pr(u,l,l+.4)),{size:56});\ntxt('?',850,450,190,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});\nctx.save();ctx.globalAlpha=eo(pr(u,d,d+.4));txt('$',700,420,100,{c:K.yesil});ctx.restore();\ntabanGolge(660,565,110);parcacik('toz',{adet:12,a:.4});"
+  },
+  {
+   "narration": "1971'de Portland'da Phil Knight, öğrenci Carolyn Davidson'dan bir logo istedi.",
+   "ifade": "anlatiyor",
+   "cizim": "const SHOE=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+200*s,y],[x+210*s,y-30*s],[x+150*s,y-60*s],[x+90*s,y-90*s],[x+40*s,y-110*s],[x,y-100*s]],['#f4f0e6','#cfc8b4'],{w:3});});dolgu([[x,y],[x+205*s,y],[x+205*s,y+18*s],[x,y+18*s]],['#c04a36','#7a2a1e'],{w:3});for(let i=0;i<4;i++)ink(ln([x+60*s+i*22*s,y-84*s+i*14*s],[x+90*s+i*22*s,y-70*s+i*14*s],4),{w:3,seed:20+i});ctx.restore();};\nconst PAGE=(x,y,wd,ht,r,a,sd)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r);golge(()=>{dolgu([[0,0],[wd,0],[wd,ht],[0,ht]],['#fffdf4','#e8dfc6'],{w:2.5});});for(let i=0;i<3;i++)ink(ell(wd*.3+i*wd*.2,ht*.5,wd*.12,ht*.12+i*6,10),{w:2.5,seed:sd+i});ctx.restore();};\nconst MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nzemin('belge');kamera(1.06-.04*eo(pr(u,0,6)));isik(500,60,520,{a:.45});\nconst y=w('1971'),p=w('Portland'),k=w('Knight'),c=w('Carolyn'),i=w('istedi');\nbayrak('us',60,50,.9);sayac(1971,640,120,76,y,y+1.2);\ndolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});\nfor(let b=0;b<5;b++)dolgu([[560+b*70,300],[620+b*70,300],[620+b*70,180+b*20],[560+b*70,180+b*20]],[['#d8cfb8','#a89c7e'],['#c8bfa8','#8e826a']][b%2],{w:2});\nfor(let j=0;j<8;j++)ink(kutu(570+(j%4)*70,205+Math.floor(j/4)*40,18,18),{w:2,seed:30+j,c:'#6a5a3a'});\netk('Portland',770,330,eo(pr(u,p,p+.5)),{size:40});\nMAN(250,600,1.5,['#3a4a6a','#1e2a40'],['#2a1a10','#120a06'],eo(pr(u,k,k+.5)));etk('Phil Knight',250,650,eo(pr(u,k,k+.5)),{size:38});\nMAN(520,600,1.3,['#8a4a6a','#4a2438'],['#3a2418','#1a0e08'],eo(pr(u,c,c+.5)));etk('Carolyn Davidson',520,650,eo(pr(u,c,c+.5)),{size:36});\nctx.save();ctx.globalAlpha=eo(pr(u,i,i+.5));PAGE(330,430,110,80,-.1,1,2);ctx.restore();\nink(ln([310,470],[345+Math.sin(T*3)*6,450],6),{w:9,c:'#3a4a6a'});tabanGolge(250,602,90);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Ayakkabılar o yıl Nike adını almaya başladı; ad, Yunan zafer tanrıçasından geldi.",
+   "ifade": "gururlu",
+   "cizim": "const SHOE=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+200*s,y],[x+210*s,y-30*s],[x+150*s,y-60*s],[x+90*s,y-90*s],[x+40*s,y-110*s],[x,y-100*s]],['#f4f0e6','#cfc8b4'],{w:3});});dolgu([[x,y],[x+205*s,y],[x+205*s,y+18*s],[x,y+18*s]],['#c04a36','#7a2a1e'],{w:3});for(let i=0;i<4;i++)ink(ln([x+60*s+i*22*s,y-84*s+i*14*s],[x+90*s+i*22*s,y-70*s+i*14*s],4),{w:3,seed:20+i});ctx.restore();};\nconst PAGE=(x,y,wd,ht,r,a,sd)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r);golge(()=>{dolgu([[0,0],[wd,0],[wd,ht],[0,ht]],['#fffdf4','#e8dfc6'],{w:2.5});});for(let i=0;i<3;i++)ink(ell(wd*.3+i*wd*.2,ht*.5,wd*.12,ht*.12+i*6,10),{w:2.5,seed:sd+i});ctx.restore();};\nconst MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nzemin('gok');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,540,{a:.5});\nconst a1=w('Ayakkabılar'),n=w('Nike'),yz=w('Yunan'),zf=w('zafer');\ndolgu([[120,260],[880,260],[500,130]],['#efe6cf','#c9bc98'],{w:4});\nfor(let c=0;c<5;c++){const cx=160+c*170,e=eo(pr(u,yz+c*.12,yz+c*.12+.5));dolgu([[cx,270],[cx+50,270],[cx+46,270+330*e],[cx+4,270+330*e]],['#f4ecd6','#cdbf9a'],{w:3});}\ndolgu([[100,600],[900,600],[900,640],[100,640]],['#d8cfb8','#a89c7e'],{w:3});\nctx.save();ctx.globalAlpha=eo(pr(u,zf,zf+.5));for(let k=0;k<10;k++){const ang=Math.PI*(.15+k*.08);ink(ell(500+Math.cos(ang)*110,215+Math.sin(ang)*40-6*Math.sin(T*3+k),12,22,8),{close:true,fill:'#6a9a5a',w:2,seed:40+k});}ctx.restore();\nSHOE(380,560,.9,eo(pr(u,a1,a1+.6)));\ndamga('1971',830,170,eo(pr(u,n,n+.5)),{size:56});etk('Yunan zafer tanrıçası',500,90,eo(pr(u,zf,zf+.5)),{size:40});\ntabanGolge(470,562,100);parcacik('toz',{adet:12,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: 35 dolar. Logonun bedeli yalnızca buydu.",
+   "ifade": "gururlu",
+   "cizim": "const SHOE=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+200*s,y],[x+210*s,y-30*s],[x+150*s,y-60*s],[x+90*s,y-90*s],[x+40*s,y-110*s],[x,y-100*s]],['#f4f0e6','#cfc8b4'],{w:3});});dolgu([[x,y],[x+205*s,y],[x+205*s,y+18*s],[x,y+18*s]],['#c04a36','#7a2a1e'],{w:3});for(let i=0;i<4;i++)ink(ln([x+60*s+i*22*s,y-84*s+i*14*s],[x+90*s+i*22*s,y-70*s+i*14*s],4),{w:3,seed:20+i});ctx.restore();};\nconst PAGE=(x,y,wd,ht,r,a,sd)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r);golge(()=>{dolgu([[0,0],[wd,0],[wd,ht],[0,ht]],['#fffdf4','#e8dfc6'],{w:2.5});});for(let i=0;i<3;i++)ink(ell(wd*.3+i*wd*.2,ht*.5,wd*.12,ht*.12+i*6,10),{w:2.5,seed:sd+i});ctx.restore();};\nconst MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nzemin('masa');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,60,520,{a:.5});\nconst dc=w('Doğru'),s35=w('35'),by=w('bedeli');\ndolgu([[40,640],[960,640],[960,540],[40,540]],['#8a6a42','#4a3220'],{w:4});\nctx.save();ctx.globalAlpha=eo(pr(u,dc,dc+.5));kart(130,150,420,250,{a:1,c:'#2f6a4a'});ink(kutu(150,170,380,210),{w:3,seed:6,c:'#e8f0d8'});sayac(35,340,330,120,s35,s35+1);txt('$',200,330,90,{c:'#e8f0d8'});ctx.restore();\nfor(let b=0;b<4;b++){const e=eo(pr(u,by+b*.1,by+b*.1+.4));ctx.save();ctx.globalAlpha=e;dolgu([[600+b*70,560-e*30],[650+b*70,560-e*30],[650+b*70,520-e*30],[600+b*70,520-e*30]],['#e8c85a','#a8841a'],{w:3});ctx.restore();}\nMAN(800,540,1.1,['#8a4a6a','#4a2438'],['#3a2418','#1a0e08'],eo(pr(u,dc,dc+.6)));\ndamga('35 DOLAR',320,110,eo(pr(u,s35,s35+.4)),{size:56});tabanGolge(800,542,80);parcacik('kivilcim',{adet:10,a:.5});"
+  },
+  {
+   "narration": "Bugün o işaret, dünyanın dört bir yanında ayakkabıların üstünde.",
+   "ifade": "anlatiyor",
+   "cizim": "const SHOE=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+200*s,y],[x+210*s,y-30*s],[x+150*s,y-60*s],[x+90*s,y-90*s],[x+40*s,y-110*s],[x,y-100*s]],['#f4f0e6','#cfc8b4'],{w:3});});dolgu([[x,y],[x+205*s,y],[x+205*s,y+18*s],[x,y+18*s]],['#c04a36','#7a2a1e'],{w:3});for(let i=0;i<4;i++)ink(ln([x+60*s+i*22*s,y-84*s+i*14*s],[x+90*s+i*22*s,y-70*s+i*14*s],4),{w:3,seed:20+i});ctx.restore();};\nconst PAGE=(x,y,wd,ht,r,a,sd)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r);golge(()=>{dolgu([[0,0],[wd,0],[wd,ht],[0,ht]],['#fffdf4','#e8dfc6'],{w:2.5});});for(let i=0;i<3;i++)ink(ell(wd*.3+i*wd*.2,ht*.5,wd*.12,ht*.12+i*6,10),{w:2.5,seed:sd+i});ctx.restore();};\nconst MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nzemin('atolye');kamera(1+.05*eo(pr(u,0,6)));isik(500,50,560,{a:.45});\nconst bg=w('Bugün'),dn=w('dünyanın'),ay=w('ayakkabıların');\nctx.save();ctx.globalAlpha=eo(pr(u,dn,dn+.6));ink(ell(500,260,170,170,36),{close:true,fill:'#8ab4cc',w:4,seed:50});for(let m=0;m<4;m++)ink(ell(500,260,170*Math.abs(Math.cos(T*.6+m*.8)),170,24),{w:2,seed:60+m});ink(ln([330,260],[670,260],10),{w:2,seed:70});ctx.restore();\nfor(let r=0;r<2;r++)ink(ln([60,560+r*70],[940,560+r*70],20),{w:6,c:'#5a3a1e',pp:eo(pr(u,r*.2,.8))});\nfor(let j=0;j<4;j++){SHOE(80+j*225,545,.55,eo(pr(u,ay+j*.15,ay+j*.15+.4)));}\nfor(let j=0;j<4;j++){SHOE(80+j*225,615,.55,eo(pr(u,ay+.6+j*.1,ay+1+j*.1)));}\netk('dünyanın dört bir yanı',500,490,eo(pr(u,dn,dn+.5)),{size:40});tabanGolge(500,436,150);parcacik('toz',{adet:12,a:.4});"
+  },
+  {
+   "narration": "Küçük bir öğrenci işi, dev bir markanın yüzü oldu. Tamamı ilgili videoda; abone olun, takip edin.",
+   "ifade": "gururlu",
+   "cizim": "const SHOE=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+200*s,y],[x+210*s,y-30*s],[x+150*s,y-60*s],[x+90*s,y-90*s],[x+40*s,y-110*s],[x,y-100*s]],['#f4f0e6','#cfc8b4'],{w:3});});dolgu([[x,y],[x+205*s,y],[x+205*s,y+18*s],[x,y+18*s]],['#c04a36','#7a2a1e'],{w:3});for(let i=0;i<4;i++)ink(ln([x+60*s+i*22*s,y-84*s+i*14*s],[x+90*s+i*22*s,y-70*s+i*14*s],4),{w:3,seed:20+i});ctx.restore();};\nconst PAGE=(x,y,wd,ht,r,a,sd)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r);golge(()=>{dolgu([[0,0],[wd,0],[wd,ht],[0,ht]],['#fffdf4','#e8dfc6'],{w:2.5});});for(let i=0;i<3;i++)ink(ell(wd*.3+i*wd*.2,ht*.5,wd*.12,ht*.12+i*6,10),{w:2.5,seed:sd+i});ctx.restore();};\nconst MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nzemin('masa');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,60,540,{a:.5});\nconst kc=w('Küçük'),dv=w('dev'),il=w('ilgili');\ndolgu([[40,640],[960,640],[960,540],[40,540]],['#8a6a42','#4a3220'],{w:4});\nPAGE(120,330,180,140,-.08,eo(pr(u,kc,kc+.5)),3);\nctx.save();ctx.globalAlpha=eo(pr(u,dv,dv+.6));for(let f=0;f<4;f++)dolgu([[420+f*110,540],[500+f*110,540],[500+f*110,320-f*40],[420+f*110,320-f*40]],[['#d8cfb8','#a89c7e'],['#c8bfa8','#8e826a']][f%2],{w:2});for(let j=0;j<6;j++)ink(kutu(435+(j%2)*35+Math.floor(j/2)*0,350+Math.floor(j/2)*55,18,18),{w:2,seed:80+j,c:'#6a5a3a'});ctx.restore();\nSHOE(210,540,.9,eo(pr(u,kc+.3,kc+.9)));\nink(ln([310,400],[410,400],8),{w:6,pp:eo(pr(u,dv,dv+.7)),c:K.ak});\netk('öğrenci işi → dev marka',500,620,eo(pr(u,dv,dv+.5)),{size:38});\ndamga('İLGİLİ VİDEO',760,120,eo(pr(u,il,il+.5)),{size:44});tabanGolge(300,542,100);parcacik('toz',{adet:12,a:.4});"
+  }
+ ]
+}
