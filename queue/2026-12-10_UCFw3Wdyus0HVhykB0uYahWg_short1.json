@@ -1,0 +1,277 @@
+{
+ "id": "2026-12-10_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-10T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 11,
+  "ad": "Babanın son dersi"
+ },
+ "ilgiliVideo": "2026-12-06_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "duygusal",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Babanın dersi",
+  "Kuş gibi tutulan kılıç"
+ ],
+ "title": "9 Yaşında Babasından Aldığı Ders",
+ "description": "Küçük Arın'a babası kılıcı kuş tutar gibi tutmayı öğretti. Sence o derste asıl öğrendiği neydi? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan beklemeyi bilir miydin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "demir"
+ ],
+ "topic": "Zincirli kesiti: Demir'in küçük Arın'a verdiği ders",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan beklemeyi bilir miydin?",
+  "a": "Bilirdim",
+  "b": "Bilemezdim"
+ },
+ "soru": {
+  "metin": "Demir'in dersi neydi?",
+  "a": "Hep önce vur",
+  "b": "Bekle",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "The Lesson He Got From His Father at 9",
+   "description": "A blacksmith taught little Arin to hold a sword like a bird. What was the real lesson? Find out in the video. (Fictional animated series)\nWould you know how to wait? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Babası küçük Arın'a ne öğretti?",
+  "cevap": "Beklemeyi; rakip kazandığını sandığı an açık verir",
+  "cevapSahne": 5,
+  "kapakAni": "1. sahne: Demir küçük Arın'a kılıcı tutturuyor"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil"
+ },
+ "scenes": [
+  {
+   "mekan": "ev-ic",
+   "sure": 6,
+   "aciklama": "0-3 sn: Demir küçük Arın'ın elini kılıcın sapına yerleştirir. 3-6 sn: Arın kılıcı sıkıca tutmaya çalışır.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Babam kılıcı kuş tutar gibi tutturdu. Sence bana ne öğretti?"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "demir",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "notr",
+     "esya": null
+    },
+    {
+     "id": "arin-cocuk",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "endiseli",
+     "esya": "tahta-kilic"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "KUŞ GİBİ TUT",
+    "alt": "babamın dersi"
+   },
+   "yakinPlan": [
+    {
+     "id": "arin-cocuk",
+     "hedef": "el",
+     "satir": 0,
+     "sn": 3,
+     "sure": 2.5,
+     "zoom": 3.2
+    }
+   ]
+  },
+  {
+   "mekan": "ev-ic",
+   "sure": 5,
+   "aciklama": "0-2,5 sn: Arın başını kaldırıp babasına bakar. 2,5-5 sn: Demir eğilip oğlunun omzuna dokunur.",
+   "satirlar": [
+    {
+     "kim": "arin-cocuk",
+     "metin": "Ama baba, düşerse?",
+     "ifade": "endiseli"
+    },
+    {
+     "kim": "demir",
+     "metin": "Düşen kılıç kalkar.",
+     "once": 0.3
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "demir",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "egil",
+     "ifade": "notr",
+     "esya": null
+    },
+    {
+     "id": "arin-cocuk",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "endiseli",
+     "esya": "tahta-kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "ev-ic",
+   "sure": 6,
+   "aciklama": "0-3 sn: Demir parmağını kaldırır. 3-6 sn: Arın dikkatle dinler.",
+   "satirlar": [
+    {
+     "kim": "demir",
+     "metin": "Bir gün biri seni yere serecek. O an korkma, bekle."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "demir",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli",
+     "esya": null
+    },
+    {
+     "id": "arin-cocuk",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": "tahta-kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "ev-ic",
+   "sure": 5,
+   "aciklama": "0-2,5 sn: Demir gülümseyerek doğrulur. 2,5-5 sn: Arın başını sallar.",
+   "satirlar": [
+    {
+     "kim": "demir",
+     "metin": "Herkes en çok, kazandığını sandığı an açık verir.",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "demir",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor",
+     "esya": null
+    },
+    {
+     "id": "arin-cocuk",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": "tahta-kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "ev-ic",
+   "sure": 6,
+   "aciklama": "0-3 sn: Arın kılıcı indirir, düşünceli bakar. 3-6 sn: Demir ona arkadan bakar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: beklemek. O gün bu sözün anlamını bilmiyordum."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "demir",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "uzgun",
+     "esya": null
+    },
+    {
+     "id": "arin-cocuk",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": "tahta-kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "ev-ic",
+   "sure": 7,
+   "aciklama": "0-3 sn: Arın büyümüş hâliyle kelepçesine bakar. 3-7 sn: izleyiciye döner.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yıllar sonra anladım. Sen olsan beklemeyi bilir miydin? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-10_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-10T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #17",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Swatch: 1983'te plastik saat ve adın 'second watch' kökeni",
+ "title": "Swatch Adı Neyden Geliyor?",
+ "description": "Markaların Hikâyesi #17\nSwatch 1983'te ucuz, plastik saat fikriyle çıktı; adın \"second watch\" yani ikinci saat sözünden geldiği söylenir.\n\nKaynaklar: Wikipedia (Swatch)\n\n#swatch #markalarınhikayesi #tarih",
+ "tags": [
+  "swatch",
+  "swatch saat",
+  "markaların hikayesi",
+  "plastik saat",
+  "lamba altında",
+  "saat tarihi"
+ ],
+ "baslikKart": [
+  "Swatch'ın adı",
+  "neyden geliyor?"
+ ],
+ "soru": {
+  "metin": "Swatch adı neyden geliyor?",
+  "a": "İsviçre saati",
+  "b": "İkinci saat",
+  "dogru": "b"
+ },
+ "kapanis": {
+  "soru": "Sizin ilk saatiniz hangi markaydı?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Swatch adı neyden geliyor?",
+  "cevap": "İkinci saat (second watch) sözünden geldiği söylenir",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: iki renkli saat, SWISS? ve İKİNCİ? yazıları"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Swatch",
+   "not": "1983 çıkışı, plastik saat, 'second watch' adı kökeni (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Where Does the Name Swatch Come From?",
+   "description": "Story of Brands #17\nSwatch launched in 1983 with a cheap plastic watch; the name is said to come from \"second watch\".\n\n#swatch #brandstory"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "B"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayan kısım 'söylenir' diye geçiyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Swatch'ın adı neyden geliyor? Sence İsviçre saati mi, ikinci saat mi? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const WATCH=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-30*s,y-150*s],[x+30*s,y-150*s],[x+34*s,y-60*s],[x-34*s,y-60*s]],[c,'#222'],{w:3});dolgu([[x-30*s,y+60*s],[x+30*s,y+60*s],[x+34*s,y+150*s],[x-34*s,y+150*s]],[c,'#222'],{w:3});ink(ell(x,y,64*s,64*s,24),{close:true,fill:'#f6f1e2',w:5,seed:3});});ink(ln([x,y],[x+Math.sin(T*2)*38*s,y-Math.cos(T*2)*38*s],4),{w:4,seed:7});ink(ln([x,y],[x+22*s,y+10*s],3),{w:5,seed:8});for(let i=0;i<12;i++){const q=i*Math.PI/6;ink(ln([x+Math.sin(q)*54*s,y-Math.cos(q)*54*s],[x+Math.sin(q)*60*s,y-Math.cos(q)*60*s],2),{w:3,seed:20+i});}ctx.restore();};\nconst ROW=(y,a)=>{for(let i=0;i<5;i++)WATCH(120+i*190,y,.8,['#d8483a','#3a7ad8','#e8b838','#3aa86a','#9a48c8'][i],a*eo(pr(u,i*.15,.6+i*.15)));};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(780,90,480,{a:.5});const q=w('Sence'),a1=w('İsviçre'),a2=w('ikinci');dolgu([[60,600],[940,600],[940,540],[60,540]],['#8a6a42','#4a3220'],{w:4});WATCH(330,380,1.6,'#d8483a',eo(pr(u,0,.5)));WATCH(690,380,1.6,'#3a7ad8',eo(pr(u,.2,.7)));ctx.save();ctx.globalAlpha=eo(pr(u,a1,a1+.4));damga('SWISS?',330,110,1,{size:52});ctx.restore();ctx.save();ctx.globalAlpha=eo(pr(u,a2,a2+.4));damga('İKİNCİ?',690,110,1,{size:52});ctx.restore();txt('?',500,420,190,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});tabanGolge(330,560,110);tabanGolge(690,560,110);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "1983'te İsviçre ucuz, plastik bir saat piyasaya sürdü.",
+   "ifade": "anlatiyor",
+   "cizim": "const WATCH=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-30*s,y-150*s],[x+30*s,y-150*s],[x+34*s,y-60*s],[x-34*s,y-60*s]],[c,'#222'],{w:3});dolgu([[x-30*s,y+60*s],[x+30*s,y+60*s],[x+34*s,y+150*s],[x-34*s,y+150*s]],[c,'#222'],{w:3});ink(ell(x,y,64*s,64*s,24),{close:true,fill:'#f6f1e2',w:5,seed:3});});ink(ln([x,y],[x+Math.sin(T*2)*38*s,y-Math.cos(T*2)*38*s],4),{w:4,seed:7});ink(ln([x,y],[x+22*s,y+10*s],3),{w:5,seed:8});for(let i=0;i<12;i++){const q=i*Math.PI/6;ink(ln([x+Math.sin(q)*54*s,y-Math.cos(q)*54*s],[x+Math.sin(q)*60*s,y-Math.cos(q)*60*s],2),{w:3,seed:20+i});}ctx.restore();};\nconst ROW=(y,a)=>{for(let i=0;i<5;i++)WATCH(120+i*190,y,.8,['#d8483a','#3a7ad8','#e8b838','#3aa86a','#9a48c8'][i],a*eo(pr(u,i*.15,.6+i*.15)));};\nzemin('atolye');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,80,520,{a:.5});const y=w('1983'),p=w('plastik');sayac(1983,500,150,90,y,y+1);dolgu([[100,600],[900,600],[900,520],[100,520]],['#8a6a42','#4a3220'],{w:4});WATCH(500,380,1.5,'#e8b838',eo(pr(u,p,p+.6)));for(let i=0;i<6;i++){const k=eo(pr(u,p+i*.1,p+.6+i*.1));ctx.save();ctx.globalAlpha=k;dolgu([[130+i*135,610],[190+i*135,610],[190+i*135,570-k*20],[130+i*135,570-k*20]],['#e8b838','#a8801a'],{w:2.5});ctx.restore();}damga('PLASTİK',800,260,eo(pr(u,p,p+.4)),{size:48});tabanGolge(500,540,130);parcacik('kivilcim',{adet:8,a:.5});"
+  },
+  {
+   "narration": "Fikir şuydu: saat artık tek değil, her kıyafete bir tane olsun.",
+   "ifade": "anlatiyor",
+   "cizim": "const WATCH=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-30*s,y-150*s],[x+30*s,y-150*s],[x+34*s,y-60*s],[x-34*s,y-60*s]],[c,'#222'],{w:3});dolgu([[x-30*s,y+60*s],[x+30*s,y+60*s],[x+34*s,y+150*s],[x-34*s,y+150*s]],[c,'#222'],{w:3});ink(ell(x,y,64*s,64*s,24),{close:true,fill:'#f6f1e2',w:5,seed:3});});ink(ln([x,y],[x+Math.sin(T*2)*38*s,y-Math.cos(T*2)*38*s],4),{w:4,seed:7});ink(ln([x,y],[x+22*s,y+10*s],3),{w:5,seed:8});for(let i=0;i<12;i++){const q=i*Math.PI/6;ink(ln([x+Math.sin(q)*54*s,y-Math.cos(q)*54*s],[x+Math.sin(q)*60*s,y-Math.cos(q)*60*s],2),{w:3,seed:20+i});}ctx.restore();};\nconst ROW=(y,a)=>{for(let i=0;i<5;i++)WATCH(120+i*190,y,.8,['#d8483a','#3a7ad8','#e8b838','#3aa86a','#9a48c8'][i],a*eo(pr(u,i*.15,.6+i*.15)));};\nzemin('kagit');kamera(1+.05*eo(pr(u,0,6)));isik(200,90,460,{a:.45});const t=w('tek'),k=w('kıyafete');ROW(330,1);dolgu([[60,610],[940,610],[940,520],[60,520]],['#c9b78e','#8a7a52'],{w:4});for(let i=0;i<5;i++){const a=eo(pr(u,k+i*.12,k+.5+i*.12));ctx.save();ctx.globalAlpha=a;dolgu([[90+i*190,600],[170+i*190,600],[160+i*190,540],[100+i*190,540]],[['#d8483a','#3a7ad8','#e8b838','#3aa86a','#9a48c8'][i],'#333'],{w:3});ctx.restore();}etk('her kıyafete bir saat',500,660,eo(pr(u,k,k+.5)),{size:40});ink(ln([100,150],[900,150],20),{w:3,pp:eo(pr(u,t,t+.8)),c:K.ak});parcacik('toz',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: ikinci saat. Adın second watch sözünden geldiği söylenir.",
+   "ifade": "gulumsuyor",
+   "cizim": "const WATCH=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-30*s,y-150*s],[x+30*s,y-150*s],[x+34*s,y-60*s],[x-34*s,y-60*s]],[c,'#222'],{w:3});dolgu([[x-30*s,y+60*s],[x+30*s,y+60*s],[x+34*s,y+150*s],[x-34*s,y+150*s]],[c,'#222'],{w:3});ink(ell(x,y,64*s,64*s,24),{close:true,fill:'#f6f1e2',w:5,seed:3});});ink(ln([x,y],[x+Math.sin(T*2)*38*s,y-Math.cos(T*2)*38*s],4),{w:4,seed:7});ink(ln([x,y],[x+22*s,y+10*s],3),{w:5,seed:8});for(let i=0;i<12;i++){const q=i*Math.PI/6;ink(ln([x+Math.sin(q)*54*s,y-Math.cos(q)*54*s],[x+Math.sin(q)*60*s,y-Math.cos(q)*60*s],2),{w:3,seed:20+i});}ctx.restore();};\nconst ROW=(y,a)=>{for(let i=0;i<5;i++)WATCH(120+i*190,y,.8,['#d8483a','#3a7ad8','#e8b838','#3aa86a','#9a48c8'][i],a*eo(pr(u,i*.15,.6+i*.15)));};\nzemin('belge');kamera(1.04-.03*eo(pr(u,0,6)));isik(500,70,500,{a:.5});const d=w('Doğru'),s2=w('second'),wt=w('watch');WATCH(300,390,1.4,'#d8483a',eo(pr(u,0,.4)));WATCH(700,390,1.4,'#3a7ad8',eo(pr(u,s2,s2+.5)));ctx.save();ctx.globalAlpha=eo(pr(u,d,d+.4));kart(500,110,520,90);ctx.restore();txt('2',500,440,120,{c:K.ak,a:eo(pr(u,d,d+.4))});damga('SECOND',300,660,eo(pr(u,s2,s2+.4)),{size:44});damga('WATCH',700,660,eo(pr(u,wt,wt+.4)),{size:44});ink(ok([380,390],[620,390],{pp:eo(pr(u,s2,s2+.8))}),{w:4});parilti([[300,330],[700,330]]);tabanGolge(300,580,100);tabanGolge(700,580,100);"
+  },
+  {
+   "narration": "Bir zamanlar tek saat taşıyan insanlar, koleksiyon yapmaya başladı.",
+   "ifade": "gururlu",
+   "cizim": "const WATCH=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-30*s,y-150*s],[x+30*s,y-150*s],[x+34*s,y-60*s],[x-34*s,y-60*s]],[c,'#222'],{w:3});dolgu([[x-30*s,y+60*s],[x+30*s,y+60*s],[x+34*s,y+150*s],[x-34*s,y+150*s]],[c,'#222'],{w:3});ink(ell(x,y,64*s,64*s,24),{close:true,fill:'#f6f1e2',w:5,seed:3});});ink(ln([x,y],[x+Math.sin(T*2)*38*s,y-Math.cos(T*2)*38*s],4),{w:4,seed:7});ink(ln([x,y],[x+22*s,y+10*s],3),{w:5,seed:8});for(let i=0;i<12;i++){const q=i*Math.PI/6;ink(ln([x+Math.sin(q)*54*s,y-Math.cos(q)*54*s],[x+Math.sin(q)*60*s,y-Math.cos(q)*60*s],2),{w:3,seed:20+i});}ctx.restore();};\nconst ROW=(y,a)=>{for(let i=0;i<5;i++)WATCH(120+i*190,y,.8,['#d8483a','#3a7ad8','#e8b838','#3aa86a','#9a48c8'][i],a*eo(pr(u,i*.15,.6+i*.15)));};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(700,80,480,{a:.5});const b=w('tek'),c=w('koleksiyon');WATCH(180,330,1.1,'#222',eo(pr(u,b,b+.5)));ROW(540,1);dolgu([[40,640],[960,640],[960,590],[40,590]],['#8a6a42','#4a3220'],{w:4});etk('tek saat',180,170,eo(pr(u,b,b+.5)),{size:40});damga('KOLEKSİYON',700,130,eo(pr(u,c,c+.4)),{size:48});ink(ok([260,330],[420,420],{pp:eo(pr(u,c,c+.8))}),{w:4});parcacik('kivilcim',{adet:10,a:.5});"
+  },
+  {
+   "narration": "Tamamı ilgili videoda; abone olun, takip edin.",
+   "ifade": "gururlu",
+   "cizim": "const WATCH=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-30*s,y-150*s],[x+30*s,y-150*s],[x+34*s,y-60*s],[x-34*s,y-60*s]],[c,'#222'],{w:3});dolgu([[x-30*s,y+60*s],[x+30*s,y+60*s],[x+34*s,y+150*s],[x-34*s,y+150*s]],[c,'#222'],{w:3});ink(ell(x,y,64*s,64*s,24),{close:true,fill:'#f6f1e2',w:5,seed:3});});ink(ln([x,y],[x+Math.sin(T*2)*38*s,y-Math.cos(T*2)*38*s],4),{w:4,seed:7});ink(ln([x,y],[x+22*s,y+10*s],3),{w:5,seed:8});for(let i=0;i<12;i++){const q=i*Math.PI/6;ink(ln([x+Math.sin(q)*54*s,y-Math.cos(q)*54*s],[x+Math.sin(q)*60*s,y-Math.cos(q)*60*s],2),{w:3,seed:20+i});}ctx.restore();};\nconst ROW=(y,a)=>{for(let i=0;i<5;i++)WATCH(120+i*190,y,.8,['#d8483a','#3a7ad8','#e8b838','#3aa86a','#9a48c8'][i],a*eo(pr(u,i*.15,.6+i*.15)));};\nzemin('gece');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,60,540,{a:.5});const il=w('ilgili');WATCH(300,360,1.5,'#3aa86a',eo(pr(u,0,.5)));dolgu([[560,200],[900,200],[900,500],[560,500]],['#fffdf4','#e8dfc6'],{w:3});for(let i=0;i<4;i++)ink(ln([590,250+i*60],[870,250+i*60],8),{w:3,seed:40+i,pp:eo(pr(u,il,il+.8))});damga('İLGİLİ VİDEO',730,130,eo(pr(u,il,il+.5)),{size:44});ink(ok([380,360],[550,360],{pp:eo(pr(u,il,il+.8))}),{w:5,c:K.ak});tabanGolge(300,540,100);parcacik('toz',{adet:10,a:.4});"
+  }
+ ]
+}
