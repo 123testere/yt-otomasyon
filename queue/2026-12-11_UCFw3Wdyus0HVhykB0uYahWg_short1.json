@@ -1,0 +1,278 @@
+{
+ "id": "2026-12-11_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-11T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 11,
+  "ad": "Kargan'ın sırrı"
+ },
+ "ilgiliVideo": "2026-12-06_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "duygusal",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Zindanda bir itiraf",
+  "Devin gizli geçmişi"
+ ],
+ "title": "Arenanın Devi Aslında Kimdi?",
+ "description": "Arenanın yenilmez devi Kargan, zindanda Arın'a geçmişini anlattı. Sence Kargan aslında kimdi? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan ona güvenir miydin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "kargan",
+  "arın"
+ ],
+ "topic": "Zincirli kesiti: Kargan'ın köy çocuğu olduğu itirafı",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan ona güvenir miydin?",
+  "a": "Güvenirdim",
+  "b": "Güvenmezdim"
+ },
+ "soru": {
+  "metin": "Kargan aslında kimdi?",
+  "a": "Köy çocuğu",
+  "b": "Akıncı oğlu",
+  "dogru": "a"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Who Was the Arena Giant Really?",
+   "description": "Kargan, the undefeated giant of the arena, told Arin about his past in the dungeon. Who was he really? Find out in the video. (Fictional animated series)\nWould you trust him? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Yenilmez arena devi aslında kimdi?",
+  "cevap": "Satılmış bir köy çocuğu",
+  "cevapSahne": 5,
+  "kapakAni": "1. sahne: zindanda çöken dev Kargan ve Arın"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil"
+ },
+ "scenes": [
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Kargan taş zemine oturur, başını eğer. 3-6 sn: Arın ona yaklaşır.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Dev gece, çocuk gibi konuştu. Sence Kargan aslında kimdi?"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "uzgun",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "endiseli",
+     "esya": null
+    }
+   ],
+   "buyukYazi": {
+    "ust": "KARGAN KİM?",
+    "alt": "arenanın yenilmez devi"
+   }
+  },
+  {
+   "mekan": "zindan",
+   "sure": 4,
+   "aciklama": "0-2 sn: Kargan başını kaldırır. 2-4 sn: gözleri uzağa bakar.",
+   "satirlar": [
+    {
+     "kim": "kargan",
+     "metin": "Ben de bir köyde doğdum, Arın."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "uzgun",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 3,
+   "aciklama": "0-3 sn: Arın bir adım yaklaşır.",
+   "satirlar": [
+    {
+     "kim": "arin",
+     "metin": "Seni kim sattı?"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "uzgun",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "endiseli",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Kargan omuz silker. 3-6 sn: yüzünü duvara çevirir.",
+   "satirlar": [
+    {
+     "kim": "kargan",
+     "metin": "Kim aldıysa adımı sormadı. Sadece boyuma baktı."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "uzgun",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "uzgun",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "kargan",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 2,
+     "sure": 2.5,
+     "zoom": 3.0
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 7,
+   "aciklama": "0-3 sn: Arın Kargan'a bakar. 3-7 sn: Kargan'ın yanına oturur.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: köy çocuğu. Yenilmez diye alkışladıkları, bir zamanlar benim gibi satılmıştı."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "uzgun",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 8,
+   "aciklama": "0-4 sn: Arın izleyiciye döner. 4-8 sn: Kargan sessizce bakar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "O gece ona asla saldıramayacağımı anladım. Sen olsan ona güvenir miydin? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ]
+  }
+ ]
+}

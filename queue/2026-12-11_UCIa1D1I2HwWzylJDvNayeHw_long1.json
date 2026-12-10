@@ -1,0 +1,1702 @@
+{
+ "id": "2026-12-11_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "long",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "hiz": 1.12,
+ "publishAt": "2026-12-11T15:00:00.000Z",
+ "bolum": {
+  "no": 38,
+  "ad": "Dota ve Warcraft III"
+ },
+ "tanitim": [
+  "Bir haritanın doğuşu",
+  "İnternet kafe kuşağı",
+  "Dev rekabet"
+ ],
+ "title": "Dota Bir Warcraft 3 Haritası mıydı?",
+ "basliklar": [
+  "Dota Bir Warcraft 3 Haritası mıydı?",
+  "Warcraft 3 Neden Hâlâ Konuşuluyor?",
+  "DotA'yı Kim Bir Harita Olarak Yaptı?"
+ ],
+ "titleAlt": "Warcraft 3 Neden Hâlâ Konuşuluyor?",
+ "topic": "Dota'nın Warcraft III haritası olarak doğuşu ve bugünü",
+ "description": "Dota bugün nasıl oynanır ve aslında nereden çıktı? Warcraft III'ün içinde doğan DotA haritasının 2002'den bugüne hikâyesi. Sence Dota hangi oyunun içinde doğdu? Cevap videoda.\n\n#dota #warcraft3 #efsaneoyunlar",
+ "tags": [
+  "dota",
+  "warcraft 3",
+  "dota 2",
+  "moba",
+  "efsane oyunlar",
+  "oyun hikayeleri"
+ ],
+ "thumbnailText": "BİR HARİTAYDI",
+ "thumbnailTextAlt": "NEDEN ÖLMEDİ?",
+ "thumbnailTextAlt2": "KİM YAPTI?",
+ "kapak": {
+  "sahne": 0,
+  "sn": 2
+ },
+ "kapaklar": [
+  {
+   "sahne": 0,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 16,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 9,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor",
+     "olcek": 1.8
+    }
+   ]
+  }
+ ],
+ "soru": {
+  "metin": "Dota nerede doğdu?",
+  "a": "Bağımsız bir oyun",
+  "b": "Warcraft 3 haritası",
+  "dogru": "b"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "muzik": "oyun",
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Salı: bir efsane oyunun daha hikâyesi",
+  "soru": "Dota'yı ilk hangi internet kafede oynadın?"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Dota_(Warcraft_III_map)",
+   "not": "Warcraft III'ün World Editor'ünde yapılan DotA haritası, Aeon of Strife ilhamı, Eul/Guinsoo/IceFrog geliştirme süreci (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Warcraft_III:_Reign_of_Chaos",
+   "not": "2002 çıkış, World Editor, Frozen Throne genişlemesi 2003 (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dota_2",
+   "not": "Valve'in Dota 2'si: 2010 duyuru, 2013 tam sürüm, Steam'de ücretsiz, Dota adı tartışması (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Warcraft_III:_Reforged",
+   "not": "2020 çıkışı ve eleştirel karşılama (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/League_of_Legends",
+   "not": "2009 çıkış, Riot Games (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "Was Dota Once a Warcraft 3 Map?",
+   "description": "How to play Dota today and where it really came from: the story of the DotA map born inside Warcraft III, from 2002 to now. Which game was Dota born in? Find out in the video.\n\n#dota #warcraft3 #gamestories"
+  }
+ },
+ "paket": {
+  "merak": "Dota hangi oyunun içinde doğdu?",
+  "cevap": "Warcraft III'ün içinde, bir harita olarak",
+  "cevapSahne": 53,
+  "kapakAni": "1. sahne: oyuncu şaşkın, dev OYUN DEĞİL yazısı"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "U1": "evet: bkz. senaryo",
+  "U2": "evet: bkz. senaryo",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; emin olunmayanlar 'anlatılana göre / kaynaklara göre' ile",
+  "O12": "evet: en fazla 6 etiket"
+ },
+ "scenes": [
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Dota bir oyun değil, bir haritaydı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Milyonları ekran başına toplayan bu fikir, başka bir oyunun içinde doğdu. Sence hangi oyunun? Cevap videonun ikinci yarısında."
+    }
+   ],
+   "aciklama": "0-5,3 sn: oyuncu ekrana bakıp dev yazıyı işaret eder. 5,3-10,6 sn: oyuncu şaşkın bakar, kamera yaklaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Soğuk Açılış",
+   "buyukYazi": {
+    "ust": "OYUN DEĞİL",
+    "alt": "bir harita"
+   }
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Türkiye'de pek çok oyuncu bu haritayla internet kafelerde tanıştı."
+    }
+   ],
+   "aciklama": "0-2,3 sn: iki oyuncu yan yana ekrana bakar. 2,3-4,6 sn: ikisi gülümseyip başını sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "2002-modlayici-odasi-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Hikâye 2002'de, bir strateji oyununun kutusundan çıkan küçük bir araçla başladı."
+    }
+   ],
+   "aciklama": "0-2,7 sn: geliştirici masada ekrana bakar. 2,7-5,4 sn: elini çenesine götürür.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ve bu küçük araç, oyun dünyasının en büyük türlerinden birinin kapısını açacaktı."
+    }
+   ],
+   "aciklama": "0-2,9 sn: geliştirici kapıyı işaret eder. 2,9-5,8 sn: gülümseyerek başını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2002'de Blizzard, Warcraft III adlı strateji oyununu çıkardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Orduları yönetiyor, üs kuruyor, kahramanlarla savaşıyordun."
+    }
+   ],
+   "aciklama": "0-3,3 sn: iki geliştirici ekrana bakar. 3,3-6,6 sn: biri ekranı işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.82,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Doğuş",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Bir Haritanın Doğuşu"
+   },
+   "buyukYazi": {
+    "ust": "2002",
+    "alt": "Warcraft III çıktı"
+   }
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Dört ırk vardı: insanlar, orklar, ölümsüzler ve gece elfleri. Her biri farklı birimler ve farklı bir oynanış sunuyordu."
+    }
+   ],
+   "aciklama": "0-4,1 sn: iki oyuncu ekrandaki ırkları inceler. 4,1-8,2 sn: biri ırkını seçip gülümser.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kutunun içinde bir sürpriz daha vardı: World Editor adlı harita düzenleyici."
+    }
+   ],
+   "aciklama": "0-2,7 sn: oyuncu kutuyu açar. 2,7-5,4 sn: oyuncu içindeki programı gösterir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "2002-modlayici-odasi-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncular Battle.net üzerinden birbirinin oyununa katılabiliyordu. Yani bir harita yazan kişi, dünyanın öbür ucundaki birini bile oyuna çağırabilirdi."
+    }
+   ],
+   "aciklama": "0-4,1 sn: geliştirici bağlantıyı gösterir. 4,1-8,2 sn: ekranda yeni oyuncunun katıldığını izler.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "2002-modlayici-odasi-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncular bununla kendi haritalarını, kendi kurallarını yazabiliyordu."
+    }
+   ],
+   "aciklama": "0-2,0 sn: geliştirici klavyede yazar. 2,0-4,0 sn: ekranı işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu fikir tamamen sıfırdan değildi. Önceki strateji oyunu StarCraft'ta Aeon of Strife adlı bir harita vardı."
+    }
+   ],
+   "aciklama": "0-3,7 sn: iki geliştirici ekranı inceler. 3,7-7,4 sn: biri eski haritayı anlatır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "notr"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "O harita, oyuncuların dikkatini farklı bir şeye çekmişti: tek bir kahraman güçlenerek, tüm takımın kaderini değiştirebilirdi."
+    }
+   ],
+   "aciklama": "0-3,7 sn: iki geliştirici fikri konuşur. 3,7-7,4 sn: biri elini yukarı kaldırır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "2002-modlayici-odasi-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Anlatılana göre iki takım, kahramanlar ve ortada koşan askerler fikri buradan geldi."
+    }
+   ],
+   "aciklama": "0-2,9 sn: geliştirici iki takımı anlatır. 2,9-5,8 sn: elleriyle iki tarafı gösterir.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Warcraft III'te zaten kahramanlar vardı. Deneyim kazanıyor, seviye atlıyor, eşya taşıyordu. Harita yazarlarının işi bu yüzden kolaylaştı."
+    }
+   ],
+   "aciklama": "0-3,9 sn: iki geliştirici ekrandaki kahramanı inceler. 3,9-7,8 sn: biri başını sallayıp gülümser.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.82,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Warcraft III için bu tarzda harita yapanlardan biri Eul takma adıyla biliniyordu."
+    }
+   ],
+   "aciklama": "0-2,9 sn: tasarımcı ekranı gösterir. 2,9-5,8 sn: tasarımcı gülümser.",
+   "kadraj": [
+    {
+     "id": "gelistirici-2",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "2002-modlayici-odasi-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Haritanın adı Defense of the Ancients'tı. Kısaca DotA."
+    }
+   ],
+   "aciklama": "0-2,1 sn: geliştirici ekrana bakar. 2,1-4,2 sn: dev yazıya işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "DotA",
+    "alt": "Defense of the Ancients"
+   }
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Amaç basitti: düşmanın ana yapısını yıkmak, kendi ana yapını korumak. Bu yapının adı Ancient'tı; haritanın adı da buradan geliyordu."
+    }
+   ],
+   "aciklama": "0-4,3 sn: geliştirici iki yapıyı elleriyle gösterir. 4,3-8,6 sn: kendi tarafını göstererek gülümser.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Harita sonraki yıllarda farklı geliştiricilerin elinde büyüdü. En bilinenleri Guinsoo ve IceFrog."
+    }
+   ],
+   "aciklama": "0-2,9 sn: iki geliştirici sırayla ekrana bakar. 2,9-5,8 sn: biri öbürüne devir işareti yapar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncular haritayı birbirine dosya olarak gönderdi. Hiçbir reklam yoktu, hiçbir kutu yoktu."
+    }
+   ],
+   "aciklama": "0-2,9 sn: iki oyuncu birlikte ekrana bakar. 2,9-5,8 sn: biri dosyayı arkadaşına gösterir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni sürümler çıktıkça hatalar düzeliyor, yeni kahramanlar ekleniyordu. Harita, bir kutu oyunundan çok yaşayan bir şeye benziyordu."
+    }
+   ],
+   "aciklama": "0-3,9 sn: oyuncu ekranda yeni kahramanı işaret eder. 3,9-7,8 sn: gülümseyerek başını sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "2002-modlayici-odasi-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2003'te Frozen Throne genişleme paketi çıktı. Harita bu sürüme de uyarlandı."
+    }
+   ],
+   "aciklama": "0-2,7 sn: geliştirici ekranda güncellemeyi izler. 2,7-5,4 sn: başını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2003",
+    "alt": "Frozen Throne"
+   }
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni sürümle birlikte oyunda yeni kahramanlar ve eşyalar vardı; harita yazarları da bunları kullanmaya başladı."
+    }
+   ],
+   "aciklama": "0-3,5 sn: geliştirici yeni kahramanı gösterir. 3,5-7,0 sn: gülümseyerek başını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sadece yeni bir harita değil, yeni bir oyun türü doğuyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir kahramanı yönet, takımınla düşmanın üssünü yık."
+    }
+   ],
+   "aciklama": "0-3,9 sn: iki geliştirici ekranı işaret eder. 3,9-7,8 sn: ikisi gülümseyerek birbirine bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.82,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İlk haritalar sade görünüyordu. Ama oyuncular her sürümde bir şey daha öğreniyordu: hangi eşyayı almak, hangi kahramanı kime karşı seçmek gerekir."
+    }
+   ],
+   "aciklama": "0-4,7 sn: iki oyuncu birlikte düşünür. 4,7-9,4 sn: biri eşya seçmeyi işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bugün bu türe kısaca MOBA deniyor."
+    }
+   ],
+   "aciklama": "0-2,0 sn: oyuncu dev yazıyı işaret eder. 2,0-4,0 sn: oyuncu gülümser.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "MOBA",
+    "alt": "yeni bir tür"
+   }
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Türkiye'de internet kafeler bu oyunun ana sahnesi oldu."
+    }
+   ],
+   "aciklama": "0-2,1 sn: iki oyuncu bilgisayar başında oturur. 2,1-4,2 sn: birbirine bakıp gülümser.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Türkiye'de Efsane",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "İnternet Kafe Kuşağı"
+   }
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Pek çok oyuncunun anısında Dota, günün ritmiydi: önce okul, sonra ödev, sonra kafe."
+    }
+   ],
+   "aciklama": "0-3,1 sn: oyuncu salonda yürür. 3,1-6,2 sn: gülümseyerek geriye bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Okul çıkışı beş kişilik takımlar kuruluyor, hep birlikte kafeye gidiliyordu."
+    }
+   ],
+   "aciklama": "0-2,5 sn: iki oyuncu kafeye doğru yürür. 2,5-5,0 sn: biri öbürünün omzuna dokunur.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": -1,
+     "poz": "yuru",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "yuru",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "O dönem herkesin evinde güçlü bir bilgisayar yoktu. İnternet kafe, herkese aynı makineyi ve aynı oyunu veriyordu."
+    }
+   ],
+   "aciklama": "0-3,9 sn: iki oyuncu kafede yan yana oturur. 3,9-7,8 sn: aynı ekrana bakıp gülümser.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "lan-turnuvasi-2005-salon",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Counter-Strike de aynı yoldan gelmişti: Half-Life'ın modu olarak başlamış, sonra kendi başına bir efsane olmuştu. Mod yazmak, bu kuşağın oyun dünyasına en büyük hediyesiydi."
+    }
+   ],
+   "aciklama": "0-5,3 sn: oyuncu iki ekranı karşılaştırır. 5,3-10,6 sn: gülümseyerek başını sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu-2",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 0.8
+  },
+  {
+   "mekan": "lan-turnuvasi-2005-salon",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Mahalle takımları, kafeler arası maçlar, LAN turnuvaları derken oyun bir kültüre dönüştü."
+    }
+   ],
+   "aciklama": "0-2,9 sn: kalabalık salonda iki oyuncu durur. 2,9-5,8 sn: biri kupayı kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Maçlar uzun sürüyordu ve çoğu zaman kaybeden takım rövanş istiyordu."
+    }
+   ],
+   "aciklama": "0-2,5 sn: oyuncu ekrana bakıp omuz silker. 2,5-5,0 sn: başını iki yana sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "endiseli"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Takım içinde roller de doğdu: biri önde savaşır, biri arkadan destek verir, biri altın kazanmaya odaklanırdı."
+    }
+   ],
+   "aciklama": "0-3,7 sn: iki oyuncu rolleri paylaşır. 3,7-7,4 sn: birbirine işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "lan-turnuvasi-2005-salon",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Her kahramanın ayrı yetenekleri vardı. Aynı maç ikinci kez hiç aynı geçmezdi."
+    }
+   ],
+   "aciklama": "0-2,9 sn: oyuncu ekranı işaret eder. 2,9-5,8 sn: gülümseyerek başını sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu-2",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 0.8
+  },
+  {
+   "mekan": "lan-turnuvasi-2005-salon",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üstelik kimse tek başına kazanamazdı. En güçlü kahraman bile, takımı dağılınca düşerdi."
+    }
+   ],
+   "aciklama": "0-2,9 sn: oyuncu düşünür. 2,9-5,8 sn: başını sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu-2",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ],
+   "kalabalik": 0.8
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Dota'yı sevdiren şey grafikler değildi. Takım olmanın heyecanıydı."
+    }
+   ],
+   "aciklama": "0-2,1 sn: iki oyuncu birlikte ekrana bakar. 2,1-4,2 sn: birbirine bakıp güler.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Maçın ortasında yenildiğini sanırsın, sonra tek bir hamleyle her şey tersine döner. İşte insanları kafelere bağlayan buydu."
+    }
+   ],
+   "aciklama": "0-3,9 sn: oyuncu şaşkınlıkla ekrana bakar. 3,9-7,8 sn: arkadaşı sevinçle ayağa kalkar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki bu başarı, oyun dünyasının büyük şirketlerinin dikkatini çekmeden geçer miydi?"
+    }
+   ],
+   "aciklama": "0-2,7 sn: oyuncu düşünür. 2,7-5,4 sn: gözlerini ekrana diker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Elbette çekmedi."
+    }
+   ],
+   "aciklama": "0-2,0 sn: yönetici ekrana bakar. 2,0-4,0 sn: parmağıyla ekranı gösterir.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "supheli"
+    }
+   ],
+   "kisim": "Patlama ve Kriz",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "Haritadan Endüstriye"
+   },
+   "buyukYazi": {
+    "ust": "2009",
+    "alt": "büyük yarış başladı"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Başarı büyüdükçe soru da büyüdü: bir oyunun içinde doğan fikir, kime aittir?"
+    }
+   ],
+   "aciklama": "0-2,9 sn: yönetici düşünceli bakar. 2,9-5,8 sn: başını iki yana sallar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "supheli"
+    }
+   ]
+  },
+  {
+   "mekan": "espor-arena",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Valve'in düzenlediği The International turnuvası ilk kez 2011'de Almanya'da yapıldı. Haritanın oyunu artık dünya sahnesindeydi."
+    }
+   ],
+   "aciklama": "0-3,5 sn: iki oyuncu arenada durur. 3,5-7,0 sn: biri kupayı kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "espor-arena",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2009'da Riot Games'in League of Legends'ı çıktı. Dota topluluğundan geliştiricilerin de bu şirkette çalıştığı söylenir."
+    }
+   ],
+   "aciklama": "0-3,5 sn: iki geliştirici arenada durur. 3,5-7,0 sn: biri ekranı işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.82,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 0.8
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre Guinsoo da Riot'a katılıp League of Legends'ın tasarımında yer aldı. Aynı fikir, bu kez iki ayrı oyunda yaşıyordu."
+    }
+   ],
+   "aciklama": "0-4,5 sn: iki geliştirici ekrana bakar. 4,5-9,0 sn: gülümseyerek birbirine döner.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.82,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Aynı dönemde Valve, IceFrog'u ekibine kattı. Dota 2 duyuruldu."
+    }
+   ],
+   "aciklama": "0-2,3 sn: yönetici ve geliştirici el sıkışır. 2,3-4,6 sn: yönetici ekranı gösterir.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.82,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "DOTA 2",
+    "alt": "duyuruldu"
+   }
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Valve'in hamlesi, hayranlara bir mesaj veriyordu: topluluğun yaptığı fikir, büyük bir stüdyonun projesi olabilir."
+    }
+   ],
+   "aciklama": "0-3,3 sn: geliştirici ekranı gösterir. 3,3-6,6 sn: gülümseyerek başını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "grafik",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2013'te Dota 2 resmen çıktı ve oyuncu sayısı yıllar içinde sürekli arttı."
+    }
+   ],
+   "aciklama": "0-2,9 sn: oyuncu grafiği izler. 2,9-5,8 sn: grafiği işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2013",
+    "alt": "Dota 2 çıktı"
+   },
+   "veri": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Dota adının kime ait olduğu konusunda Blizzard ile Valve arasında tartışma çıktı. Kaynaklara göre mesele 2012'de çözüldü."
+    }
+   ],
+   "aciklama": "0-3,9 sn: iki kişi masada tartışır. 3,9-7,8 sn: ikisi sonunda başını sallar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "supheli"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.82,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr"
+    }
+   ]
+  },
+  {
+   "mekan": "lan-turnuvasi-2005-salon",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Dota 2'nin turnuvaları büyüdükçe e-spor salonları dolmaya başladı."
+    }
+   ],
+   "aciklama": "0-2,1 sn: iki oyuncu salonda zafer pozu verir. 2,1-4,2 sn: kalabalık alkışlar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Turnuva ödül havuzunun büyük bölümü, oyuncuların oyun içi içerik almasıyla büyüdü. Yıllar içinde rakamlar rekor seviyelere ulaştı."
+    }
+   ],
+   "aciklama": "0-3,9 sn: geliştirici bilgisayara bakar. 3,9-7,8 sn: şaşkınlıkla başını kaldırır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Warcraft III'ün kendisi de yeniden doğmak istedi. 2020'de Reforged çıktı."
+    }
+   ],
+   "aciklama": "0-2,5 sn: geliştirici bilgisayara bakar. 2,5-5,0 sn: omuzlarını düşürür.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "endiseli"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2020",
+    "alt": "Reforged"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ama oyuncular beklediklerini bulamadı. Yenilenmiş sürüm, yoğun eleştiri aldı."
+    }
+   ],
+   "aciklama": "0-2,3 sn: iki kişi ekrana bakar. 2,3-4,6 sn: biri omuz silker.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu hikâye bir şeyi gösteriyor: oyuncuların sevdiği şey parlak grafik değil, kendilerine bırakılan alandı."
+    }
+   ],
+   "aciklama": "0-3,3 sn: oyuncu düşünür. 3,3-6,6 sn: başını kaldırıp gülümser.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yine de eski oyunun etrafında hâlâ bir topluluk var. Haritalar yazılmaya devam ediyor."
+    }
+   ],
+   "aciklama": "0-3,1 sn: geliştirici yeni harita yazar. 3,1-6,2 sn: başını sallayıp gülümser.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki bugün ne oluyor? Önce sorunun cevabı: Dota, Warcraft III'ün içinde doğan bir haritaydı."
+    }
+   ],
+   "aciklama": "0-3,3 sn: oyuncu fuarda durur. 3,3-6,6 sn: kupayı kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ],
+   "kisim": "Bugün",
+   "kart": {
+    "ust": "DÖRDÜNCÜ KISIM",
+    "alt": "Bugün Nasıl Oynanır?"
+   },
+   "kalabalik": 1,
+   "buyukYazi": {
+    "ust": "DOĞRU CEVAP",
+    "alt": "bir Warcraft III haritası"
+   }
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir oyunun içinden doğan bir harita, sonunda kendi başına bir oyun türü yarattı."
+    }
+   ],
+   "aciklama": "0-3,1 sn: oyuncu ekranı gösterir. 3,1-6,2 sn: gülümseyip başını sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "espor-arena",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Dota'nın hikâyesi bu yüzden sadece bir oyunun değil, oyuncuların hikâyesi."
+    }
+   ],
+   "aciklama": "0-2,5 sn: oyuncu arenada zafer pozu verir. 2,5-5,0 sn: kalabalığa el sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 0.8
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bugün oynamak istiyorsan yasal yol açık: Dota 2, Steam'de ücretsiz."
+    }
+   ],
+   "aciklama": "0-2,5 sn: oyuncu ekranı gösterir. 2,5-5,0 sn: gülümseyerek başını sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "ÜCRETSİZ",
+    "alt": "Dota 2, Steam"
+   }
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Maç bulmak da kolay: bir tuşla sıraya girersin, oyun seni diğer oyuncularla eşleştirir."
+    }
+   ],
+   "aciklama": "0-3,1 sn: oyuncu tuşa basar. 3,1-6,2 sn: gülümseyerek ekrana bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Dota 2'yi indirmen yeterli; oyun ücretsiz ve kahramanların tamamı açık."
+    }
+   ],
+   "aciklama": "0-2,5 sn: oyuncu ekranı işaret eder. 2,5-5,0 sn: gülümseyerek başını sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "espor-arena",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Warcraft III için de Blizzard'ın resmî mağazasındaki sürümü kullanabilirsin."
+    }
+   ],
+   "aciklama": "0-2,3 sn: oyuncu arenaya bakar. 2,3-4,6 sn: başını sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 0.6
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Başlarken öğretici bölümü ve botlara karşı oynayacağın maçlar var. Yani zor görünen oyunu yavaş yavaş öğrenebilirsin."
+    }
+   ],
+   "aciklama": "0-3,7 sn: geliştirici öğretici bölümü gösterir. 3,7-7,4 sn: başını sallayarak gülümser.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Resmî mağaza dışındaki dosyalardan uzak dur. Hem güvenli hem yasal olan yol bu."
+    }
+   ],
+   "aciklama": "0-3,1 sn: geliştirici parmağını kaldırır. 3,1-6,2 sn: uyarı verir gibi başını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "supheli"
+    }
+   ]
+  },
+  {
+   "mekan": "lan-turnuvasi-2005-salon",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İlk maçlarda kaybetmen normal. Kahraman, eşya ve harita bilgisi zamanla gelir; asıl değerli olan, takımdan öğrenmek."
+    }
+   ],
+   "aciklama": "0-3,7 sn: iki oyuncu maç sonrası birbirine bakar. 3,7-7,4 sn: el sıkışıp gülümser.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 0.6
+  },
+  {
+   "mekan": "2002-modlayici-odasi-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir haritayla başlayan fikrin dünyayı sarmasının nedeni belki de buydu: oyuncuya kendi oyununu yapma şansı verildi."
+    }
+   ],
+   "aciklama": "0-3,7 sn: geliştirici ekrana bakar. 3,7-7,4 sn: gülümseyerek başını kaldırır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "2002-modlayici-odasi-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bugün bile Dota 2'nin ortasında, 2002'de bir harita düzenleyiciyle başlayan fikrin izi var."
+    }
+   ],
+   "aciklama": "0-3,1 sn: geliştirici ekrana bakar. 3,1-6,2 sn: gülümseyerek başını kaldırır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen Dota'yı ilk hangi internet kafede oynadın? Yorumlara yaz."
+    }
+   ],
+   "aciklama": "0-2,3 sn: iki oyuncu izleyiciye döner. 2,3-4,6 sn: biri yorum yazmayı işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni oyun hikâyelerini kaçırmamak için abone ol, takip et ve beğen. Salı günü bir efsane oyunun daha hikâyesi seni bekliyor."
+    }
+   ],
+   "aciklama": "0-4,5 sn: oyuncu el sallar. 4,5-9,0 sn: kupayı kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ],
+   "kalabalik": 1
+  }
+ ]
+}
