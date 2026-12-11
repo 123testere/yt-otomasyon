@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-12_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "publishAt": "2026-12-12T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "bolum": {
+  "no": 39,
+  "ad": "Top 3"
+ },
+ "ilgiliVideo": "2026-12-08_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "title": "Platform Oyunu mu Arıyorsun? 🎮",
+ "description": "Platform oyunu arıyorsan şu üçüne bak: Celeste, Sonic the Hedgehog ve Super Mario Bros. Sence en eskisi hangisi? Yorumlara yaz!\n\n#platformoyunları #mario #oyunönerisi",
+ "tags": [
+  "platform oyunları",
+  "super mario bros",
+  "sonic",
+  "celeste",
+  "oyun önerisi",
+  "en iyi oyunlar"
+ ],
+ "topic": "Platform oyunu arayanlar için üç oyun",
+ "soru": {
+  "metin": "Sence en eskisi hangisi?",
+  "a": "Sonic",
+  "b": "Super Mario Bros.",
+  "dogru": "b"
+ },
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "En İyi Oyun Listeleri",
+ "ceviriler": {
+  "en": {
+   "title": "Looking for a Platformer? 🎮",
+   "description": "Looking for a platform game? Check out these three: Celeste, Sonic the Hedgehog and Super Mario Bros. Which one is the oldest? Tell us in the comments!\n\n#platformer #mario #gaming"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "İlk platform oyunun hangisiydi?"
+ },
+ "tanitim": [
+  "Platform oyunları",
+  "3 oyun"
+ ],
+ "paket": {
+  "merak": "Üç platform oyunundan hangisi en eskisi?",
+  "cevap": "Super Mario Bros., 1985",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev PLATFORM MU? yazısı ve düşünen oyuncu"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Celeste_(video_game)",
+   "not": "2018 çıkış, dağa tırmanış temalı platform oyunu (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+   "not": "1991 çıkış, Sega yapımı (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+   "not": "1985 çıkış, Nintendo yapımı platform oyunu (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; yalnız çıkış yılı, yapımcı ve tema bilgisi kullanıldı",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "platform-oyun-oturma-odasi",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "PLATFORM MU?",
+    "alt": "hangisi en eski?"
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Platform oyunu mu arıyorsun? Şu üçünden biri 1985'te çıktı. Sence hangisi? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu çenesini tutar. 3-8 sn: dev yazı ekranda kalır, oyuncu başını kaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "siralama",
+   "sira": {
+    "no": 3,
+    "ad": "Celeste",
+    "tur": "Dağ tırmanışı platformu",
+    "maddeler": [
+     "2018 çıkışlı",
+     "Dağa tırmanış hikâyesi",
+     "Zorlu platform"
+    ]
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üçüncü sırada Celeste: 2018'de çıkan, bir dağa tırmanışı anlatan zorlu bir platform macerası."
+    }
+   ],
+   "aciklama": "0-5 sn: sıralama kartı belirir, üç madde sırayla gelir."
+  },
+  {
+   "mekan": "siralama",
+   "sira": {
+    "no": 2,
+    "ad": "Sonic the Hedgehog",
+    "tur": "Hızlı koşu platformu",
+    "maddeler": [
+     "1991 çıkışlı",
+     "Hız odaklı koşu",
+     "Sega yapımı"
+    ]
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İkinci sırada Sonic the Hedgehog: Sega'nın 1991'de çıkardığı, hız dolu bir koşu oyunu."
+    }
+   ],
+   "aciklama": "0-5 sn: sıralama kartı belirir, üç madde sırayla gelir."
+  },
+  {
+   "mekan": "siralama",
+   "sira": {
+    "no": 1,
+    "ad": "Super Mario Bros.",
+    "tur": "Klasik platform",
+    "maddeler": [
+     "1985 çıkışlı",
+     "Nintendo yapımı",
+     "Türün klasiği"
+    ]
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Birinci sırada Super Mario Bros.! Doğru cevap bu: Nintendo 1985'te çıkardı, platform türünün klasiği."
+    }
+   ],
+   "aciklama": "0-5 sn: sıralama kartı belirir, üç madde sırayla gelir.",
+   "efektler": [
+    "beyaz-cakma"
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "kalabalik": 1,
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Senin ilk platform oyunun hangisiydi, yorumlara yaz; yeni listeler için abone ol, takip et ve beğen!"
+    }
+   ],
+   "aciklama": "0-3 sn: kalabalık alkışlar, oyuncu kupayı kaldırır. 3-6 sn: el sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  }
+ ]
+}

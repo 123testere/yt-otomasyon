@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-12_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-12T15:00:00.000Z",
+ "format": "cizim",
+ "rozet": "Eşyaların Hikâyesi #93",
+ "oynatmaListesi": "Evdeki Eşyaların Hikayesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Çengelli iğnenin 1849'da bir borç yüzünden icat edilmesi",
+ "title": "Çengelli İğne Bir Borçtan Doğdu: 1849",
+ "description": "Eşyaların Hikayesi #93\nÇengelli iğneyi 1849'da Walter Hunt'ın bir borç yüzünden tasarladığı ve patentini 400 dolara sattığı söylenir.\n\nKaynaklar: Wikipedia (Safety pin)\n\n#çengelliiğne #eşyalarınhikayesi #icat",
+ "tags": [
+  "çengelli iğne",
+  "walter hunt",
+  "eşyaların hikayesi",
+  "icat hikayeleri",
+  "lamba altında",
+  "1849"
+ ],
+ "baslikKart": [
+  "Çengelli iğne",
+  "bir borçtan doğdu"
+ ],
+ "soru": {
+  "metin": "Patenti kaça sattı?",
+  "a": "400 dolar",
+  "b": "15 bin dolar",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin evde hâlâ çengelli iğne var mı?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Çengelli iğnenin patenti kaça satıldı?",
+  "cevap": "400 dolara satıldığı söylenir",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: tel, çengelli iğne ve borç damgası"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Safety_pin",
+   "not": "Walter Hunt, 1849 patenti, borç ve 400 dolarlık satış anlatısı; kesin olmayan kısım 'söylenir' diye geçiyor (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "The Safety Pin Was Born From a Debt: 1849",
+   "description": "Story of Everyday Things #93\nThe safety pin is said to have been designed by Walter Hunt in 1849 because of a debt, and its patent is said to have sold for 400 dollars.\n\n#safetypin #invention"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "B"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayan kısım 'söylenir' diye geçiyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "1849'da borçlu bir adam bir tel büktü. Çengelli iğnenin patentini sence kaça sattı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const PIN=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);golge(()=>{metal([[-130*s,-22*s],[110*s,-22*s],[110*s,-6*s],[-130*s,-6*s]],{w:3});metal([[-130*s,10*s],[90*s,10*s],[90*s,26*s],[-130*s,26*s]],{w:3});ink(ell(-140*s,2*s,26*s,26*s,18),{w:6,seed:3});dolgu([[96*s,-40*s],[142*s,-40*s],[142*s,40*s],[96*s,40*s]],['#d9c07a','#8a6a22'],{w:3});});parilti([[-100*s,-22*s],[60*s,-22*s]]);ctx.restore();};\nconst COIN=(x,y,r,a)=>{ctx.save();ctx.globalAlpha=a;dolgu(ell(x,y,r,r*.55,20),['#f0d070','#a8801a'],{w:3});ink(ell(x,y,r*.6,r*.3,16),{w:2,seed:5});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(780,90,480,{a:.5});\nconst y=w('1849'),t0=w('tel'),q=w('sence');\nsayac(1849,500,120,90,y,y+1);\ndolgu([[60,610],[940,610],[940,520],[60,520]],['#8a6a42','#4a3220'],{w:4});\ntabanGolge(500,520,300);\nconst pts=[];for(let i=0;i<=24;i++)pts.push([140+i*30,470-Math.sin(i*.6+T*2)*22*eo(pr(u,t0,t0+.8))]);\nink(pts,{w:7,c:K.s,pp:eo(pr(u,t0,t0+1.2)),seed:11});\nPIN(520,330,1.2,eo(pr(u,t0+.6,t0+1.4)),-.08+Math.sin(T*2)*.03);\nfor(let i=0;i<4;i++)COIN(180+i*20,580-i*14,48,eo(pr(u,.1+i*.1,.6+i*.1)));\ndolgu([[700,540],[900,540],[900,420],[700,420]],['#f6f1e2','#d9cba8'],{w:3});\ndamga('BORÇ',800,400,eo(pr(u,y,y+.4)),{size:44});\ntxt('?',820,300,170,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});\nparcacik('toz',{adet:10,a:.4});parilti([[140,470],[420,470]]);"
+  },
+  {
+   "narration": "Adı Walter Hunt'tı. Söylenene göre 15 dolarlık bir borcu vardı.",
+   "ifade": "anlatiyor",
+   "cizim": "const PIN=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);golge(()=>{metal([[-130*s,-22*s],[110*s,-22*s],[110*s,-6*s],[-130*s,-6*s]],{w:3});metal([[-130*s,10*s],[90*s,10*s],[90*s,26*s],[-130*s,26*s]],{w:3});ink(ell(-140*s,2*s,26*s,26*s,18),{w:6,seed:3});dolgu([[96*s,-40*s],[142*s,-40*s],[142*s,40*s],[96*s,40*s]],['#d9c07a','#8a6a22'],{w:3});});parilti([[-100*s,-22*s],[60*s,-22*s]]);ctx.restore();};\nconst COIN=(x,y,r,a)=>{ctx.save();ctx.globalAlpha=a;dolgu(ell(x,y,r,r*.55,20),['#f0d070','#a8801a'],{w:3});ink(ell(x,y,r*.6,r*.3,16),{w:2,seed:5});ctx.restore();};\nzemin('atolye');kamera(1.05-.03*eo(pr(u,0,6)));isik(300,80,500,{a:.5});\nconst a=w('Walter'),b=w('15');\ndolgu([[320,330],[680,330],[700,610],[300,610]],['#7a5a3a','#3a2818'],{w:4});\ndolgu(ell(500,230,70,80,22),['#e8c9a0','#b88c5a'],{w:4});\ndolgu([[430,170],[570,170],[560,130],[440,130]],['#2a1a10','#5a3a20'],{w:3});\nkart(500,90,420,80);etk('Walter Hunt',500,100,eo(pr(u,a,a+.5)),{size:44});\ndolgu([[620,520],[880,520],[880,420],[620,420]],['#f6f1e2','#d9cba8'],{w:3});\nsayac(15,750,500,70,b,b+1);txt('$',650,470,60,{c:K.ak,a:eo(pr(u,b,b+.4))});\ndamga('BORÇ',250,520,eo(pr(u,b,b+.5)),{size:44});\nfor(let i=0;i<3;i++)COIN(180+i*30,600-i*16,44,eo(pr(u,a+i*.1,a+.6+i*.1)));\ntabanGolge(500,610,200);ctx.save();ctx.globalAlpha=.5+.3*Math.sin(T*3);isik(500,120,200,{a:.3});ctx.restore();parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Telin ucuna bir yay ve bir kılıf ekledi. İğne kendi kendine kapanıyordu.",
+   "ifade": "anlatiyor",
+   "cizim": "const PIN=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);golge(()=>{metal([[-130*s,-22*s],[110*s,-22*s],[110*s,-6*s],[-130*s,-6*s]],{w:3});metal([[-130*s,10*s],[90*s,10*s],[90*s,26*s],[-130*s,26*s]],{w:3});ink(ell(-140*s,2*s,26*s,26*s,18),{w:6,seed:3});dolgu([[96*s,-40*s],[142*s,-40*s],[142*s,40*s],[96*s,40*s]],['#d9c07a','#8a6a22'],{w:3});});parilti([[-100*s,-22*s],[60*s,-22*s]]);ctx.restore();};\nconst COIN=(x,y,r,a)=>{ctx.save();ctx.globalAlpha=a;dolgu(ell(x,y,r,r*.55,20),['#f0d070','#a8801a'],{w:3});ink(ell(x,y,r*.6,r*.3,16),{w:2,seed:5});ctx.restore();};\nzemin('kagit');kamera(1+.05*eo(pr(u,0,6)));isik(500,70,520,{a:.5});\nconst y1=w('yay'),k1=w('kılıf'),k2=w('kapanıyordu');\nPIN(500,350,2.0,1,0);\nink(ell(372,352,60,60,24),{w:5,c:K.ak,pp:eo(pr(u,y1,y1+.8)),seed:21});\ncizgiEtiket('yay',[372,300],[200,170],eo(pr(u,y1,y1+.5)),{al:'left'});\nink(kutu(690,300,100,100),{w:5,c:K.ak,pp:eo(pr(u,k1,k1+.8)),seed:22});\ncizgiEtiket('kılıf',[740,300],[760,170],eo(pr(u,k1,k1+.5)),{al:'right'});\nconst kap=eo(pr(u,k2,k2+.7));ctx.save();ctx.translate(540,400);ctx.rotate(-.5*(1-kap));ctx.globalAlpha=.9;ink(ln([0,0],[190,0],12),{w:8,c:K.s,seed:23});ctx.restore();\nok([300,560],[700,560],{pp:eo(pr(u,k2,k2+.8)),c:K.ak});damga('KAPANIR',500,620,eo(pr(u,k2,k2+.4)),{size:44});\ntabanGolge(500,430,300);parilti([[400,328],[640,328]]);parcacik('toz',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: 400 dolar. Patenti bu paraya sattığı söylenir.",
+   "ifade": "gulumsuyor",
+   "cizim": "const PIN=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);golge(()=>{metal([[-130*s,-22*s],[110*s,-22*s],[110*s,-6*s],[-130*s,-6*s]],{w:3});metal([[-130*s,10*s],[90*s,10*s],[90*s,26*s],[-130*s,26*s]],{w:3});ink(ell(-140*s,2*s,26*s,26*s,18),{w:6,seed:3});dolgu([[96*s,-40*s],[142*s,-40*s],[142*s,40*s],[96*s,40*s]],['#d9c07a','#8a6a22'],{w:3});});parilti([[-100*s,-22*s],[60*s,-22*s]]);ctx.restore();};\nconst COIN=(x,y,r,a)=>{ctx.save();ctx.globalAlpha=a;dolgu(ell(x,y,r,r*.55,20),['#f0d070','#a8801a'],{w:3});ink(ell(x,y,r*.6,r*.3,16),{w:2,seed:5});ctx.restore();};\nzemin('belge');kamera(1.04-.03*eo(pr(u,0,6)));isik(500,70,500,{a:.5});\nconst d=w('Doğru'),c4=w('400'),p=w('Patenti');\nctx.save();ctx.globalAlpha=eo(pr(u,d,d+.4));kart(500,110,560,90);ctx.restore();txt('CEVAP',500,130,56,{c:K.ak,a:eo(pr(u,d,d+.4))});\ndolgu([[260,600],[740,600],[740,300],[260,300]],['#f6f1e2','#d9cba8'],{w:4});\netk('PATENT · 1849',500,350,eo(pr(u,p,p+.5)),{size:40});\nink(ln([310,400],[690,400],10),{w:3,pp:eo(pr(u,p,p+.7)),seed:31});ink(ln([310,440],[640,440],10),{w:3,pp:eo(pr(u,p+.2,p+.9)),seed:32});\nPIN(420,520,.7,eo(pr(u,p,p+.5)),0);\nconst n=Math.round(400*eo(pr(u,c4,c4+1)));txt('$'+n,500,250,110,{c:K.ak,a:eo(pr(u,d,d+.4))});\nfor(let i=0;i<6;i++)COIN(820,600-i*16,50,eo(pr(u,c4+i*.1,c4+.5+i*.1)));\ndamga('SATILDI',200,560,eo(pr(u,p,p+.4)),{size:40});tabanGolge(500,600,260);parilti([[260,300],[740,300]]);parcacik('kivilcim',{adet:8,a:.5});"
+  },
+  {
+   "narration": "Bir tel parçası, bir borç. Sizin evde hâlâ var mı? Yeni hikâyeleri kaçırmamak için abone olun, takip edin.",
+   "ifade": "merakli",
+   "cizim": "const PIN=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);golge(()=>{metal([[-130*s,-22*s],[110*s,-22*s],[110*s,-6*s],[-130*s,-6*s]],{w:3});metal([[-130*s,10*s],[90*s,10*s],[90*s,26*s],[-130*s,26*s]],{w:3});ink(ell(-140*s,2*s,26*s,26*s,18),{w:6,seed:3});dolgu([[96*s,-40*s],[142*s,-40*s],[142*s,40*s],[96*s,40*s]],['#d9c07a','#8a6a22'],{w:3});});parilti([[-100*s,-22*s],[60*s,-22*s]]);ctx.restore();};\nconst COIN=(x,y,r,a)=>{ctx.save();ctx.globalAlpha=a;dolgu(ell(x,y,r,r*.55,20),['#f0d070','#a8801a'],{w:3});ink(ell(x,y,r*.6,r*.3,16),{w:2,seed:5});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(780,90,480,{a:.5});\nconst q=w('Sizin'),t0=w('tel');\ndolgu([[60,620],[940,620],[940,540],[60,540]],['#8a6a42','#4a3220'],{w:4});\nfor(let i=0;i<3;i++)PIN(330+i*170,330+i*60,1.1,eo(pr(u,i*.2,.6+i*.2)),-.3+i*.3+Math.sin(T*2+i)*.04);\ndolgu([[560,620],[760,620],[780,470],[540,470]],['#c9b78e','#8a7a52'],{w:4});\nink(ell(660,470,120,22,22),{close:true,fill:'#6a4a2a',w:4,seed:41});\ntxt('?',500,170,190,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});\nink(ln([140,150],[860,150],20),{w:3,pp:eo(pr(u,t0,t0+1)),c:K.ak});\ntabanGolge(500,540,320);parilti([[240,330],[760,330]]);parcacik('toz',{adet:10,a:.4});"
+  }
+ ]
+}

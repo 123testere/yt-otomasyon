@@ -1,0 +1,315 @@
+{
+ "id": "2026-12-12_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-12T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 11,
+  "ad": "Yarım bilezikler"
+ },
+ "ilgiliVideo": "2026-12-06_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "duygusal",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Zindandaki yemek",
+  "İki yarım bilezik"
+ ],
+ "title": "İki Yarım Bilezik 15 Yıl Sonra Birleşti",
+ "description": "Zindanda iki yarım bilezik 15 yıl sonra yan yana geldi. Sence kırık yerleri birbirine uydu mu? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan bu sırrı saklar mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "su"
+ ],
+ "topic": "Zincirli kesiti: Arın ile Su'nun yarım bilezikleri",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan bu sırrı saklar mıydın?",
+  "a": "Saklardım",
+  "b": "Söylerdim"
+ },
+ "soru": {
+  "metin": "İki yarım bilezik uydu mu?",
+  "a": "Birleşti",
+  "b": "Uymadı",
+  "dogru": "a"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Two Half Bracelets Met After 15 Years",
+   "description": "In a dungeon, two half bracelets came together after 15 years. Did the broken edges fit? Find out in the video. (Fictional animated series)\nWould you keep this secret? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "İki yarım bilezik birbirine uyacak mı?",
+  "cevap": "Kırık yerleri tam oturdu, bilezik birleşti",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: Arın koynundan yarım bileziği çıkarıyor"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Arın hücrede oturur, koynundan yarım bileziği çıkarır. 3-6 sn: bileziği avucunda tutup bakar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Zindanda yarım bir bilezik parladı. Sence diğer yarısıyla uyacak mı?"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null,
+     "takilar": [
+      "yarim-bilezik"
+     ]
+    }
+   ],
+   "buyukYazi": {
+    "ust": "YARIM BİLEZİK",
+    "alt": "15 yıl sonra"
+   },
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "el",
+     "satir": 0,
+     "sn": 3,
+     "sure": 2.5,
+     "zoom": 3.2
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Su tepsiyi taşıyarak içeri yürür. 3-6 sn: tepsiyi yere bırakır, bileği görünür.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yemeği getiren kızın bileğinde yarım bir bilezik vardı."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "su",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "tut",
+     "ifade": "endiseli",
+     "esya": "tepsi",
+     "takilar": [
+      "yarim-bilezik"
+     ],
+     "hareket": {
+      "x0": 1.05,
+      "x1": 0.7,
+      "sure": 2
+     }
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "su",
+     "hedef": "bilek",
+     "satir": 0,
+     "sn": 3.5,
+     "sure": 2,
+     "zoom": 3.4
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Arın elini uzatır, bileziği Su'nun bileğine yaklaştırır. 3-6 sn: ikisi nefesini tutar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Titreyen elimle koynumdaki yarımı uzattım. İkimiz de nefesimizi tuttuk."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "su",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "goster",
+     "ifade": "korkmus",
+     "esya": null,
+     "takilar": [
+      "yarim-bilezik"
+     ]
+    },
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "goster",
+     "ifade": "endiseli",
+     "esya": null,
+     "takilar": [
+      "yarim-bilezik"
+     ]
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "efektler": [
+    "beyaz-cakma"
+   ],
+   "aciklama": "0-2 sn: iki yarım yan yana gelir. 2-6 sn: kırık yerleri tam oturur, ikisi birbirine bakar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: birleşti. Babamın ikiye böldüğü bilezik 15 yıl sonra bütün oldu."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "su",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "goster",
+     "ifade": "saskin",
+     "esya": null,
+     "takilar": [
+      "yarim-bilezik"
+     ]
+    },
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "goster",
+     "ifade": "saskin",
+     "esya": null,
+     "takilar": [
+      "yarim-bilezik"
+     ]
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "bilek",
+     "satir": 0,
+     "sn": 2,
+     "sure": 2.5,
+     "zoom": 3.4
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Su eğilir, fısıldar. 3-6 sn: Arın parmağını dudağına götürür.",
+   "satirlar": [
+    {
+     "kim": "su",
+     "metin": "Abi, sen misin?",
+     "ifade": "fisilti"
+    },
+    {
+     "kim": "arin",
+     "metin": "Sus. Duvarların kulağı var.",
+     "ifade": "fisilti",
+     "once": 0.3
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "su",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "egil",
+     "ifade": "fisilti",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "fisilti",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 7,
+   "aciklama": "0-3 sn: Arın izleyiciye döner. 3-7 sn: düşünceli bakar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen olsan bu sırrı saklar mıydın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ]
+  }
+ ]
+}
