@@ -5,16 +5,35 @@
   "topic": "Felsefe neden hayretle başlar? (Platon, Theaitetos 155d; Aristoteles, Metafizik I.2 982b; Âl-i İmrân 3:190)",
   "title": "Felsefe Neyle Başlar? #Shorts",
   "description": "Felsefe çok bilgiyle mi başlar, yoksa basit bir hayretle mi? Platon ve Aristoteles'in cevabı, Âl-i İmrân suresinin göklere ve yere bakmaya çağrısı ve hayretin neden düşünmenin kapısı olduğu.\n\nAyetler (Diyanet İşleri Başkanlığı meali; videoda anlamı özetlenmiştir): Âl-i İmrân 3:190\nHadisler: yok\nFelsefi alıntılar: Platon, Theaitetos 155d · Aristoteles, Metafizik I.2, 982b12-13\nKaynaklar:\n• Diyanet İşleri Başkanlığı Kur'an-ı Kerim Meali, Âl-i İmrân 3:190: https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/al-i-imran-suresi-3/ayet-190/diyanet-isleri-meali-yeni-1\n• Platon, Theaitetos 155d (Perseus): https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Theaet.+155d\n• Aristoteles, Metafizik I.2, 982b (Perseus): https://www.perseus.tufts.edu/hopper/text?doc=Aristot.+Met.+1.982b\n• TDV İslâm Ansiklopedisi, \"Felsefe\" maddesi: https://islamansiklopedisi.org.tr/felsefe\n\nVideoda peygamberler, sahabe ve melekler tasvir edilmez; yalnız mekân, nesne, ışık ve hat kullanılır.\nBu video sana bir şey kattıysa beğen, abone ol ve sevdiğin birine gönder.\n\n#felsefe #platon #aristoteles #kuran",
-  "tags": ["felsefe neyle başlar", "hayret ve felsefe", "platon theaitetos", "aristoteles metafizik", "al-i imran 190", "ezelden ebede"],
+  "tags": [
+    "felsefe neyle başlar",
+    "hayret ve felsefe",
+    "platon theaitetos",
+    "aristoteles metafizik",
+    "al-i imran 190",
+    "ezelden ebede"
+  ],
   "thumbnailText": "FELSEFE NEYLE BAŞLAR?",
   "thumbnailTextAlt": "BİLGİ Mİ, HAYRET Mİ?",
   "thumbnailTextAlt2": "HER ŞEY BİR SORUYLA",
   "ilgiliVideo": "https://youtu.be/e4Ml2gK9eYc",
   "kaynaklar": [
-    {"url": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/al-i-imran-suresi-3/ayet-190/diyanet-isleri-meali-yeni-1", "not": "Âl-i İmrân 3:190: göklerin ve yerin yaratılışında, gece ile gündüzün art arda gelişinde akıl sahipleri için ibretler (âyât li-ulil-elbâb) vardır"},
-    {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Theaet.+155d", "not": "Platon, Theaitetos 155d: hayret filozofa özgü duygudur; felsefenin başka başlangıcı yoktur"},
-    {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Aristot.+Met.+1.982b", "not": "Aristoteles, Metafizik I.2, 982b12-13: insanlar şimdi de ilk başta da hayret yüzünden felsefe yapmaya başladılar"},
-    {"url": "https://islamansiklopedisi.org.tr/felsefe", "not": "felsefenin tanımı ve Antik Yunan'daki başlangıcı"}
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/al-i-imran-suresi-3/ayet-190/diyanet-isleri-meali-yeni-1",
+      "not": "Âl-i İmrân 3:190: göklerin ve yerin yaratılışında, gece ile gündüzün art arda gelişinde akıl sahipleri için ibretler (âyât li-ulil-elbâb) vardır"
+    },
+    {
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Theaet.+155d",
+      "not": "Platon, Theaitetos 155d: hayret filozofa özgü duygudur; felsefenin başka başlangıcı yoktur"
+    },
+    {
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Aristot.+Met.+1.982b",
+      "not": "Aristoteles, Metafizik I.2, 982b12-13: insanlar şimdi de ilk başta da hayret yüzünden felsefe yapmaya başladılar"
+    },
+    {
+      "url": "https://islamansiklopedisi.org.tr/felsefe",
+      "not": "felsefenin tanımı ve Antik Yunan'daki başlangıcı"
+    }
   ],
   "paket": {
     "merak": "Felsefe çok bilgiyle mi başlar, yoksa basit bir hayretle mi?",
@@ -42,5 +61,9 @@
     "S5": "evet: bağımsız mini konu, uzun videonun kesiti değil",
     "S6": "evet: başlık 29 karakter (#Shorts dahil)"
   },
-  "publishAt": "2026-12-12T09:00:00.000Z"
+  "publishAt": "2026-12-12T09:00:00.000Z",
+  "hazirVideo": true,
+  "format": "hazir",
+  "youtubeId": "FYKD2rOO9sY",
+  "url": "https://youtu.be/FYKD2rOO9sY"
 }
