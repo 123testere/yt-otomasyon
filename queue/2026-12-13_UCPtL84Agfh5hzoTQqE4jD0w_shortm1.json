@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-13_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-13T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #19",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Amazon: ilk adı Cadabra, yanlış anlaşılınca değişti",
+ "title": "Amazon Önce Cadabra'ydı: Neden Değişti?",
+ "description": "Markaların Hikâyesi #19\nAmazon'un ilk adı Cadabra'ydı; anlatılana göre avukatı bunu telefonda kadavra diye duyunca ad değişti.\n\nKaynaklar: Christian Science Monitor; History of Information\n\n#amazon #markalarınhikayesi #tarih",
+ "tags": [
+  "amazon",
+  "amazon tarihi",
+  "jeff bezos",
+  "cadabra",
+  "markaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Amazon'un ilk adı",
+  "neden değişti?"
+ ],
+ "soru": {
+  "metin": "Amazon'un adı neden değişti?",
+  "a": "Yanlış anlaşıldı",
+  "b": "Yasaklandı",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizce en kötü marka adı hangisi?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Amazon'un ilk adı neydi, neden değişti?",
+  "cevap": "Cadabra; telefonda kadavra diye anlaşıldığı söylenir",
+  "cevapSahne": 5,
+  "kapakAni": "İlk kare: boş tabela ve soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://csmonitor.com/Technology/2014/0519/Apple-Hulu-Etsy-How-famous-tech-companies-got-their-names/Amazon",
+   "not": "Cadabra adı ve avukatın kadavra diye duyması, Amazon adının nehirden esinlenmesi (ağ erişimi olmadığından yalnız arama özetinden doğrulandı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://historyofinformation.com/detail.php?entryid=1337",
+   "not": "Jeff Bezos'un internetten kitap satan şirketi kurması (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Amazon Was Cadabra First: Why Change?",
+   "description": "Story of Brands #19\nAmazon's first name was Cadabra; reportedly his lawyer heard it as cadaver over the phone, so the name changed.\n\n#amazon #brandstory"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; ad değişimi 'anlatılana göre' diye geçti, tarih verilmedi",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Amazon'un ilk adı bambaşka bir kelimeydi. Sence neden değişti? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nconst TABLE=()=>{dolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});};\nconst KITAP=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+110*s,y],[x+110*s,y-150*s],[x,y-150*s]],[c,'#3a2216'],{w:3});});ink(ln([x+14*s,y],[x+14*s,y-150*s],6),{w:2.5,seed:3});ink(kutu(x+28*s,y-115*s,66*s,30*s),{close:true,fill:'#f2e6c4',w:2.5,seed:4});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(780,90,480,{a:.5});\nconst a=w('Amazon'),q=w('Sence');\nTABLE();KITAP(120,560,1.3,'#b5432f',eo(pr(u,0,.5)));KITAP(280,560,1.1,'#2f5d8a',eo(pr(u,.2,.7)));KITAP(410,560,1.2,'#4a7a3a',eo(pr(u,.4,.9)));\nctx.save();ctx.globalAlpha=eo(pr(u,a,a+.5));golge(()=>{dolgu([[560,330],[920,330],[920,190],[560,190]],['#d9b57a','#8a5f2e'],{w:4});});ink(ln([620,330],[620,560],6),{w:6,seed:2});ink(ln([860,330],[860,560],6),{w:6,seed:3});txt('AD: ???',740,290,64,{c:K.m});ctx.restore();\ntxt('?',740,150+Math.sin(T*4)*8,150,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});\ntabanGolge(300,562,220);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Kurucusu Jeff Bezos işe internetten kitap satmakla başladı.",
+   "ifade": "anlatiyor",
+   "cizim": "const MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nconst TABLE=()=>{dolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});};\nconst KITAP=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+110*s,y],[x+110*s,y-150*s],[x,y-150*s]],[c,'#3a2216'],{w:3});});ink(ln([x+14*s,y],[x+14*s,y-150*s],6),{w:2.5,seed:3});ink(kutu(x+28*s,y-115*s,66*s,30*s),{close:true,fill:'#f2e6c4',w:2.5,seed:4});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,500,{a:.45});\nconst b=w('Bezos'),i=w('internetten'),k=w('kitap');\nTABLE();\ngolge(()=>{dolgu([[200,560],[560,560],[540,330],[220,330]],['#3a3f4a','#14161c'],{w:4});dolgu([[230,540],[530,540],[515,350],[235,350]],['#cfe6f2','#7fb0cc'],{w:3});});\nink(kutu(260,580,240,22),{close:true,fill:'#555a66',w:3,seed:11});\nctx.save();ctx.globalAlpha=eo(pr(u,i,i+.5));etk('internet',380,320,1,{size:40});ink(ell(380,440,60,38,16),{w:3,seed:12,c:K.mavi});ink(ln([320,440],[440,440],6),{w:2.5,seed:13,c:K.mavi});ctx.restore();\nMAN(800,545,1.1,['#6a7a8a','#3a4650'],['#2a1e16','#14100c'],eo(pr(u,b,b+.5)));\netk('Jeff Bezos',800,590,eo(pr(u,b,b+.5)),{size:38});\ngolge(()=>{dolgu([[620,560],[780,560],[770,470],[630,470]],['#c9a46a','#7a5a2c'],{w:3.5});});\nfor(let n=0;n<3;n++){const t0=k+n*.35,p=eo(pr(u,t0,t0+.7));KITAP(330+n*70,470+(1-p)*-260,.45,['#b5432f','#2f5d8a','#4a7a3a'][n],p>0?1:0);}\nparcacik('toz',{adet:8,a:.35});"
+  },
+  {
+   "narration": "İlk seçtiği ad, Cadabra'ydı. Abrakadabra sözünden türetilmişti.",
+   "ifade": "anlatiyor",
+   "cizim": "const MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nconst TABLE=()=>{dolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});};\nconst KITAP=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+110*s,y],[x+110*s,y-150*s],[x,y-150*s]],[c,'#3a2216'],{w:3});});ink(ln([x+14*s,y],[x+14*s,y-150*s],6),{w:2.5,seed:3});ink(kutu(x+28*s,y-115*s,66*s,30*s),{close:true,fill:'#f2e6c4',w:2.5,seed:4});ctx.restore();};\nzemin('belge');kamera(1+.05*eo(pr(u,0,6)));isik(500,70,520,{a:.45});\nconst c=w('Cadabra'),a=w('Abrakadabra');\nTABLE();\nctx.save();ctx.globalAlpha=eo(pr(u,0,.5));golge(()=>{dolgu([[180,340],[820,340],[820,170],[180,170]],['#e0c48a','#8a6030'],{w:4});});ink(ln([300,340],[300,560],6),{w:6,seed:2});ink(ln([700,340],[700,560],6),{w:6,seed:3});ctx.restore();\nctx.save();ctx.globalAlpha=eo(pr(u,c,c+.5));txt('CADABRA',500,290,96,{c:K.m});ctx.restore();\ngolge(()=>{dolgu([[620,560],[860,560],[850,470],[630,470]],['#2a2a34','#101018'],{w:4});dolgu([[660,470],[830,470],[820,390],[670,390]],['#2a2a34','#101018'],{w:4});});\nink(ln([180,520],[380,440],8),{w:6,seed:21,c:K.pirinc,pp:eo(pr(u,a,a+.6))});\nfor(let n=0;n<6;n++){const ph=(T*.8+n*.17)%1;ctx.save();ctx.globalAlpha=(1-ph)*eo(pr(u,a,a+.4));txt('*',390+Math.sin(n*2+T*3)*50,440-ph*140,40,{c:K.ak});ctx.restore();}\nparcacik('kivilcim',{adet:12,a:.5});tabanGolge(500,562,300);"
+  },
+  {
+   "narration": "Anlatılana göre avukatı telefonda bunu kadavra diye duydu.",
+   "ifade": "endiseli",
+   "cizim": "const MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nconst TABLE=()=>{dolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});};\nconst KITAP=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+110*s,y],[x+110*s,y-150*s],[x,y-150*s]],[c,'#3a2216'],{w:3});});ink(ln([x+14*s,y],[x+14*s,y-150*s],6),{w:2.5,seed:3});ink(kutu(x+28*s,y-115*s,66*s,30*s),{close:true,fill:'#f2e6c4',w:2.5,seed:4});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,520,{a:.45});\nconst av=w('avukatı'),te=w('telefonda'),ka=w('kadavra');\nTABLE();\nMAN(260,545,1.3,['#4a4a5a','#22222c'],['#3a3a3a','#1c1c1c'],eo(pr(u,av,av+.5)));\netk('avukat',260,600,eo(pr(u,av,av+.5)),{size:38});\nctx.save();ctx.globalAlpha=eo(pr(u,te,te+.4));golge(()=>{dolgu([[560,560],[760,560],[750,500],[570,500]],['#3a3a44','#14141a'],{w:4});dolgu([[540,520],[600,520],[600,490],[540,490]],['#555566','#22222c'],{w:3});dolgu([[720,520],[780,520],[780,490],[720,490]],['#555566','#22222c'],{w:3});});ink(ell(660,470,40,20,12),{w:3,seed:31});ctx.restore();\nctx.save();ctx.globalAlpha=eo(pr(u,te,te+.5));golge(()=>{dolgu([[360,300],[900,300],[900,160],[360,160]],['#fffdf4','#e8dcc0'],{w:3.5});});txt('CADABRA',630,250,70,{c:K.m,a:1-eo(pr(u,ka-.2,ka+.1))});ctx.restore();\ntxt('KADAVRA?',630,250,70,{c:K.bordo,a:eo(pr(u,ka,ka+.4))});\nfor(let n=0;n<4;n++){const ph=(T*.7+n*.25)%1;ctx.save();ctx.globalAlpha=(1-ph)*.6*eo(pr(u,te,te+.5));ink(ell(660,440-ph*80,20+ph*30,8+ph*8,10),{w:2.5,seed:40+n});ctx.restore();}\ntabanGolge(300,547,120);parcacik('toz',{adet:8,a:.35});"
+  },
+  {
+   "narration": "Doğru cevap: yanlış anlaşıldı. Ad Amazon oldu; dünyanın en büyük nehrinden esinlendi diye anlatılır.",
+   "ifade": "gururlu",
+   "cizim": "const MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nconst TABLE=()=>{dolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});};\nconst KITAP=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+110*s,y],[x+110*s,y-150*s],[x,y-150*s]],[c,'#3a2216'],{w:3});});ink(ln([x+14*s,y],[x+14*s,y-150*s],6),{w:2.5,seed:3});ink(kutu(x+28*s,y-115*s,66*s,30*s),{close:true,fill:'#f2e6c4',w:2.5,seed:4});ctx.restore();};\nzemin('gok');kamera(1+.05*eo(pr(u,0,6)));isik(820,110,480,{a:.5});\nconst d=w('yanlış'),a=w('Amazon'),n=w('nehrinden');\ngolge(()=>{dolgu([[0,430],[1000,430],[1000,700],[0,700]],['#4a8aa8','#1e4a68'],{w:3});});\nfor(let r=0;r<5;r++){const q=[];for(let i=0;i<=24;i++)q.push([i*42,480+r*42+Math.sin(i*.7+T*2+r)*9]);ctx.save();ctx.globalAlpha=eo(pr(u,n,n+.8));ink(q,{w:3,seed:50+r,c:'#e8f4fa'});ctx.restore();}\ndolgu([[0,430],[300,410],[420,430],[0,470]],['#5a8a3a','#2a4a1a'],{w:3});dolgu([[620,430],[1000,400],[1000,450],[560,470]],['#5a8a3a','#2a4a1a'],{w:3});\nfor(let t=0;t<5;t++)dolgu([[40+t*60,430],[70+t*60,430],[55+t*60,350-t%2*30]],['#6aa84a','#2a5a1a'],{w:2.5});\nconst bx=100+eo(pr(u,n,n+3))*700;\ngolge(()=>{dolgu([[bx,520],[bx+160,520],[bx+130,570],[bx+30,570]],['#c9a46a','#6a4a22'],{w:3.5});});ink(ln([bx+80,520],[bx+80,400],6),{w:4,seed:60});dolgu([[bx+80,405],[bx+150,500],[bx+80,500]],['#fffdf4','#d8cfb0'],{w:3});\nctx.save();ctx.globalAlpha=eo(pr(u,a,a+.5));txt('AMAZON',500,200,110,{c:K.m});ctx.restore();\ndamga('YANLIŞ ANLAŞILDI',500,300,eo(pr(u,d,d+.4)),{size:52});\nparcacik('yaprak',{adet:10,a:.5});"
+  },
+  {
+   "narration": "Sizce en kötü marka adı hangisi? Yorumlara yazın. Tamamı ilgili videoda; abone olun, takip edin.",
+   "ifade": "gururlu",
+   "cizim": "const MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nconst TABLE=()=>{dolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});};\nconst KITAP=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+110*s,y],[x+110*s,y-150*s],[x,y-150*s]],[c,'#3a2216'],{w:3});});ink(ln([x+14*s,y],[x+14*s,y-150*s],6),{w:2.5,seed:3});ink(kutu(x+28*s,y-115*s,66*s,30*s),{close:true,fill:'#f2e6c4',w:2.5,seed:4});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,520,{a:.45});\nconst s=w('Sizce'),y=w('Yorumlara');\nTABLE();\nfor(let n=0;n<3;n++){const p=eo(pr(u,n*.4,n*.4+.6));ctx.save();ctx.globalAlpha=p;golge(()=>{dolgu([[130+n*270,540],[330+n*270,540],[330+n*270,380],[130+n*270,380]],['#e0c48a','#8a6030'],{w:3.5});});ink(ln([230+n*270,540],[230+n*270,640],6),{w:5,seed:70+n});txt('?',230+n*270,500,110,{c:K.ak,a:.6+.4*Math.sin(T*4+n)});ctx.restore();}\ntxt('Hangisi?',500,300,90,{c:K.m,a:eo(pr(u,s,s+.4))});\nctx.save();ctx.globalAlpha=eo(pr(u,y,y+.4));ink(ell(500,200,160,60,20),{close:true,fill:'#fffdf4',w:3.5,seed:75});etk('yorum yaz',500,215,1,{size:40});ctx.restore();\ntabanGolge(500,562,380);parcacik('kivilcim',{adet:8,a:.4});"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "id": "2026-12-13_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-13T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 11,
+  "ad": "Bağışlama"
+ },
+ "ilgiliVideo": "zincirli_b01_UCFw3Wdyus0HVhykB0uYahWg",
+ "muzik": "epik",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Son saniyedeki karar",
+  "Kılıç ve bağışlama"
+ ],
+ "title": "Arın Düşmanını Neden Bağışladı?",
+ "description": "Arenada kılıç bir parmak uzaklıktaydı. Arın düşmanını neden bağışladı? Sence vurdu mu, bağışladı mı? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan ne yapardın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kargan"
+ ],
+ "topic": "Zincirli: Arın arenada Kargan'ı bağışlar",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan ne yapardın?",
+  "a": "Vururdum",
+  "b": "Bağışlardım"
+ },
+ "soru": {
+  "metin": "Arın vurdu mu, bağışladı mı?",
+  "a": "Vurdu",
+  "b": "Bağışladı",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Why Did Arin Spare His Enemy?",
+   "description": "The sword was a finger from his throat. Why did Arin spare his enemy? Did he strike or forgive? Find out in the video. (Fictional animated series)\nWhat would you do? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Arın düşmanını vurdu mu, bağışladı mı?",
+  "cevap": "Bağışladı, kılıcını geri çekip elini uzattı",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: kılıç Kargan'ın boğazında"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "arena",
+   "buyukYazi": {
+    "ust": "VURDU MU?",
+    "alt": "yoksa bağışladı mı"
+   },
+   "kalabalik": 1,
+   "yakinPlan": [
+    {
+     "id": "kargan",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.8,
+     "sure": 2.2,
+     "zoom": 2.8
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kılıç Kargan'ın boğazına bir parmak kalmıştı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sence vurdum mu, bağışladım mı? Cevap sonda.",
+     "once": 0.3
+    }
+   ],
+   "aciklama": "0-2 sn: Arın kılıcı Kargan'ın boğazına doğrultur 2-4 sn: Kargan diz çökmüş, nefesini tutar 4-6 sn: kalabalık sessizleşir",
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "diz-cok",
+     "ifade": "korkmus"
+    },
+    {
+     "id": "arin",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kırk dövüştür kimse Kargan'ı yere sermemişti. Kalabalık nefesini tuttu, kum bile kıpırdamadı."
+    }
+   ],
+   "aciklama": "0-2 sn: Kargan kuma yaslanır 2-4 sn: Arın kılıcı hâlâ kaldırmış bekler 4-6 sn: toz havalanır",
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.33,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "saskin"
+    },
+    {
+     "id": "arin",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "dusunceli",
+     "esya": "kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "efektler": [
+    "agir-cekim"
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Babamın sözü kulağımdaydı: Herkes en çok, kazandığını sandığı an açık verir. Kargan tam o an açık vermişti."
+    }
+   ],
+   "aciklama": "0-2.7 sn: Arın kılıcı kaldırır 2.7-5.3 sn: Kargan başını eğer 5.3-8 sn: Arın bir an durur",
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.33,
+     "yon": 1,
+     "poz": "diz-cok",
+     "ifade": "saskin"
+    },
+    {
+     "id": "arin",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "kilic-kaldir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "efektler": [
+    "beyaz-cakma"
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: bağışladım. Kılıcımı geri çektim ve elimi uzattım."
+    }
+   ],
+   "aciklama": "0-1.3 sn: Arın kılıcı indirir 1.3-2.7 sn: elini Kargan'a uzatır 2.7-4 sn: Kargan şaşkınlıkla bakar",
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "diz-cok",
+     "ifade": "saskin"
+    },
+    {
+     "id": "arin",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "notr",
+     "esya": "kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "satirlar": [
+    {
+     "kim": "kargan",
+     "metin": "Neden?",
+     "ifade": "saskin"
+    },
+    {
+     "kim": "arin",
+     "metin": "Çünkü kazanmak, yenmek demek değil.",
+     "ifade": "dusunceli",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sen olsan ne yapardın? Yeni hikâyeleri kaçırmamak için abone olup takip edin.",
+     "once": 0.3
+    }
+   ],
+   "aciklama": "0-2.7 sn: Kargan ayağa kalkar 2.7-5.3 sn: Arın başını sallar 5.3-8 sn: ikisi birbirine bakar",
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "arin",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  }
+ ]
+}
