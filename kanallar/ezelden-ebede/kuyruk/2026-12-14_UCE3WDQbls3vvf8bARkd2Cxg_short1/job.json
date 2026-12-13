@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-14_UCE3WDQbls3vvf8bARkd2Cxg_short1",
+  "channelId": "UCE3WDQbls3vvf8bARkd2Cxg",
+  "type": "short",
+  "topic": "Zaman nedir? Saatte mi, içimizde mi? (Augustinus, İtiraflar XI.14.17, XI.20.26, XI.26.33; Asr 103:1-3)",
+  "title": "Zaman Nedir? Saatte mi, İçimizde mi?",
+  "description": "Zaman saatin içinde akan bir şey mi, yoksa bizim içimizde mi? Augustinus'un ünlü itirafı, geçmiş-şimdi-gelecek bilmecesi ve Kur'an'ın zamana yemin ettiği Asr suresi.\n\nAyetler (Diyanet İşleri Başkanlığı meali; videoda anlamı özetlenmiştir): Asr 103:1-3\nHadisler: yok\nFelsefi alıntılar: Augustinus, İtiraflar (Confessiones) XI.14.17 · XI.20.26 · XI.26.33\nKaynaklar:\n• Diyanet İşleri Başkanlığı Kur'an-ı Kerim Meali, Asr 103:1-3: https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/asr-suresi-103/ayet-1/diyanet-isleri-meali-yeni-1\n• Augustinus, Confessiones XI (Latince metin): https://www.thelatinlibrary.com/augustine/conf11.shtml\n• TDV İslâm Ansiklopedisi, \"Zaman\" maddesi: https://islamansiklopedisi.org.tr/zaman\n• TDV İslâm Ansiklopedisi, \"Asr Sûresi\" maddesi: https://islamansiklopedisi.org.tr/asr-suresi\n\nVideoda peygamberler, sahabe ve melekler tasvir edilmez; yalnız mekân, nesne, ışık ve hat kullanılır.\nBu video sana bir şey kattıysa beğen, abone ol ve sevdiğin birine gönder.\n\n#felsefe #zaman #augustinus #kuran",
+  "tags": ["zaman nedir", "augustinus itiraflar", "asr suresi", "zaman felsefesi", "felsefe", "ezelden ebede"],
+  "thumbnailText": "ZAMAN NEDİR?",
+  "thumbnailTextAlt": "SAATTE Mİ, İÇİNDE Mİ?",
+  "thumbnailTextAlt2": "ASRA ANDOLSUN",
+  "ilgiliVideo": "https://youtu.be/FYKD2rOO9sY",
+  "kaynaklar": [
+    {"url": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/asr-suresi-103/ayet-1/diyanet-isleri-meali-yeni-1", "not": "Asr 103:1-3: asra (zamana) yemin; insan ziyandadır; iman edip salih amel işleyen, hakkı ve sabrı tavsiye edenler müstesna. Site bu oturumdan açılamadı; meal özetlendi, ekranda '(özet)' yazıyor"},
+    {"url": "https://www.thelatinlibrary.com/augustine/conf11.shtml", "not": "XI.14.17 'si nemo ex me quaerat, scio; si quaerenti explicare velim, nescio'; XI.20.26 praesens de praeteritis memoria, de praesentibus contuitus, de futuris expectatio; XI.26.33 tempus = distentio (animi)"},
+    {"url": "https://islamansiklopedisi.org.tr/zaman", "not": "zaman kavramı; felsefe ve İslam düşüncesinde zaman tartışmaları"},
+    {"url": "https://islamansiklopedisi.org.tr/asr-suresi", "not": "Asr suresinin konusu; 'asr' kelimesinin zaman/çağ/ikindi anlamları"}
+  ],
+  "paket": {
+    "merak": "Zaman saatin içinde akan bir şey mi, yoksa senin içinde mi?",
+    "cevap": "Augustinus'a göre içimizde: geçmiş hatıra, şimdi dikkat, gelecek bekleyiş olarak zihinde yaşar; zaman ruhun uzanımıdır. Kur'an ise zamana yemin edip onu iman, iyi iş, hak ve sabırla doldurmaya çağırır",
+    "cevapSahne": 6,
+    "kapakAni": "Krem kâğıtta altın İÇİMİZDE yazısı; altında mektup, büyüteç ve ufka uzanan yol"
+  },
+  "kontrol": {
+    "O1": "evet: kendi metnimiz ve kendi kalem çizim sahnemiz (yeni sahne dosyası)",
+    "O2": "evet: yasak tür yok; şok/felaket yok",
+    "O3": "evet: ayet sure:ayet numarasıyla; kuran.diyanet.gov.tr bu oturumdan açılamadığı için meal kelimesi kelimesine değil özet verildi ve ekranda '(özet)' yazıyor; Augustinus alıntıları kitap/bölüm/paragraf numarasıyla (İtiraflar XI.14.17, XI.20.26, XI.26.33); Allah için simge yok; insan figürü çizilmiyor",
+    "O4": "evet: açılış sorusu 6. satırda (kelimelerin ikinci yarısının başında, 69/137) cevaplanıyor",
+    "O5": "evet: klon ses, sentetik içerik beyanı motorda",
+    "O6": "evet: koşullu etkileşim yok",
+    "O7": "evet: kendi ürettiğimiz 'huzur' müziği",
+    "O8": "evet: Actions -14 LUFS'e ayarlar",
+    "O9": "evet: Türkçe SRT Actions'ta üretilir",
+    "O10": "evet: din ve felsefe nişi",
+    "O11": "evet: yeni konu (önceki: tevhid uzun, Kehf Short ve uzun, ezel-ebed Short, hayret Short); konu havuzundaki 'Zaman nedir? Augustinus'tan Bergson'a' konusunun bağımsız mini sorusu",
+    "O12": "evet: 6 etiket",
+    "S1": "evet: ilk karede soru işareti + 'Zaman nedir?'; ilk cümle doğrudan soru",
+    "S2": "evet: 1080x1920; yazılar ≤900 px, üst %12 ve alt %20 dışında",
+    "S3": "evet: yaklaşık 60 sn (137 kelime)",
+    "S4": "evet: ilgiliVideo = kanalın 'Felsefe Neyle Başlar?' Short'u (felsefe serisi)",
+    "S5": "evet: bağımsız mini konu, uzun videonun kesiti değil",
+    "S6": "evet: başlık 36 karakter"
+  },
+  "publishAt": "2026-12-14T09:00:00.000Z"
+}
