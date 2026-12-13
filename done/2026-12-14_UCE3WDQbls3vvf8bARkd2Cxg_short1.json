@@ -5,16 +5,35 @@
   "topic": "Zaman nedir? Saatte mi, içimizde mi? (Augustinus, İtiraflar XI.14.17, XI.20.26, XI.26.33; Asr 103:1-3)",
   "title": "Zaman Nedir? Saatte mi, İçimizde mi?",
   "description": "Zaman saatin içinde akan bir şey mi, yoksa bizim içimizde mi? Augustinus'un ünlü itirafı, geçmiş-şimdi-gelecek bilmecesi ve Kur'an'ın zamana yemin ettiği Asr suresi.\n\nAyetler (Diyanet İşleri Başkanlığı meali; videoda anlamı özetlenmiştir): Asr 103:1-3\nHadisler: yok\nFelsefi alıntılar: Augustinus, İtiraflar (Confessiones) XI.14.17 · XI.20.26 · XI.26.33\nKaynaklar:\n• Diyanet İşleri Başkanlığı Kur'an-ı Kerim Meali, Asr 103:1-3: https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/asr-suresi-103/ayet-1/diyanet-isleri-meali-yeni-1\n• Augustinus, Confessiones XI (Latince metin): https://www.thelatinlibrary.com/augustine/conf11.shtml\n• TDV İslâm Ansiklopedisi, \"Zaman\" maddesi: https://islamansiklopedisi.org.tr/zaman\n• TDV İslâm Ansiklopedisi, \"Asr Sûresi\" maddesi: https://islamansiklopedisi.org.tr/asr-suresi\n\nVideoda peygamberler, sahabe ve melekler tasvir edilmez; yalnız mekân, nesne, ışık ve hat kullanılır.\nBu video sana bir şey kattıysa beğen, abone ol ve sevdiğin birine gönder.\n\n#felsefe #zaman #augustinus #kuran",
-  "tags": ["zaman nedir", "augustinus itiraflar", "asr suresi", "zaman felsefesi", "felsefe", "ezelden ebede"],
+  "tags": [
+    "zaman nedir",
+    "augustinus itiraflar",
+    "asr suresi",
+    "zaman felsefesi",
+    "felsefe",
+    "ezelden ebede"
+  ],
   "thumbnailText": "ZAMAN NEDİR?",
   "thumbnailTextAlt": "SAATTE Mİ, İÇİNDE Mİ?",
   "thumbnailTextAlt2": "ASRA ANDOLSUN",
   "ilgiliVideo": "https://youtu.be/FYKD2rOO9sY",
   "kaynaklar": [
-    {"url": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/asr-suresi-103/ayet-1/diyanet-isleri-meali-yeni-1", "not": "Asr 103:1-3: asra (zamana) yemin; insan ziyandadır; iman edip salih amel işleyen, hakkı ve sabrı tavsiye edenler müstesna. Site bu oturumdan açılamadı; meal özetlendi, ekranda '(özet)' yazıyor"},
-    {"url": "https://www.thelatinlibrary.com/augustine/conf11.shtml", "not": "XI.14.17 'si nemo ex me quaerat, scio; si quaerenti explicare velim, nescio'; XI.20.26 praesens de praeteritis memoria, de praesentibus contuitus, de futuris expectatio; XI.26.33 tempus = distentio (animi)"},
-    {"url": "https://islamansiklopedisi.org.tr/zaman", "not": "zaman kavramı; felsefe ve İslam düşüncesinde zaman tartışmaları"},
-    {"url": "https://islamansiklopedisi.org.tr/asr-suresi", "not": "Asr suresinin konusu; 'asr' kelimesinin zaman/çağ/ikindi anlamları"}
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/asr-suresi-103/ayet-1/diyanet-isleri-meali-yeni-1",
+      "not": "Asr 103:1-3: asra (zamana) yemin; insan ziyandadır; iman edip salih amel işleyen, hakkı ve sabrı tavsiye edenler müstesna. Site bu oturumdan açılamadı; meal özetlendi, ekranda '(özet)' yazıyor"
+    },
+    {
+      "url": "https://www.thelatinlibrary.com/augustine/conf11.shtml",
+      "not": "XI.14.17 'si nemo ex me quaerat, scio; si quaerenti explicare velim, nescio'; XI.20.26 praesens de praeteritis memoria, de praesentibus contuitus, de futuris expectatio; XI.26.33 tempus = distentio (animi)"
+    },
+    {
+      "url": "https://islamansiklopedisi.org.tr/zaman",
+      "not": "zaman kavramı; felsefe ve İslam düşüncesinde zaman tartışmaları"
+    },
+    {
+      "url": "https://islamansiklopedisi.org.tr/asr-suresi",
+      "not": "Asr suresinin konusu; 'asr' kelimesinin zaman/çağ/ikindi anlamları"
+    }
   ],
   "paket": {
     "merak": "Zaman saatin içinde akan bir şey mi, yoksa senin içinde mi?",
@@ -42,5 +61,9 @@
     "S5": "evet: bağımsız mini konu, uzun videonun kesiti değil",
     "S6": "evet: başlık 36 karakter"
   },
-  "publishAt": "2026-12-14T09:00:00.000Z"
+  "publishAt": "2026-12-14T09:00:00.000Z",
+  "hazirVideo": true,
+  "format": "hazir",
+  "youtubeId": "w56q-iEqbag",
+  "url": "https://youtu.be/w56q-iEqbag"
 }
