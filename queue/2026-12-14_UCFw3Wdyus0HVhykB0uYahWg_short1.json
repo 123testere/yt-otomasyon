@@ -1,0 +1,275 @@
+{
+ "id": "2026-12-14_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-14T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 12,
+  "ad": "Kargan'ın borcu"
+ },
+ "ilgiliVideo": "2026-12-13_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gizemli",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Gece ziyareti",
+  "Dev ve söz"
+ ],
+ "title": "Bağışladığı Dev Ona 1 Söz Verdi",
+ "description": "Yendiği dev gece hücreye geldi. Sence ne istedi, intikam mı yoksa yardım mı? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan ona güvenir miydin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kargan"
+ ],
+ "topic": "Zincirli: Kargan zindanda Arın'a borçlu olduğunu söyler",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan ona güvenir miydin?",
+  "a": "Güvenirdim",
+  "b": "Güvenmezdim"
+ },
+ "soru": {
+  "metin": "Kargan geceleyin ne istedi?",
+  "a": "İntikam",
+  "b": "Yardım",
+  "dogru": "b"
+ },
+ "paket": {
+  "merak": "Yenilen dev geceleyin hücreye neden geldi?",
+  "cevap": "Bağışlandığı için borcunu ödemeye geldi",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: kapıda dev bir gölge, içeride Arın"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "The Giant He Spared Made 1 Promise",
+   "description": "The giant he defeated came to his cell at night. Revenge or help? Find out in the video. (Fictional animated series)\nWould you trust him? Tell us in the comments."
+  }
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Arın hücrenin köşesinde oturur, kapıya bakar. 3-6 sn: kapıda iri bir gölge belirir.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yendiğim dev gece hücreme geldi. Sence ne istedi, intikam mı yoksa yardım mı?"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "endiseli",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.85,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr",
+     "esya": null,
+     "hareket": {
+      "x0": 1.15,
+      "x1": 0.85,
+      "sure": 2
+     }
+    }
+   ],
+   "buyukYazi": {
+    "ust": "GECE ZİYARETİ",
+    "alt": "dev kapıda"
+   }
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Kargan boş ellerini açar. 3-6 sn: Arın yavaşça ayağa kalkar.",
+   "satirlar": [
+    {
+     "kim": "kargan",
+     "metin": "Korkma. Elimde silah yok, sadece sözüm var.",
+     "ifade": "fisilti"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Parmaklıkların ötesinde yalnız o vardı.",
+     "once": 0.3
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "fisilti",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Kargan dizlerinin üstüne çöker. 3-6 sn: elleri titrer, Arın şaşkın bakar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Karanlıkta elleri titriyordu. Bir dev için çok tuhaftı."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "diz-cok",
+     "ifade": "uzgun",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "kargan",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 2.5,
+     "sure": 2.5,
+     "zoom": 3
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 8,
+   "aciklama": "0-4 sn: Kargan başını kaldırıp konuşur. 4-8 sn: Arın elini uzatır, Kargan tutup kalkar.",
+   "satirlar": [
+    {
+     "kim": "kargan",
+     "metin": "Sen beni bağışladın, Arın. Bunu unutmayacağım. Sana borçluyum.",
+     "ifade": "uzgun"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: yardım. Düşmanım artık borçlu olarak karşımda duruyordu.",
+     "once": 0.4
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "diz-cok",
+     "ifade": "uzgun",
+     "esya": null,
+     "adimlar": [
+      {
+       "sn": 5,
+       "poz": "kalk"
+      }
+     ]
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "goster",
+     "ifade": "gulumsuyor",
+     "esya": null
+    }
+   ],
+   "efektler": [
+    "beyaz-cakma"
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 7,
+   "aciklama": "0-3 sn: ikisi yan yana durur. 3-7 sn: Arın izleyiciye döner, düşünceli bakar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir düşmanın borcu, yükten ağırdı. Sen olsan ona güvenir miydin? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ]
+  }
+ ]
+}

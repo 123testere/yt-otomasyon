@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-14_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-14T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #20",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Play-Doh: duvar kâğıdı temizleyicisinden oyuncağa",
+ "title": "Play-Doh Önce Duvar Kâğıdı Siliyordu",
+ "description": "Markaların Hikâyesi #20\nPlay-Doh'un hamuru önce duvar kâğıdındaki kömür isini silmek için satılıyordu; anlatılana göre bir anaokulu öğretmeni onu çocuk oyununa çevirdi.\n\n#playdoh #markalarınhikayesi #tarih",
+ "tags": [
+  "play-doh",
+  "oyun hamuru",
+  "marka tarihi",
+  "kutol",
+  "markaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Oyun hamuru önce",
+  "duvar siliyordu"
+ ],
+ "soru": {
+  "metin": "Hamuru oyuncağa kim çevirdi?",
+  "a": "Bir öğretmen",
+  "b": "Bir oyuncakçı",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin evde hâlâ oyun hamuru var mı?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Duvar temizleyicisi oyuncağa nasıl dönüştü?",
+  "cevap": "Bir anaokulu öğretmeni çocuklarla denedi, 1956'da oyuncak olarak satıldı",
+  "cevapSahne": 5,
+  "kapakAni": "İlk kare: kirli duvar kâğıdını silen hamur"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Play-Doh",
+   "not": "Kutol'un duvar kâğıdı temizleyicisi olarak çıkması, kömür kullanımının azalması, anaokulu öğretmeninin önerisi ve 1956'da çocuklara satış (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://www.museumofplay.org/toys/play-doh/",
+   "not": "Play-Doh'un oyuncak olarak tarihi (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Play-Doh Once Cleaned Wallpaper",
+   "description": "Story of Brands #20\nPlay-Doh's dough was first sold to wipe coal soot off wallpaper; reportedly a nursery teacher turned it into a children's toy.\n\n#playdoh #brandstory"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "B"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; ayrıntılar 'anlatılana göre' diye geçti, yalnız 1930'lar ve 1956 yılı verildi",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Oyun hamuru önce duvar siliyordu. Sence oyuncağa kim çevirdi? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nconst TABLE=()=>{dolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});};\nconst KUTU=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+120*s,y],[x+120*s,y-110*s],[x,y-110*s]],[c,'#3a2216'],{w:3});});ink(ell(x+60*s,y-110*s,60*s,14*s,16),{close:true,fill:'#e8e0cc',w:3,seed:6});ink(kutu(x+16*s,y-80*s,88*s,40*s),{close:true,fill:'#f2e6c4',w:2.5,seed:7});ctx.restore();};\nzemin('belge');kamera(1+.05*eo(pr(u,0,6)));isik(800,80,480,{a:.5});\nconst d=w('duvar'),s=w('siliyordu'),q=w('Sence');\ndolgu([[120,110],[880,110],[880,560],[120,560]],['#efe0b8','#d6c08a'],{w:4});\nfor(let i=0;i<8;i++)ink(ln([180+i*90,115],[180+i*90,555],8),{w:2,seed:20+i,c:K.s,pp:eo(pr(u,0,.6))});\nfor(let i=0;i<5;i++)ink(ell(250+i*130,250+(i%2)*120,28,28,12),{close:true,fill:'#e0c88c',w:2,seed:30+i});\nctx.save();ctx.globalAlpha=.85*(1-.8*eo(pr(u,s,s+1.2)));ink(ell(500,330,170,120,18),{close:true,fill:'#2a2622',w:2,seed:40});ctx.restore();\nconst hx=250+eo(pr(u,s,s+1.2))*500;\ngolge(()=>{dolgu([[hx-60,380],[hx+60,380],[hx+50,300],[hx-50,300]],['#bdb6a6','#7c766a'],{w:3.5});});\nctx.save();ctx.globalAlpha=eo(pr(u,d,d+.4));etk('duvar kâğıdı',500,90,1,{size:40});ctx.restore();\ntxt('?',860,640+Math.sin(T*4)*6,130,{c:K.ak,a:eo(pr(u,q,q+.3))});\nTABLE();parcacik('toz',{adet:12,a:.4});"
+  },
+  {
+   "narration": "Cincinnati'de bir şirket, duvar kâğıdındaki kömür isini silen bir hamur satıyordu.",
+   "ifade": "anlatiyor",
+   "cizim": "const MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nconst TABLE=()=>{dolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});};\nconst KUTU=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+120*s,y],[x+120*s,y-110*s],[x,y-110*s]],[c,'#3a2216'],{w:3});});ink(ell(x+60*s,y-110*s,60*s,14*s,16),{close:true,fill:'#e8e0cc',w:3,seed:6});ink(kutu(x+16*s,y-80*s,88*s,40*s),{close:true,fill:'#f2e6c4',w:2.5,seed:7});ctx.restore();};\nzemin('sokak');kamera(1+.05*eo(pr(u,0,6)));isik(300,90,450,{a:.45});\nconst c=w('Cincinnati'),k=w('kömür'),hm=w('hamur');\ngolge(()=>{dolgu([[140,620],[620,620],[620,330],[380,210],[140,330]],['#c9a46a','#7a5a2c'],{w:4});dolgu([[470,260],[540,290],[540,200],[470,200]],['#8a6a52','#4a3a2e'],{w:3});});\nink(kutu(220,420,120,110),{close:true,fill:'#e8f0f6',w:3,seed:51});ink(ln([220,475],[340,475],5),{w:3,seed:52});\nink(kutu(430,420,120,200),{close:true,fill:'#7a5a3a',w:3,seed:53});\nfor(let i=0;i<6;i++){const ph=(T*.5+i*.17)%1;ctx.save();ctx.globalAlpha=(1-ph)*eo(pr(u,k,k+.4));ctx.fillStyle='#2a2622';ctx.beginPath();ctx.arc(505+Math.sin(i*2+T*2)*26,200-ph*150,16+ph*18,0,7);ctx.fill();ctx.restore();}\nctx.save();ctx.globalAlpha=eo(pr(u,hm,hm+.5));KUTU(700,600,1.5,'#9a9a98',1);ctx.restore();\netk('Cincinnati',380,110,eo(pr(u,c,c+.5)),{size:44});\ntxt('1930\\'lar',820,250,60,{c:K.ak,a:eo(pr(u,0,.6))});tabanGolge(380,622,300);parcacik('toz',{adet:10,a:.35});"
+  },
+  {
+   "narration": "Anlatılana göre evler kömürü bırakınca hamurun satışı düştü.",
+   "ifade": "endiseli",
+   "cizim": "const MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nconst TABLE=()=>{dolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});};\nconst KUTU=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+120*s,y],[x+120*s,y-110*s],[x,y-110*s]],[c,'#3a2216'],{w:3});});ink(ell(x+60*s,y-110*s,60*s,14*s,16),{close:true,fill:'#e8e0cc',w:3,seed:6});ink(kutu(x+16*s,y-80*s,88*s,40*s),{close:true,fill:'#f2e6c4',w:2.5,seed:7});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,500,{a:.45});\nconst e=w('kömürü'),b=w('bırakınca'),s=w('düştü');\nTABLE();\ngolge(()=>{dolgu([[120,560],[420,560],[400,380],[140,380]],['#4a4a50','#18181c'],{w:4});});\nfor(let i=0;i<7;i++){const ph=eo(pr(u,b,b+1));ctx.save();ctx.globalAlpha=1-ph*.9;ctx.fillStyle='#14141a';ctx.beginPath();ctx.arc(170+i*34,400+(i%2)*14+ph*100,22,0,7);ctx.fill();ctx.restore();}\netk('kömür',270,350,eo(pr(u,e,e+.4)),{size:40});\nfor(let i=0;i<4;i++)golge(()=>{dolgu([[560+i*60,560],[596+i*60,560],[596+i*60,330],[560+i*60,330]],['#f2efe4','#bdb8a6'],{w:3});});\nink(ln([520,300],[900,300],8),{w:3,seed:61});ink(ln([520,300],[520,150],8),{w:3,seed:62});\nconst P=[[540,180],[650,200],[740,260],[840,280]];const n=Math.round(3*eo(pr(u,s,s+1.2)))+1;ink(P.slice(0,n+0),{w:5,c:K.bordo,seed:63});\ntxt('↘',700,200,120,{c:K.bordo,a:eo(pr(u,s,s+.5))});\nparcacik('toz',{adet:10,a:.35});tabanGolge(270,562,200);"
+  },
+  {
+   "narration": "Bir anaokulu öğretmeni onu çocuklarla denedi; çocuklar bayıldı.",
+   "ifade": "gulumsuyor",
+   "cizim": "const MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nconst TABLE=()=>{dolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});};\nconst KUTU=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+120*s,y],[x+120*s,y-110*s],[x,y-110*s]],[c,'#3a2216'],{w:3});});ink(ell(x+60*s,y-110*s,60*s,14*s,16),{close:true,fill:'#e8e0cc',w:3,seed:6});ink(kutu(x+16*s,y-80*s,88*s,40*s),{close:true,fill:'#f2e6c4',w:2.5,seed:7});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,520,{a:.5});\nconst o=w('öğretmeni'),c=w('çocuklarla'),b=w('bayıldı');\nTABLE();\nMAN(200,560,1.2,['#8a5a7a','#4a2a40'],['#3a2a1e','#14100c'],eo(pr(u,0,.5)));\netk('öğretmen',200,600,eo(pr(u,o,o+.4)),{size:38});\nMAN(560,560,.8,['#4a7a9a','#243c4c'],['#6a4a2a','#2a1c10'],eo(pr(u,c,c+.4)));MAN(760,560,.8,['#9a5a3a','#4c2a18'],['#14100c','#000'],eo(pr(u,c+.2,c+.6)));\nfor(let i=0;i<3;i++){const p=eo(pr(u,c+.3+i*.3,c+.9+i*.3));ctx.save();ctx.globalAlpha=p;golge(()=>{dolgu([[400+i*160,520],[470+i*160,520],[480+i*160,470],[390+i*160,470]],['#e8e0cc','#9a927c'],{w:3});});ctx.restore();}\nctx.save();ctx.globalAlpha=eo(pr(u,b,b+.4));for(let i=0;i<4;i++)txt('★',480+i*100,330-Math.abs(Math.sin(T*5+i))*30,60,{c:K.ak});ctx.restore();\ntabanGolge(500,562,380);parcacik('kivilcim',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: öğretmen. 1956'da hamur, oyuncak olarak çocuklara satıldı.",
+   "ifade": "gururlu",
+   "cizim": "const MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nconst TABLE=()=>{dolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});};\nconst KUTU=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+120*s,y],[x+120*s,y-110*s],[x,y-110*s]],[c,'#3a2216'],{w:3});});ink(ell(x+60*s,y-110*s,60*s,14*s,16),{close:true,fill:'#e8e0cc',w:3,seed:6});ink(kutu(x+16*s,y-80*s,88*s,40*s),{close:true,fill:'#f2e6c4',w:2.5,seed:7});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,70,520,{a:.5});\nconst d=w('öğretmen'),y=w('1956'),o=w('oyuncak');\nTABLE();\nconst C=['#b5432f','#2f5d8a','#4a7a3a','#d9a52a'];for(let i=0;i<4;i++)KUTU(120+i*190,560,1.2,C[i],eo(pr(u,i*.25,i*.25+.5)));\nctx.save();ctx.globalAlpha=eo(pr(u,d,d+.4));ink(ell(500,200,150,56,20),{close:true,fill:'#fffdf4',w:3.5,seed:70});etk('öğretmen',500,215,1,{size:44});ctx.restore();\nsayac(1956,500,380,110,y,y+1);\ndamga('OYUNCAK',500,470,eo(pr(u,o,o+.4)));\ntabanGolge(500,562,420);parcacik('kivilcim',{adet:12,a:.5});"
+  },
+  {
+   "narration": "Sizin evde hâlâ oyun hamuru var mı? Yorumlara yazın. Tamamı ilgili videoda; abone olun, takip edin.",
+   "ifade": "merakli",
+   "cizim": "const MAN=(x,y,s,cl,hr,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-50*s,y],[x+50*s,y],[x+42*s,y-130*s],[x-42*s,y-130*s]],cl,{w:3});ink(ell(x,y-170*s,40*s,44*s,16),{close:true,fill:'#f0cfa8',w:4,seed:5});dolgu([[x-42*s,y-180*s],[x,y-222*s],[x+42*s,y-180*s],[x+30*s,y-196*s],[x-30*s,y-196*s]],hr,{w:3});});ctx.restore();};\nconst TABLE=()=>{dolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});};\nconst KUTU=(x,y,s,c,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x,y],[x+120*s,y],[x+120*s,y-110*s],[x,y-110*s]],[c,'#3a2216'],{w:3});});ink(ell(x+60*s,y-110*s,60*s,14*s,16),{close:true,fill:'#e8e0cc',w:3,seed:6});ink(kutu(x+16*s,y-80*s,88*s,40*s),{close:true,fill:'#f2e6c4',w:2.5,seed:7});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,520,{a:.45});\nconst s=w('Sizin'),y=w('Yorumlara');\nTABLE();\nfor(let n=0;n<3;n++){const p=eo(pr(u,n*.4,n*.4+.6));ctx.save();ctx.globalAlpha=p;KUTU(150+n*270,560,1.3,['#b5432f','#2f5d8a','#4a7a3a'][n],1);txt('?',210+n*270,400,110,{c:K.ak,a:.6+.4*Math.sin(T*4+n)});ctx.restore();}\ntxt('Var mı?',500,250,96,{c:K.m,a:eo(pr(u,s,s+.4))});\nctx.save();ctx.globalAlpha=eo(pr(u,y,y+.4));ink(ell(500,150,170,56,20),{close:true,fill:'#fffdf4',w:3.5,seed:75});etk('yorum yaz',500,165,1,{size:40});ctx.restore();\ntabanGolge(500,562,380);parcacik('kivilcim',{adet:8,a:.4});"
+  }
+ ]
+}
