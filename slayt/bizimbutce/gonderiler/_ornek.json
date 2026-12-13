@@ -1,0 +1,7 @@
+{"ad": "2026-12-16-ornek", "slaytlar": [
+ {"tur": "kanca", "etiket": "ÇİFTLER İÇİN", "baslik": "Başlık", "alt": "Alt metin"},
+ {"tur": "metin", "buyuk": "1", "baslik": "...", "alt": "..."},
+ {"tur": "metin", "zemin": "KOYU", "baslik": "...", "alt": "..."},
+ {"tur": "ekran", "baslik": "...", "alt": "...", "ekran": 3},
+ {"tur": "cagri", "baslik": "...", "alt": "..."}
+]}
