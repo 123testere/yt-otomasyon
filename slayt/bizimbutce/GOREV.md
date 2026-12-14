@@ -27,11 +27,13 @@ vidIQ'daki son 14 gönderinin açıklamalarını oku; konu ve tür tekrarlama. T
 - **sorun → çözüm** (duygusal: ev içi para tartışması, ay sonu stresi, fatura unutma, abonelik tuzağı…)
 - **özellik** (fiş okutma, banka bildirimi, ortak cüzdan, market listesi, kumbara, AI koç, kasko/MTV hatırlatma, raporlar)
 - **kaydedilmelik bilgi** (bütçe kuralları, zarf metodu, 30 gün tasarruf meydan okuması, market tasarruf taktikleri, acil durum fonu hesabı…)
+- **hikaye** (haftada en az 2): bir çiftin/ailenin yaşadığı para sorunu → uygulamayla nasıl düzeldiği. Etiket "BİR ÇİFTİN HİKAYESİ"; ilk slayt somut rakamlı şok cümle + merak ("Ta ki 6. slayttaki ekranı görene kadar…"); gerçek kullanıcı yorumu gibi sunma. Örnek: gonderiler/hikaye-340-lira.json
 - **liste / hata** ("Bütçe tutarken yapılan 5 hata", "Evde para kaçıran 7 küçük alışkanlık")
 Uygulamada olmayan özellik ya da yanlış finans bilgisi yazma (özellikler: `uygulama.md`). Rakam örnekleri gerçekçi TL.
 
 ## 2. Slaytlar
 `gonderiler/<YYYY-MM-DD>-<kisa-ad>.json` yaz (`gonderiler/_ornek.json` şeması). 6–8 slayt: ilk `kanca`, son `cagri`, en az 1–2 `ekran`.
+- Slayt yazılarında emoji kullanma (yazı tipi göstermiyor); emoji yalnız açıklamada.
 - Yazılar kısa: başlık ≤ 8 kelime, alt ≤ 20 kelime.
 - `ekran` numaraları: 1 = alınacaklar listesi, 2 = işlemler (banka bildirimi, BİM fişi), 3 = ortak özet / çift harcama dengesi / kumbara, 4 = Plus özellikleri (AI asistan, rapor, kumbara, fiş okut).
 - `zemin: "KOYU"` vurgu slaytı için.

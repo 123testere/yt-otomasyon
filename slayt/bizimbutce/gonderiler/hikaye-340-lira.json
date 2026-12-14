@@ -1,0 +1,51 @@
+{
+ "ad": "hikaye-340-lira",
+ "slaytlar": [
+  {
+   "tur": "kanca",
+   "etiket": "BİR ÇİFTİN HİKAYESİ",
+   "baslik": "Maaştan 11 gün sonra hesapta 340 ₺ kaldı.",
+   "alt": "Nereye gittiğini ikimiz de bilmiyorduk. Ta ki 6. slayttaki ekranı görene kadar…"
+  },
+  {
+   "tur": "metin",
+   "baslik": "O akşam ilk kez kavga ettik.",
+   "alt": "“Sen harcıyorsun.” “Hayır, sen.” Kimse haklı değildi, çünkü kimse bir şey yazmamıştı."
+  },
+  {
+   "tur": "metin",
+   "buyuk": "47",
+   "baslik": "küçük harcama. Tek bir ayda.",
+   "alt": "Market, kahve, kargo, abonelik… Hiçbiri tek başına büyük değildi."
+  },
+  {
+   "tur": "metin",
+   "zemin": "KOYU",
+   "baslik": "Sorun para değildi. Görmemekti.",
+   "alt": "Aynı evde iki ayrı cüzdan, iki ayrı tahmin vardı."
+  },
+  {
+   "tur": "ekran",
+   "baslik": "Ertesi gün BizimBütçe’yi kurduk.",
+   "alt": "Banka bildirimleri ve fişler kendiliğinden düşmeye başladı.",
+   "ekran": 2
+  },
+  {
+   "tur": "ekran",
+   "baslik": "İlk kez aynı ekrana baktık.",
+   "alt": "Ortak özet: kim ne harcadı, ne kaldı. Tartışma yerine konuşma.",
+   "ekran": 3
+  },
+  {
+   "tur": "metin",
+   "buyuk": "3 ay",
+   "baslik": "sonra ay sonunu ilk kez artıda kapattık.",
+   "alt": "Kumbarada küçük bir tatil birikiyor. Akşamları artık para konuşmuyoruz."
+  },
+  {
+   "tur": "cagri",
+   "baslik": "Sizin hikayeniz de değişebilir.",
+   "alt": "Eşini etiketle, bu ay birlikte başlayın."
+  }
+ ]
+}
