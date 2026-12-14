@@ -1,0 +1,9 @@
+{"ad": "2026-12-15-acil-durum-fonu", "slaytlar": [
+ {"tur": "kanca", "etiket": "KAYDET", "baslik": "Yarın işini kaybetsen kaç ay idare edersin?", "alt": "Cevabın “bilmiyorum” ise bu gönderi tam sana göre."},
+ {"tur": "metin", "baslik": "Acil durum fonu nedir?", "alt": "Beklenmedik masraflar için kenara ayrılan, dokunulmayan para: iş kaybı, hastalık, araba arızası."},
+ {"tur": "metin", "buyuk": "3-6", "baslik": "aylık zorunlu giderin kadar.", "alt": "Kira, faturalar, market, ulaşım, kredi taksiti. Eğlence harcamaları hariç."},
+ {"tur": "metin", "zemin": "KOYU", "baslik": "Örnek hesap", "alt": "Aylık zorunlu gider 25.000 ₺ → hedef 75.000 ₺ ile 150.000 ₺ arası."},
+ {"tur": "metin", "buyuk": "%10", "baslik": "ile başla, büyüt.", "alt": "Maaş yatınca ilk iş, gelirin %10'unu ayrı bir kenara aktar. Küçük ama düzenli."},
+ {"tur": "ekran", "baslik": "Kumbarayı kur, takip et", "alt": "Hedefini gir; ne kadar biriktiğini ve kaç ay kaldığını her gün gör.", "ekran": 4},
+ {"tur": "cagri", "baslik": "İlk adım bugün.", "alt": "Fonunu kur, eşinle birlikte biriktir."}
+]}

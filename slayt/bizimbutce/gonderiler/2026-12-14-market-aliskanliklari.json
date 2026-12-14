@@ -1,0 +1,10 @@
+{"ad": "2026-12-14-market-aliskanliklari", "slaytlar": [
+ {"tur": "kanca", "etiket": "KAYDET, MARKETTE AÇ", "baslik": "Markette paranı sessizce eriten 5 alışkanlık", "alt": "3. maddeyi neredeyse herkes yapıyor."},
+ {"tur": "metin", "buyuk": "1", "baslik": "Listesiz gitmek", "alt": "Listesiz alışverişte sepet ortalama %20-30 daha kabarık çıkar. Plan yoksa raf karar verir."},
+ {"tur": "metin", "buyuk": "2", "baslik": "Aç karnına alışveriş", "alt": "Aç gidince atıştırmalık ve hazır yemek sepete kendiliğinden girer."},
+ {"tur": "metin", "zemin": "KOYU", "buyuk": "3", "baslik": "Fişe hiç bakmamak", "alt": "Aynı ürün bir ayda kaç kez zamlandı? Fişe bakmayan, farkı hiç göremez."},
+ {"tur": "metin", "buyuk": "4", "baslik": "Evde ne olduğunu bilmemek", "alt": "Dolapta 2 tane varken 3. paket deterjan. Tanıdık geldi mi?"},
+ {"tur": "metin", "buyuk": "5", "baslik": "Hep aynı markete gitmek", "alt": "Aynı sepet marketler arasında ciddi fark eder. Karşılaştırmadan bilemezsin."},
+ {"tur": "ekran", "baslik": "Ortak liste, eşinle anlık", "alt": "Evde biten ürünü ikiniz de ekleyin; markette tik atın, aynı şeyi iki kez almayın.", "ekran": 1},
+ {"tur": "cagri", "baslik": "Bir sonraki market listen hazır.", "alt": "Fişini okut, hangi markette kaça aldığını gör."}
+]}
