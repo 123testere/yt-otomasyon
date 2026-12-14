@@ -2,11 +2,17 @@
 
 Kullanıcı kararı (2026-12-13): @bizimbutce.app Instagram hesabında **her gün otomatik** bir kaydırmalı gönderi. Onaylı şablon `uret.py`. Kullanıcı ekran görüntülerinin olduğu gibi kalmasını onayladı. İndirme çağrısı her zaman **bio'daki link**.
 
-## Saat
-- Hafta içi (Pzt–Cum): 20:30 TR
-- Hafta sonu (Cmt–Paz): 10:00 TR
+## Saat — günde 2 gönderi (kullanıcı kararı 2026-12-14)
+| | Gündüz | Akşam |
+|---|---|---|
+| Hafta içi (Pzt–Cum) | 15:30 | 20:30 |
+| Hafta sonu (Cmt–Paz) | 10:00 | 15:00 |
+- **Gündüz:** kısa, kaydedilmelik: bilgi ya da liste/hata türü.
+- **Akşam:** duygusal: hikaye ya da sorun→çözüm (haftada ≥2 hikaye akşama). Özellik tanıtımı iki yuvaya da gidebilir.
+- İkisi aynı gün aynı konuyu işlemez.
+- Deneme süresi 2 hafta (28 Aralık'a kadar); sonra gönderi başına erişime bakılır.
 
-Bu görev **bulutta** (Claude bulut görevi, her gün) çalışır; bilgisayar kapalı olabilir. Her çalışmada **yarının** gönderisini hazırlayıp zamanla.
+Bu görev **bulutta** (Claude bulut görevi, her gün) çalışır; bilgisayar kapalı olabilir. Her çalışmada **yarının iki** gönderisini hazırlayıp zamanla; vidIQ'da o yuvada zaten gönderi varsa o yuvayı atla. 2-3-4. adımları her gönderi için ayrı yap.
 Geçmiş kaynağı **vidIQ**: `vidiq_social_post_list` ile @bizimbutce.app (29634623592872541) gönderilerini oku (zamanlanmış dahil). Yarının tarihinde zaten zamanlanmış/yayınlanmış gönderi varsa bitir. `gecmis.json` yalnız ilk 3 gönderinin kaydıdır.
 Kurulum: `pip install -q pillow` (yoksa). Komutlarda `py` yerine `python3`.
 
@@ -41,7 +47,7 @@ Uygulamada olmayan özellik ya da yanlış finans bilgisi yazma (özellikler: `u
 
 ## 3. Yükle ve zamanla (vidIQ)
 - Her JPEG için: `vidiq_upload_image` (image yok, fileName) → uploadUrl'e `curl -X PUT -H "Content-Type: image/jpeg" --data-binary @NN.jpg` → aynı aracı transferId ile çağır → imageId. Aynı anda en fazla 5 açık bağlantı.
-- `vidiq_social_post_draft_create`: platform INSTAGRAM, platformAccountId `29634623592872541`, media sıralı, publishAt yarının saati (+03:00).
+- `vidiq_social_post_draft_create`: platform INSTAGRAM, platformAccountId `29634623592872541`, media sıralı, publishAt yarının ilgili yuva saati (+03:00).
 - Açıklama: kanca cümlesi + 3–4 emojili madde + "📲 Ücretsiz indirmek için bio'daki linke tıkla 👉 @bizimbutce.app" + etiketleme çağrısı + 10–12 Türkçe hashtag (#bizimbütçe her zaman).
 - Kullanıcı her günkü gönderiyi otomatik paylaşmayı onayladı: taslak `ready: true` ise `vidiq_social_post_publish` ile zamanla.
 
