@@ -45,11 +45,14 @@ Uygulamada olmayan özellik ya da yanlış finans bilgisi yazma (özellikler: `u
 - Açıklama: kanca cümlesi + 3–4 emojili madde + "📲 Ücretsiz indirmek için bio'daki linke tıkla 👉 @bizimbutce.app" + etiketleme çağrısı + 10–12 Türkçe hashtag (#bizimbütçe her zaman).
 - Kullanıcı her günkü gönderiyi otomatik paylaşmayı onayladı: taslak `ready: true` ise `vidiq_social_post_publish` ile zamanla.
 
-## 3.5 X (Twitter)
-Kullanıcı kararı (2026-12-14): aynı gönderi X'te kişisel hesaptan da paylaşılır; platformAccountId `1535206302921678848`.
-- Aynı taslağa ikinci hedef ekle: platform X, aynı saat, ilk 4 slayt (X en fazla 4 görsel), kendi metni.
-- X metni ≤ 280 karakter, kanca cümlesi + 1-2 satır + 2-3 hashtag; **link koyma** (link 40 kredi), "Uygulama: Google Play'de BizimBütçe" yaz.
-- X gönderisi 5 vidIQ kredisi ister. Yayınlama kredi yüzünden reddedilirse X hedefini taslaktan çıkar, Instagram'ı yine zamanla ve özete "X: kredi yok" yaz.
+## 3.5 X (Twitter) — vidIQ DEĞİL, kendi ücretsiz X anahtarlarımız
+Kullanıcı kararı (2026-12-14): aynı gönderi X'te kişisel hesaptan da paylaşılır; kredi harcanmaz. vidIQ'ya X hedefi EKLEME.
+Gönderimi GitHub Actions (`.github/workflows/bizimbutce-x.yml`) yapar; görev yalnız kuyruğa yazar:
+1. `git fetch origin bizimbutce-x && git checkout -B bizimbutce-x origin/bizimbutce-x` (dal yoksa main'den oluştur).
+2. Bu gönderinin `gonderiler/<dosya>.json`'unu aynı yola kopyala.
+3. `slayt/bizimbutce/x-kuyruk/<YYYY-MM-DD>.json` yaz: `{"tarih","saat","metin","gonderi":"gonderiler/<dosya>.json"}`. Saat Instagram ile aynı.
+   metin ≤ 280 karakter: kanca cümlesi + 1-2 satır + "📲 Google Play'de: BizimBütçe" + 2-3 hashtag. Link koyma.
+4. Commit edip **yalnız** `bizimbutce-x` dalına push et. main'e dokunma. İlk 4 slayt X'e gider.
 
 ## 4. Bitir
-Depoya hiçbir şey commit etme / push etme (geçmiş vidIQ'da tutulur). Tek satır özet ver: tarih, konu, slayt sayısı, postId.
+main'e commit/push etme (geçmiş vidIQ'da). Tek istisna 3.5'teki bizimbutce-x dalı. Tek satır özet ver: tarih, konu, slayt sayısı, postId.
