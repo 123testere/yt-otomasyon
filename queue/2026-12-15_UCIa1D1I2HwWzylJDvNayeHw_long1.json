@@ -1,0 +1,1759 @@
+{
+ "id": "2026-12-15_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "long",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "hiz": 1.12,
+ "publishAt": "2026-12-15T15:00:00.000Z",
+ "bolum": {
+  "no": 41,
+  "ad": "GTA San Andreas"
+ },
+ "tanitim": [
+  "Bir eyaletin doğuşu",
+  "İnternet kafe yılları",
+  "Yasak ve yeniden"
+ ],
+ "title": "GTA San Andreas Neden Hâlâ Oynanıyor?",
+ "basliklar": [
+  "GTA San Andreas Neden Hâlâ Oynanıyor?",
+  "GTA San Andreas Hangi Eyalette Geçiyor?",
+  "GTA San Andreas Bir Şehir mi, Eyalet mi?"
+ ],
+ "titleAlt": "GTA San Andreas Hangi Eyalette Geçiyor?",
+ "topic": "GTA San Andreas'ın kurgu eyaleti, Türkiye'deki internet kafe yılları ve bugün yasal oynanışı",
+ "description": "GTA San Andreas bugün nasıl yasal oynanır ve neden hâlâ bu kadar seviliyor? 2004'te PlayStation 2 için çıkan oyunun kurgu eyaletinden internet kafe yıllarına, 2005'teki yaş derecesi krizinden bugünkü sürümlere kısa hikâyesi. Sence San Andreas gerçek bir ABD eyaleti mi, kurgu mu? Cevap videoda.\n\n#gtasanandreas #efsaneoyunlar #oyunhikayeleri",
+ "tags": [
+  "gta san andreas",
+  "gta",
+  "rockstar games",
+  "efsane oyunlar",
+  "internet kafe",
+  "oyun hikayeleri"
+ ],
+ "thumbnailText": "HÂLÂ OYNANIYOR?",
+ "thumbnailTextAlt": "UYDURMA EYALET",
+ "thumbnailTextAlt2": "ŞEHİR DEĞİL!",
+ "kapak": {
+  "sahne": 0,
+  "sn": 2
+ },
+ "kapaklar": [
+  {
+   "sahne": 0,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 10,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 6,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor",
+     "olcek": 1.8
+    }
+   ]
+  }
+ ],
+ "soru": {
+  "metin": "San Andreas aslında nedir?",
+  "a": "Kurgu bir eyalet",
+  "b": "Gerçek bir ABD eyaleti",
+  "dogru": "a"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "muzik": "oyun",
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Cuma: bir efsane oyunun daha hikâyesi",
+  "soru": "San Andreas'ta ilk ne yaptın?"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas",
+   "not": "2004 PlayStation 2 çıkışı, Rockstar North, kurgu San Andreas eyaleti ve üç şehir, 1990'ların başı, 2005 PC/Xbox sürümü, 2005 yaş derecesi tartışması ve güncellenmiş sürüm (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/San_Andreas_Multiplayer",
+   "not": "SA-MP çok oyunculu modu ve topluluk sunucuları (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_The_Trilogy_%E2%80%93_The_Definitive_Edition",
+   "not": "2021 yenilenmiş derleme ve çıkıştaki hatalar nedeniyle eleştiriler (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "Why Is GTA San Andreas Still Played?",
+   "description": "How to play GTA San Andreas legally today and why people still love it: from the fictional state of San Andreas and the internet cafe years to the 2005 rating controversy and today's versions. Is San Andreas a real US state or fiction? Find out in the video.\n\n#gtasanandreas #legendarygames #gamestories"
+  }
+ },
+ "paket": {
+  "merak": "San Andreas gerçek bir ABD eyaleti mi, kurgu mu?",
+  "cevap": "Kurgu bir eyalet",
+  "cevapSahne": 44,
+  "kapakAni": "1. sahne: oyuncu şaşkın, dev ŞEHİR DEĞİL yazısı"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "U1": "evet: bkz. senaryo",
+  "U2": "evet: bkz. senaryo",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; emin olunmayan ayrıntı 'anlatılana göre / kaynaklara göre' ile",
+  "O12": "evet: 6 etiket"
+ },
+ "scenes": [
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "San Andreas bir şehir değil."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Peki ne? Gerçek bir ABD eyaleti mi, yoksa tamamen uydurma mı? Cevap videonun ikinci yarısında."
+    }
+   ],
+   "aciklama": "0-3,9 sn: oyuncu ekrandaki dev yazıyı işaret eder. 3,9-7,7 sn: oyuncu şaşkın bakar, kamera yaklaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Soğuk Açılış",
+   "buyukYazi": {
+    "ust": "ŞEHİR DEĞİL",
+    "alt": "San Andreas nedir?"
+   }
+  },
+  {
+   "mekan": "2004-sonbahar-oturma-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu adı 2004'ten beri milyonlarca oyuncu söyledi; kimi bir salonda, kimi bir internet kafede."
+    }
+   ],
+   "aciklama": "0-2,7 sn: iki oyuncu ekrana bakar. 2,7-5,4 sn: ikisi gülümseyip başını sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2004",
+    "alt": "hikâye burada başladı"
+   }
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Aradan yirmi yıldan fazla geçti ve oyun hâlâ konuşuluyor. Peki neden?"
+    }
+   ],
+   "aciklama": "0-2,1 sn: oyuncu soru işareti çizer gibi parmağını kaldırır. 2,1-4,2 sn: arkadaşı omuz silkip bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "2004-sonbahar-oturma-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Her şey 2004'ün sonbaharında, PlayStation 2 için çıkan bir oyunla başladı."
+    }
+   ],
+   "aciklama": "0-2,1 sn: oyuncu kanepeye oturmuş TV'ye bakar. 2,1-4,2 sn: parmağıyla kutuyu gösterir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Doğuş",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Bir Eyaletin Doğuşu"
+   },
+   "buyukYazi": {
+    "ust": "SONBAHAR 2004",
+    "alt": "PlayStation 2 için çıktı"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Geliştiren stüdyo, İskoçya'nın Edinburgh kentindeki Rockstar North'tu."
+    }
+   ],
+   "aciklama": "0-1,5 sn: iki geliştirici ekrana bakar. 1,5-3,0 sn: biri ekranı gösterir.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.84,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yayıncı Rockstar Games'ti ve seri, 2001'de üç boyutlu dünyaya adım atmıştı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Her yeni oyun, bir öncekinden daha büyük bir iddiayla geliyordu."
+    }
+   ],
+   "aciklama": "0-4,0 sn: iki geliştirici duvardaki eski posterleri gösterir. 4,0-8,1 sn: birbirlerine bakıp başlarını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.84,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İki yıl önce Vice City'yi bitiren ekip, bu kez daha büyük bir şey istiyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Vice City 1980'lerin neon renkli Miami havasını anlatmıştı; sıra 1990'ların sokaklarındaydı."
+    }
+   ],
+   "aciklama": "0-4,8 sn: geliştirici masada düşünür. 4,8-9,6 sn: elini çenesine götürür.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu yüzden tek bir şehir yerine, koskoca bir eyalet kurmaya karar verdiler."
+    }
+   ],
+   "aciklama": "0-2,3 sn: geliştirici büyük bir harita çizer gibi kolunu açar. 2,3-4,6 sn: tasarımcı şaşkınlıkla bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.82,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "palmiyeli-sokak-gunbatimi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üç şehrin her birinin kendi havası, kendi sokak kültürü ve kendi radyo müziği vardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Los Santos'tan çıkıp çölün ortasına varmak bile bir yolculuktu."
+    }
+   ],
+   "aciklama": "0-4,4 sn: iki oyuncu yan yana yürür. 4,4-8,8 sn: uzaktaki şehir ışıklarına bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "yuru",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "yuru",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "palmiyeli-sokak-gunbatimi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Los Santos, San Fierro ve Las Venturas: üç şehir, arada uzanan çöller, dağlar ve köyler."
+    }
+   ],
+   "aciklama": "0-2,9 sn: geliştirici üç şehri sırayla gösterir. 2,9-5,8 sn: gülümseyerek başını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "3 ŞEHİR",
+    "alt": "bir eyalet"
+   }
+  },
+  {
+   "mekan": "neon-sehir",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu şehirler Los Angeles, San Francisco ve Las Vegas'tan esinlenmişti; harita ise tamamen kurguydu."
+    }
+   ],
+   "aciklama": "0-2,7 sn: geliştirici şehir ışıklarına bakar. 2,7-5,4 sn: kolunu gösterir gibi uzatır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "palmiyeli-sokak-gunbatimi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şehirlerin arasında köyler, çöller, ormanlar ve dağlar vardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir yerden bir yere gitmek, başlı başına bir maceraydı."
+    }
+   ],
+   "aciklama": "0-3,2 sn: oyuncu yolda yürür. 3,2-6,5 sn: ufka bakıp gülümser.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "yuru",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "2004-sonbahar-oturma-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Hikâye 1990'ların başında geçiyordu; ana karakter annesinin ölümü üzerine memleketine dönüyordu."
+    }
+   ],
+   "aciklama": "0-2,1 sn: oyuncu ekrana bakıp düşünceli durur. 2,1-4,2 sn: başını öne eğer.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "uzgun"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "1990'LAR",
+    "alt": "geri dönüş hikâyesi"
+   }
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Hikâye; aile, arkadaşlık, sokak çeteleri ve yolsuzluk etrafında ilerliyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyun, hikâyeyi izlettiği kadar, istediğin yere gitme özgürlüğünü de veriyordu."
+    }
+   ],
+   "aciklama": "0-3,6 sn: geliştirici iki yolu gösterir. 3,6-7,3 sn: hangisini seçeceğini düşünür.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Karakterin saçını, kıyafetini, hatta kilosunu değiştirebiliyordun; spor yaparsan kaslanıyor, çok yersen kilo alıyordu."
+    }
+   ],
+   "aciklama": "0-2,5 sn: oyuncu kutunun arkasını gösterir. 2,5-5,0 sn: arkadaşı kahkahayla bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "palmiyeli-sokak-gunbatimi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bisiklete biniyor, yüzüyor, uçak kullanıyor, hatta sırt roketiyle gökyüzüne çıkabiliyordun."
+    }
+   ],
+   "aciklama": "0-1,9 sn: oyuncu kollarını kaldırır. 1,9-3,8 sn: zafer pozunda durur.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Spor salonunda ağırlık kaldırıyor, berberde saçını kestiriyor, yemek yiyip kilo alıyordun."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu kadar ayrıntı, oyunu bir yaşam simülasyonuna yaklaştırıyordu."
+    }
+   ],
+   "aciklama": "0-3,6 sn: oyuncu listeyi parmağıyla sayar. 3,6-7,3 sn: arkadaşı kahkaha atar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Arabanın radyosunda 1990'lardan şarkılar çalıyordu; her istasyon bir döneme açılan kapıydı."
+    }
+   ],
+   "aciklama": "0-2,1 sn: oyuncu müziğe başını sallar. 2,1-4,2 sn: gülümseyerek ekrana döner.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre bu, serinin o güne kadarki en büyük haritasıydı."
+    }
+   ],
+   "aciklama": "0-1,9 sn: geliştirici haritayı gösterir. 1,9-3,8 sn: ikisi birbirine bakıp gülümser.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.84,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun, çıktığı dönemde eleştirmenlerden çok olumlu notlar aldı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncular ise hikâyeyi bitirdikten sonra bile haritada saatlerce dolaştı."
+    }
+   ],
+   "aciklama": "0-3,2 sn: oyuncu kupa gibi kolunu kaldırır. 3,2-6,5 sn: arkadaşı alkışlar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "2004-sonbahar-oturma-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki bu devasa dünya, Türkiye'deki oyunculara nasıl ulaştı?"
+    }
+   ],
+   "aciklama": "0-1,6 sn: oyuncu çenesini ovuşturur. 1,6-3,1 sn: arkadaşı kapıyı gösterir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Konsol sahipleri oyunu 2004'te oynadı; bilgisayar sürümü ise 2005'in yazında geldi."
+    }
+   ],
+   "aciklama": "0-2,1 sn: oyuncu bilgisayar ekranını gösterir. 2,1-4,2 sn: arkadaşı yanına oturur.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Türkiye'de Efsane",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "İnternet Kafe Yılları"
+   },
+   "buyukYazi": {
+    "ust": "2005 YAZI",
+    "alt": "bilgisayara geldi"
+   }
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "O yaz birçok internet kafede ekranlar bir anda aynı eyalete açıldı."
+    }
+   ],
+   "aciklama": "0-2,1 sn: üç oyuncu ekrana kilitlenir. 2,1-4,2 sn: hepsi gülerek birbirine bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu",
+     "x": 0.18,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Anlatılana göre birçok genç, oyunu ilk kez bir arkadaşının evinde ya da internet kafede gördü."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ekran başında sırasını bekleyen arkadaşlar, o dönemin klasik görüntüsüydü."
+    }
+   ],
+   "aciklama": "0-4,6 sn: üç arkadaş sırayla ekrana bakar. 4,6-9,2 sn: biri sabırsızca saatine bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu",
+     "x": 0.18,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Okuldan çıkıp kafeye koşanlar, saatlik ücret ödeyip tek bir görev için sabahlayanlar vardı."
+    }
+   ],
+   "aciklama": "0-2,5 sn: oyuncu koşarak girer. 2,5-5,0 sn: kollarını açıp neşeyle bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "kos",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Hile kodları defterlere yazılır, kulaktan kulağa fısıldanırdı."
+    }
+   ],
+   "aciklama": "0-1,5 sn: arkadaşı defterini gösterir. 1,5-3,0 sn: oyuncu meraklı eğilir.",
+   "kadraj": [
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kodlar, gizli yerler, atlanacak rampalar: herkesin anlatacak bir keşfi vardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Teneffüste en çok konuşulan şey, dün akşam oyunda yaşananlardı."
+    }
+   ],
+   "aciklama": "0-3,6 sn: oyuncu bir şey anlatır gibi kolunu sallar. 3,6-7,3 sn: arkadaşı dikkatle dinler.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Klavyeden bir kod girince canın doluyor, cebine para yağıyordu."
+    }
+   ],
+   "aciklama": "0-1,8 sn: oyuncu klavyeye bir şey yazar. 1,8-3,5 sn: sevinçle ellerini kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "palmiyeli-sokak-gunbatimi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonra oyuncular, oyunu kendi kurallarıyla büyütmeye başladı."
+    }
+   ],
+   "aciklama": "0-1,5 sn: iki oyuncu uzaktaki şehri gösterir. 1,5-3,0 sn: birlikte güler.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Araba, kıyafet ve harita modlarının yanında, çok oyunculu SA-MP gibi projeler ortaya çıktı."
+    }
+   ],
+   "aciklama": "0-2,5 sn: hobi geliştiricisi ekranı gösterir. 2,5-5,0 sn: başını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bazı modlar arabaları, silahları, hatta radyodaki müzikleri değiştiriyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Modcular, oyunu bitirenlerin bile geri dönmesinin bir nedeniydi."
+    }
+   ],
+   "aciklama": "0-3,1 sn: hobi geliştiricisi bilgisayara bakar. 3,1-6,2 sn: parmağını klavyeye vurur.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Anlatılana göre Türkçe sunucular da kuruldu; insanlar kendi şehirlerini, kendi kurallarını yazdı."
+    }
+   ],
+   "aciklama": "0-2,3 sn: arkadaşı sunucu listesini gösterir. 2,3-4,6 sn: oyuncu şaşkınlıkla gülümser.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "SA-MP sayesinde tek kişilik oyun, çok sayıda oyuncunun aynı haritada buluştuğu bir sohbet alanına dönüştü."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kimi sunucularda insanlar oyunu değil, hayatı oynuyordu."
+    }
+   ],
+   "aciklama": "0-4,2 sn: oyuncu ekranda dolaşan karakterleri gösterir. 4,2-8,5 sn: arkadaşı kahkahayla bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "2004-sonbahar-oturma-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun kutudan çıkıp bir topluluğun oyun alanına dönüşmüştü."
+    }
+   ],
+   "aciklama": "0-1,6 sn: oyuncu ayağa kalkar. 1,6-3,1 sn: kollarını açar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "San Andreas, PlayStation 2'nin en çok satan oyunlarından biri oldu."
+    }
+   ],
+   "aciklama": "0-1,9 sn: yönetici raporu gösterir. 1,9-3,8 sn: geliştirici memnun başını sallar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Patlama ve Kriz",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "Yasak ve Yeniden"
+   },
+   "buyukYazi": {
+    "ust": "REKOR",
+    "alt": "PS2'nin en çok satanları"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Satış rakamlarını tek tek saymak yerine şunu söylemek yeter: oyun, kendi çağının en büyük çıkışlarından biriydi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ama başarı, beraberinde büyük bir tartışmayı da getirecekti."
+    }
+   ],
+   "aciklama": "0-4,6 sn: yönetici grafiğe bakar. 4,6-9,2 sn: geliştirici endişeli bir bakış atar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "endiseli"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ama 2005'te oyunun kodunda unutulmuş gizli bir mini oyun bulundu."
+    }
+   ],
+   "aciklama": "0-1,9 sn: geliştirici ekrana bakar. 1,9-3,8 sn: eli ağzına gider.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "korku",
+     "ifade": "korkmus"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İçerik normalde kapalıydı; bir modcu onu açığa çıkarınca ortalık karıştı."
+    }
+   ],
+   "aciklama": "0-1,9 sn: geliştirici kodu gösterir. 1,9-3,8 sn: şaşkınlıkla geri çekilir.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Amerika'daki yaş derecelendirme kurulu, oyunu yetişkinlere özel sınıfa çekti."
+    }
+   ],
+   "aciklama": "0-1,8 sn: yönetici belgeyi masaya vurur. 1,8-3,5 sn: geliştirici endişeyle bakar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "korkmus"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "YETİŞKİN",
+    "alt": "yaş derecesi değişti"
+   }
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bazı mağazalar oyunu raflardan kaldırdı."
+    }
+   ],
+   "aciklama": "0-1,5 sn: oyuncu boş rafa bakar. 1,5-3,0 sn: omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "uzgun"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yapımcı, o içeriği çıkaran güncellenmiş bir sürüm yayımladı."
+    }
+   ],
+   "aciklama": "0-1,6 sn: geliştirici yeni sürümü gösterir. 1,6-3,1 sn: yönetici başıyla onaylar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.84,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu olay, oyun dünyasında yaş derecelerinin ne kadar önemli olduğunu herkese hatırlattı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre sektör, kodda unutulan içeriklere o günden sonra daha dikkatli bakmaya başladı."
+    }
+   ],
+   "aciklama": "0-4,8 sn: iki geliştirici kod listesini inceler. 4,8-9,6 sn: biri notunu masaya bırakır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.84,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre kısa süre sonra oyun eski yaş derecesine döndü ve satış sürdü."
+    }
+   ],
+   "aciklama": "0-2,5 sn: oyuncu raftan oyunu alır. 2,5-5,0 sn: sevinçle gösterir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "2004-sonbahar-oturma-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şimdi açılıştaki soruya dönelim."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: San Andreas, ABD'de gerçekte olmayan, oyun için kurulmuş kurgu bir eyalet."
+    }
+   ],
+   "aciklama": "0-3,2 sn: oyuncu ayağa kalkar. 3,2-6,5 sn: kollarını kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Bugün",
+   "kart": {
+    "ust": "DÖRDÜNCÜ KISIM",
+    "alt": "Bugün Nasıl Oynanır?"
+   },
+   "buyukYazi": {
+    "ust": "DOĞRU CEVAP",
+    "alt": "kurgu bir eyalet"
+   }
+  },
+  {
+   "mekan": "palmiyeli-sokak-gunbatimi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şehirleri gerçek yerlerden esinlenmişti ama haritanın tamamı oyuna aitti."
+    }
+   ],
+   "aciklama": "0-1,8 sn: geliştirici ufku gösterir. 1,8-3,5 sn: gülümser.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "neon-sehir",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Gerçek yerlerden esinlenmek ile gerçek bir yer olmak arasındaki farkı, bu oyun çok iyi gösteriyor."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Adı gerçek gibi, haritası kurgu."
+    }
+   ],
+   "aciklama": "0-3,9 sn: geliştirici şehir ışıklarını işaret eder. 3,9-7,7 sn: gülümseyerek başını sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2013'te oyun telefonlara geldi; cebindeki ekranda koca bir eyaleti taşıyabiliyordun."
+    }
+   ],
+   "aciklama": "0-1,9 sn: oyuncu telefonunu kaldırır. 1,9-3,8 sn: ekranı herkese gösterir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 1,
+   "buyukYazi": {
+    "ust": "2013",
+    "alt": "telefonlara geldi"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2021'de ise serinin üç oyununun yenilenmiş derlemesi çıktı."
+    }
+   ],
+   "aciklama": "0-1,6 sn: iki geliştirici yeni sürümü sunar. 1,6-3,1 sn: birlikte ekrana bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.84,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2021",
+    "alt": "yenilenmiş derleme"
+   }
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu sürüm, çıkışında yaşanan hatalar yüzünden ciddi şekilde eleştirildi."
+    }
+   ],
+   "aciklama": "0-1,8 sn: iki oyuncu ekrana bakar. 1,8-3,5 sn: biri başını iki yana sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "kizgin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yapımcı özür diledi ve sorunları düzeltmek için güncellemeler yayımladı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre sürüm zamanla toparlandı."
+    }
+   ],
+   "aciklama": "0-2,7 sn: yönetici başını eğer. 2,7-5,4 sn: geliştirici güncelleme listesini gösterir.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "notr"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yine de pek çok oyuncu, özgün sürümü ve eski anıları aramaya devam ediyor."
+    }
+   ],
+   "aciklama": "0-2,5 sn: oyuncu eski ekrana bakar. 2,5-5,0 sn: gülümseyerek içini çeker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Modlar sayesinde oyun bugün bile yeni araçlar, yeni görünümler ve yeni sunucularla yaşıyor."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yirmi yılı aşkın bir oyunun hâlâ yeni içerik alması, kolay görülen bir şey değil."
+    }
+   ],
+   "aciklama": "0-5,2 sn: geliştirici ekrandaki yeni görünümü gösterir. 5,2-10,4 sn: oyuncu şaşkınlıkla bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bugün oyunu yasal yoldan oynamak istiyorsan resmî mağazalara bak: Rockstar'ın kendi mağazası, Steam ya da konsol mağazaları."
+    }
+   ],
+   "aciklama": "0-3,2 sn: oyuncu mağaza ekranını gösterir. 3,2-6,5 sn: başparmağını kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Fiyat ve bulunabilirlik zamanla değişebilir; satın almadan önce mağaza sayfasını kontrol et."
+    }
+   ],
+   "aciklama": "0-2,3 sn: oyuncu etiketi gösterir. 2,3-4,6 sn: arkadaşı onaylar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "notr"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Korsan sürümlerden uzak dur; hem yasa dışıdır hem de bilgisayarına zarar verebilir."
+    }
+   ],
+   "aciklama": "0-2,3 sn: geliştirici işaret parmağını kaldırır. 2,3-4,6 sn: kırmızı bir çarpı işareti yapar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "kizgin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Resmî sürüm hem daha güvenli hem de oyunu yapanlara destek olmanın doğru yolu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Satın almadan önce mağaza sayfasında sistem gereksinimlerini kontrol etmeyi unutma."
+    }
+   ],
+   "aciklama": "0-4,4 sn: oyuncu etiketi gösterir. 4,4-8,8 sn: arkadaşı başparmağını kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "sokak-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki neden hâlâ konuşuluyor? Çünkü o oyun, yalnızca bir oyun değildi."
+    }
+   ],
+   "aciklama": "0-2,1 sn: oyuncu gece sokakta yürür. 2,1-4,2 sn: düşünceli durur.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Çünkü özgürlük hissi, bu oyunda hiç eskimedi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "İstediğin yöne gidebiliyor, istediğin şeyi deneyebiliyordun; bu duygu bugünün oyunlarında bile aranıyor."
+    }
+   ],
+   "aciklama": "0-3,6 sn: oyuncu kollarını iki yana açar. 3,6-7,3 sn: arkadaşı başını onaylarcasına sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "2004-sonbahar-oturma-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir arkadaş grubunun akşamları, bir internet kafenin sesi, bir hile kodunun heyecanıydı."
+    }
+   ],
+   "aciklama": "0-2,3 sn: iki arkadaş yan yana oturur. 2,3-4,6 sn: birbirine bakıp güler.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni nesil oyuncular da büyüklerinin anlattığı hikâyeler sayesinde bu eyaletle tanışıyor."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Belki sen de bir gün, eski bir kafede kopan o kahkahayı hatırlayıp yeniden açarsın."
+    }
+   ],
+   "aciklama": "0-4,8 sn: üç kuşaktan oyuncu birlikte ekrana bakar. 4,8-9,6 sn: hepsi aynı anda gülümser.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu",
+     "x": 0.14,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "palmiyeli-sokak-gunbatimi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir eyaleti hiç var olmadan hatırlamayı, işte böyle bir oyun başardı."
+    }
+   ],
+   "aciklama": "0-2,1 sn: oyuncu günbatımına doğru bakar. 2,1-4,2 sn: kollarını açar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sana soruyorum: San Andreas'ta ilk yaptığın şey neydi? Yorumlara yaz."
+    }
+   ],
+   "aciklama": "0-1,9 sn: oyuncu izleyiciye döner. 1,9-3,8 sn: soru sorar gibi eliyle işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni oyun hikâyelerini kaçırmamak için abone olup takip et ve videoyu beğen. Cuma günü bir efsane oyunun daha hikâyesi seni bekliyor."
+    }
+   ],
+   "aciklama": "0-4,0 sn: oyuncu el sallar. 4,0-8,1 sn: kupayı kaldırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ],
+   "kalabalik": 1
+  }
+ ]
+}

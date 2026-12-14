@@ -1,0 +1,254 @@
+{
+ "id": "2026-12-15_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-15T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 12,
+  "ad": "Hazırım"
+ },
+ "ilgiliVideo": "2026-12-13_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Arenadaki fısıltı",
+  "Tek kelimelik cevap"
+ ],
+ "title": "Şampiyon Neden Sadece Hazırım Dedi?",
+ "description": "Arenada Sungur şampiyona bugün düşeceğini fısıldadı. Sence Arın ne cevap verdi? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan kardeşin için düşer miydin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "sungur"
+ ],
+ "topic": "Zincirli kesiti: Sungur'un fısıltısı ve Arın'ın tek kelimelik cevabı",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan kardeşin için düşer miydin?",
+  "a": "Düşerdim",
+  "b": "Düşmezdim"
+ },
+ "soru": {
+  "metin": "Sence Arın ne cevap verdi?",
+  "a": "Hazırım",
+  "b": "Düşmeyeceğim",
+  "dogru": "a"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Why Did the Champion Only Say I Am Ready?",
+   "description": "In the arena, Sungur whispered that the champion would fall today. What did Arın answer? Find out in the video. (Fictional animated series)\nWould you fall for your sister? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Sungur'un tehdidine Arın ne cevap verecek?",
+  "cevap": "Tek kelime: Hazırım",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: Sungur kılıcını çevirir, ekranda DÜŞECEKSİN yazısı"
+ },
+ "kontrol": {
+  "O1": "evet: kurgu dizi, bkz. senaryo",
+  "O2": "evet: kurgu dizi, bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay gibi sunulmaz",
+  "O4": "evet: kurgu dizi, bkz. senaryo",
+  "O5": "evet: kurgu dizi, bkz. senaryo",
+  "O6": "evet: kurgu dizi, bkz. senaryo",
+  "O7": "evet: kurgu dizi, bkz. senaryo",
+  "O8": "evet: kurgu dizi, bkz. senaryo",
+  "O9": "evet: kurgu dizi, bkz. senaryo",
+  "O10": "evet: kurgu dizi, bkz. senaryo",
+  "O11": "evet: kurgu dizi, bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: kurgu dizi, bkz. senaryo",
+  "S2": "evet: kurgu dizi, bkz. senaryo",
+  "S3": "evet: kurgu dizi, bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında 13 Aralık tarihli Bölüm 12 videosu",
+  "S5": "evet: kurgu dizi, bkz. senaryo",
+  "S6": "evet: başlık 35 karakter",
+  "Y1": "evet: kurgu dizi, bkz. senaryo",
+  "Y2": "evet: kurgu dizi, bkz. senaryo",
+  "Y3": "evet: kurgu dizi, bkz. senaryo",
+  "Y4": "evet: kurgu dizi, bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "efektler": [
+    "agir-cekim"
+   ],
+   "kalabalik": 1,
+   "aciklama": "0-3 sn: Sungur arenanın ortasında kılıcını yavaşça çevirir. 3-7 sn: Arın karşısında durur, kalabalık sessizdir.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur kılıcını çevirip fısıldadı: Bugün düşeceksin. Sence Arın ne cevap verdi?"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "gulumsuyor",
+     "esya": "kilic"
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": "kilic"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "DÜŞECEKSİN",
+    "alt": "Sungur şampiyona fısıldadı"
+   }
+  },
+  {
+   "mekan": "loca",
+   "sure": 6,
+   "aciklama": "0-3 sn: Su kralın yanında oturur, aşağıya bakar. 3-6 sn: Kral kımıldamadan gülümser.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kralın locasında Su oturuyordu. Gözleri yalnızca bende."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "su",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "korku",
+     "ifade": "korkmus",
+     "esya": null
+    },
+    {
+     "id": "kral",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 6,
+   "kalabalik": 1,
+   "aciklama": "0-3 sn: Arın yutkunur, kılıcını sıkıca tutar. 3-6 sn: başını kaldırıp Sungur'a bakar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yutkunmak istedim ama boğazım kurumuştu. Kaybetmek de kazanmak da tek hamle uzaktaydı."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "endiseli",
+     "esya": "kilic"
+    },
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "supheli",
+     "esya": "kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "aciklama": "0-2 sn: Arın başını kaldırır. 2-4 sn: tek kelime söyler. 4-7 sn: Sungur'un gülümsemesi yavaşça silinir.",
+   "satirlar": [
+    {
+     "kim": "arin",
+     "metin": "Hazırım.",
+     "ifade": "kizgin"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: Hazırım. Tek kelimeydi, içinde ne kaybetmek vardı ne kazanmak.",
+     "once": 0.4
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": "kilic"
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.4,
+     "sure": 2.5,
+     "zoom": 3.0
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "aciklama": "0-3 sn: Arın izleyiciye döner. 3-7 sn: düşünceli bakar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen olsan kardeşin için düşer miydin? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ]
+  }
+ ]
+}
