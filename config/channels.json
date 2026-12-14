@@ -671,15 +671,6 @@
     ],
     "oylamalar": [
       {
-        "kaynak": "2026-12-10_UCFw3Wdyus0HVhykB0uYahWg_short1",
-        "baslik": "9 Yaşında Babasından Aldığı Ders",
-        "a": "Bilirdim",
-        "b": "Bilemezdim",
-        "oyA": 0,
-        "oyB": 0,
-        "yayin": "2026-12-10T09:00:00.000Z"
-      },
-      {
         "kaynak": "2026-12-11_UCFw3Wdyus0HVhykB0uYahWg_short1",
         "baslik": "Arenanın Devi Aslında Kimdi?",
         "a": "Güvenirdim",
@@ -705,6 +696,15 @@
         "oyA": 0,
         "oyB": 0,
         "yayin": "2026-12-13T09:00:00.000Z"
+      },
+      {
+        "kaynak": "2026-12-14_UCFw3Wdyus0HVhykB0uYahWg_short1",
+        "baslik": "Bağışladığı Dev Ona 1 Söz Verdi",
+        "a": "Güvenirdim",
+        "b": "Güvenmezdim",
+        "oyA": 0,
+        "oyB": 0,
+        "yayin": "2026-12-14T09:00:00.000Z"
       }
     ]
   },
