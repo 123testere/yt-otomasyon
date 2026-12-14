@@ -45,5 +45,11 @@ Uygulamada olmayan özellik ya da yanlış finans bilgisi yazma (özellikler: `u
 - Açıklama: kanca cümlesi + 3–4 emojili madde + "📲 Ücretsiz indirmek için bio'daki linke tıkla 👉 @bizimbutce.app" + etiketleme çağrısı + 10–12 Türkçe hashtag (#bizimbütçe her zaman).
 - Kullanıcı her günkü gönderiyi otomatik paylaşmayı onayladı: taslak `ready: true` ise `vidiq_social_post_publish` ile zamanla.
 
+## 3.5 X (Twitter)
+Kullanıcı kararı (2026-12-14): aynı gönderi X'te kişisel hesaptan da paylaşılır; platformAccountId `1535206302921678848`.
+- Aynı taslağa ikinci hedef ekle: platform X, aynı saat, ilk 4 slayt (X en fazla 4 görsel), kendi metni.
+- X metni ≤ 280 karakter, kanca cümlesi + 1-2 satır + 2-3 hashtag; **link koyma** (link 40 kredi), "Uygulama: Google Play'de BizimBütçe" yaz.
+- X gönderisi 5 vidIQ kredisi ister. Yayınlama kredi yüzünden reddedilirse X hedefini taslaktan çıkar, Instagram'ı yine zamanla ve özete "X: kredi yok" yaz.
+
 ## 4. Bitir
 Depoya hiçbir şey commit etme / push etme (geçmiş vidIQ'da tutulur). Tek satır özet ver: tarih, konu, slayt sayısı, postId.
