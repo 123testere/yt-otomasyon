@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-16_UCE3WDQbls3vvf8bARkd2Cxg_short1",
+  "channelId": "UCE3WDQbls3vvf8bARkd2Cxg",
+  "type": "short",
+  "topic": "Ateşi yakan kim? Gazâlî ile İbn Rüşd'ün sebeplilik tartışması (Gazâlî, Tehâfütü'l-Felâsife, 17. mesele; İbn Rüşd, Tehâfütü't-Tehâfüt; Enbiyâ 21:69)",
+  "title": "Ateşi Yakan Kim? Gazâlî'nin Sorusu",
+  "description": "Ateş pamuğu yakar; peki Gazâlî bunu inkâr mı etti? Tehâfütü'l-Felâsife'nin on yedinci meselesindeki pamuk-ateş örneği, Gazâlî'nin 'âdet' görüşü ve İbn Rüşd'ün Tehâfütü't-Tehâfüt'teki cevabı.\n\nAyetler (Diyanet İşleri Başkanlığı meali; videoda anlamı özetlenmiştir): Enbiyâ 21:69\nHadisler: yok\nFelsefi kaynaklar: Gazâlî, Tehâfütü'l-Felâsife, 17. mesele (sebeplilik) · İbn Rüşd, Tehâfütü't-Tehâfüt, 17. meseleye cevap\nKaynaklar:\n• Diyanet İşleri Başkanlığı Kur'an-ı Kerim Meali, Enbiyâ 21:69: https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/enbiya-suresi-21/ayet-69/diyanet-isleri-meali-yeni-1\n• TDV İslâm Ansiklopedisi, \"Tehâfütü'l-felâsife\" maddesi: https://islamansiklopedisi.org.tr/tehafutul-felasife\n• TDV İslâm Ansiklopedisi, \"Tehâfütü't-tehâfüt\" maddesi: https://islamansiklopedisi.org.tr/tehafutut-tehafut\n• Stanford Encyclopedia of Philosophy, \"Al-Ghazali\" (causality bölümü): https://plato.stanford.edu/entries/al-ghazali/\n\nVideoda peygamberler, sahabe ve melekler tasvir edilmez; yalnız mekân, nesne, ışık ve hat kullanılır.\nBu video sana bir şey kattıysa beğen, abone ol ve sevdiğin birine gönder.\n\n#felsefe #gazali #ibnrusd #islam",
+  "tags": ["gazali ibn rüşd", "tehafütül felasife", "sebeplilik", "islam felsefesi", "felsefe", "ezelden ebede"],
+  "thumbnailText": "ATEŞİ YAKAN KİM?",
+  "thumbnailTextAlt": "GAZÂLÎ VE PAMUK",
+  "thumbnailTextAlt2": "SEBEP Mİ, ÂDET Mİ?",
+  "ilgiliVideo": "https://youtu.be/FYKD2rOO9sY",
+  "kaynaklar": [
+    {"url": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/enbiya-suresi-21/ayet-69/diyanet-isleri-meali-yeni-1", "not": "Enbiyâ 21:69: ateşe 'İbrahim'e serin ve esenlik ol' denmesi. Site bu oturumun ağ izinlerinde olmadığı için açılamadı; meal kelimesi kelimesine değil anlamı özetlendi, ekranda '(özet)' yazıyor"},
+    {"url": "https://islamansiklopedisi.org.tr/tehafutul-felasife", "not": "Gazâlî'nin eseri; fizik kısmının ilk meselesi (17. mesele) sebep-sonuç bağının zorunlu olmadığı, pamuk-ateş örneği, yakmanın failinin Allah olduğu görüşü. Bu oturumdan açılamadı; bilgi eserin bilinen içeriğine dayanır"},
+    {"url": "https://islamansiklopedisi.org.tr/tehafutut-tehafut", "not": "İbn Rüşd'ün Gazâlî'ye cevabı (yaklaşık 1180); sebepleri inkâr etmenin aklı/bilgiyi inkâr etmek olduğu görüşü. Bu oturumdan açılamadı"},
+    {"url": "https://plato.stanford.edu/entries/al-ghazali/", "not": "Gazâlî'nin sebeplilik görüşü: gözlem yalnız birlikteliği gösterir, zorunlu bağı göstermez; âdet (alışkanlık) kavramı; İbrahim'in ateşte yanmaması örneğinin 17. meselede geçmesi"}
+  ],
+  "paket": {
+    "merak": "Gazâlî 'ateş yakmaz' mı dedi?",
+    "cevap": "Hayır: ateşin pamuğu yaktığını herkes gibi o da görür; ama ona göre yakmanın asıl faili Allah'tır, ateşle yanma arasındaki bağ zorunluluk değil alışkanlıktır (âdet). İbn Rüşd ise sebepleri inkâr etmenin aklı inkâr etmek olduğunu söyler",
+    "cevapSahne": 6,
+    "kapakAni": "Krem kâğıtta kütük üzerinde yanan gerçekçi alev ve yanında pamuk kozası; üstte kırmızı 'ATEŞİ YAKAN KİM?'"
+  },
+  "kontrol": {
+    "O1": "evet: kendi metnimiz ve kendi kalem çizim sahnemiz (yeni sahne dosyası: alev, pamuk, terazi, dişli varlıkları yeni)",
+    "O2": "evet: yasak tür yok; şok/felaket yok",
+    "O3": "evet: ayet sure:ayet numarasıyla; kuran.diyanet.gov.tr bu oturumdan açılamadığı için meal özetlendi ve ekranda '(özet)' yazıyor; eserler adı ve mesele numarasıyla (Tehâfüt 17. mesele); ölüm yılları (Gazâlî 1111, İbn Rüşd 1198) ve 'yaklaşık seksen yıl' (1095→~1180) yaygın kabul gören tarihler; İbn Rüşd sözü 'anlam aktarımı' olarak verildi",
+    "O4": "evet: açılış sorusu 6. satırda ('Cevap: ikincisi', 80/145. kelime, ikinci yarı) cevaplanıyor",
+    "O5": "evet: klon ses, sentetik içerik beyanı motorda",
+    "O6": "evet: koşullu etkileşim yok",
+    "O7": "evet: kendi ürettiğimiz 'huzur' müziği",
+    "O8": "evet: Actions -14 LUFS'e ayarlar",
+    "O9": "evet: Türkçe SRT Actions'ta üretilir",
+    "O10": "evet: din ve felsefe nişi",
+    "O11": "evet: yeni konu (önceki: tevhid, Kehf, ezel-ebed, hayret, zaman, Yûsuf); konu havuzundaki 'Gazâlî ile İbn Rüşd' konusunun bağımsız mini sorusu; iki görüş yan yana, hüküm verilmiyor",
+    "O12": "evet: 6 etiket",
+    "S1": "evet: ilk karede soru işareti, alev ve pamuk; ilk cümle 'Ateş pamuğu yakar' doğrudan konu",
+    "S2": "evet: 1080x1920; yazılar ≤900 px, üst %12 ve alt %20 dışında; Hz. İbrahim çizilmiyor, yalnız ateş ve çiçek; Allah için yalnız hat",
+    "S3": "evet: yaklaşık 60 sn (145 kelime)",
+    "S4": "evet: ilgiliVideo = kanalın felsefe serisindeki 'Felsefe Neyle Başlar?' Short'u (kanalda henüz felsefe uzun videosu yok)",
+    "S5": "evet: bağımsız mini konu, uzun videonun kesiti değil",
+    "S6": "evet: başlık 34 karakter"
+  },
+  "publishAt": "2026-12-16T09:00:00.000Z"
+}
