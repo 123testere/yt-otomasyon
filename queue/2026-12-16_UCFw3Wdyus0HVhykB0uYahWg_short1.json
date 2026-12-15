@@ -1,0 +1,256 @@
+{
+ "id": "2026-12-16_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-16T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 12,
+  "ad": "Sungur'un şartı"
+ },
+ "ilgiliVideo": "2026-12-13_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.08,
+ "tanitim": [
+  "Rehine",
+  "Tek şart"
+ ],
+ "title": "Sungur Arın'a 1 Şart Koydu: Kaybet",
+ "description": "Kardeşi kralın locasında rehineydi. Sence Sungur Arın'dan ne istedi, yenmesini mi yenilmesini mi? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan kardeşin için kaybeder miydin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "sungur"
+ ],
+ "topic": "Zincirli: Sungur rehin aldığı Su için Arın'a tek şart koyar",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan kardeşin için kaybeder miydin?",
+  "a": "Kaybederdim",
+  "b": "Kaybetmezdim"
+ },
+ "soru": {
+  "metin": "Sungur Arın'dan ne istedi?",
+  "a": "Yenmesini",
+  "b": "Yenilmesini",
+  "dogru": "b"
+ },
+ "paket": {
+  "merak": "Sungur rehin aldığı Su için Arın'dan ne istedi?",
+  "cevap": "Teke tek dövüşte düşüp kalkmamasını",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: zindanda Sungur'un gölgesi, Arın kelepçeli"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Sungur Gave Arin 1 Condition: Lose",
+   "description": "His sister was a hostage in the king's box. What did Sungur want from Arin: a win or a loss? Find out in the video. (Fictional animated series)\nWould you lose for your sibling? Tell us in the comments."
+  }
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "loca",
+   "sure": 7,
+   "aciklama": "0-3 sn: Su locada dik durur, bileğini tutar. 3-7 sn: dev yazı ekranda kalır.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kardeşim kralın locasında rehineydi. Sence Sungur benden ne istedi: yenmemi mi, yenilmemi mi? Cevap sonda."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.5,
+     "yon": -1,
+     "poz": "goster",
+     "ifade": "korkmus",
+     "esya": null
+    }
+   ],
+   "buyukYazi": {
+    "ust": "REHİNE",
+    "alt": "tek bir şart var"
+   },
+   "yakinPlan": [
+    {
+     "id": "su-genc",
+     "hedef": "bilek",
+     "satir": 0,
+     "sn": 3,
+     "sure": 2.5,
+     "zoom": 3.2
+    }
+   ]
+  },
+  {
+   "mekan": "loca",
+   "sure": 6,
+   "aciklama": "0-3 sn: Su yere bakar, parmakları bileziği sıkar. 3-6 sn: omuzları titrer.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Locada Su, bileğindeki yarım bileziği sıkıca tuttu. Gözleri yere bakıyordu."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.5,
+     "yon": -1,
+     "poz": "goster",
+     "ifade": "uzgun",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "su-genc",
+     "hedef": "bilek",
+     "satir": 0,
+     "sn": 1,
+     "sure": 2.5,
+     "zoom": 3.2
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 7,
+   "aciklama": "0-3 sn: Sungur sağdan yürüyerek gelir. 3-7 sn: Arın kelepçeli bileğiyle ona döner.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Gece Sungur zindana indi. Pelerini taşa sürtündü."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "yuru",
+     "ifade": "supheli",
+     "esya": null,
+     "hareket": {
+      "x0": 1.15,
+      "x1": 0.7,
+      "sure": 2
+     }
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 8,
+   "aciklama": "0-4 sn: Sungur parmağını Arın'a doğrultur. 4-8 sn: Arın kelepçeli bileğine bakar, titrer.",
+   "satirlar": [
+    {
+     "kim": "sungur",
+     "metin": "Teke tek dövüşte düşeceksin. Kalkmayacaksın.",
+     "ifade": "supheli"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: yenilmesini istedi. Kelepçeli bileğim titredi.",
+     "once": 0.4
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "supheli",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "korku",
+     "ifade": "endiseli",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "bilek",
+     "satir": 1,
+     "sn": 0.5,
+     "sure": 2.5,
+     "zoom": 3
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 8,
+   "aciklama": "0-4 sn: Sungur çıkıp gider. 4-8 sn: Arın tek başına kalır, izleyiciye döner.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Tek kelime etmedim. Sen olsan kardeşin için kaybeder miydin? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ]
+  }
+ ]
+}

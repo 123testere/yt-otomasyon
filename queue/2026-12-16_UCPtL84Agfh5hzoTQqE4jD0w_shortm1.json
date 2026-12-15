@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-16_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-16T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #21",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Eti: adını Hititlerden alan Eskişehir bisküvi markası",
+ "title": "Eti Adını Kimden Aldı?",
+ "description": "Markaların Hikâyesi #21\nEti'nin kurucusu Firuz Kanatlı, bisküvi fabrikasını Eskişehir'de kaynaklara göre 1962'de açtı; markaya Anadolu'nun eski uygarlığı Hititlerin adını verdi.\n\nKaynaklar: Habertürk; Wikipedia (Eti)\n\n#eti #markalarınhikayesi #tarih",
+ "tags": [
+  "eti",
+  "eti bisküvi",
+  "firuz kanatlı",
+  "hititler",
+  "markaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Eti adını",
+  "kimden aldı?"
+ ],
+ "soru": {
+  "metin": "Eti adını kimden aldı?",
+  "a": "Hititlerden",
+  "b": "Kurucudan",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "İlk aldığınız bisküvi hangisiydi?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Eti adını kimden aldı?",
+  "cevap": "Anadolu'nun eski uygarlığı Hititlerden",
+  "cevapSahne": 5,
+  "kapakAni": "İlk kare: iki bisküvi, HİTİT? ve KURUCU? yazıları"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://www.haberturk.com/eti-60-inci-yilini-kutluyor-3239562",
+   "not": "Eskişehir, Firuz Kanatlı, fabrikanın 20 Ocak 1962'de üretime başlaması (arama özetinden doğrulandı)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Eti_(company)",
+   "not": "Firuz Kanatlı'nın kurucu olması, Hitit adı ve Hitit güneşi logosu, askerlerdeki bisküvi talebini görmesi (arama özetinden doğrulandı; bazı kaynaklarda kuruluş 1961 diye geçer, bu yüzden 'kaynaklara göre' denildi)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Where Did Eti Get Its Name?",
+   "description": "Story of Brands #21\nEti's founder Firuz Kanatli opened a biscuit factory in Eskisehir, reportedly in 1962, and named the brand after the ancient Anatolian civilization, the Hittites.\n\n#eti #brandstory"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "B"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayan tarih 'kaynaklara göre', logo bilgisi 'söylenir' diye geçiyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Eti adını kimden aldı? Sence Hititlerden mi, kurucudan mı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const BISK=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-44*s,y-44*s],[x+44*s,y-44*s],[x+44*s,y+44*s],[x-44*s,y+44*s]],['#EBC77E','#B98A3A'],{w:4});});for(let i=0;i<3;i++)for(let j=0;j<3;j++)ink(ell(x-24*s+i*24*s,y-24*s+j*24*s,4*s,4*s,8),{close:true,fill:'#8A6A2A',w:2,seed:50+i*3+j});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(780,90,480,{a:.5});const q=w('Sence'),a1=w('Hititlerden'),a2=w('kurucudan');dolgu([[60,600],[940,600],[940,540],[60,540]],['#8a6a42','#4a3220'],{w:4});dolgu([[180,520],[840,520],[800,560],[220,560]],['#F4EEDD','#B8AE94'],{w:4});BISK(330,430,1.7,eo(pr(u,0,.5)));BISK(690,430,1.7,eo(pr(u,.2,.7)));ctx.save();ctx.globalAlpha=eo(pr(u,a1,a1+.4));damga('HİTİT?',330,150,1,{size:56});ctx.restore();ctx.save();ctx.globalAlpha=eo(pr(u,a2,a2+.4));damga('KURUCU?',690,150,1,{size:56});ctx.restore();txt('?',500,330,190,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});tabanGolge(330,510,120);tabanGolge(690,510,120);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Eskişehir'de Firuz Kanatlı, kaynaklara göre 1962'de bir bisküvi fabrikası işletmeye aldı.",
+   "ifade": "anlatiyor",
+   "cizim": "const BISK=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-44*s,y-44*s],[x+44*s,y-44*s],[x+44*s,y+44*s],[x-44*s,y+44*s]],['#EBC77E','#B98A3A'],{w:4});});for(let i=0;i<3;i++)for(let j=0;j<3;j++)ink(ell(x-24*s+i*24*s,y-24*s+j*24*s,4*s,4*s,8),{close:true,fill:'#8A6A2A',w:2,seed:50+i*3+j});ctx.restore();};\nzemin('atolye');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,80,520,{a:.5});const e=w('Eskişehir'),y=w('1962'),f=w('fabrikası');dolgu([[100,600],[900,600],[900,520],[100,520]],['#8a6a42','#4a3220'],{w:4});const k=eo(pr(u,f,f+.8));ctx.save();ctx.globalAlpha=k;dolgu([[220,520],[220,300],[620,300],[620,520]],['#C9B79A','#8A7658'],{w:5});dolgu([[660,520],[660,200],[720,200],[720,520]],['#A8503A','#6A2A1E'],{w:5});for(let i=0;i<4;i++)ink(kutu(250+i*90,340,60,60),{close:true,fill:'#F2E7C8',w:3,seed:80+i});ctx.restore();for(let i=0;i<5;i++){const p=(T*.4+i*.2)%1;ctx.save();ctx.globalAlpha=(1-p)*.6*k;ink(ell(690+Math.sin(T*2+i)*14,190-p*140,18+p*26,14+p*20,14),{close:true,fill:'#bbb',w:2,seed:90+i});ctx.restore();}sayac(1962,500,140,90,y,y+1);etk('Eskişehir',250,640,eo(pr(u,e,e+.5)),{size:44});BISK(840,430,.9,eo(pr(u,f,f+.6)));tabanGolge(420,540,230);parcacik('kivilcim',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Askerlikte bisküviye talebin büyük olduğunu görünce bu işe girdiği anlatılır.",
+   "ifade": "anlatiyor",
+   "cizim": "const BISK=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-44*s,y-44*s],[x+44*s,y-44*s],[x+44*s,y+44*s],[x-44*s,y+44*s]],['#EBC77E','#B98A3A'],{w:4});});for(let i=0;i<3;i++)for(let j=0;j<3;j++)ink(ell(x-24*s+i*24*s,y-24*s+j*24*s,4*s,4*s,8),{close:true,fill:'#8A6A2A',w:2,seed:50+i*3+j});ctx.restore();};\nzemin('masa');kamera(1+.04*eo(pr(u,0,6)));isik(500,70,500,{a:.5});const a=w('Askerlikte'),b=w('bisküviye'),t1=w('talebin');dolgu([[60,620],[940,620],[940,540],[60,540]],['#8a6a42','#4a3220'],{w:4});for(let r=0;r<2;r++)for(let i=0;i<6;i++)BISK(150+i*140,430-r*110,.8,eo(pr(u,b+i*.08,b+.5+i*.08)));ctx.save();ctx.globalAlpha=eo(pr(u,a,a+.5));dolgu([[380,150],[620,150],[620,60],[380,60]],['#6A7A4A','#3A4A2A'],{w:4});ctx.restore();damga('ASKERLİK',500,120,eo(pr(u,a,a+.4)),{size:44});ok([140,250],[140,330],{pp:eo(pr(u,t1,t1+.5)),c:K.bordo,w:5,seed:7});ok([860,250],[860,330],{pp:eo(pr(u,t1,t1+.5)),c:K.bordo,w:5,seed:8});etk('talep büyük',500,250,eo(pr(u,t1,t1+.5)),{size:44});tabanGolge(500,560,380);parcacik('toz',{adet:12,a:.4});"
+  },
+  {
+   "narration": "Markaya Anadolu'nun eski uygarlığı Hititlerin adını verdi.",
+   "ifade": "anlatiyor",
+   "cizim": "zemin('gok');kamera(1.05-.03*eo(pr(u,0,6)));isik(780,100,500,{a:.5});const h1=w('Anadolu'),h2=w('Hititlerin');dolgu([[0,700],[0,520],[250,430],[480,520],[720,400],[1000,520],[1000,700]],['#B9A57E','#6A5A3A'],{w:4});const k=eo(pr(u,h2,h2+.8));ctx.save();ctx.globalAlpha=k;dolgu([[330,560],[330,230],[670,230],[670,560]],['#C9C2B0','#8A8470'],{w:6});for(let i=0;i<5;i++)ink(ln([370,290+i*50],[630,290+i*50],10),{w:3,seed:100+i,pp:eo(pr(u,h2+i*.12,h2+.5+i*.12))});ctx.restore();const gs=eo(pr(u,0,1));ctx.save();ctx.globalAlpha=gs;dolgu([[560,700],[560,610],[940,610],[940,700]],['#A8946A','#6A5A3A'],{w:4});dolgu([[100,700],[100,600],[300,600],[300,700]],['#A8946A','#6A5A3A'],{w:4});ctx.restore();ctx.save();ctx.translate(780,110);for(let i=0;i<12;i++){ink(ln([0,0],[Math.cos(i*.52+T*.4)*70,Math.sin(i*.52+T*.4)*70],4),{c:K.ak,w:4,seed:120+i});}ink(ell(0,0,38,38,20),{close:true,fill:'#E8B64A',w:5,seed:130});ctx.restore();etk('Anadolu',160,380,eo(pr(u,h1,h1+.5)),{size:46});damga('HİTİTLER',500,170,k,{size:56});tabanGolge(500,570,200);parcacik('toz',{adet:14,a:.5});"
+  },
+  {
+   "narration": "Doğru cevap: Hititler. Adın Hititlerden geldiği, logosunun da Hitit güneşinden esinlendiği söylenir.",
+   "ifade": "gururlu",
+   "cizim": "const BISK=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-44*s,y-44*s],[x+44*s,y-44*s],[x+44*s,y+44*s],[x-44*s,y+44*s]],['#EBC77E','#B98A3A'],{w:4});});for(let i=0;i<3;i++)for(let j=0;j<3;j++)ink(ell(x-24*s+i*24*s,y-24*s+j*24*s,4*s,4*s,8),{close:true,fill:'#8A6A2A',w:2,seed:50+i*3+j});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,520,{a:.55});const d=w('Hititler'),l=w('logosunun');dolgu([[60,620],[940,620],[940,540],[60,540]],['#8a6a42','#4a3220'],{w:4});BISK(300,430,1.9,eo(pr(u,0,.5)));const k=eo(pr(u,d,d+.6));ctx.save();ctx.globalAlpha=k;dolgu([[560,560],[560,260],[860,260],[860,560]],['#C9C2B0','#8A8470'],{w:6});ink(ln([600,320],[820,320],8),{w:3,seed:3,pp:eo(pr(u,d+.2,d+.8))});ink(ln([600,400],[820,400],8),{w:3,seed:4,pp:eo(pr(u,d+.4,d+1))});ctx.restore();ink(ln([420,430],[540,430],8),{c:K.yesil,w:7,seed:11,pp:eo(pr(u,d,d+.5))});damga('DOĞRU',500,150,eo(pr(u,d,d+.4)),{size:60});etk('esin',710,640,eo(pr(u,l,l+.5)),{size:44});tabanGolge(300,520,170);tabanGolge(710,570,160);parcacik('kivilcim',{adet:10,a:.5});"
+  },
+  {
+   "narration": "İlk aldığınız bisküvi hangisiydi? Yorumlara yazın. Tamamı ilgili videoda; abone olun, takip edin.",
+   "ifade": "merakli",
+   "cizim": "const BISK=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-44*s,y-44*s],[x+44*s,y-44*s],[x+44*s,y+44*s],[x-44*s,y+44*s]],['#EBC77E','#B98A3A'],{w:4});});for(let i=0;i<3;i++)for(let j=0;j<3;j++)ink(ell(x-24*s+i*24*s,y-24*s+j*24*s,4*s,4*s,8),{close:true,fill:'#8A6A2A',w:2,seed:50+i*3+j});ctx.restore();};\nzemin('masa');kamera(1.03+.03*eo(pr(u,0,6)));isik(500,80,520,{a:.5});const q=w('hangisiydi'),v=w('videoda');dolgu([[60,620],[940,620],[940,540],[60,540]],['#8a6a42','#4a3220'],{w:4});for(let i=0;i<4;i++)BISK(250+i*166,470-i%2*30,.9,eo(pr(u,i*.12,.5+i*.12)));txt('?',500,330,190,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});etk('Yorumlara yazın',500,170,eo(pr(u,q,q+.5)),{size:44});ok([500,600],[500,660],{pp:eo(pr(u,v,v+.5)),c:K.ak,w:6,seed:9});tabanGolge(500,580,380);parcacik('toz',{adet:10,a:.4});"
+  }
+ ]
+}
