@@ -5,16 +5,35 @@
   "topic": "Ateşi yakan kim? Gazâlî ile İbn Rüşd'ün sebeplilik tartışması (Gazâlî, Tehâfütü'l-Felâsife, 17. mesele; İbn Rüşd, Tehâfütü't-Tehâfüt; Enbiyâ 21:69)",
   "title": "Ateşi Yakan Kim? Gazâlî'nin Sorusu",
   "description": "Ateş pamuğu yakar; peki Gazâlî bunu inkâr mı etti? Tehâfütü'l-Felâsife'nin on yedinci meselesindeki pamuk-ateş örneği, Gazâlî'nin 'âdet' görüşü ve İbn Rüşd'ün Tehâfütü't-Tehâfüt'teki cevabı.\n\nAyetler (Diyanet İşleri Başkanlığı meali; videoda anlamı özetlenmiştir): Enbiyâ 21:69\nHadisler: yok\nFelsefi kaynaklar: Gazâlî, Tehâfütü'l-Felâsife, 17. mesele (sebeplilik) · İbn Rüşd, Tehâfütü't-Tehâfüt, 17. meseleye cevap\nKaynaklar:\n• Diyanet İşleri Başkanlığı Kur'an-ı Kerim Meali, Enbiyâ 21:69: https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/enbiya-suresi-21/ayet-69/diyanet-isleri-meali-yeni-1\n• TDV İslâm Ansiklopedisi, \"Tehâfütü'l-felâsife\" maddesi: https://islamansiklopedisi.org.tr/tehafutul-felasife\n• TDV İslâm Ansiklopedisi, \"Tehâfütü't-tehâfüt\" maddesi: https://islamansiklopedisi.org.tr/tehafutut-tehafut\n• Stanford Encyclopedia of Philosophy, \"Al-Ghazali\" (causality bölümü): https://plato.stanford.edu/entries/al-ghazali/\n\nVideoda peygamberler, sahabe ve melekler tasvir edilmez; yalnız mekân, nesne, ışık ve hat kullanılır.\nBu video sana bir şey kattıysa beğen, abone ol ve sevdiğin birine gönder.\n\n#felsefe #gazali #ibnrusd #islam",
-  "tags": ["gazali ibn rüşd", "tehafütül felasife", "sebeplilik", "islam felsefesi", "felsefe", "ezelden ebede"],
+  "tags": [
+    "gazali ibn rüşd",
+    "tehafütül felasife",
+    "sebeplilik",
+    "islam felsefesi",
+    "felsefe",
+    "ezelden ebede"
+  ],
   "thumbnailText": "ATEŞİ YAKAN KİM?",
   "thumbnailTextAlt": "GAZÂLÎ VE PAMUK",
   "thumbnailTextAlt2": "SEBEP Mİ, ÂDET Mİ?",
   "ilgiliVideo": "https://youtu.be/FYKD2rOO9sY",
   "kaynaklar": [
-    {"url": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/enbiya-suresi-21/ayet-69/diyanet-isleri-meali-yeni-1", "not": "Enbiyâ 21:69: ateşe 'İbrahim'e serin ve esenlik ol' denmesi. Site bu oturumun ağ izinlerinde olmadığı için açılamadı; meal kelimesi kelimesine değil anlamı özetlendi, ekranda '(özet)' yazıyor"},
-    {"url": "https://islamansiklopedisi.org.tr/tehafutul-felasife", "not": "Gazâlî'nin eseri; fizik kısmının ilk meselesi (17. mesele) sebep-sonuç bağının zorunlu olmadığı, pamuk-ateş örneği, yakmanın failinin Allah olduğu görüşü. Bu oturumdan açılamadı; bilgi eserin bilinen içeriğine dayanır"},
-    {"url": "https://islamansiklopedisi.org.tr/tehafutut-tehafut", "not": "İbn Rüşd'ün Gazâlî'ye cevabı (yaklaşık 1180); sebepleri inkâr etmenin aklı/bilgiyi inkâr etmek olduğu görüşü. Bu oturumdan açılamadı"},
-    {"url": "https://plato.stanford.edu/entries/al-ghazali/", "not": "Gazâlî'nin sebeplilik görüşü: gözlem yalnız birlikteliği gösterir, zorunlu bağı göstermez; âdet (alışkanlık) kavramı; İbrahim'in ateşte yanmaması örneğinin 17. meselede geçmesi"}
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/enbiya-suresi-21/ayet-69/diyanet-isleri-meali-yeni-1",
+      "not": "Enbiyâ 21:69: ateşe 'İbrahim'e serin ve esenlik ol' denmesi. Site bu oturumun ağ izinlerinde olmadığı için açılamadı; meal kelimesi kelimesine değil anlamı özetlendi, ekranda '(özet)' yazıyor"
+    },
+    {
+      "url": "https://islamansiklopedisi.org.tr/tehafutul-felasife",
+      "not": "Gazâlî'nin eseri; fizik kısmının ilk meselesi (17. mesele) sebep-sonuç bağının zorunlu olmadığı, pamuk-ateş örneği, yakmanın failinin Allah olduğu görüşü. Bu oturumdan açılamadı; bilgi eserin bilinen içeriğine dayanır"
+    },
+    {
+      "url": "https://islamansiklopedisi.org.tr/tehafutut-tehafut",
+      "not": "İbn Rüşd'ün Gazâlî'ye cevabı (yaklaşık 1180); sebepleri inkâr etmenin aklı/bilgiyi inkâr etmek olduğu görüşü. Bu oturumdan açılamadı"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/al-ghazali/",
+      "not": "Gazâlî'nin sebeplilik görüşü: gözlem yalnız birlikteliği gösterir, zorunlu bağı göstermez; âdet (alışkanlık) kavramı; İbrahim'in ateşte yanmaması örneğinin 17. meselede geçmesi"
+    }
   ],
   "paket": {
     "merak": "Gazâlî 'ateş yakmaz' mı dedi?",
@@ -42,5 +61,9 @@
     "S5": "evet: bağımsız mini konu, uzun videonun kesiti değil",
     "S6": "evet: başlık 34 karakter"
   },
-  "publishAt": "2026-12-16T09:00:00.000Z"
+  "publishAt": "2026-12-16T09:00:00.000Z",
+  "hazirVideo": true,
+  "format": "hazir",
+  "youtubeId": "1Ou7JSbU1Q0",
+  "url": "https://youtu.be/1Ou7JSbU1Q0"
 }
