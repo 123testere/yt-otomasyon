@@ -667,12 +667,12 @@
         "izlenme": 31
       },
       {
-        "terim": "mobil oyunlar",
-        "izlenme": 20
-      },
-      {
         "terim": "counter strike 1.5",
         "izlenme": 18
+      },
+      {
+        "terim": "mobil oyunlar",
+        "izlenme": 17
       },
       {
         "terim": "kerem komiser şarkısı",
@@ -684,7 +684,7 @@
       },
       {
         "terim": "hikayeli oyunlar",
-        "izlenme": 7
+        "izlenme": 9
       },
       {
         "terim": "oyun önerileri",
@@ -696,18 +696,42 @@
       },
       {
         "terim": "en iyi mobil oyunlar",
-        "izlenme": 6
+        "izlenme": 5
       },
       {
-        "terim": "hikayeli oyunlar pc",
+        "terim": "iki kişilik oyun",
         "izlenme": 5
       }
     ],
     "videolar": [
       {
+        "youtubeId": "FABFeE847OM",
+        "jobId": "2026-12-15_UCIa1D1I2HwWzylJDvNayeHw_long1",
+        "gosterim7": null,
+        "kapakDeneme": null,
+        "sonIyilestirme": null,
+        "baslik": "GTA San Andreas Neden Hâlâ Oynanıyor?",
+        "tip": "long",
+        "yayin": "2026-12-15",
+        "izlenme7": 0,
+        "tutma": null,
+        "kancaOran": null,
+        "izlenme": 0,
+        "izlenmeArtis": null,
+        "hedef": 100,
+        "abone7": 0,
+        "begeni7": 0,
+        "yorum7": 0,
+        "tutma30": null,
+        "tiklanma7": null,
+        "etiket": "erken",
+        "nedenler": [],
+        "deney": null
+      },
+      {
         "youtubeId": "deVanBR3Bao",
         "jobId": "2026-12-14_UCIa1D1I2HwWzylJDvNayeHw_short1",
-        "gosterim7": null,
+        "gosterim7": 9,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Çocuğunla Oynayacak Oyun mu Arıyorsun? 🎮",
@@ -723,7 +747,7 @@
         "begeni7": 0,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": null,
+        "tiklanma7": 0,
         "etiket": "erken",
         "nedenler": [],
         "deney": "yayin-saati/A"
@@ -731,7 +755,7 @@
       {
         "youtubeId": "E1ImsY-eo70",
         "jobId": "2026-12-12_UCIa1D1I2HwWzylJDvNayeHw_short1",
-        "gosterim7": 19,
+        "gosterim7": 24,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Platform Oyunu mu Arıyorsun? 🎮",
@@ -741,7 +765,7 @@
         "tutma": 45.71,
         "kancaOran": 0.229,
         "izlenme": 275,
-        "izlenmeArtis": 275,
+        "izlenmeArtis": 0,
         "hedef": 550,
         "abone7": 0,
         "begeni7": 1,
@@ -750,7 +774,7 @@
         "tiklanma7": 0,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %0 (kanal ortalaması %0,7): kapak ve başlık izleyiciyi çekmedi.",
+          "Tıklanma %0 (kanal ortalaması %0,6): kapak ve başlık izleyiciyi çekmedi.",
           "İzlemeyi seçen %23 (ortalama %30): ilk saniyelerde kaydırılıyor, kanca zayıf."
         ],
         "deney": "baslik-kalip/A"
@@ -758,8 +782,8 @@
       {
         "youtubeId": "qVyoC3Puo-c",
         "jobId": "2026-12-11_UCIa1D1I2HwWzylJDvNayeHw_long1",
-        "gosterim7": 79,
-        "kapakDeneme": "bekliyor",
+        "gosterim7": 115,
+        "kapakDeneme": "atlandi",
         "sonIyilestirme": null,
         "baslik": "Dota Bir Warcraft 3 Haritası mıydı?",
         "tip": "long",
@@ -782,33 +806,33 @@
       {
         "youtubeId": "3NkSGmUvHHI",
         "jobId": "2026-12-09_UCIa1D1I2HwWzylJDvNayeHw_short1",
-        "gosterim7": 164,
+        "gosterim7": 180,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Açık Dünya Arayanlara 2011'den 2018'e 3 Oyun 🎮",
         "tip": "short",
         "yayin": "2026-12-09",
-        "izlenme7": 308,
-        "tutma": 32.11,
-        "kancaOran": 0.256,
-        "izlenme": 308,
-        "izlenmeArtis": 0,
-        "hedef": 616,
+        "izlenme7": 309,
+        "tutma": 32.69,
+        "kancaOran": 0.259,
+        "izlenme": 309,
+        "izlenmeArtis": 1,
+        "hedef": 618,
         "abone7": 0,
         "begeni7": 0,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": 0.61,
+        "tiklanma7": 0.56,
         "etiket": "normal",
         "nedenler": [
-          "Ortalama izlenme %32,1 (kanal ortalaması %42,6): izleyici videonun ortasında kopuyor. En büyük kopuş 0:06 civarında: “Üçüncü sırada Red Dead Redemption 2: 2018'de çıkan, Vahşi Batı'da geçen dev bir macera.”."
+          "Ortalama izlenme %32,7 (kanal ortalaması %42,6): izleyici videonun ortasında kopuyor. En büyük kopuş 0:06 civarında: “Üçüncü sırada Red Dead Redemption 2: 2018'de çıkan, Vahşi Batı'da geçen dev bir macera.”."
         ],
         "deney": "baslik-kalip/B"
       },
       {
         "youtubeId": "_rAjPwnt1RI",
         "jobId": "2026-12-08_UCIa1D1I2HwWzylJDvNayeHw_long1",
-        "gosterim7": 452,
+        "gosterim7": 453,
         "kapakDeneme": "atlandi",
         "sonIyilestirme": null,
         "baslik": "Half-Life Hangi Motorla Yapıldı?",
@@ -832,7 +856,7 @@
       {
         "youtubeId": "xI1ACB8NL2M",
         "jobId": "2026-12-07_UCIa1D1I2HwWzylJDvNayeHw_short1",
-        "gosterim7": 94,
+        "gosterim7": 95,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Kendi Çiftliğini mi Kurmak İstiyorsun? 🎮",
@@ -842,7 +866,7 @@
         "tutma": 37.22,
         "kancaOran": 0.161,
         "izlenme": 397,
-        "izlenmeArtis": 1,
+        "izlenmeArtis": 0,
         "hedef": 794,
         "abone7": 0,
         "begeni7": 0,
@@ -851,7 +875,7 @@
         "tiklanma7": 0,
         "etiket": "iyi",
         "nedenler": [
-          "Tıklanma %0 (kanal ortalaması %0,7): kapak ve başlık izleyiciyi çekmedi.",
+          "Tıklanma %0 (kanal ortalaması %0,6): kapak ve başlık izleyiciyi çekmedi.",
           "İzlemeyi seçen %16 (ortalama %30): ilk saniyelerde kaydırılıyor, kanca zayıf.",
           "Konu ilgi gördü: video ortalamanın üstünde gösterildi."
         ],
@@ -860,7 +884,7 @@
       {
         "youtubeId": "-BMyq5aCUNg",
         "jobId": "2026-12-05_UCIa1D1I2HwWzylJDvNayeHw_short1",
-        "gosterim7": 143,
+        "gosterim7": 146,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Dizisi Biten Akşamlar İçin Film Gibi 3 Oyun 🎮",
@@ -869,14 +893,14 @@
         "izlenme7": 19,
         "tutma": 53.12,
         "kancaOran": 0.316,
-        "izlenme": 284,
-        "izlenmeArtis": 0,
-        "hedef": 568,
+        "izlenme": 287,
+        "izlenmeArtis": 3,
+        "hedef": 574,
         "abone7": 0,
         "begeni7": 0,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": 0.7,
+        "tiklanma7": 0.68,
         "etiket": "az-veri",
         "nedenler": [],
         "deney": "baslik-kalip/B"
@@ -949,9 +973,9 @@
         "izlenme7": 95,
         "tutma": 31.980000000000004,
         "kancaOran": 0.253,
-        "izlenme": 100,
-        "izlenmeArtis": 0,
-        "hedef": 200,
+        "izlenme": 101,
+        "izlenmeArtis": 1,
+        "hedef": 202,
         "abone7": 0,
         "begeni7": 1,
         "yorum7": 0,
@@ -1142,7 +1166,7 @@
         "tutma": 36.55,
         "kancaOran": 0.276,
         "izlenme": 614,
-        "izlenmeArtis": 1,
+        "izlenmeArtis": 0,
         "hedef": 1228,
         "abone7": 0,
         "begeni7": 0,
@@ -1204,30 +1228,6 @@
         "etiket": "az-veri",
         "nedenler": [],
         "deney": null
-      },
-      {
-        "youtubeId": "3Hgq0ILMABg",
-        "jobId": "2026-11-24_UCIa1D1I2HwWzylJDvNayeHw_short1",
-        "gosterim7": 208,
-        "kapakDeneme": null,
-        "sonIyilestirme": null,
-        "baslik": "Yarış Oyunu mu Arıyorsun? 🎮",
-        "tip": "short",
-        "yayin": "2026-11-24",
-        "izlenme7": 4,
-        "tutma": 13.22,
-        "kancaOran": 0.5,
-        "izlenme": 4,
-        "izlenmeArtis": 0,
-        "hedef": 100,
-        "abone7": 0,
-        "begeni7": 0,
-        "yorum7": 0,
-        "tutma30": null,
-        "tiklanma7": 0.48,
-        "etiket": "az-veri",
-        "nedenler": [],
-        "deney": "kanca-soru/A"
       }
     ],
     "sahneAnalizi": {
@@ -1450,18 +1450,42 @@
     ],
     "videolar": [
       {
-        "youtubeId": "YIbjz8VR4fU",
-        "jobId": "2026-12-13_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
-        "gosterim7": 66,
+        "youtubeId": "_Ft-NjU7uVQ",
+        "jobId": "2026-12-15_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+        "gosterim7": null,
         "kapakDeneme": null,
         "sonIyilestirme": null,
-        "baslik": "Amazon Önce Cadabra'ydı: Neden Değişti?",
+        "baslik": "Terzi Patent İçin Kime Yazdı?",
         "tip": "short",
-        "yayin": "2026-12-13",
+        "yayin": "2026-12-15",
         "izlenme7": 0,
         "tutma": null,
         "kancaOran": null,
-        "izlenme": 1,
+        "izlenme": 0,
+        "izlenmeArtis": null,
+        "hedef": 100,
+        "abone7": 0,
+        "begeni7": 0,
+        "yorum7": 0,
+        "tutma30": null,
+        "tiklanma7": null,
+        "etiket": "erken",
+        "nedenler": [],
+        "deney": "sure-kisa/A"
+      },
+      {
+        "youtubeId": "LVPArjtPfVw",
+        "jobId": "2026-12-14_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+        "gosterim7": 11,
+        "kapakDeneme": null,
+        "sonIyilestirme": null,
+        "baslik": "Play-Doh Önce Duvar Kâğıdı Siliyordu",
+        "tip": "short",
+        "yayin": "2026-12-14",
+        "izlenme7": 0,
+        "tutma": null,
+        "kancaOran": null,
+        "izlenme": 0,
         "izlenmeArtis": null,
         "hedef": 100,
         "abone7": 0,
@@ -1471,31 +1495,55 @@
         "tiklanma7": 0,
         "etiket": "erken",
         "nedenler": [],
+        "deney": "sure-kisa/B"
+      },
+      {
+        "youtubeId": "YIbjz8VR4fU",
+        "jobId": "2026-12-13_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+        "gosterim7": 173,
+        "kapakDeneme": null,
+        "sonIyilestirme": null,
+        "baslik": "Amazon Önce Cadabra'ydı: Neden Değişti?",
+        "tip": "short",
+        "yayin": "2026-12-13",
+        "izlenme7": 935,
+        "tutma": 45.48,
+        "kancaOran": 0.38,
+        "izlenme": 936,
+        "izlenmeArtis": 935,
+        "hedef": 1872,
+        "abone7": 0,
+        "begeni7": 7,
+        "yorum7": 0,
+        "tutma30": null,
+        "tiklanma7": 0.58,
+        "etiket": "normal",
+        "nedenler": [],
         "deney": "sure-kisa/A"
       },
       {
         "youtubeId": "yKMMujSk9CQ",
         "jobId": "2026-12-12_UCPtL84Agfh5hzoTQqE4jD0w_short1",
-        "gosterim7": 15,
+        "gosterim7": 17,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Çengelli İğne Bir Borçtan Doğdu: 1849",
         "tip": "short",
         "yayin": "2026-12-12",
-        "izlenme7": 1063,
+        "izlenme7": 1064,
         "tutma": 47.33,
         "kancaOran": 0.539,
-        "izlenme": 1063,
-        "izlenmeArtis": 1063,
-        "hedef": 2126,
+        "izlenme": 1064,
+        "izlenmeArtis": 1,
+        "hedef": 2128,
         "abone7": 1,
         "begeni7": 6,
         "yorum7": 0,
         "tutma30": null,
         "tiklanma7": 0,
-        "etiket": "erken",
+        "etiket": "normal",
         "nedenler": [
-          "Tıklanma %0 (kanal ortalaması %1): kapak ve başlık izleyiciyi çekmedi.",
+          "Tıklanma %0 (kanal ortalaması %0,7): kapak ve başlık izleyiciyi çekmedi.",
           "İzlemeyi seçen %54 (ortalama %44): açılış güçlü."
         ],
         "deney": "sure-kisa/B"
@@ -1503,73 +1551,72 @@
       {
         "youtubeId": "L-CkZthniAQ",
         "jobId": "2026-12-11_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
-        "gosterim7": 79,
+        "gosterim7": 83,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Sony Pirinç Pişiriciyle mi Başladı?",
         "tip": "short",
         "yayin": "2026-12-11",
-        "izlenme7": 720,
-        "tutma": 40.37,
-        "kancaOran": 0.347,
-        "izlenme": 720,
-        "izlenmeArtis": 259,
-        "hedef": 1440,
+        "izlenme7": 761,
+        "tutma": 40.99,
+        "kancaOran": 0.361,
+        "izlenme": 761,
+        "izlenmeArtis": 41,
+        "hedef": 1522,
         "abone7": 0,
-        "begeni7": 2,
+        "begeni7": 3,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": 2.53,
+        "tiklanma7": 3.61,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %2,5 (ortalama %0,7): kapak ve başlık işe yaradı.",
-          "İzlemeyi seçen %35 (ortalama %44): ilk saniyelerde kaydırılıyor, kanca zayıf.",
-          "Ortalama izlenme %40,4 (kanal ortalaması %51,1): izleyici videonun ortasında kopuyor. En büyük kopuş 0:06 civarında: “1946'da Tokyo'da Masaru Ibuka ve Akio Morita küçük bir şirket kurdu.”."
+          "Tıklanma %3,6 (ortalama %0,6): kapak ve başlık işe yaradı.",
+          "İzlemeyi seçen %36 (ortalama %44): ilk saniyelerde kaydırılıyor, kanca zayıf."
         ],
         "deney": "sure-kisa/A"
       },
       {
         "youtubeId": "ELQCVm6mKwM",
         "jobId": "2026-12-10_UCPtL84Agfh5hzoTQqE4jD0w_short1",
-        "gosterim7": 73,
+        "gosterim7": 80,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Swatch Adı Neyden Geliyor?",
         "tip": "short",
         "yayin": "2026-12-10",
-        "izlenme7": 1196,
+        "izlenme7": 1194,
         "tutma": 39.97,
-        "kancaOran": 0.4,
-        "izlenme": 1196,
-        "izlenmeArtis": 6,
-        "hedef": 2392,
+        "kancaOran": 0.399,
+        "izlenme": 1194,
+        "izlenmeArtis": 0,
+        "hedef": 2388,
         "abone7": 0,
         "begeni7": 3,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": 2.74,
+        "tiklanma7": 2.5,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %2,7 (ortalama %0,7): kapak ve başlık işe yaradı.",
-          "Ortalama izlenme %40 (kanal ortalaması %51,1): izleyici videonun ortasında kopuyor. En büyük kopuş 0:06 civarında: “Swatch'ın adı neyden geliyor? Sence İsviçre saati mi, ikinci saat mi? Cevap sonda.”."
+          "Tıklanma %2,5 (ortalama %0,6): kapak ve başlık işe yaradı.",
+          "Ortalama izlenme %40 (kanal ortalaması %51): izleyici videonun ortasında kopuyor. En büyük kopuş 0:06 civarında: “Swatch'ın adı neyden geliyor? Sence İsviçre saati mi, ikinci saat mi? Cevap sonda.”."
         ],
         "deney": "sure-kisa/B"
       },
       {
         "youtubeId": "S3mPME5aMwI",
         "jobId": "2026-12-09_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
-        "gosterim7": 77,
+        "gosterim7": 80,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Nike'ın Logosu Kaç Dolara Çizildi?",
         "tip": "short",
         "yayin": "2026-12-09",
-        "izlenme7": 1048,
-        "tutma": 47.46,
+        "izlenme7": 1052,
+        "tutma": 47.39,
         "kancaOran": 0.596,
-        "izlenme": 1048,
-        "izlenmeArtis": 5,
-        "hedef": 2096,
+        "izlenme": 1052,
+        "izlenmeArtis": 4,
+        "hedef": 2104,
         "abone7": 0,
         "begeni7": 4,
         "yorum7": 0,
@@ -1577,7 +1624,7 @@
         "tiklanma7": 0,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %0 (kanal ortalaması %1): kapak ve başlık izleyiciyi çekmedi.",
+          "Tıklanma %0 (kanal ortalaması %0,7): kapak ve başlık izleyiciyi çekmedi.",
           "İzlemeyi seçen %60 (ortalama %44): açılış güçlü."
         ],
         "deney": "sure-kisa/A"
@@ -1585,18 +1632,18 @@
       {
         "youtubeId": "FAAowvOVI9w",
         "jobId": "2026-12-08_UCPtL84Agfh5hzoTQqE4jD0w_short1",
-        "gosterim7": 89,
+        "gosterim7": 101,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Gillette İlk Yıl Kaç Jilet Sattı?",
         "tip": "short",
         "yayin": "2026-12-08",
-        "izlenme7": 1001,
+        "izlenme7": 1002,
         "tutma": 51.74999999999999,
-        "kancaOran": 0.489,
-        "izlenme": 1001,
-        "izlenmeArtis": 3,
-        "hedef": 2002,
+        "kancaOran": 0.488,
+        "izlenme": 1002,
+        "izlenmeArtis": 1,
+        "hedef": 2004,
         "abone7": 1,
         "begeni7": 9,
         "yorum7": 0,
@@ -1604,14 +1651,14 @@
         "tiklanma7": 0,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %0 (kanal ortalaması %1): kapak ve başlık izleyiciyi çekmedi."
+          "Tıklanma %0 (kanal ortalaması %0,7): kapak ve başlık izleyiciyi çekmedi."
         ],
         "deney": "sure-kisa/B"
       },
       {
         "youtubeId": "xTBeTEC1uys",
         "jobId": "2026-12-07_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
-        "gosterim7": 72,
+        "gosterim7": 74,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Pepsi'nin İlk Adı Neydi?",
@@ -1624,13 +1671,13 @@
         "izlenmeArtis": 0,
         "hedef": 2522,
         "abone7": 1,
-        "begeni7": 13,
+        "begeni7": 12,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": 5.56,
+        "tiklanma7": 5.41,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %5,6 (ortalama %0,7): kapak ve başlık işe yaradı.",
+          "Tıklanma %5,4 (ortalama %0,6): kapak ve başlık işe yaradı.",
           "İzlemeyi seçen %64 (ortalama %44): açılış güçlü."
         ],
         "deney": "sure-kisa/A"
@@ -1657,7 +1704,7 @@
         "tiklanma7": 0,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %0 (kanal ortalaması %1): kapak ve başlık izleyiciyi çekmedi."
+          "Tıklanma %0 (kanal ortalaması %0,7): kapak ve başlık izleyiciyi çekmedi."
         ],
         "deney": "sure-kisa/B"
       },
@@ -1701,7 +1748,7 @@
         "tutma": 55.61000000000001,
         "kancaOran": 0.432,
         "izlenme": 1049,
-        "izlenmeArtis": 2,
+        "izlenmeArtis": 0,
         "hedef": 2098,
         "abone7": 1,
         "begeni7": 4,
@@ -1782,7 +1829,7 @@
         "tutma": 44.12,
         "kancaOran": 0.541,
         "izlenme": 1028,
-        "izlenmeArtis": 1,
+        "izlenmeArtis": 0,
         "hedef": 2056,
         "abone7": 0,
         "begeni7": 5,
@@ -1932,57 +1979,6 @@
           "İzlemeyi seçen %51 (ortalama %44): açılış güçlü."
         ],
         "deney": "baslik-kalip/B"
-      },
-      {
-        "youtubeId": "xVgA28oqo8U",
-        "jobId": "2026-11-29_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
-        "gosterim7": 50,
-        "kapakDeneme": null,
-        "sonIyilestirme": null,
-        "baslik": "Kodak Dijital Kamerayı Neden Sakladı?",
-        "tip": "short",
-        "yayin": "2026-11-29",
-        "izlenme7": 55,
-        "tutma": 316.43,
-        "kancaOran": 0.473,
-        "izlenme": 57,
-        "izlenmeArtis": 0,
-        "hedef": 114,
-        "abone7": 0,
-        "begeni7": 1,
-        "yorum7": 0,
-        "tutma30": 3.115,
-        "tiklanma7": 4,
-        "etiket": "az-veri",
-        "nedenler": [],
-        "deney": "baslik-kalip/A"
-      },
-      {
-        "youtubeId": "H_cho060_YY",
-        "jobId": "2026-11-28_UCPtL84Agfh5hzoTQqE4jD0w_short1",
-        "gosterim7": 1173,
-        "kapakDeneme": null,
-        "sonIyilestirme": null,
-        "baslik": "1826'da Doğan Kibrit Tehlikeliydi",
-        "tip": "short",
-        "yayin": "2026-11-29",
-        "izlenme7": 1000,
-        "tutma": 42.85,
-        "kancaOran": 0.533,
-        "izlenme": 1101,
-        "izlenmeArtis": 1,
-        "hedef": 2202,
-        "abone7": 0,
-        "begeni7": 4,
-        "yorum7": 0,
-        "tutma30": 0.308,
-        "tiklanma7": 0.43,
-        "etiket": "normal",
-        "nedenler": [
-          "Tıklanma %0,4 (kanal ortalaması %1): kapak ve başlık izleyiciyi çekmedi.",
-          "İzlemeyi seçen %53 (ortalama %44): açılış güçlü."
-        ],
-        "deney": "baslik-kalip/B"
       }
     ],
     "sahneAnalizi": {
@@ -1993,9 +1989,9 @@
         "enCokKaybettiren": [
           {
             "ozellik": "rakam/tarih içeren cümle",
-            "sahne": 80,
-            "video": 38,
-            "oran": 1.23
+            "sahne": 77,
+            "video": 37,
+            "oran": 1.24
           }
         ],
         "enIyiTutan": [
@@ -2007,19 +2003,19 @@
           },
           {
             "ozellik": "soru cümlesi",
-            "sahne": 41,
-            "video": 37,
-            "oran": 0.83
+            "sahne": 43,
+            "video": 38,
+            "oran": 0.85
           }
         ],
         "kanca": {
           "kisa": {
-            "video": 20,
+            "video": 19,
             "tutma3": 116
           },
           "uzun": {
-            "video": 24,
-            "tutma3": 118
+            "video": 25,
+            "tutma3": 117
           },
           "aciklama": "ilk sahne ≤10 kelime / >10 kelime iken 3. saniyede izleyicilerin yüzde kaçı kalıyor"
         }
@@ -2039,20 +2035,15 @@
       "Son 14 günde değerlendirilecek kadar izlenen video yok."
     ],
     "deney": {
-      "id": "muzik-seviye",
+      "id": "yayin-saati",
       "tip": "short",
-      "ad": "Müzik seviyesi: şimdiki mi, bir kademe kısık mı?",
-      "hipotez": "Müzik biraz kısılınca anlatım daha net duyulur, izleyici daha uzun kalır.",
-      "A": "Şimdiki seviye",
-      "B": "Bir kademe kısık",
-      "baslangic": "2026-12-15T12:44:28.758Z"
+      "ad": "Shorts yayın saati",
+      "hipotez": "Farklı bir yayın saati ilk hafta daha çok izlenme getirir.",
+      "A": "Şimdiki saat",
+      "B": "Alternatif saat",
+      "baslangic": "2026-12-16T18:00:29.001Z"
     },
     "sonDeneyler": [
-      {
-        "ad": "Shorts yayın saati",
-        "kazanan": "A",
-        "ders": "Shorts yayın saati böyle kalsın: alternatif saat daha az izlendi."
-      },
       {
         "ad": "Müzik seviyesi: şimdiki mi, bir kademe kısık mı?",
         "kazanan": "belirsiz",
@@ -2062,14 +2053,15 @@
         "ad": "Shorts yayın saati",
         "kazanan": "A",
         "ders": "Shorts yayın saati böyle kalsın: alternatif saat daha az izlendi."
+      },
+      {
+        "ad": "Müzik seviyesi: şimdiki mi, bir kademe kısık mı?",
+        "kazanan": "belirsiz",
+        "ders": null
       }
     ],
     "dersler": [],
     "aramaTerimleri": [
-      {
-        "terim": "krampus",
-        "izlenme": 8
-      },
       {
         "terim": "duell um die welt",
         "izlenme": 4
@@ -2079,15 +2071,7 @@
         "izlenme": 3
       },
       {
-        "terim": "imoo x10",
-        "izlenme": 2
-      },
-      {
         "terim": "länder",
-        "izlenme": 2
-      },
-      {
-        "terim": "marco scm",
         "izlenme": 2
       },
       {
@@ -2099,11 +2083,19 @@
         "izlenme": 1
       },
       {
-        "terim": "big ben",
+        "terim": "hey vs ray",
         "izlenme": 1
       },
       {
-        "terim": "hey vs ray",
+        "terim": "minecraft",
+        "izlenme": 1
+      },
+      {
+        "terim": "roblox lumexx",
+        "izlenme": 1
+      },
+      {
+        "terim": "weltall",
         "izlenme": 1
       }
     ],
@@ -2657,6 +2649,10 @@
         "izlenme": 7
       },
       {
+        "terim": "kuzey elif berat",
+        "izlenme": 5
+      },
+      {
         "terim": "almera",
         "izlenme": 4
       },
@@ -2677,27 +2673,47 @@
         "izlenme": 3
       },
       {
-        "terim": "arabalar",
-        "izlenme": 2
+        "terim": "şort",
+        "izlenme": 3
       },
       {
-        "terim": "berkcan güven",
+        "terim": "arabalar",
         "izlenme": 2
       },
       {
         "terim": "doya doya moda kavga",
         "izlenme": 2
-      },
-      {
-        "terim": "dövüş",
-        "izlenme": 2
       }
     ],
     "videolar": [
       {
+        "youtubeId": "GfvrL2j4eFU",
+        "jobId": "2026-12-15_UCFw3Wdyus0HVhykB0uYahWg_short1",
+        "gosterim7": null,
+        "kapakDeneme": null,
+        "sonIyilestirme": null,
+        "baslik": "Şampiyon Neden Sadece Hazırım Dedi?",
+        "tip": "short",
+        "yayin": "2026-12-15",
+        "izlenme7": 0,
+        "tutma": null,
+        "kancaOran": null,
+        "izlenme": 0,
+        "izlenmeArtis": null,
+        "hedef": 100,
+        "abone7": 0,
+        "begeni7": 0,
+        "yorum7": 0,
+        "tutma30": null,
+        "tiklanma7": null,
+        "etiket": "erken",
+        "nedenler": [],
+        "deney": "baslik-kalip/A"
+      },
+      {
         "youtubeId": "fvG1ERZL7kk",
         "jobId": "2026-12-14_UCFw3Wdyus0HVhykB0uYahWg_short1",
-        "gosterim7": null,
+        "gosterim7": 23,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Bağışladığı Dev Ona 1 Söz Verdi",
@@ -2713,7 +2729,7 @@
         "begeni7": 0,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": null,
+        "tiklanma7": 0,
         "etiket": "erken",
         "nedenler": [],
         "deney": "baslik-kalip/B"
@@ -2721,147 +2737,152 @@
       {
         "youtubeId": "x1PlDeXHdRc",
         "jobId": "2026-12-13_UCFw3Wdyus0HVhykB0uYahWg_long1",
-        "gosterim7": 2013,
-        "kapakDeneme": null,
+        "gosterim7": 4613,
+        "kapakDeneme": "bekliyor",
         "sonIyilestirme": null,
         "baslik": "Sungur Su'yu Neden Zincire Vurdu?",
         "tip": "long",
         "yayin": "2026-12-13",
-        "izlenme7": 0,
-        "tutma": null,
-        "kancaOran": null,
-        "izlenme": 0,
-        "izlenmeArtis": null,
+        "izlenme7": 14,
+        "tutma": 5.63,
+        "kancaOran": 0.929,
+        "izlenme": 14,
+        "izlenmeArtis": 14,
         "hedef": 100,
         "abone7": 0,
         "begeni7": 0,
         "yorum7": 0,
-        "tutma30": null,
-        "tiklanma7": 0.65,
-        "etiket": "erken",
+        "tutma30": 0.308,
+        "tiklanma7": 0.61,
+        "etiket": "az-veri",
         "nedenler": [],
         "deney": null
       },
       {
         "youtubeId": "_Nzv4EKt9_c",
         "jobId": "2026-12-13_UCFw3Wdyus0HVhykB0uYahWg_short1",
-        "gosterim7": 37,
+        "gosterim7": 61,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Arın Düşmanını Neden Bağışladı?",
         "tip": "short",
         "yayin": "2026-12-13",
-        "izlenme7": 0,
-        "tutma": null,
-        "kancaOran": null,
-        "izlenme": 0,
-        "izlenmeArtis": null,
-        "hedef": 100,
-        "abone7": 0,
-        "begeni7": 0,
-        "yorum7": 0,
+        "izlenme7": 1015,
+        "tutma": 37.87,
+        "kancaOran": 0.546,
+        "izlenme": 1015,
+        "izlenmeArtis": 1015,
+        "hedef": 2030,
+        "abone7": 3,
+        "begeni7": 3,
+        "yorum7": 1,
         "tutma30": null,
         "tiklanma7": 0,
-        "etiket": "erken",
-        "nedenler": [],
+        "etiket": "normal",
+        "nedenler": [
+          "Tıklanma %0 (kanal ortalaması %1,3): kapak ve başlık izleyiciyi çekmedi.",
+          "İzlemeyi seçen %55 (ortalama %42): açılış güçlü.",
+          "1000 izlenmede 3 abone (ortalama 0): kanala bağladı."
+        ],
         "deney": "baslik-kalip/A"
       },
       {
         "youtubeId": "C6cVqXAV5Nk",
         "jobId": "2026-12-12_UCFw3Wdyus0HVhykB0uYahWg_short1",
-        "gosterim7": 93,
+        "gosterim7": 98,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "İki Yarım Bilezik 15 Yıl Sonra Birleşti",
         "tip": "short",
         "yayin": "2026-12-12",
-        "izlenme7": 937,
-        "tutma": 39.28,
+        "izlenme7": 949,
+        "tutma": 39.38,
         "kancaOran": 0.423,
-        "izlenme": 937,
-        "izlenmeArtis": 937,
-        "hedef": 1874,
+        "izlenme": 949,
+        "izlenmeArtis": 12,
+        "hedef": 1898,
         "abone7": 0,
         "begeni7": 0,
         "yorum7": 0,
-        "tutma30": 0.283,
+        "tutma30": 0.279,
         "tiklanma7": 0,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %0 (kanal ortalaması %1,4): kapak ve başlık izleyiciyi çekmedi."
+          "Tıklanma %0 (kanal ortalaması %1,3): kapak ve başlık izleyiciyi çekmedi."
         ],
         "deney": "baslik-kalip/B"
       },
       {
         "youtubeId": "t5oZfTgvetE",
         "jobId": "2026-12-11_UCFw3Wdyus0HVhykB0uYahWg_short1",
-        "gosterim7": 144,
+        "gosterim7": 159,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Arenanın Devi Aslında Kimdi?",
         "tip": "short",
         "yayin": "2026-12-11",
-        "izlenme7": 875,
-        "tutma": 59.79,
-        "kancaOran": 0.343,
-        "izlenme": 875,
-        "izlenmeArtis": 7,
-        "hedef": 1750,
-        "abone7": 2,
-        "begeni7": 5,
+        "izlenme7": 1022,
+        "tutma": 56.42,
+        "kancaOran": 0.351,
+        "izlenme": 1022,
+        "izlenmeArtis": 147,
+        "hedef": 2044,
+        "abone7": 3,
+        "begeni7": 6,
         "yorum7": 0,
         "tutma30": null,
         "tiklanma7": 0,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %0 (kanal ortalaması %1,4): kapak ve başlık izleyiciyi çekmedi.",
-          "İzlemeyi seçen %34 (ortalama %43): ilk saniyelerde kaydırılıyor, kanca zayıf.",
-          "Ortalama izlenme %59,8 (ortalama %46): izleyici sonuna kadar kaldı."
+          "Tıklanma %0 (kanal ortalaması %1,3): kapak ve başlık izleyiciyi çekmedi.",
+          "İzlemeyi seçen %35 (ortalama %44): ilk saniyelerde kaydırılıyor, kanca zayıf.",
+          "Ortalama izlenme %56,4 (ortalama %45,5): izleyici sonuna kadar kaldı.",
+          "1000 izlenmede 2,9 abone (ortalama 0): kanala bağladı."
         ],
         "deney": "baslik-kalip/A"
       },
       {
         "youtubeId": "2LiZkyU56cE",
         "jobId": "2026-12-10_UCFw3Wdyus0HVhykB0uYahWg_short1",
-        "gosterim7": 243,
+        "gosterim7": 251,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "9 Yaşında Babasından Aldığı Ders",
         "tip": "short",
         "yayin": "2026-12-10",
-        "izlenme7": 1060,
+        "izlenme7": 1065,
         "tutma": 43.59,
-        "kancaOran": 0.505,
-        "izlenme": 1060,
-        "izlenmeArtis": 3,
-        "hedef": 2120,
+        "kancaOran": 0.502,
+        "izlenme": 1065,
+        "izlenmeArtis": 5,
+        "hedef": 2130,
         "abone7": 0,
         "begeni7": 2,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": 2.06,
+        "tiklanma7": 1.99,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %2,1 (ortalama %1,3): kapak ve başlık işe yaradı.",
-          "İzlemeyi seçen %51 (ortalama %42): açılış güçlü."
+          "Tıklanma %2 (ortalama %1,3): kapak ve başlık işe yaradı.",
+          "İzlemeyi seçen %50 (ortalama %42): açılış güçlü."
         ],
         "deney": "baslik-kalip/B"
       },
       {
         "youtubeId": "hcUHh8TgX6E",
         "jobId": "2026-12-09_UCFw3Wdyus0HVhykB0uYahWg_short1",
-        "gosterim7": 103,
+        "gosterim7": 108,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Yenilmez Dev Zincirde Neden Sustu?",
         "tip": "short",
         "yayin": "2026-12-09",
-        "izlenme7": 922,
-        "tutma": 37.65,
-        "kancaOran": 0.309,
-        "izlenme": 922,
-        "izlenmeArtis": 0,
-        "hedef": 1844,
+        "izlenme7": 923,
+        "tutma": 37.59,
+        "kancaOran": 0.31,
+        "izlenme": 923,
+        "izlenmeArtis": 1,
+        "hedef": 1846,
         "abone7": 0,
         "begeni7": 3,
         "yorum7": 0,
@@ -2869,15 +2890,15 @@
         "tiklanma7": 0,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %0 (kanal ortalaması %1,4): kapak ve başlık izleyiciyi çekmedi.",
-          "İzlemeyi seçen %31 (ortalama %43): ilk saniyelerde kaydırılıyor, kanca zayıf."
+          "Tıklanma %0 (kanal ortalaması %1,3): kapak ve başlık izleyiciyi çekmedi.",
+          "İzlemeyi seçen %31 (ortalama %44): ilk saniyelerde kaydırılıyor, kanca zayıf."
         ],
         "deney": "baslik-kalip/A"
       },
       {
         "youtubeId": "Uyin3ZC0SWE",
         "jobId": "2026-12-08_UCFw3Wdyus0HVhykB0uYahWg_short1",
-        "gosterim7": 67,
+        "gosterim7": 76,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Yarım Bilezik İçin 1 Yenilgi İstediler",
@@ -2896,9 +2917,9 @@
         "tiklanma7": 0,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %0 (kanal ortalaması %1,4): kapak ve başlık izleyiciyi çekmedi.",
-          "İzlemeyi seçen %31 (ortalama %43): ilk saniyelerde kaydırılıyor, kanca zayıf.",
-          "Ortalama izlenme %36,8 (kanal ortalaması %46,6): izleyici videonun ortasında kopuyor. En büyük kopuş 0:05 civarında: “Bakır bilezik gözümün önünde parlıyordu. Sence Sungur karşılığında ne istedi?”."
+          "Tıklanma %0 (kanal ortalaması %1,3): kapak ve başlık izleyiciyi çekmedi.",
+          "İzlemeyi seçen %31 (ortalama %44): ilk saniyelerde kaydırılıyor, kanca zayıf.",
+          "Ortalama izlenme %36,8 (kanal ortalaması %46,5): izleyici videonun ortasında kopuyor. En büyük kopuş 0:05 civarında: “Bakır bilezik gözümün önünde parlıyordu. Sence Sungur karşılığında ne istedi?”."
         ],
         "deney": "baslik-kalip/B"
       },
@@ -2911,12 +2932,12 @@
         "baslik": "Merdivendeki Kız Neden Donup Kaldı?",
         "tip": "short",
         "yayin": "2026-12-07",
-        "izlenme7": 1172,
+        "izlenme7": 1174,
         "tutma": 35.74,
         "kancaOran": 0.371,
-        "izlenme": 1172,
-        "izlenmeArtis": 1,
-        "hedef": 2344,
+        "izlenme": 1174,
+        "izlenmeArtis": 2,
+        "hedef": 2348,
         "abone7": 0,
         "begeni7": 7,
         "yorum7": 0,
@@ -2924,8 +2945,8 @@
         "tiklanma7": 0.88,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %0,9 (kanal ortalaması %1,4): kapak ve başlık izleyiciyi çekmedi.",
-          "Ortalama izlenme %35,7 (kanal ortalaması %46,6): izleyici videonun ortasında kopuyor. En büyük kopuş 0:05 civarında: “Bileğinde yarım bir bilezik vardı. Kız beni görünce donup kaldı. Sence neden?”."
+          "Tıklanma %0,9 (kanal ortalaması %1,3): kapak ve başlık izleyiciyi çekmedi.",
+          "Ortalama izlenme %35,7 (kanal ortalaması %46,5): izleyici videonun ortasında kopuyor. En büyük kopuş 0:05 civarında."
         ],
         "deney": "baslik-kalip/A"
       },
@@ -2951,8 +2972,7 @@
         "tiklanma7": 0.91,
         "etiket": "iyi",
         "nedenler": [
-          "Tıklanma %0,9 (kanal ortalaması %1,3): kapak ve başlık izleyiciyi çekmedi.",
-          "Ortalama izlenme %9 (kanal ortalaması %20,5): izleyici videonun ortasında kopuyor. En büyük kopuş 0:31 civarında: “Üç gün önce arenada kralın karşısında diz çökmüş, dilek hakkımı kullanmıştım. Kral gülü…”.",
+          "Ortalama izlenme %9 (kanal ortalaması %20,1): izleyici videonun ortasında kopuyor. En büyük kopuş 0:31 civarında.",
           "En çok izlenme kaynağı: önerilen videolar (%48)."
         ],
         "deney": null
@@ -2960,7 +2980,7 @@
       {
         "youtubeId": "ANl_4tkwxlU",
         "jobId": "2026-12-06_UCFw3Wdyus0HVhykB0uYahWg_short1",
-        "gosterim7": 171,
+        "gosterim7": 170,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Toros 15 Yılda Arın'a Tek Şey Öğretti",
@@ -2976,7 +2996,7 @@
         "begeni7": 5,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": 1.17,
+        "tiklanma7": 1.18,
         "etiket": "normal",
         "nedenler": [
           "İzlemeyi seçen %33 (ortalama %43): ilk saniyelerde kaydırılıyor, kanca zayıf.",
@@ -2996,9 +3016,9 @@
         "izlenme7": 14,
         "tutma": 118.36,
         "kancaOran": 0.143,
-        "izlenme": 1061,
-        "izlenmeArtis": 0,
-        "hedef": 2122,
+        "izlenme": 1062,
+        "izlenmeArtis": 1,
+        "hedef": 2124,
         "abone7": 0,
         "begeni7": 0,
         "yorum7": 0,
@@ -3020,9 +3040,9 @@
         "izlenme7": 1212,
         "tutma": 77.68,
         "kancaOran": 0.452,
-        "izlenme": 1213,
-        "izlenmeArtis": 0,
-        "hedef": 2426,
+        "izlenme": 1215,
+        "izlenmeArtis": 2,
+        "hedef": 2430,
         "abone7": 1,
         "begeni7": 7,
         "yorum7": 0,
@@ -3047,9 +3067,9 @@
         "izlenme7": 1114,
         "tutma": 50.85000000000001,
         "kancaOran": 0.368,
-        "izlenme": 1114,
-        "izlenmeArtis": 0,
-        "hedef": 2228,
+        "izlenme": 1116,
+        "izlenmeArtis": 2,
+        "hedef": 2232,
         "abone7": 0,
         "begeni7": 5,
         "yorum7": 0,
@@ -3074,9 +3094,9 @@
         "izlenme7": 268,
         "tutma": 64.43,
         "kancaOran": 0.507,
-        "izlenme": 1217,
-        "izlenmeArtis": 0,
-        "hedef": 2434,
+        "izlenme": 1218,
+        "izlenmeArtis": 1,
+        "hedef": 2436,
         "abone7": 0,
         "begeni7": 2,
         "yorum7": 0,
@@ -3102,9 +3122,9 @@
         "izlenme7": 1343,
         "tutma": 44.93,
         "kancaOran": 0.559,
-        "izlenme": 1346,
-        "izlenmeArtis": 1,
-        "hedef": 2692,
+        "izlenme": 1348,
+        "izlenmeArtis": 2,
+        "hedef": 2696,
         "abone7": 2,
         "begeni7": 4,
         "yorum7": 0,
@@ -3152,9 +3172,9 @@
         "izlenme7": 1098,
         "tutma": 47.89,
         "kancaOran": 0.451,
-        "izlenme": 1239,
-        "izlenmeArtis": 0,
-        "hedef": 2478,
+        "izlenme": 1240,
+        "izlenmeArtis": 1,
+        "hedef": 2480,
         "abone7": 0,
         "begeni7": 7,
         "yorum7": 0,
@@ -3189,37 +3209,11 @@
         "etiket": "az-veri",
         "nedenler": [],
         "deney": null
-      },
-      {
-        "youtubeId": "W2DAD2tLWGg",
-        "jobId": "2026-11-24_UCFw3Wdyus0HVhykB0uYahWg_short1",
-        "gosterim7": 247,
-        "kapakDeneme": null,
-        "sonIyilestirme": null,
-        "baslik": "Halkın Bağışladığı Hoca Neden Satıldı? ⛓️",
-        "tip": "short",
-        "yayin": "2026-11-24",
-        "izlenme7": 1227,
-        "tutma": 46.68,
-        "kancaOran": 0.375,
-        "izlenme": 1230,
-        "izlenmeArtis": 1,
-        "hedef": 2460,
-        "abone7": 0,
-        "begeni7": 6,
-        "yorum7": 0,
-        "tutma30": null,
-        "tiklanma7": 2.02,
-        "etiket": "normal",
-        "nedenler": [
-          "İzlemeyi seçen %38 (ortalama %46): ilk saniyelerde kaydırılıyor, kanca zayıf."
-        ],
-        "deney": "kanca-soru/A"
       }
     ],
     "sahneAnalizi": {
       "short": {
-        "videoSayisi": 25,
+        "videoSayisi": 26,
         "yeterli": true,
         "aciklama": "oran: o tür sahnede saniye başına izleyici kaybı / kanal ortalaması (1.3 = %30 daha fazla kayıp)",
         "enCokKaybettiren": [
@@ -3227,19 +3221,25 @@
             "ozellik": "mekân: kanal",
             "sahne": 6,
             "video": 2,
-            "oran": 3.65
+            "oran": 3.6
           },
           {
             "ozellik": "mekân: ev-ic",
             "sahne": 7,
             "video": 2,
-            "oran": 1.57
+            "oran": 1.55
           },
           {
             "ozellik": "kısa anlatım (≤12 kelime)",
-            "sahne": 136,
-            "video": 25,
+            "sahne": 138,
+            "video": 26,
             "oran": 1.19
+          },
+          {
+            "ozellik": "ilk sahne (kanca)",
+            "sahne": 26,
+            "video": 26,
+            "oran": 1.15
           }
         ],
         "enIyiTutan": [
@@ -3247,31 +3247,31 @@
             "ozellik": "kısım kartı (siyah ekran)",
             "sahne": 10,
             "video": 3,
-            "oran": 0.27
+            "oran": 0.26
           },
           {
             "ozellik": "mekân: kervan",
             "sahne": 8,
             "video": 2,
-            "oran": 0.52
+            "oran": 0.51
           },
           {
             "ozellik": "orta anlatım (13-25 kelime)",
-            "sahne": 53,
-            "video": 19,
-            "oran": 0.7
+            "sahne": 56,
+            "video": 20,
+            "oran": 0.71
           },
           {
             "ozellik": "mekân: loca",
             "sahne": 15,
             "video": 7,
-            "oran": 0.82
+            "oran": 0.81
           },
           {
             "ozellik": "mekân: zindan",
             "sahne": 91,
             "video": 17,
-            "oran": 0.84
+            "oran": 0.83
           }
         ],
         "kanca": {
@@ -3280,15 +3280,82 @@
             "tutma3": 108
           },
           "uzun": {
-            "video": 9,
+            "video": 10,
             "tutma3": 105
           },
           "aciklama": "ilk sahne ≤10 kelime / >10 kelime iken 3. saniyede izleyicilerin yüzde kaçı kalıyor"
         }
       },
       "long": {
-        "videoSayisi": 2,
-        "yeterli": false
+        "videoSayisi": 3,
+        "yeterli": true,
+        "aciklama": "oran: o tür sahnede saniye başına izleyici kaybı / kanal ortalaması (1.3 = %30 daha fazla kayıp)",
+        "enCokKaybettiren": [
+          {
+            "ozellik": "mekân: loca",
+            "sahne": 4,
+            "video": 2,
+            "oran": 5.61
+          },
+          {
+            "ozellik": "mekân: arena",
+            "sahne": 18,
+            "video": 3,
+            "oran": 1.77
+          },
+          {
+            "ozellik": "orta anlatım (13-25 kelime)",
+            "sahne": 23,
+            "video": 3,
+            "oran": 1.55
+          }
+        ],
+        "enIyiTutan": [
+          {
+            "ozellik": "kısa anlatım (≤12 kelime)",
+            "sahne": 5,
+            "video": 2,
+            "oran": 0
+          },
+          {
+            "ozellik": "mekân: mahzen",
+            "sahne": 5,
+            "video": 2,
+            "oran": 0.17
+          },
+          {
+            "ozellik": "mekân: kule-ic",
+            "sahne": 4,
+            "video": 2,
+            "oran": 0.52
+          },
+          {
+            "ozellik": "mekân: zindan",
+            "sahne": 29,
+            "video": 3,
+            "oran": 0.54
+          },
+          {
+            "ozellik": "karakter diyaloğu",
+            "sahne": 46,
+            "video": 3,
+            "oran": 0.65
+          },
+          {
+            "ozellik": "kısım kartı (siyah ekran)",
+            "sahne": 13,
+            "video": 3,
+            "oran": 0.65
+          }
+        ],
+        "kanca": {
+          "kisa": null,
+          "uzun": {
+            "video": 3,
+            "tutma3": 90
+          },
+          "aciklama": "ilk sahne ≤10 kelime / >10 kelime iken 3. saniyede izleyicilerin yüzde kaçı kalıyor"
+        }
       }
     }
   },
@@ -3330,10 +3397,6 @@
         "izlenme": 6
       },
       {
-        "terim": "elif sinem",
-        "izlenme": 2
-      },
-      {
         "terim": "gemini görevler",
         "izlenme": 2
       },
@@ -3360,6 +3423,10 @@
       {
         "terim": "balina temizleme",
         "izlenme": 1
+      },
+      {
+        "terim": "blender dersleri",
+        "izlenme": 1
       }
     ],
     "videolar": [
@@ -3376,7 +3443,7 @@
         "tutma": 33.18,
         "kancaOran": 0.513,
         "izlenme": 1272,
-        "izlenmeArtis": 1,
+        "izlenmeArtis": 0,
         "hedef": 2544,
         "abone7": 0,
         "begeni7": 11,
@@ -3427,7 +3494,7 @@
         "tutma": 85.98,
         "kancaOran": 0.376,
         "izlenme": 218,
-        "izlenmeArtis": 1,
+        "izlenmeArtis": 0,
         "hedef": 436,
         "abone7": 0,
         "begeni7": 2,
@@ -3454,9 +3521,9 @@
         "izlenme7": 4151,
         "tutma": 23.68,
         "kancaOran": 0.32,
-        "izlenme": 4352,
-        "izlenmeArtis": 1,
-        "hedef": 8704,
+        "izlenme": 4357,
+        "izlenmeArtis": 5,
+        "hedef": 8714,
         "abone7": 13,
         "begeni7": 33,
         "yorum7": 4,
@@ -3503,7 +3570,7 @@
         "tutma": 83.79,
         "kancaOran": 0.289,
         "izlenme": 108,
-        "izlenmeArtis": 3,
+        "izlenmeArtis": 0,
         "hedef": 216,
         "abone7": 0,
         "begeni7": 0,
@@ -3681,7 +3748,7 @@
         "tutma": 48.56,
         "kancaOran": 0.323,
         "izlenme": 393,
-        "izlenmeArtis": 1,
+        "izlenmeArtis": 0,
         "hedef": 786,
         "abone7": 0,
         "begeni7": 2,
@@ -3759,8 +3826,8 @@
         "izlenme7": 4,
         "tutma": 4.72,
         "kancaOran": 1,
-        "izlenme": 8,
-        "izlenmeArtis": 0,
+        "izlenme": 9,
+        "izlenmeArtis": 1,
         "hedef": 100,
         "abone7": 0,
         "begeni7": 0,
@@ -3811,7 +3878,7 @@
         "tutma": 35.92,
         "kancaOran": 0.32,
         "izlenme": 32,
-        "izlenmeArtis": 1,
+        "izlenmeArtis": 0,
         "hedef": 100,
         "abone7": 0,
         "begeni7": 0,
@@ -4635,6 +4702,10 @@
         "izlenme": 1
       },
       {
+        "terim": "fark var",
+        "izlenme": 1
+      },
+      {
         "terim": "halis bayancuk muharrem coşkun",
         "izlenme": 1
       },
@@ -4645,17 +4716,13 @@
       {
         "terim": "ispanaklı börek nasıl yapılır",
         "izlenme": 1
-      },
-      {
-        "terim": "jimmy carr türkçe",
-        "izlenme": 1
       }
     ],
     "videolar": [
       {
         "youtubeId": "w56q-iEqbag",
         "jobId": "2026-12-14_UCE3WDQbls3vvf8bARkd2Cxg_short1",
-        "gosterim7": null,
+        "gosterim7": 29,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Zaman Nedir? Saatte mi, İçimizde mi?",
@@ -4664,14 +4731,14 @@
         "izlenme7": 0,
         "tutma": null,
         "kancaOran": null,
-        "izlenme": 0,
-        "izlenmeArtis": null,
+        "izlenme": 1,
+        "izlenmeArtis": 1,
         "hedef": 100,
         "abone7": 0,
         "begeni7": 0,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": null,
+        "tiklanma7": 3.45,
         "etiket": "erken",
         "nedenler": [],
         "deney": null
@@ -4679,22 +4746,22 @@
       {
         "youtubeId": "FYKD2rOO9sY",
         "jobId": "2026-12-12_UCE3WDQbls3vvf8bARkd2Cxg_short1",
-        "gosterim7": 33,
+        "gosterim7": 40,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Felsefe Neyle Başlar? #Shorts",
         "tip": "short",
         "yayin": "2026-12-12",
-        "izlenme7": 240,
-        "tutma": 33.32,
-        "kancaOran": 0.263,
-        "izlenme": 240,
-        "izlenmeArtis": 240,
-        "hedef": 480,
+        "izlenme7": 291,
+        "tutma": 34.75,
+        "kancaOran": 0.292,
+        "izlenme": 291,
+        "izlenmeArtis": 51,
+        "hedef": 582,
         "abone7": 1,
         "begeni7": 3,
         "yorum7": 0,
-        "tutma30": 0.27,
+        "tutma30": 0.282,
         "tiklanma7": 0,
         "etiket": "normal",
         "nedenler": [],
@@ -4704,16 +4771,16 @@
         "youtubeId": "z0a2dm-nVRU",
         "jobId": "2026-12-11_UCE3WDQbls3vvf8bARkd2Cxg_long1",
         "gosterim7": 43,
-        "kapakDeneme": null,
+        "kapakDeneme": "bekliyor",
         "sonIyilestirme": null,
         "baslik": "300 + 9 Yıl: Ashab-ı Kehf'in Hikayesi",
         "tip": "long",
         "yayin": "2026-12-11",
-        "izlenme7": 13,
-        "tutma": 1.27,
-        "kancaOran": 0.154,
-        "izlenme": 15,
-        "izlenmeArtis": 5,
+        "izlenme7": 14,
+        "tutma": 0.8500000000000001,
+        "kancaOran": 0.214,
+        "izlenme": 16,
+        "izlenmeArtis": 1,
         "hedef": 100,
         "abone7": 0,
         "begeni7": 0,
@@ -4727,23 +4794,23 @@
       {
         "youtubeId": "e4Ml2gK9eYc",
         "jobId": "2026-12-09_UCE3WDQbls3vvf8bARkd2Cxg_short1",
-        "gosterim7": 168,
+        "gosterim7": 174,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Ezel Ne Demek? Ebed Ne Demek? #Shorts",
         "tip": "short",
         "yayin": "2026-12-09",
-        "izlenme7": 42,
+        "izlenme7": 43,
         "tutma": 38.35,
-        "kancaOran": 0.619,
-        "izlenme": 43,
-        "izlenmeArtis": 0,
+        "kancaOran": 0.605,
+        "izlenme": 44,
+        "izlenmeArtis": 1,
         "hedef": 100,
         "abone7": 0,
         "begeni7": 2,
         "yorum7": 0,
         "tutma30": 0.461,
-        "tiklanma7": 2.98,
+        "tiklanma7": 2.87,
         "etiket": "az-veri",
         "nedenler": [],
         "deney": null
@@ -4784,9 +4851,9 @@
         "izlenme7": 192,
         "tutma": 35.4,
         "kancaOran": 0.672,
-        "izlenme": 199,
-        "izlenmeArtis": 7,
-        "hedef": 398,
+        "izlenme": 208,
+        "izlenmeArtis": 9,
+        "hedef": 416,
         "abone7": 5,
         "begeni7": 10,
         "yorum7": 1,
