@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-17_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-17T15:00:00.000Z",
+ "format": "cizim",
+ "rozet": "Eşyaların Hikâyesi #98",
+ "oynatmaListesi": "Evdeki Eşyaların Hikayesi",
+ "ilgiliVideo": "2026-11-17_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Kilogramın 1889'dan 2019'a Paris'teki silindire bağlı olması ve Planck sabitiyle yeniden tanımlanması",
+ "title": "Dünyanın Kilosu Bir Kasada Duruyordu",
+ "description": "Eşyaların Hikâyesi #98\nKilogramın ölçüsü 1889'dan beri Paris'te bir kasadaki silindirdi. 2019'da onun yerini ne aldı? Hikâyenin tamamı ilgili videoda.\n\n#kilogram #ölçü #eşyalarınhikayesi",
+ "tags": [
+  "kilogram",
+  "kilo nasıl ölçülür",
+  "planck sabiti",
+  "1 kilo ne kadar",
+  "ölçü birimleri",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Kilonun ölçüsü",
+  "bir kasadaydı"
+ ],
+ "soru": {
+  "metin": "Sence 2019'da kiloyu ne değiştirdi?",
+  "a": "Yeni silindir",
+  "b": "Doğa sabiti",
+  "dogru": "b"
+ },
+ "kapanis": {
+  "soru": "Sizin evde mutfak tartısı var mı?",
+  "alt": "Yorumlara yaz"
+ },
+ "paket": {
+  "merak": "Bir kasadaki silindire bağlı kilonun yerini 2019'da ne aldı?",
+  "cevap": "Planck sabiti, yani bir doğa sabiti",
+  "cevapSahne": 5,
+  "kapakAni": "İlk kare: cam fanus altındaki silindir ve 1889 sayacı"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/International_Prototype_of_the_Kilogram",
+   "not": "1889'da kabul edilen platin-iridyum silindir, Paris yakınında (Sèvres) kasada cam fanuslar altında saklanması, kopyalarıyla karşılaştırmada zamanla küçük farklar görülmesi (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2019_redefinition_of_the_SI_base_units",
+   "not": "2019'da kilogramın Planck sabitine bağlanarak yeniden tanımlanması (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "The World's Kilo Sat in a Vault",
+   "description": "Things' Stories #98\nSince 1889 the kilogram was defined by a cylinder kept in a vault near Paris. What replaced it in 2019? The full story is in the related video.\n\n#kilogram #measurement #thingsstories"
+  }
+ },
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; emin olunmayan ayrıntı yok",
+  "O12": "evet: 6 etiket",
+  "S4": "evet: ilgiliVideo alanında; çağrı son sahnede",
+  "S6": "evet: başlık 36 karakter"
+ },
+ "scenes": [
+  {
+   "narration": "1889'dan beri bir kilo, Paris'te bir kasada duruyordu. Sence 2019'da onun yerini ne aldı? Yeni bir silindir mi, bir doğa sabiti mi?",
+   "ifade": "merakli",
+   "cizim": "const P=Math.PI;\nzemin('gece');kamera(1+.05*eo(pr(u,0,6)));isik(500,330,430,{a:.5});\ngolge(()=>dolgu(kutu(240,90,520,470),['#9a9ca2','#50535b'],{c:'#16181d',w:5}),{x:8,y:12,blur:16});\ndolgu(kutu(280,130,440,390),['#5f626a','#2e3036'],{c:'#16181d',w:3});\nfor(let i=0;i<3;i++)ink(ell(500,400,150-i*30,140-i*28,26,P,2*P),{w:3,c:'#bcd6e6',amp:.2,seed:20+i,pp:eo(pr(u,.2+i*.3,.9+i*.3))});\nink(ln([350,400],[650,400],10),{w:4,c:'#bcd6e6',pp:eo(pr(u,0,.6))});\nconst sil=[...ln([470,330],[530,330],4),...ln([530,330],[530,400],4),...ln([530,400],[470,400],4),...ln([470,400],[470,330],4)];\nmetal(sil,{w:16});parilti(sil,{w:9});tabanGolge(500,404,48);\nsayac(1889,500,205,64,w('1889'),w('1889')+1.2,{c:K.ak});\nconst s1=w('silindir'),s2=w('sabiti');\nkart(40,560,430,80,{a:eo(pr(u,s1,s1+.4)),c:'#2b5fd9'});txt('YENİ SİLİNDİR',255,615,40,{c:'#fff',w:900,a:eo(pr(u,s1,s1+.4))});\nkart(530,560,430,80,{a:eo(pr(u,s2,s2+.4)),c:'#a8651c'});txt('DOĞA SABİTİ',745,615,40,{c:'#fff',w:900,a:eo(pr(u,s2,s2+.4))});\ntxt('?',860,230,170,{c:K.ak,a:.6+.4*Math.sin(T*4)});\nparcacik('toz');\n"
+  },
+  {
+   "narration": "Platin ve iridyumdan yapılmış küçük bir silindirdi. Dünyanın kilosu o demekti.",
+   "ifade": "anlatiyor",
+   "cizim": "const SILG=(x,y,s,a=1)=>{ctx.save();ctx.globalAlpha*=a;golge(()=>dolgu(kutu(x-60*s,y,120*s,170*s),['#eef0f4','#8a8e97'],{c:'#2a2c32',w:3}),{x:5,y:8,blur:10});dolgu(ell(x,y,60*s,16*s,22),['#fafbfd','#b9bdc6'],{c:'#2a2c32',w:3});ctx.restore();};\nzemin('atolye');kamera(1+.06*eo(pr(u,0,5)));isik(500,260,420,{a:.45});\nconst pl=w('Platin'),ir=w('iridyumdan'),kg=w('kilosu');\ntabanGolge(500,560,150);\nconst cy=[[440,260],[560,260],[560,520],[440,520],[440,260]];\ngolge(()=>dolgu(kutu(380,260,240,300),['#f2f3f6','#7e828b'],{c:'#2a2c32',w:4}),{x:8,y:12,blur:14});\ndolgu(ell(500,260,120,34,26),['#ffffff','#bfc3cc'],{c:'#2a2c32',w:4});\nink(ell(500,560,120,34,26,0,Math.PI),{w:4,c:'#2a2c32'});\nparilti(ln([400,300],[400,540],10),{w:8});\ncizgiEtiket('PLATİN',[430,360],[150,250],eo(pr(u,pl,pl+.5)),{al:'left'});\ncizgiEtiket('İRİDYUM',[560,420],[850,330],eo(pr(u,ir,ir+.5)),{al:'right'});\ntxt('1 KG',500,160,96,{c:K.ak,a:eo(pr(u,kg,kg+.5)),w:900});\nink(ell(500,160,200,70,30),{w:3,c:K.ak,pp:eo(pr(u,kg,kg+.8)),amp:.4,seed:5});\nparcacik('toz');\n"
+  },
+  {
+   "narration": "Kopyaları ona kıyaslanırdı. Zamanla aralarında çok küçük farklar çıktığı söylenir.",
+   "ifade": "dusunceli",
+   "cizim": "const SILG=(x,y,s,a=1)=>{ctx.save();ctx.globalAlpha*=a;golge(()=>dolgu(kutu(x-60*s,y,120*s,170*s),['#eef0f4','#8a8e97'],{c:'#2a2c32',w:3}),{x:5,y:8,blur:10});dolgu(ell(x,y,60*s,16*s,22),['#fafbfd','#b9bdc6'],{c:'#2a2c32',w:3});ctx.restore();};\nzemin('atolye');kamera(1+.04*eo(pr(u,0,5)));isik(500,80,520,{a:.35});\nconst fa=w('farklar'),an=.015*Math.sin(T*1.6)+.07*eo(pr(u,fa,fa+1.2));\nconst L=[500-270*Math.cos(an),200-270*Math.sin(an)],R=[500+270*Math.cos(an),200+270*Math.sin(an)];\ngolge(()=>dolgu(kutu(486,200,28,380),['#d2ab5c','#7a5a22'],{c:'#2a1a08',w:3}),{x:6,y:8,blur:10});\ndolgu(kutu(380,575,240,36),['#d2ab5c','#7a5a22'],{c:'#2a1a08',w:3});\nmetal(ln(L,R,18),{w:12});parilti(ln(L,R,18),{w:7});\nfor(const [p,k] of [[L,0],[R,1]]){ink(ln(p,[p[0]-95,p[1]+200],8),{w:2,c:K.s});ink(ln(p,[p[0]+95,p[1]+200],8),{w:2,c:K.s});\n golge(()=>dolgu(ell(p[0],p[1]+210,110,24,24),['#e6c27a','#8a6a2c'],{c:'#2a1a08',w:3}),{x:5,y:8,blur:8});\n SILG(p[0],p[1]+110,.55,eo(pr(u,.2+k*.5,.8+k*.5)));}\nconst kp=w('Kopyaları');\netk('ASIL',L[0],530,eo(pr(u,.2,.7)),{size:40,al:'center'});etk('KOPYA',R[0],530,eo(pr(u,kp,kp+.5)),{size:40,al:'center'});\ntxt('≠',500,120,110,{c:K.ak,a:eo(pr(u,fa,fa+.6))});\nparilti(ln(L,R,18),{w:5});\n"
+  },
+  {
+   "narration": "Ağırlığı değişebilen bir nesne, ölçünün temeli olamazdı. Bu yüzden bilim insanları yeni bir yol aradı.",
+   "ifade": "endiseli",
+   "cizim": "const SILG=(x,y,s,a=1)=>{ctx.save();ctx.globalAlpha*=a;golge(()=>dolgu(kutu(x-60*s,y,120*s,170*s),['#eef0f4','#8a8e97'],{c:'#2a2c32',w:3}),{x:5,y:8,blur:10});dolgu(ell(x,y,60*s,16*s,22),['#fafbfd','#b9bdc6'],{c:'#2a2c32',w:3});ctx.restore();};\nzemin('kagit');kamera(1+.05*eo(pr(u,0,6)));isik(500,200,450,{a:.35});\nconst de=w('değişebilen'),te=w('temeli'),yo=w('yol');\nconst sh=.12*eo(pr(u,de,de+1.4));\nink(ell(500,520,66,18,22),{w:2.5,c:K.s,dash:[8,8]});ink(ln([434,520],[434,350],8),{w:2.5,c:K.s,dash:[8,8]});\nSILG(500,350+sh*170*.5,1-sh*.5,1);\nfor(let i=0;i<4;i++){const a=eo(pr(u,te-.3+i*.12,te+.8+i*.12));\n golge(()=>dolgu(kutu(330+i*8,300-i*58,340-i*16,52),['#d9c9a5','#8d7a50'],{c:'#3a2c12',w:3}),{x:5,y:7,blur:8});}\nconst ti=.05*eo(pr(u,te,te+1.5))*Math.sin(T*2.5);\nctx.save();ctx.translate(500,300);ctx.rotate(ti);ctx.translate(-500,-300);\nink(ln([340,100],[660,100],12),{w:5,c:K.ak,pp:eo(pr(u,te,te+.6))});etk('ÖLÇÜ',500,70,eo(pr(u,te,te+.6)),{size:44,al:'center'});ctx.restore();\nfor(let i=0;i<8;i++){const ph=(T*.5+i*.13)%1;ctx.save();ctx.globalAlpha=(1-ph)*eo(pr(u,de,de+.6));ctx.fillStyle=K.s;ctx.beginPath();ctx.arc(500+Math.sin(i*2.3+T)*50+ph*140*(i%2?1:-1),430-ph*160,3.5,0,7);ctx.fill();ctx.restore();}\nconst m=eo(pr(u,yo,yo+.6));txt('?',820,560,200,{c:K.ak,a:m*(.7+.3*Math.sin(T*4))});\nink(ell(780,330,90,90,28),{w:6,c:K.ak,pp:eo(pr(u,de+.3,de+1.4))});ink(ln([845,395],[910,470],6),{w:8,c:K.ak,pp:eo(pr(u,de+1,de+1.6))});\n"
+  },
+  {
+   "narration": "Doğru cevap: bir doğa sabiti. 2019'da kilo, Planck sabitine bağlandı.",
+   "ifade": "gururlu",
+   "cizim": "zemin('belge');kamera(1+.05*eo(pr(u,0,5)));isik(500,260,440,{a:.4});\nconst dg=w('Doğru'),pl=w('Planck'),yl=w('2019');\nkart(250,70,500,90,{a:eo(pr(u,dg,dg+.4)),c:'#2e8b57'});txt('DOĞRU CEVAP',500,132,46,{c:'#fff',w:900,a:eo(pr(u,dg,dg+.4))});\nsayac(2019,500,300,100,yl,yl+1.2,{c:K.m});\nconst g=eo(pr(u,pl,pl+.6));\ngolge(()=>dolgu(ell(500,470,130,130,30),['#fff2b0','#d8a53a'],{c:'#6a4e10',w:4}),{x:6,y:9,blur:12});\ntxt('h',500,520,200,{c:K.ak,a:g,w:900,it:true});\nink(ell(500,470,160,160,36),{w:3,c:K.ak,pp:eo(pr(u,pl,pl+1)),amp:.5,seed:7});\nfor(let i=0;i<10;i++){const a=i/10*6.283+T*.8;ctx.save();ctx.globalAlpha=g*.8;ctx.fillStyle=K.ak;ctx.beginPath();ctx.arc(500+Math.cos(a)*190,470+Math.sin(a)*190,5,0,7);ctx.fill();ctx.restore();}\ncizgiEtiket('PLANCK SABİTİ',[610,430],[790,350],g,{al:'left'});\nconst ki=w('kilo');golge(()=>dolgu(kutu(120,420,230,100),['#f4ecd6','#d4c49a'],{c:'#8a7448',w:3}),{x:5,y:7,blur:8});ink(ln([200,470],[330,470],8),{w:5,c:K.m,pp:eo(pr(u,ki,ki+.5))});etk('kg',150,490,eo(pr(u,ki,ki+.5)),{size:52,al:'center'});\nok([335,470],[360,470],{pp:eo(pr(u,pl,pl+.4)),c:K.ak,w:4,seed:3});\nparilti(ell(500,470,130,130,30),{w:6});\n"
+  },
+  {
+   "narration": "Artık ölçü bir kasada değil, doğada duruyor. Tamamı ilgili videoda. Yeni hikâyeleri kaçırmamak için abone olup takip edin.",
+   "ifade": "gulumsuyor",
+   "cizim": "const P=Math.PI;\nzemin('gok');kamera(1+.05*eo(pr(u,0,6)));isik(720,200,420,{a:.5});\nconst ka=w('kasada'),da=w('doğada'),ta=w('Tamamı');\ngolge(()=>dolgu(kutu(70,200,300,360),['#9a9ca2','#50535b'],{c:'#16181d',w:5}),{x:8,y:12,blur:14});\ndolgu(kutu(100,230,240,300),['#2a2c32','#101216'],{c:'#16181d',w:3});\nconst kap=.9*eo(pr(u,ka,ka+1.2));dolgu([[100,230],[100+240*(1-kap)*.35,250],[100+240*(1-kap)*.35,510],[100,530]],['#7a7d85','#43464e'],{c:'#16181d',w:3});\netk('BOŞ',220,390,eo(pr(u,ka,ka+.8)),{size:48,al:'center'});\ndolgu([[0,560],[220,430],[420,520],[640,380],[860,500],[1000,430],[1000,700],[0,700]],['#7aa06a','#3e5a36'],{c:'#1d2a18',w:3});\nconst s=eo(pr(u,da,da+1.2));ctx.save();ctx.globalAlpha=s;ctx.fillStyle='#ffe08a';ctx.beginPath();ctx.arc(720,260-s*40,56,0,7);ctx.fill();ctx.restore();\nfor(let i=0;i<10;i++)ink(ln([720+Math.cos(i*.628)*70,260-s*40+Math.sin(i*.628)*70],[720+Math.cos(i*.628)*(95+8*Math.sin(T*3+i)),260-s*40+Math.sin(i*.628)*(95+8*Math.sin(T*3+i))],4),{w:3,c:K.ak,a:s});\ntxt('h',720,290-s*40,70,{c:K.ak,a:s,w:900,it:true});\nparcacik('yaprak');\nkart(140,590,720,80,{a:eo(pr(u,ta,ta+.4)),fill:'rgba(25,16,8,.92)'});txt('TAMAMI İLGİLİ VİDEODA',500,645,40,{c:'#fff',w:900,a:eo(pr(u,ta,ta+.4))});\n"
+  }
+ ]
+}

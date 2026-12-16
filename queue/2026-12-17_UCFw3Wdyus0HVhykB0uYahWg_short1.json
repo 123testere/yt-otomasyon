@@ -1,0 +1,288 @@
+{
+ "id": "2026-12-17_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-17T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 12,
+  "ad": "Toros'a bile söyleme",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-11-08_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Sungur'un şartı",
+  "Toros'a bile söyleme"
+ ],
+ "title": "Toros'a Bile Söyleme Dedi: Neden?",
+ "description": "Zincirli dizisinde Sungur, yarım bileziği gösterip Arın'dan bir sır istiyor. Sence neden Toros'a bile söylememesini istedi? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan sözü tutup kimseye söylemez miydin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "sungur"
+ ],
+ "topic": "Zincirli kesiti: Sungur'un Arın'dan Toros'a bile söylememesini istemesi",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan sözü tutup kimseye söylemez miydin?",
+  "a": "Söylerdim",
+  "b": "Söylemezdim"
+ },
+ "soru": {
+  "metin": "Sungur bu sırrı neden istedi?",
+  "a": "Kral korkuyor",
+  "b": "Toros'tan çekiniyor",
+  "dogru": "a"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Don't Tell Even Toros: Why Did He Say It?",
+   "description": "In the series Zincirli, Sungur shows a half bracelet and demands a secret from Arın. Why did he not want even Toros to know? Find out in the video. (Fictional animated series)\nWould you keep the promise and tell no one? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Sungur sırrı neden Toros'tan bile saklatıyor?",
+  "cevap": "Kral Arın'dan korkuyor; düşerse rahatlayacak",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: Sungur parmağını dudağına götürüyor, ekranda TOROS'A BİLE yazısı"
+ },
+ "kontrol": {
+  "O1": "evet: kurgu dizi, bkz. senaryo",
+  "O2": "evet: kurgu dizi, bkz. senaryo",
+  "O3": "evet: kurgu dizi, bkz. senaryo",
+  "O4": "evet: kurgu dizi, bkz. senaryo",
+  "O5": "evet: kurgu dizi, bkz. senaryo",
+  "O6": "evet: kurgu dizi, bkz. senaryo",
+  "O7": "evet: kurgu dizi, bkz. senaryo",
+  "O8": "evet: kurgu dizi, bkz. senaryo",
+  "O9": "evet: kurgu dizi, bkz. senaryo",
+  "O10": "evet: kurgu dizi, bkz. senaryo",
+  "O11": "evet: kurgu dizi, bkz. senaryo",
+  "S1": "evet: kurgu dizi, bkz. senaryo",
+  "S2": "evet: kurgu dizi, bkz. senaryo",
+  "S3": "evet: kurgu dizi, bkz. senaryo",
+  "S5": "evet: kurgu dizi, bkz. senaryo",
+  "Y1": "evet: kurgu dizi, bkz. senaryo",
+  "Y2": "evet: kurgu dizi, bkz. senaryo",
+  "Y3": "evet: kurgu dizi, bkz. senaryo",
+  "Y4": "evet: kurgu dizi, bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S4": "evet: ilgiliVideo alanında Bölüm 3 videosu",
+  "S6": "evet: başlık 33 karakter"
+ },
+ "scenes": [
+  {
+   "mekan": "zindan",
+   "sure": 8,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "aciklama": "0-2 sn: Sungur Arın'a eğilir. 2-4 sn: parmağını dudağına götürür. 4-8 sn: Arın şaşkın bakar.",
+   "satirlar": [
+    {
+     "kim": "sungur",
+     "metin": "Kimseye söyleme. Toros'a bile."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sence Sungur bu sırrı neden istedi? Kralın korkusundan mı, yoksa Toros'tan çekindiğinden mi?"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": null
+    }
+   ],
+   "buyukYazi": {
+    "ust": "TOROS'A BİLE",
+    "alt": "Sungur sır istedi"
+   }
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "aciklama": "0-3 sn: Sungur bileziği iki parmağıyla havaya kaldırır. 3-6 sn: bakır meşale ışığında parlar.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur yarım bileziği iki parmağıyla tutuyordu. Sanki dünyanın en kolay kırılan şeyiydi."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "uzgun",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "goster",
+     "ifade": "supheli",
+     "esya": null,
+     "takilar": [
+      "yarim-bilezik"
+     ]
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "sungur",
+     "hedef": "el",
+     "satir": 0,
+     "sn": 0.5,
+     "sure": 2.5,
+     "zoom": 3.2
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 4,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "aciklama": "0-2 sn: Arın bileziğe uzanır. 2-4 sn: Sungur elini geri çeker.",
+   "satirlar": [
+    {
+     "kim": "arin",
+     "metin": "Su'yu bir kez göreyim, sonra ne istersen.",
+     "ifade": "endiseli"
+    },
+    {
+     "kim": "sungur",
+     "metin": "Önce sözünü tut."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "saldir",
+     "ifade": "endiseli",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": null
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 8,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "aciklama": "0-1 sn: Arın başını kaldırır. 1-5 sn: Sungur yaklaşıp fısıldar. 5-8 sn: Arın'ın yüzü sertleşir.",
+   "satirlar": [
+    {
+     "kim": "arin",
+     "metin": "Neden?",
+     "ifade": "supheli"
+    },
+    {
+     "kim": "sungur",
+     "metin": "Kral senden korkuyor. Sen düşünce o rahatlar, ben de seni kardeşinle buluştururum."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: kral korkuyordu."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.2,
+     "sure": 2.0,
+     "zoom": 3.0
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 9,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "aciklama": "0-3 sn: Sungur kapıya yürür ve çıkar. 3-6 sn: Arın tek başına kalır. 6-9 sn: yüzünü avucuna gömer.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Gitti. Ama o soğuk parıltı gözümde kaldı. Sen olsan sözü tutup kimseye söylemez miydin? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ]
+  }
+ ]
+}
