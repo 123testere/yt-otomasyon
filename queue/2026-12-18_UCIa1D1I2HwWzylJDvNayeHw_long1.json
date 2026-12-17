@@ -1,0 +1,1450 @@
+{
+ "id": "2026-12-18_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "long",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "hiz": 1.12,
+ "publishAt": "2026-12-18T15:00:00.000Z",
+ "bolum": {
+  "no": 43,
+  "ad": "Max Payne"
+ },
+ "tanitim": [
+  "Gece ofisi",
+  "Yavaş çekim fikri",
+  "Yüzün sırrı"
+ ],
+ "title": "Max Payne'in Yüzü Kime Ait?",
+ "basliklar": [
+  "Max Payne'in Yüzü Kime Ait?",
+  "Max Payne Neden Hâlâ Oynanıyor?",
+  "Max Payne'in Yavaş Çekimi Nereden Geldi?"
+ ],
+ "titleAlt": "Max Payne Neden Hâlâ Oynanıyor?",
+ "topic": "Max Payne'in yüzü, Remedy'nin gece ofisi, yavaş çekim fikri ve bugün yasal oynanışı",
+ "description": "Max Payne bugün nasıl yasal oynanır ve neden hâlâ bu kadar sevilir? Finlandiya'daki Remedy ekibinin gece ofisinden, 2001'deki çıkışa ve mermi zamanı fikrine kısa hikâyesi. Sence Max'in yüzü bir aktörün mü, yazarın mı? Cevap videoda.\n\n#maxpayne #efsaneoyunlar #oyunhikayeleri",
+ "tags": [
+  "max payne",
+  "remedy",
+  "sam lake",
+  "yavaş çekim",
+  "efsane oyunlar",
+  "oyun hikayeleri"
+ ],
+ "thumbnailText": "YÜZÜ KİMİN?",
+ "thumbnailTextAlt": "YAVAŞ ÇEKİM",
+ "thumbnailTextAlt2": "KARLI GECE",
+ "kapak": {
+  "sahne": 0,
+  "sn": 2
+ },
+ "kapaklar": [
+  {
+   "sahne": 0,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 7,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "uzgun",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 43,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "olcek": 1.8
+    }
+   ]
+  }
+ ],
+ "soru": {
+  "metin": "Max Payne'in yüzü kimin?",
+  "a": "Yazarın yüzü",
+  "b": "Bir aktörün yüzü",
+  "dogru": "a"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "muzik": "oyun",
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Cuma: bir efsane oyunun daha hikâyesi",
+  "soru": "Max Payne'de en sevdiğin an hangisiydi?"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Max_Payne",
+   "not": "Temmuz 2001 çıkışı, Remedy, polisiye hikâye, yavaş çekim (mermi zamanı), çizgi roman kareleriyle anlatım, Sam Lake'in yazarlığı ve Max'in yüzü, James McCaffrey'in sesi, 2003'te ikinci oyun, Rockstar'ın devam oyunlarını yayımlaması (arama özetinden; sayfa açılamadı, yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://www.pcgamer.com/max-payne-is-an-action-masterpiece",
+   "not": "Oyunun yavaş çekimi öne çıkaran etkisi ve 2001 çıkışı (arama özetinden; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://www.destructoid.com/max-payne-25th-anniversary/",
+   "not": "Çıkış tarihi ve Sam Lake'in karaktere yüzünü vermesi (arama özetinden; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "Whose Face Is Max Payne's?",
+   "description": "How to play Max Payne legally today and why people still love it: from the Finnish studio Remedy's late-night office to the 2001 release and its slow-motion bullet time. Is Max's face an actor's or the writer's? Find out in the video.\n\n#maxpayne #legendarygames #gamestories"
+  }
+ },
+ "paket": {
+  "merak": "Max Payne'in yüzü kimin: bir aktörün mü, yazarın mı?",
+  "cevap": "Yazar Sam Lake'in yüzü",
+  "cevapSahne": 44,
+  "kapakAni": "1. sahne: oyuncu şaşkın, dev YÜZÜ KİMİN? yazısı"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "U1": "evet: bkz. senaryo",
+  "U2": "evet: bkz. senaryo",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; emin olunmayan ayrıntı 'anlatılana göre / kaynaklara göre' ile",
+  "O12": "evet: 6 etiket"
+ },
+ "scenes": [
+  {
+   "mekan": "karli-manhattan-gecesi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Max Payne'in yüzü bir aktörün değil. Sence kimin? Oyunun yazarının mı, bir aktörün mü? Cevap videonun ikinci yarısında."
+    }
+   ],
+   "aciklama": "0-3,5 sn: Oyuncu ekrana işaret eder. 3,5-6,9 sn: kamera yavaşça yaklaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Soğuk Açılış",
+   "buyukYazi": {
+    "ust": "YÜZÜ KİMİN?",
+    "alt": "Max Payne'in sırrı"
+   }
+  },
+  {
+   "mekan": "karli-manhattan-gecesi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yıl 2001. Karlı bir New York gecesi. Elinde iki silahla havaya sıçrayan bir polis ve zaman birden yavaşlıyor. Kurşunlar havada kalır, kamera yavaşça döner ve sadece nefes sesi duyulur."
+    }
+   ],
+   "aciklama": "0-5,6 sn: Oyuncu bakar. 5,6-11,2 sn: Geliştirici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "saldir",
+     "ifade": "saskin"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2001",
+    "alt": "zaman yavaşladı"
+   }
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "O sahne oyuncuların aklına öyle kazındı ki yirmi yıldan fazla sonra hâlâ konuşuluyor. Birçok oyuncuya göre o an, bir oyunun sinemaya en çok yaklaştığı andı."
+    }
+   ],
+   "aciklama": "0-4,8 sn: Oyuncu kıpırdamadan bakar. 4,8-9,6 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bugün bu efsanenin hikâyesini baştan anlatıyoruz: Finlandiya'dan çıkan küçük bir ekip, bir gece ofisi ve cesur bir fikir."
+    }
+   ],
+   "aciklama": "0-3,5 sn: Oyuncu ekrana işaret eder. 3,5-6,9 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Her şey Finlandiya'da, Remedy adlı küçük bir stüdyoda başladı. Ekip geceleri ofiste kalıp monitörün başında sabahlıyordu. Küçük bir ofis, titreyen monitörler ve bitmek bilmeyen kahve fincanları vardı."
+    }
+   ],
+   "aciklama": "0-5,2 sn: Geliştirici kıpırdamadan bakar. 5,2-10,4 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Doğuş",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Gece Ofisi"
+   }
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ekibin daha önce Death Rally adlı bir yarış oyunu yaptığı söylenir. Ama bu sefer hedef çok farklıydı. Yani ekip, yarış pistinden karlı bir polisiyenin sokaklarına geçiyordu."
+    }
+   ],
+   "aciklama": "0-5,0 sn: Geliştirici ekrana işaret eder. 5,0-10,0 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "1996",
+    "alt": "önce yarış oyunu"
+   }
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Hedef, bir film gibi anlatılan sert bir polisiye oyunuydu: kar, gece, intikam ve kaybedilmiş bir aile. Oyun bir polisiye romanı, bir aksiyon filmi ve bir kabus arasında duruyordu."
+    }
+   ],
+   "aciklama": "0-5,4 sn: Tasarımcı ekrana işaret eder. 5,4-10,8 sn: Geliştirici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici-2",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.33,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "karli-manhattan-gecesi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Başrol bir polisti: Max Payne. Ailesi öldürülmüş, o ise gece boyunca intikamın peşindeydi. Oyundaki kabus bölümleri, kahramanın acısını doğrudan oyuncuya yaşatıyordu."
+    }
+   ],
+   "aciklama": "0-4,0 sn: Oyuncu düşünceli durur. 4,0-8,1 sn: kamera yavaşça yaklaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "uzgun"
+    }
+   ]
+  },
+  {
+   "mekan": "karli-manhattan-gecesi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Adı da bir oyun üzerine kurulmuş: Payne, İngilizcede acı anlamına gelen kelime gibi okunur. Max kendi iç sesiyle konuşuyordu. Her cümlesi kara mizahlı bir dedektif romanı gibi ağır akıyordu."
+    }
+   ],
+   "aciklama": "0-5,6 sn: Oyuncu ekrana işaret eder. 5,6-11,2 sn: Geliştirici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.33,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Hikâye, oyunun içindeki çizgi roman kareleriyle anlatılıyordu. Ekran bir anda karanlık bir film noir sayfasına dönüşüyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ekran bir çizgi romanın sayfası gibi kayıyor, konuşma balonlarından sesler geliyordu."
+    }
+   ],
+   "aciklama": "0-5,2 sn: Geliştirici ekrana işaret eder. 5,2-10,4 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki o karelerdeki yüz kimindi? Cevabı sona saklıyorum; şimdilik oynanışa bakalım."
+    }
+   ],
+   "aciklama": "0-2,1 sn: Tasarımcı ekrana işaret eder. 2,1-4,2 sn: Geliştirici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "YÜZ KİMİN?",
+    "alt": "cevap sonda"
+   }
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Asıl fark oynanıştaydı. Yavaş çekim, her çatışmayı bir dansa çeviriyordu. Silahları iki elde birden kullanmak, sahnelere ayrı bir hız ve şıklık katıyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yani oyun aynı anda hem okunuyor hem izleniyor hem de oynanıyordu."
+    }
+   ],
+   "aciklama": "0-6,3 sn: Geliştirici ekrana işaret eder. 6,3-12,7 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu yavaş çekime oyunda mermi zamanı deniyor. Matrix filmi bu fikri herkesin diline sokmuştu. Film izleyenler için tanıdık, oyuncular için ise tamamen yeni bir duyguydu."
+    }
+   ],
+   "aciklama": "0-4,8 sn: Oyuncu ekrana işaret eder. 4,8-9,6 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "MERMİ ZAMANI",
+    "alt": "bullet time"
+   }
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Anlatılana göre daha önce bir oyun bu efekti denemişti. Remedy ise onu oynanışın tam kalbine yerleştirdi."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Arkadaşı ekrana işaret eder. 3,1-6,2 sn: Oyuncu kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncu bir tuşa basıyor, zaman ağırlaşıyor, kurşunlar havada süzülüyordu. Havaya atlayıp yavaş çekimde ateş etmeye de atlayış denilirdi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yavaş çekim sınırsız değildi; bir sayaç boşalınca zaman yeniden normal hızına dönerdi. Sağlık da ağrı kesici hapları toplayarak yenileniyordu."
+    }
+   ],
+   "aciklama": "0-7,1 sn: Geliştirici ekrana işaret eder. 7,1-14,2 sn: Tasarımcı zafer pozuna geçer.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki fikir bu kadar iyiyse oyun neden bu kadar geç çıktı? Oyuncular yeni görüntüleri merakla bekliyordu."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Geliştirici omuz silker. 3,1-6,2 sn: Tasarımcı düşünceli durur.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "endiseli"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun, kaynaklara göre önce bin dokuz yüz doksan dokuz için hedeflenmişti. Ama tarih kaçtı. Bu bekleyiş bazı oyuncuları sinirlendirdi ama beklentiyi de tavana çıkardı."
+    }
+   ],
+   "aciklama": "0-4,6 sn: Yönetici ekrana işaret eder. 4,6-9,2 sn: Geliştirici geri çekilir.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "korku",
+     "ifade": "endiseli"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "1999",
+    "alt": "ilk hedef kaçtı"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Anlatılana göre ekip grafikleri yenilemek ve yavaş çekimi büyütmek için neredeyse bir yılını verdi. Ekip, kâğıt üzerindeki fikrin ekranda gerçekten çalıştığını görünce rahat bir nefes aldı."
+    }
+   ],
+   "aciklama": "0-5,0 sn: Geliştirici düşünceli durur. 5,0-10,0 sn: Tasarımcı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "endiseli"
+    }
+   ]
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncular beklerken ekip sabırla çalıştı. Her ertelenen tarih, oyunu biraz daha cilaladı. Her yeni görüntüde grafikler biraz daha gerçekçi, sahneler biraz daha sinematikti."
+    }
+   ],
+   "aciklama": "0-4,4 sn: Tasarımcı kıpırdamadan bakar. 4,4-8,8 sn: Geliştirici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici-2",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonunda temmuz 2001'de oyun bilgisayarlar için raflara çıktı. Kutusunu alan oyuncular için uzun bekleyiş sonunda bitmişti."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Geliştirici zafer pozuna geçer. 3,1-6,2 sn: kamera yavaşça yaklaşır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "TEMMUZ 2001",
+    "alt": "sonunda çıktı"
+   }
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Türkiye'de oyunun ünü, anlatılana göre, ev bilgisayarlarından ve internet kafelerden yayıldı."
+    }
+   ],
+   "aciklama": "0-2,1 sn: Oyuncu ekrana işaret eder. 2,1-4,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Türkiye'de Efsane",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "Kafede Yavaş Çekim"
+   }
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yavaş çekimi açınca arkadaşlar ekranın başına toplanır, herkes aynı sahneyi tekrar tekrar izlemek isterdi."
+    }
+   ],
+   "aciklama": "0-2,7 sn: Oyuncu kıpırdamadan bakar. 2,7-5,4 sn: Arkadaşı el sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen de o sahneyi arkadaşlarınla izlemiş miydin?"
+    }
+   ],
+   "aciklama": "0-2,0 sn: Arkadaşı ekrana işaret eder. 2,0-4 sn: Oyuncu kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun uzun sayılmazdı ama her bölümü akılda kalıyordu. Bir akşam tek bir bölüm oynayıp ertesi gün arkadaşlarla anlatmak ayrı bir keyifti."
+    }
+   ],
+   "aciklama": "0-4,0 sn: Oyuncu kıpırdamadan bakar. 4,0-8,1 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "karli-manhattan-gecesi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kar, metro istasyonları, karanlık koridorlar. Her mekân bir polisiye filminden fırlamış gibiydi. Ses ve müzik de bu ağır, kasvetli havayı taşıyan en önemli parçalardandı."
+    }
+   ],
+   "aciklama": "0-4,6 sn: Oyuncu ileri doğru yürür. 4,6-9,2 sn: kamera yavaşça yaklaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "yuru",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "sokak-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncu burada parlak bir kahraman gibi değil, yorgun ve öfkeli bir adam gibi oynuyordu. Yani oyun yalnızca yavaş çekimle değil, anlattığı hikâyeyle de akılda kaldı."
+    }
+   ],
+   "aciklama": "0-4,8 sn: Oyuncu ileri doğru yürür. 4,8-9,6 sn: kamera yavaşça yaklaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "yuru",
+     "ifade": "kizgin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre bu ton, hikâyeli aksiyon oyunlarının çıtasını yükseltti. Bu etkiyi daha sonra çıkan birçok oyunda hâlâ görmek mümkün."
+    }
+   ],
+   "aciklama": "0-3,6 sn: Oyuncu ekrana işaret eder. 3,6-7,3 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Mağaza raflarında kutusunu görenler, kapağındaki yorgun adama bakıp bir an duraklardı. Elinde duran oyun kutusu bile, bir polisiyenin kapağı kadar ciddi görünürdü."
+    }
+   ],
+   "aciklama": "0-4,2 sn: Oyuncu kıpırdamadan bakar. 4,2-8,5 sn: kamera yavaşça yaklaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki sen en çok hangi bölümde takılmıştın? Merdiven mi, metro mu?"
+    }
+   ],
+   "aciklama": "0-2,1 sn: Oyuncu ekrana işaret eder. 2,1-4,2 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun çıkınca eleştirmenler yavaş çekimi ve hikâyeyi öne çıkardı. Başarı sayesinde ekip, hikâye anlatımına ve sinematik oyunlara daha güvenle yöneldi."
+    }
+   ],
+   "aciklama": "0-3,9 sn: Yönetici ekrana işaret eder. 3,9-7,7 sn: Geliştirici zafer pozuna geçer.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Patlama ve Kriz",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "Ertelemeden Zafere"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun sonraki yıllarda konsollara da taşındı. İkinci oyun ise 2003'te geldi. Yeni oyunlar zamanla çıktı ama ilk oyunun havası ayrı bir yerde durdu."
+    }
+   ],
+   "aciklama": "0-4,4 sn: Geliştirici kıpırdamadan bakar. 4,4-8,8 sn: Tasarımcı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2003",
+    "alt": "ikinci oyun"
+   }
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Rockstar'ın sonraki oyunları yayımladığı biliniyor. Birçok oyuncuya göre devam oyunu daha karanlık ve daha akıcıydı. Bu yüzden eski ve yeni oyuncular aynı sahnelerden aynı heyecanla söz eder."
+    }
+   ],
+   "aciklama": "0-5,2 sn: Geliştirici ekrana işaret eder. 5,2-10,4 sn: Yönetici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "patron",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Asıl kriz çıkıştan önceydi: ertelenen tarihler, sabreden oyuncular ve hiç bitmeyen cilalama."
+    }
+   ],
+   "aciklama": "0-2,3 sn: Geliştirici geri çekilir. 2,3-4,6 sn: Yönetici ellerini beline koyar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "korku",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "patron",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "eller-belde",
+     "ifade": "kizgin"
+    }
+   ]
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Remedy yine de pes etmedi. Yıllar sonra Alan Wake gibi hikâyeli oyunlarla tanınır oldu. Bir stüdyonun adı artık kalıcı biçimde oyun tarihinde yazılmıştı."
+    }
+   ],
+   "aciklama": "0-4,4 sn: Tasarımcı zafer pozuna geçer. 4,4-8,8 sn: Geliştirici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonuç, küçük bir stüdyonun kimliğini bu oyunla bulması oldu."
+    }
+   ],
+   "aciklama": "0-2,0 sn: Geliştirici zafer pozuna geçer. 2,0-4 sn: kamera yavaşça yaklaşır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bugün oyun fuarlarında bile yavaş çekim denince ilk akla gelen oyunlardan biri hâlâ bu. İnsanlar yıllar sonra bile aynı karlı sokağa dönüp bakıyor."
+    }
+   ],
+   "aciklama": "0-4,4 sn: Oyuncu ekrana işaret eder. 4,4-8,8 sn: kamera yavaşça yaklaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "neon-sehir",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yıllar geçti, kartlar karıldı. Ama o geceki yavaş çekim hâlâ aklımızda. Moda gelir geçer ama iyi kurulmuş bir atmosfer kolay kolay eskimez."
+    }
+   ],
+   "aciklama": "0-4,2 sn: Oyuncu düşünceli durur. 4,2-8,5 sn: kamera yavaşça yaklaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki bu oyun bugün neden hâlâ oynanıyor? Çünkü yavaş çekim hâlâ eğlenceli ve hikâye kısa. Cevap kısa: iyi bir fikir ve iyi anlatılmış bir hikâye yaşlanmıyor."
+    }
+   ],
+   "aciklama": "0-5,0 sn: Oyuncu ekrana işaret eder. 5,0-10,0 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Bugün",
+   "kart": {
+    "ust": "DÖRDÜNCÜ KISIM",
+    "alt": "Bugün Hâlâ Kar Yağıyor"
+   }
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İki üç akşamda biten bir hikâye arıyorsan tam sana göre. Sinema gibi bir ağırlığı var. Eğer oynamadıysan, bu hafta sonu ona bir şans vermeye değer."
+    }
+   ],
+   "aciklama": "0-4,8 sn: Oyuncu kıpırdamadan bakar. 4,8-9,6 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bugün oynamak için güvenli yol resmi dijital mağazalar. Satışta olup olmadığına bölgende kendin bak."
+    }
+   ],
+   "aciklama": "0-2,7 sn: Oyuncu ekrana işaret eder. 2,7-5,4 sn: Geliştirici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Korsan sürümlerden, crack ve yama dosyalarından uzak dur. Hem yasal değil hem bilgisayarına zarar verebilir."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Oyuncu geri çekilir. 2,9-5,8 sn: Geliştirici ellerini beline koyar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "korku",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "eller-belde",
+     "ifade": "kizgin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Remedy ve Rockstar'ın ilk iki oyunun yeniden yapımını duyurduğu bildirildi. Tarihini beklemek gerek. Çıkış tarihi belli olunca ilk oynayanlardan olmak isteyenler çoğalacaktır."
+    }
+   ],
+   "aciklama": "0-4,2 sn: Geliştirici ekrana işaret eder. 4,2-8,5 sn: Yönetici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "YENİDEN YAPIM",
+    "alt": "duyuruldu"
+   }
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şimdi sözümü tutma zamanı. Max Payne'in yüzü kime ait?"
+    }
+   ],
+   "aciklama": "0-2,0 sn: Geliştirici ekrana işaret eder. 2,0-4 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "KİMİN YÜZÜ?",
+    "alt": "Max Payne'in sırrı"
+   }
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: yazarın yüzü. Oyunu yazan Sam Lake, Max'in yüzü olarak anılır."
+    }
+   ],
+   "aciklama": "0-2,3 sn: Geliştirici zafer pozuna geçer. 2,3-4,6 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "SAM LAKE",
+    "alt": "yazar, aynı zamanda yüz"
+   }
+  },
+  {
+   "mekan": "remedy-gece-ofisi-1999",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Max'in sesini ise başka biri verdi: James McCaffrey. Bu iş bölümü, karaktere hem yüzünü hem sesini ayrı ayrı armağan etti."
+    }
+   ],
+   "aciklama": "0-3,9 sn: Geliştirici ekrana işaret eder. 3,9-7,7 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yani bir karakter iki kişiden doğdu: biri yüzünü, öteki sesini verdi."
+    }
+   ],
+   "aciklama": "0-2,1 sn: Oyuncu ekrana işaret eder. 2,1-4,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "karli-manhattan-gecesi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Belki de Max'i bu kadar tanıdık yapan buydu: gerçek bir yorgunluk, gerçek bir bakış."
+    }
+   ],
+   "aciklama": "0-2,7 sn: Oyuncu düşünceli durur. 2,7-5,4 sn: kamera yavaşça yaklaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "uzgun"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Efsane oyunlar bazen rakamla değil, tek bir sahneyle hatırlanır. Max Payne için o sahne yavaş çekimdi."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Oyuncu ekrana işaret eder. 3,1-6,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "sokak-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu hikâyede aklında kalan tek bir an varsa, hangisiydi? Yorumlara yaz."
+    }
+   ],
+   "aciklama": "0-2,1 sn: Oyuncu ekrana işaret eder. 2,1-4,2 sn: kamera yavaşça yaklaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni oyun hikâyelerini kaçırmamak için abone olup takip et ve videoyu beğen. Cuma günü bir efsane oyunun daha hikâyesi seni bekliyor."
+    }
+   ],
+   "aciklama": "0-4,0 sn: Oyuncu el sallar. 4,0-8,1 sn: kamera yavaşça yaklaşır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 1
+  }
+ ]
+}

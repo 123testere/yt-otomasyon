@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-18_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-18T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #22",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Hacı Bekir: lokumda bal yerine şeker ve nişasta kullanan İstanbul şekercisi",
+ "title": "Lokumu Bal Yerine Şekerle Kim Yaptı?",
+ "description": "Markaların Hikâyesi #22\nHacı Bekir'in kurucusu Bekir Efendi, Kastamonu'nun Araç ilçesinden gelip İstanbul Bahçekapı'da dükkân açtı; kaynaklara göre tarih 1777'dir, bu yıl tartışmalıdır. Lokumda rafine şeker ve nişasta kullandığı anlatılır.\n\nKaynaklar: Hacı Bekir; Küre Ansiklopedi\n\n#hacıbekir #lokum #markalarınhikayesi",
+ "tags": [
+  "hacı bekir",
+  "lokum",
+  "bekir efendi",
+  "markaların hikayesi",
+  "lamba altında",
+  "türk lokumu"
+ ],
+ "baslikKart": [
+  "Lokumu bal yerine",
+  "şekerle kim yaptı?"
+ ],
+ "soru": {
+  "metin": "Bal yerine ne kullanıldı?",
+  "a": "Şeker",
+  "b": "Pekmez",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Bayramda sofranızda hangi lokum olurdu?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Lokumda bal yerine ne kullanıldı?",
+  "cevap": "Rafine şeker ve nişasta",
+  "cevapSahne": 5,
+  "kapakAni": "İlk kare: lokum küpleri, ŞEKER? ve PEKMEZ? kavanozları"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://hacibekir.com/history",
+   "not": "Hacı Bekir'in 1777 İstanbul kuruluşu, kurucunun Bahçekapı'daki dükkânı (arama özetinden; sayfa açılamadı, yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://kureansiklopedi.com/detay/haci-bekir-geleneksel-turk-tatlicisi",
+   "not": "Araç/Kastamonu kökeni, bal ve pekmez yerine Avrupa'dan gelen şeker ve nişasta kullanımı, saray şekerci başılığı (arama özetinden; sayfa açılamadı, yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://dergipark.org.tr/en/download/article-file/507373",
+   "not": "1777 tarihinin kesin kanıtının olmadığı yönündeki akademik makale; bu yüzden 'kaynaklara göre' denildi"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Who Made Delight With Sugar, Not Honey?",
+   "description": "Story of Brands #22\nHaci Bekir's founder Bekir Efendi came from Arac in Kastamonu and opened a shop in Istanbul's Bahcekapi, reportedly in 1777, though the exact year is debated. He is said to have used refined sugar and starch in Turkish delight.\n\n#hacibekir #turkishdelight #brandstory"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "B"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; tarih 'kaynaklara göre', şeker/nişasta bilgisi 'anlatılana göre' diye geçiyor"
+ },
+ "scenes": [
+  {
+   "narration": "Lokuma bal yerine ne girdi? Sence şeker mi, pekmez mi? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const LOK=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-34*s,y-34*s],[x+34*s,y-34*s],[x+34*s,y+34*s],[x-34*s,y+34*s]],['#F6C8CF','#D98A9A'],{w:3});});ink(kutu(x-34*s,y-34*s,68*s,68*s),{close:true,w:2,seed:Math.round(x)});ctx.fillStyle='rgba(255,255,255,.85)';ctx.fillRect(x-30*s,y-30*s,60*s,10*s);ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,70,520,{a:.5});const q=w('Sence'),a1=w('şeker'),a2=w('pekmez');dolgu([[60,610],[940,610],[940,540],[60,540]],['#8a6a42','#4a3220'],{w:4});for(let i=0;i<5;i++)for(let j=0;j<2;j++)LOK(330+i*85,470-j*72,.9,eo(pr(u,i*.08,.5+i*.08)));ctx.save();ctx.globalAlpha=eo(pr(u,a1,a1+.4));dolgu([[110,330],[200,330],[200,250],[110,250]],['#FBF6EA','#D9CFB5'],{w:4});ctx.restore();damga('ŞEKER?',160,190,eo(pr(u,a1,a1+.4)),{size:44});ctx.save();ctx.globalAlpha=eo(pr(u,a2,a2+.4));dolgu([[790,330],[880,330],[880,250],[790,250]],['#6A3A1E','#3A1E0E'],{w:4});ctx.restore();damga('PEKMEZ?',840,190,eo(pr(u,a2,a2+.4)),{size:44});txt('?',500,260,170,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});tabanGolge(500,560,400);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "İstanbul'da Bahçekapı'da küçük bir dükkân açan Bekir Efendi, kaynaklara göre 1777'de işe başladı.",
+   "ifade": "anlatiyor",
+   "cizim": "zemin('sokak');kamera(1.05-.03*eo(pr(u,0,6)));isik(780,90,480,{a:.5});const b=w('Bahçekapı'),d=w('dükkân'),y=w('1777');const k=eo(pr(u,d,d+.8));ctx.save();ctx.globalAlpha=k;dolgu([[200,560],[200,300],[560,300],[560,560]],['#C9A97A','#8A6A42'],{w:5});dolgu([[170,300],[590,300],[540,240],[220,240]],['#A8503A','#6A2A1E'],{w:5});dolgu([[260,560],[260,380],[360,380],[360,560]],['#4A3220','#2A1A10'],{w:4});for(let i=0;i<2;i++)ink(kutu(400+i*70,380,56,60),{close:true,fill:'#F2E7C8',w:3,seed:20+i});ctx.restore();dolgu([[0,700],[0,560],[1000,560],[1000,700]],['#B9A57E','#6A5A3A'],{w:4});dolgu([[640,560],[640,360],[700,360],[700,560]],['#9A8A6A','#6A5A3A'],{w:4});dolgu([[720,560],[720,300],[790,300],[790,560]],['#A89878','#6A5A3A'],{w:4});sayac(1777,500,150,90,y,y+1);etk('Bahçekapı, İstanbul',500,640,eo(pr(u,b,b+.5)),{size:44});for(let i=0;i<3;i++){const p=(T*.3+i*.33)%1;ctx.save();ctx.globalAlpha=(1-p)*.5*k;ink(ell(300+i*90+Math.sin(T*2+i)*8,230-p*80,14+p*10,10+p*8,12),{close:true,fill:'#ddd',w:2,seed:70+i});ctx.restore();}ctx.save();ctx.globalAlpha=k;txt('LOKUM',390,285,40,{c:K.bordo,a:k});ctx.restore();golge(()=>dolgu([[780,560],[780,500],[900,500],[900,560]],['#B9A57E','#6A5A3A'],{w:4}));tabanGolge(380,560,220);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "O zamanlar tatlandırıcı bal ve pekmezdi, bağlayıcı da un.",
+   "ifade": "anlatiyor",
+   "cizim": "zemin('atolye');kamera(1+.04*eo(pr(u,0,6)));isik(500,70,500,{a:.5});const a=w('bal'),b=w('pekmezdi'),c=w('un');dolgu([[60,620],[940,620],[940,540],[60,540]],['#8a6a42','#4a3220'],{w:4});const J=(x,r1,r2,ad,t0)=>{const p=eo(pr(u,t0,t0+.6));ctx.save();ctx.globalAlpha=p;dolgu([[x-70,540],[x-80,400],[x-50,360],[x+50,360],[x+80,400],[x+70,540]],[r1,r2],{w:5});dolgu([[x-50,360],[x-50,330],[x+50,330],[x+50,360]],['#8A6A42','#5A4022'],{w:4});ctx.restore();etk(ad,x,610,p,{size:44});};J(200,'#F0BE4A','#C98A1E','bal',a);J(500,'#7A3E22','#3E1E0E','pekmez',b);ctx.save();ctx.globalAlpha=eo(pr(u,c,c+.6));dolgu([[700,540],[690,380],[800,350],[910,380],[900,540]],['#F4EEDD','#C8BC9E'],{w:5});ctx.restore();etk('un',800,610,eo(pr(u,c,c+.6)),{size:44});for(let i=0;i<8;i++){const p=(T*.5+i*.13)%1;ctx.save();ctx.globalAlpha=(1-p)*.6;ink(ell(200+Math.sin(T*2+i)*20,320-p*120,8,8,8),{close:true,fill:'#F0BE4A',w:2,seed:60+i});ctx.restore();}tabanGolge(500,560,430);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Anlatılana göre Bekir Efendi Avrupa'dan gelen rafine şekerle nişasta kullandı.",
+   "ifade": "anlatiyor",
+   "cizim": "const LOK=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-34*s,y-34*s],[x+34*s,y-34*s],[x+34*s,y+34*s],[x-34*s,y+34*s]],['#F6C8CF','#D98A9A'],{w:3});});ink(kutu(x-34*s,y-34*s,68*s,68*s),{close:true,w:2,seed:Math.round(x)});ctx.fillStyle='rgba(255,255,255,.85)';ctx.fillRect(x-30*s,y-30*s,60*s,10*s);ctx.restore();};\nzemin('atolye');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,70,520,{a:.5});const av=w('Avrupa'),sk=w('şekerle'),ni=w('nişasta');dolgu([[60,640],[940,640],[940,560],[60,560]],['#8a6a42','#4a3220'],{w:4});const pa=eo(pr(u,av,av+.8));ctx.save();ctx.globalAlpha=pa;dolgu([[60,260],[380,260],[340,330],[100,330]],['#2B5FD9','#1A3A8A'],{w:4});dolgu([[200,260],[200,120],[215,120],[215,260]],['#6A5A3A','#3A3220'],{w:3});dolgu([[215,130],[215,230],[320,230]],['#FBF6EA','#D9CFB5'],{w:3});ctx.restore();etk('Avrupa',220,360,pa,{size:44});for(let i=0;i<9;i++){const p=eo(pr(u,sk+i*.12,sk+.9+i*.12));LOK(400+(i%3)*80,350+Math.floor(i/3)*-0+ -p*0+ (p-1)*-0+ (1-p)*-160 + Math.floor(i/3)*-0,.5,p);}ctx.save();ctx.globalAlpha=eo(pr(u,ni,ni+.6));dolgu([[700,560],[690,420],[800,390],[910,420],[900,560]],['#F4EEDD','#C8BC9E'],{w:5});ctx.restore();etk('nişasta',800,620,eo(pr(u,ni,ni+.6)),{size:44});ok([240,380],[420,470],{pp:eo(pr(u,av+.3,av+1)),c:K.ak,w:5,seed:4});tabanGolge(500,580,430);parcacik('kivilcim',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: şeker. Ünü saraya ulaştı, şekerci başı oldu.",
+   "ifade": "gururlu",
+   "cizim": "const LOK=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-34*s,y-34*s],[x+34*s,y-34*s],[x+34*s,y+34*s],[x-34*s,y+34*s]],['#F6C8CF','#D98A9A'],{w:3});});ink(kutu(x-34*s,y-34*s,68*s,68*s),{close:true,w:2,seed:Math.round(x)});ctx.fillStyle='rgba(255,255,255,.85)';ctx.fillRect(x-30*s,y-30*s,60*s,10*s);ctx.restore();};\nzemin('gok');kamera(1+.05*eo(pr(u,0,6)));isik(780,90,480,{a:.5});const c1=w('şeker'),s1=w('saraya'),s2=w('şekerci');const pk=eo(pr(u,s1,s1+.8));ctx.save();ctx.globalAlpha=pk;dolgu([[600,520],[600,300],[940,300],[940,520]],['#E6DBC4','#B8AA8A'],{w:5});dolgu([[640,300],[640,230],[900,230],[900,300]],['#D8C9A4','#A89870'],{w:4});ink(ell(770,230,90,70,24,Math.PI,2*Math.PI),{close:true,fill:'#C9A24A',w:5,seed:9});for(let i=0;i<3;i++)ink(kutu(640+i*90,370,56,90),{close:true,fill:'#4A3220',w:3,seed:30+i});ctx.restore();dolgu([[0,700],[0,520],[1000,520],[1000,700]],['#B9A57E','#6A5A3A'],{w:4});dolgu([[80,600],[560,600],[520,540],[120,540]],['#F4EEDD','#B8AE94'],{w:4});for(let i=0;i<5;i++)LOK(170+i*85,500-Math.sin(T*2+i)*3,.8,eo(pr(u,c1+i*.1,c1+.6+i*.1)));damga('ŞEKERCİ BAŞI',330,230,eo(pr(u,s2,s2+.5)),{size:42});tabanGolge(320,600,260);parcacik('kivilcim',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Bayramda sofranızda hangi lokum olurdu? Yorumlara yazın. Tamamı ilgili videoda; abone olun, takip edin.",
+   "ifade": "merakli",
+   "cizim": "const LOK=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-34*s,y-34*s],[x+34*s,y-34*s],[x+34*s,y+34*s],[x-34*s,y+34*s]],['#F6C8CF','#D98A9A'],{w:3});});ink(kutu(x-34*s,y-34*s,68*s,68*s),{close:true,w:2,seed:Math.round(x)});ctx.fillStyle='rgba(255,255,255,.85)';ctx.fillRect(x-30*s,y-30*s,60*s,10*s);ctx.restore();};\nzemin('masa');kamera(1+.04*eo(pr(u,0,6)));isik(500,70,500,{a:.5});const q=w('hangi');dolgu([[60,620],[940,620],[940,540],[60,540]],['#8a6a42','#4a3220'],{w:4});dolgu([[200,560],[800,560],[740,510],[260,510]],['#F4EEDD','#B8AE94'],{w:4});for(let r=0;r<2;r++)for(let i=0;i<5;i++)LOK(310+i*95,470-r*80+Math.sin(T*2+i)*2,1,eo(pr(u,i*.08+r*.2,.5+i*.08+r*.2)));txt('?',500,230,200,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});tabanGolge(500,560,320);parcacik('toz',{adet:10,a:.4});"
+  }
+ ]
+}

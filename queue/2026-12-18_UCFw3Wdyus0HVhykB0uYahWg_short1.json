@@ -1,0 +1,276 @@
+{
+ "id": "2026-12-18_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-18T16:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 12,
+  "ad": "Kuş gibi tut"
+ },
+ "ilgiliVideo": "2026-12-13_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "duygusal",
+ "muzikSeviye": 0.08,
+ "tanitim": [
+  "Babanın dersi",
+  "Kuş gibi tut"
+ ],
+ "title": "Kılıcı Neden Kuş Gibi Tuttu?",
+ "description": "Demirci babası küçük Arın'a kılıcı kuş gibi tutmayı öğretti. Sence düşmemesi gereken şey elindeki kılıç mıydı, yoksa başka bir şey mi? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan ilk neye bakardın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "demir"
+ ],
+ "topic": "Zincirli: Demir küçük Arın'a kılıcı kuş gibi tutmayı öğretir",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan ilk neye bakardın?",
+  "a": "Kılıca",
+  "b": "Gözlerine"
+ },
+ "soru": {
+  "metin": "Düşmemesi gereken neydi?",
+  "a": "Elim",
+  "b": "Gözüm",
+  "dogru": "b"
+ },
+ "paket": {
+  "merak": "Babası düşen kılıç için ne dedi, asıl düşmemesi gereken neydi?",
+  "cevap": "Gözü",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: Demir küçük Arın'a kılıcı kuş gibi tutmayı gösterir"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Why Hold the Sword Like a Bird?",
+   "description": "His blacksmith father taught little Arin to hold a sword like a bird. What was the one thing that must never fall? Find out in the video. (Fictional animated series)\nWhat would you watch first? Tell us in the comments."
+  }
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay değil"
+ },
+ "scenes": [
+  {
+   "mekan": "koy-gunduz",
+   "zaman": "gunduz",
+   "sure": 8,
+   "aciklama": "0-3 sn: Küçük Arın tahta kılıcı sıkıca tutar, kolları titrer. 3-8 sn: Demir yanına yürür, kılıcı onun elinde hafifçe gevşetir.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Düşen kılıç kalkar. Peki asıl düşmemesi gereken neydi? Elim mi, gözüm mü? Cevap sonda."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin-cocuk",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "endiseli",
+     "esya": "tahta-kilic"
+    },
+    {
+     "id": "demir",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "yuru",
+     "ifade": "notr",
+     "esya": null,
+     "hareket": {
+      "x0": 0.85,
+      "x1": 0.68,
+      "sure": 2
+     }
+    }
+   ],
+   "buyukYazi": {
+    "ust": "NEYİ DÜŞÜRME?",
+    "alt": "babasının ilk dersi"
+   },
+   "yakinPlan": [
+    {
+     "id": "arin-cocuk",
+     "hedef": "el",
+     "satir": 0,
+     "sn": 0.5,
+     "sure": 2.5,
+     "zoom": 3
+    }
+   ]
+  },
+  {
+   "mekan": "koy-gunduz",
+   "zaman": "gunduz",
+   "sure": 6,
+   "aciklama": "0-3 sn: Demir çömelip Arın'ın elini düzeltir. 3-6 sn: Arın kılıcı gevşek tutar, şaşırır.",
+   "satirlar": [
+    {
+     "kim": "demir",
+     "metin": "Kılıcı sıkma Arın. Kuş tutar gibi tut.",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "demir",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "egil",
+     "ifade": "gulumsuyor",
+     "esya": null
+    },
+    {
+     "id": "arin-cocuk",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": "tahta-kilic"
+    }
+   ]
+  },
+  {
+   "mekan": "koy-gunduz",
+   "zaman": "gunduz",
+   "sure": 5,
+   "aciklama": "0-2 sn: Arın tahta kılıcı bırakır, kılıç yere düşer. 2-5 sn: Arın kaşlarını çatıp babasına bakar.",
+   "satirlar": [
+    {
+     "kim": "arin-cocuk",
+     "metin": "Ama baba, düşerse?",
+     "ifade": "endiseli"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin-cocuk",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "korku",
+     "ifade": "endiseli",
+     "esya": null
+    },
+    {
+     "id": "demir",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr",
+     "esya": null
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.5,
+     "aci": 1.4,
+     "ucus": {
+      "x0": 0.4,
+      "sn0": 0.3,
+      "sn1": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "mekan": "koy-gunduz",
+   "zaman": "gunduz",
+   "sure": 8,
+   "aciklama": "0-3 sn: Demir tahta kılıcı yerden alıp Arın'a uzatır. 3-8 sn: Parmağıyla Arın'ın gözlerini işaret eder.",
+   "satirlar": [
+    {
+     "kim": "demir",
+     "metin": "Düşen kılıç kalkar. Asıl düşmemesi gereken, senin gözün.",
+     "ifade": "dusunceli"
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "demir",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli",
+     "esya": "tahta-kilic"
+    },
+    {
+     "id": "arin-cocuk",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "demir",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 3,
+     "sure": 2.5,
+     "zoom": 3
+    }
+   ]
+  },
+  {
+   "mekan": "koy-gunduz",
+   "zaman": "safak",
+   "sure": 9,
+   "aciklama": "0-4 sn: Yetişkin Arın uzaklara bakar, tek başına durur. 4-9 sn: izleyiciye döner.",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: gözüm. Bu sözü on beş yıl sonra arenada anladım. Sen olsan ilk neye bakardın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.45,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ]
+  }
+ ]
+}
