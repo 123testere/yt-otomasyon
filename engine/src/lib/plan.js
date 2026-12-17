@@ -111,7 +111,8 @@ function slotsFor(channel, dates, now) {
         ? { format: 'duell', ...(matchFor(slot.date, channel.league?.calendarStart ?? slot.date) ?? {}) }
         : {}),
       // Ansiklopedi stili: sahneler kodla çizilir (routine/PROMPT.md → Çizim formatı).
-      ...(pick(options.visualStyles, s.visualStyle)?.theme === 'ansiklopedi' ? { format: 'cizim' } : {}),
+      // 2.5D (Lamba Altında, 2026-12-15): shorts.stil === '25d' ise Shorts üstte 2.5D dünya + altta Nur Bey köşesi
+      ...(pick(options.visualStyles, s.visualStyle)?.theme === 'ansiklopedi' ? { format: slot.type === 'short' && s.shorts?.stil === '25d' ? 'cizim25d' : 'cizim' } : {}),
       // Masal (Dodi): hikâye JSON'u iki dilde yazılır; Türkçe ikiz kanal (settings.masalIkiz) motor tarafından kuyruğa eklenir
       ...(s.contentFormat === 'masal' ? { format: 'masal', ...(s.masalIkiz ? { ikizKanal: s.masalIkiz } : {}), ...(slot.type === 'short' ? { dikey: true } : {}) } : {}),
       // Başka dillerde başlık/açıklama (YouTube yabancı izleyiciye kendi dilinde gösterir).

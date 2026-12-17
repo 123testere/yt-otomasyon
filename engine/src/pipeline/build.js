@@ -10,6 +10,7 @@ import { makeThumbnail } from './thumbnail.js';
 import { remotionAvailable, renderWithRemotion, thumbnailWithRemotion } from './remotion.js';
 import { buildDuell } from '../league/build-duell.js';
 import { anlatimBilgisi, buildCizim } from './build-cizim.js';
+import { build25d } from './build-25d.js';
 import { buildDizi } from './build-dizi.js';
 import { buildMasal } from './build-masal.js';
 import { buildKesit } from './build-kesit.js';
@@ -48,6 +49,7 @@ async function planShots(job, narrated, fmt, { settings, dir, used, seedBase }) 
 export async function buildVideo(job, settings, { workDir, cacheDir }) {
   if (job.format === 'duell') return buildDuell(job, settings, { workDir });
   if (job.format === 'cizim') return buildCizim(job, settings, { workDir });
+  if (job.format === 'cizim25d') return build25d(job, settings, { workDir });
   if (job.format === 'dizi') return buildDizi(job, settings, { workDir });
   if (job.format === 'kesit') return buildKesit(job, settings, { workDir });
   if (job.format === 'masal') return buildMasal(job, settings, { workDir });

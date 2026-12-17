@@ -33,6 +33,7 @@ jobs:
           cache-dependency-path: |
             engine/package-lock.json
             remotion/package-lock.json
+            engine/cartoon25d/web/package-lock.json
       - if: steps.check.outputs.has
         uses: actions/setup-python@v5
         with:
@@ -66,6 +67,8 @@ jobs:
           pip install -q -r engine/py/requirements.txt
           (cd engine && npm ci)
           (cd remotion && npm ci && npx remotion browser ensure)
+          # 2.5D Shorts (Lamba Altında): three.js + sistemdeki Chrome (runner'da /usr/bin/google-chrome)
+          (cd engine/cartoon25d/web && npm ci)
       - if: steps.check.outputs.has
         run: node src/produce.js
         working-directory: engine

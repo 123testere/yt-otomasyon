@@ -35,6 +35,10 @@ function ozellikler(job, sc, i, son) {
     if ((sc.satirlar ?? []).some((s) => s.kim && s.kim !== 'anlatici')) o.push('karakter diyaloğu');
     const k = kelime(metin);
     o.push(k <= 12 ? 'kısa anlatım (≤12 kelime)' : k <= 25 ? 'orta anlatım (13-25 kelime)' : 'uzun anlatım (25+ kelime)');
+  } else if (job.format === 'cizim25d') {
+    o.push('2.5D çekim');
+    const k = kelime(sc.narration);
+    o.push(k <= 12 ? 'kısa cümle (≤12 kelime)' : 'orta/uzun cümle');
   } else if (job.format === 'cizim') {
     o.push(sc.cizim !== undefined ? 'mürekkep çizimi' : 'arşiv görseli');
     if (sc.bolum) o.push('bölüm başı');

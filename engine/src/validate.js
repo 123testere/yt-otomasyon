@@ -19,6 +19,7 @@ import { kampanyaBul, kampanyaHatalari } from './lib/kampanya.js';
 import { kesitYorumHatalari, v4Hatalari, v4Kanal } from './lib/master-v4.js';
 import { masalHatalari } from './lib/masal-kapi.js';
 import { etkilesimHatalari } from './lib/etkilesim.js';
+import { format25dHatalari } from './lib/format-25d.js';
 
 const WORD_TOLERANCE = 0.3;
 
@@ -582,8 +583,9 @@ export function validateJob(job, { fileId, needed, takenTitles, haberKontrol = f
 
   req(Array.isArray(job.scenes) && job.scenes.length > 0, 'scenes boş olamaz');
   if (needed?.find((n) => n.id === job.id)?.format === 'dizi') errors.push('bu kanal dizi formatında: "format": "dizi" olmalı');
-  const cizim = job.format === 'cizim';
-  if (cizim) errors.push(...cizimErrors(job));
+  const cizim = job.format === 'cizim' || job.format === 'cizim25d';
+  if (job.format === 'cizim') errors.push(...cizimErrors(job));
+  if (job.format === 'cizim25d') errors.push(...format25dHatalari(job));
   (job.scenes ?? []).forEach((s, i) => {
     req(typeof s.narration === 'string' && s.narration.trim(), `sahne ${i + 1}: narration eksik`);
     if (cizim) {
@@ -600,7 +602,7 @@ export function validateJob(job, { fileId, needed, takenTitles, haberKontrol = f
   const slot = needed?.find((n) => n.id === job.id);
   if (slot) errors.push(...slotHatalari(job, slot, { haberKontrol }));
   // Etkileşim kuralı (2026-11-27): soru ve merakla başla, cevap sonda, son cümle abone/takip çağrısı, çizim söze bağlı
-  if (slot) errors.push(...etkilesimHatalari(job, slot.language ?? 'tr'));
+  if (slot && job.format !== 'cizim25d') errors.push(...etkilesimHatalari(job, slot.language ?? 'tr'));
   if (slot && Array.isArray(job.scenes)) {
     const words = job.scenes.reduce((sum, s) => sum + countWords(s.narration ?? ''), 0);
     const min = Math.round(slot.targetWords * (1 - WORD_TOLERANCE));
@@ -610,6 +612,7 @@ export function validateJob(job, { fileId, needed, takenTitles, haberKontrol = f
     if (slot.clipOf) errors.push(...clipErrors(job, slot.clipOf));
     if (slot.fragman && job.fragman !== true) errors.push(`bu Shorts uzun videonun ön gösterimi (uzun videodan önce yayınlanır): "fragman": true yaz, en çarpıcı anı göster, sonucu verme, son cümlede "Tamamı ${slot.uzunSaat ?? 'bu akşam'} kanalda" de`);
     if (slot.format === 'cizim') req(job.format === 'cizim', 'bu kanal çizim formatında: "format": "cizim" olmalı');
+    if (slot.format === 'cizim25d') req(job.format === 'cizim25d', 'bu kanalın Shorts\'u 2.5D formatında: "format": "cizim25d" olmalı (routine/bolumler/cizim25d.md)');
     if (slot.oylama) {
       req(job.oylama?.kaynak === slot.oylama.kaynak, `bu video "${slot.oylama.kaynak}" oylamasının konusu: oylama.kaynak yazılmalı`);
       req(['a', 'b'].includes(job.oylama?.secilen), 'oylama.secilen "a" ya da "b" olmalı');

@@ -14,6 +14,7 @@ import { diziKapak } from './build-dizi.js';
 export async function uzunKapak({ job, settings, dir, text }) {
   fs.mkdirSync(dir, { recursive: true });
   if (job.format === 'dizi') return diziKapak({ job, dir, text });
+  if (job.format === 'cizim25d') return null; // Shorts: kapak YouTube karesinden
   if (job.format === 'cizim') return encyclopediaThumbnail({ job: { ...job, thumbnailText: text }, settings, dir });
   const style = pick(options.visualStyles, settings.visualStyle);
   let bg = null;

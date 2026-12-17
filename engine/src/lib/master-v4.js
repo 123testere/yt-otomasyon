@@ -62,7 +62,8 @@ export function v4Hatalari(job) {
   } else {
     // S6 başlık, S4 ilgili video
     if ((job.title ?? '').length > V4.shortsBaslikMax) e.push(`v4 S6: Shorts başlığı en fazla ${V4.shortsBaslikMax} karakter (${job.title.length})`);
-    if (!(typeof job.ilgiliVideo === 'string' && job.ilgiliVideo.trim())) e.push('v4 S4: "ilgiliVideo" zorunlu (ilgili uzun videonun iş kimliği ya da YouTube adresi); son 5 sn\'deki tek çağrı ona yönlendirir');
+    // 2.5D Lamba Shorts (kullanıcı kararı 2026-12-15): uzun video durdu; S4 (ilgili uzun video) ve S5 (oran) uygulanmaz
+    if (job.format !== 'cizim25d' && !(typeof job.ilgiliVideo === 'string' && job.ilgiliVideo.trim())) e.push('v4 S4: "ilgiliVideo" zorunlu (ilgili uzun videonun iş kimliği ya da YouTube adresi); son 5 sn\'deki tek çağrı ona yönlendirir');
   }
 
   // Önce paket (başlık + kapak), sonra senaryo (kullanıcı kuralı 2026-11-25)
@@ -79,7 +80,7 @@ export function v4Hatalari(job) {
   const k = job.kontrol && typeof job.kontrol === 'object' ? job.kontrol : null;
   if (!k) e.push('v4 §6: "kontrol" listesi yok (her madde için "evet: nasıl")');
   else {
-    const eksik = kontrolMaddeleri(tip).filter((m) => !/^evet\b/i.test(String(k[m] ?? '').trim()));
+    const eksik = kontrolMaddeleri(tip).filter((m) => !(job.format === 'cizim25d' && (m === 'S4' || m === 'S5'))).filter((m) => !/^evet\b/i.test(String(k[m] ?? '').trim()));
     if (eksik.length) e.push(`v4 §6: kontrol listesinde "evet" olmayan/eksik maddeler: ${eksik.join(', ')}`);
   }
   return e;
