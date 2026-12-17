@@ -36,7 +36,7 @@ def env(n, a=0.005, r=None):
 def sweep(f0, f1, d, shape='exp'):
     t = tt(d); f = f0 * (f1 / f0) ** (t / d) if shape == 'exp' else f0 + (f1 - f0) * t / d
     return np.sin(2 * np.pi * np.cumsum(f) / SR)
-def noise(d): return rng.standard_normal(int(d * SR))
+def noise(d): return rng.standard_normal(int(round(d * SR)))
 
 
 # ---------- the effects ----------
