@@ -17,12 +17,13 @@ Türkiye saatiyle bugünün gününe bak (`TZ=Europe/Istanbul date`):
 
 ## 2. Konu
 KURALLAR.md konu havuzundan sıradaki yapılmamış konu (ilk: Ashâb-ı Kehf, Kehf 18:9-26); havuz bitince aynı ruhta yeni konu (peygamber kıssaları, ibadetlerin anlamı, filozoflar, varlık-zaman-ahlak soruları). Din ve felsefe dönüşümlü olabilir. Short, uzun videonun kesiti DEĞİLDİR: tek bir soruyu kendi içinde cevaplayan ayrı mini konu.
+**Konu seçimi (2026-12-18 kullanıcı onaylı):** Kişi + olay + şaşırtıcı ayrıntı tutuyor ("Mağaradaki Gençler Kaç Yıl Uyudu?" 1.209, "Ateşi Yakan Kim? Gazâlî" 680 izlenme); soyut kavram tutmuyor ("Felsefe Neyle Başlar?" kalma %29, "Ezel Ne Demek?" 50 izlenme). Her konu somut bir kişi ya da olaydan girer, kavram onun içinden anlatılır. İlk cümle: tanıdık kişi/olay + ters köşe ("Gazâlî ateşin yakmadığını söyledi."), sonra iki şıklı soru; "… mı arıyorsun / ister miydin" gibi hitap açılışı yok. Uzun video tutan bir Short'un hikâyesini derinleştirebilir; Short sonu o uzun videoya bağlanır.
 Her ayeti **kuran.diyanet.gov.tr** üzerinden doğrula (WebFetch); erişemezsen meali kelimesi kelimesine verme, "anlamı şöyledir" diye özetle ve ekranda "(özet)" yaz. Hadis: kitap + numara (sunnah.com bağlantısı); zayıf/uydurma rivayet yok; Kur'an'da olmayan ayrıntıyı "rivayete göre / tefsirlerde" diye ayır.
 
 ## 3. Dosyalar: `kanallar/ezelden-ebede/kuyruk/<id>/`
 ### script.json
 `{"title": "...", "lead": 0.3, "outro": 3.0, "gap": 0.18, "music": "huzur", "lines": [{"bolum": "Soru", "text": "..."}, {"text": "..."}]}`
-- Uzun: 1.300-1.800 kelime, 60-90 satır, 6-10 bölüm (`bolum` alanı; ilki 0. satırda; aralar ≥10 sn). Short: 120-145 kelime, 8-12 satır, `bolum` yok.
+- Uzun: 1.300-1.800 kelime, 60-90 satır, 6-10 bölüm (`bolum` alanı; ilki 0. satırda; aralar ≥10 sn). Short: **85-110 kelime, 6-9 satır (45-55 sn)**, `bolum` yok. (2026-12-18 kullanıcı onaylı: 73-80 sn Shorts ortalama 25-39 sn izleniyordu.)
 - 0. satır iki seçenekli soru ("Sence A mı, B mi?"); cevap ikinci yarıda ("Cevap: B, ..."). Başta kısa "beğen ve abone ol"; uzunda ortada bir beğeni çağrısı; son satır abone + beğen + "sevdiğin birine gönder". Ölü an yok, hızlı anlatım.
 - Ayet/hadis satırları kaynağı söyler ("Zâriyât suresi, elli altıncı ayet").
 
