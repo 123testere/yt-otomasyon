@@ -1,0 +1,119 @@
+{
+  "id": "2026-12-19_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+  "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+  "type": "short",
+  "publishAt": "2026-12-19T15:00:00.000Z",
+  "format": "cizim",
+  "rozet": "Eşyaların Hikâyesi #100",
+  "oynatmaListesi": "Evdeki Eşyaların Hikayesi",
+  "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+  "topic": "Termosun 1892'de James Dewar tarafından sıvılaştırılmış gazları saklamak için bulunması",
+  "title": "Termos Çay İçin İcat Edilmedi",
+  "hookText": "Çay için değil",
+  "description": "Eşyaların Hikâyesi #100\nTermos aslında çay için değil; 1892'de İskoç bilim insanı James Dewar neyi soğuk tutmak istedi? Hikâyenin tamamı ilgili videoda.\n\n#termos #icat #eşyalarınhikayesi",
+  "tags": [
+    "termos",
+    "termos nasıl icat edildi",
+    "james dewar",
+    "vakum şişe",
+    "eşyaların hikayesi",
+    "lamba altında"
+  ],
+  "baslikKart": [
+    "Termos çay için",
+    "icat edilmedi"
+  ],
+  "soru": {
+    "metin": "Sence neyi soğuk tutmak için yapıldı?",
+    "a": "Aşıları",
+    "b": "Sıvı gazları",
+    "dogru": "b"
+  },
+  "kapanis": {
+    "soru": "Sizin evde hâlâ termos var mı?",
+    "alt": "Yorumlara yaz"
+  },
+  "paket": {
+    "merak": "Çay için yapılmayan termos neyi soğuk tutmak için icat edildi?",
+    "cevap": "Dewar'ın sıvılaştırdığı gazları",
+    "cevapSahne": 4,
+    "kapakAni": "İlk kare: çaya çarpı, yanında mavi sisli cam termos"
+  },
+  "kaynaklar": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Vacuum_flask",
+      "not": "Vakumlu şişenin 1892'de James Dewar tarafından, sıvılaştırılmış gazları saklamak amacıyla bulunması; sonradan Almanya'da termos adıyla ticari üretimi (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/James_Dewar",
+      "not": "İskoç kimyager ve fizikçi James Dewar, Londra'da Royal Institution'da çalıştı, sıvılaştırılmış gazlar üzerine çalıştı (açılamadı; yayın öncesi gözden geçirilmeli)"
+    }
+  ],
+  "kurgu": false,
+  "ceviriler": {
+    "en": {
+      "title": "The Thermos Wasn't Made for Tea",
+      "description": "Things' Stories #100\nThe thermos wasn't invented for tea. In 1892 Scottish scientist James Dewar wanted to keep something cold: what was it? The full story is in the related video.\n\n#thermos #invention #thingsstories"
+    }
+  },
+  "deney": {
+    "id": "sure-kisa",
+    "kol": "A"
+  },
+  "kontrol": {
+    "O1": "evet: bkz. senaryo",
+    "O2": "evet: bkz. senaryo",
+    "O3": "evet: kaynaklar alanında; yalnız Dewar, 1892, sıvılaştırılmış gaz ve Almanya'da termos adıyla satış bilgisi kullanıldı; kaynaklar ağ erişimi olmadığından açılamadı",
+    "O4": "evet: bkz. senaryo",
+    "O5": "evet: bkz. senaryo",
+    "O6": "evet: bkz. senaryo",
+    "O7": "evet: bkz. senaryo",
+    "O8": "evet: bkz. senaryo",
+    "O9": "evet: bkz. senaryo",
+    "O10": "evet: bkz. senaryo",
+    "O11": "evet: bkz. senaryo",
+    "O12": "evet: 6 etiket",
+    "S1": "evet: bkz. senaryo",
+    "S2": "evet: bkz. senaryo",
+    "S3": "evet: bkz. senaryo",
+    "S4": "evet: ilgiliVideo alanında; çağrı son sahnede",
+    "S5": "evet: bkz. senaryo",
+    "S6": "evet: başlık 40 karakteri geçmiyor",
+    "Y1": "evet: bkz. senaryo",
+    "Y2": "evet: bkz. senaryo",
+    "Y3": "evet: bkz. senaryo",
+    "Y4": "evet: bkz. senaryo"
+  },
+  "scenes": [
+    {
+      "narration": "Termos çay için icat edilmedi. Sence neyi soğuk tutmak için yapıldı? Sıvı gazları mı, aşıları mı? Cevap sonda.",
+      "ifade": "merakli",
+      "cizim": "const SISE=(x,y,s,a=1,sv)=>{ctx.save();ctx.globalAlpha*=a;const dis=[[x-70*s,y],[x+70*s,y],[x+90*s,y+60*s],[x+90*s,y+300*s],[x+60*s,y+340*s],[x-60*s,y+340*s],[x-90*s,y+300*s],[x-90*s,y+60*s]];golge(()=>dolgu(dis,['#dfeaf2','#a9bccb'],{c:K.m,w:4}),{x:6,y:10,blur:14});const ic=[[x-50*s,y+20*s],[x+50*s,y+20*s],[x+66*s,y+70*s],[x+66*s,y+290*s],[x+44*s,y+318*s],[x-44*s,y+318*s],[x-66*s,y+290*s],[x-66*s,y+70*s]];dolgu(ic,['#f4f8fb',sv||'#cfdce6'],{c:K.m,w:3});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,420);\nconst c=w('çay'),ca=eo(pr(u,c,c+.5));ctx.save();ctx.globalAlpha=ca;golge(()=>dolgu([[190,380],[330,380],[318,500],[292,540],[228,540],[202,500]],['#fff3e0','#d9a05b'],{c:K.m,w:4}),{x:6,y:9,blur:12});dolgu([[198,392],[322,392],[314,430],[206,430]],['#B5432F','#8c2f20'],{w:2});ink(ell(330,440,34,28,14,-1.5,1.5),{w:5,seed:3});tabanGolge(260,548,70);ctx.restore();\nfor(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=ca*(1-ph)*.8;ink([[240+i*30,370-ph*70],[230+i*30,350-ph*70],[250+i*30,330-ph*70]],{w:3,c:K.s,amp:.4,seed:i});ctx.restore();}\nconst x=w('edilmedi'),xp=eo(pr(u,x,x+.4));ink(ln([170,330],[350,560],8),{w:9,c:K.bordo,seed:5,pp:xp});ink(ln([350,330],[170,560],8),{w:9,c:K.bordo,seed:6,pp:eo(pr(u,x+.2,x+.6))});\nconst sv=w('soğuk'),sa=eo(pr(u,sv-.2,sv+.5));SISE(700,150,.9,sa,'#bfe3f2');tabanGolge(700,490,100,20,.3*sa);\nfor(let i=0;i<9;i++){const ph=(T*.6+i*.17)%1;ctx.save();ctx.globalAlpha=sa*(1-ph)*.9;ctx.fillStyle='#8fd0ea';ctx.beginPath();ctx.arc(680+((i*37)%50)+Math.sin(T*3+i)*5,420-ph*190,5+(i%3)*2,0,7);ctx.fill();ctx.restore();}\nconst g=w('gazları'),ga=eo(pr(u,g-.1,g+.4));kart(110,590,360,84,{a:ga});txt('sıvı gaz?',290,650,52,{c:'#fff',a:ga});\nconst as=w('aşıları'),aa=eo(pr(u,as-.1,as+.4));kart(530,590,360,84,{a:aa});txt('aşı?',710,650,52,{c:'#fff',a:aa});\nctx.save();ctx.globalAlpha=aa;dolgu([[880,500],[920,500],[920,560],[880,560]],['#e8f3f7','#9ec2d1'],{w:3});ctx.fillStyle='#B5432F';ctx.fillRect(878,486,44,16);ctx.restore();\nfor(let i=0;i<3;i++)txt('?',820+i*60,90+22*Math.sin(T*2+i),84,{c:K.ak,a:eo(pr(u,sv,sv+.6))*(.6+.4*Math.sin(T*4+i))});\n"
+    },
+    {
+      "narration": "1892, Londra. İskoç bilim insanı James Dewar, çift cidarlı cam şişenin arasındaki havayı boşalttı.",
+      "ifade": "anlatiyor",
+      "cizim": "const SISE=(x,y,s,a=1,sv)=>{ctx.save();ctx.globalAlpha*=a;const dis=[[x-70*s,y],[x+70*s,y],[x+90*s,y+60*s],[x+90*s,y+300*s],[x+60*s,y+340*s],[x-60*s,y+340*s],[x-90*s,y+300*s],[x-90*s,y+60*s]];golge(()=>dolgu(dis,['#dfeaf2','#a9bccb'],{c:K.m,w:4}),{x:6,y:10,blur:14});const ic=[[x-50*s,y+20*s],[x+50*s,y+20*s],[x+66*s,y+70*s],[x+66*s,y+290*s],[x+44*s,y+318*s],[x-44*s,y+318*s],[x-66*s,y+290*s],[x-66*s,y+70*s]];dolgu(ic,['#f4f8fb',sv||'#cfdce6'],{c:K.m,w:3});ctx.restore();};\nzemin('atolye');kamera(1+.04*eo(pr(u,0,6)));isik(300,90,380);\nsayac(1892,500,120,100,w('1892'),w('1892')+1.2,{c:K.ak});etk('Londra',500,175,eo(pr(u,w('Londra'),w('Londra')+.5)),{size:44});\nSISE(500,230,1.1,eo(pr(u,.1,.8)),'#dfeaf2');tabanGolge(500,610,130,26,.3);\nconst ci=w('çift'),cp=eo(pr(u,ci,ci+.5));cizgiEtiket('çift cidar',[409,380],[170,330],cp,{al:'right'});cizgiEtiket('aradaki hava',[428,300],[170,430],eo(pr(u,w('arasındaki'),w('arasındaki')+.5)),{al:'right'});\nconst hv=w('havayı'),b=w('boşalttı');\nfor(let i=0;i<10;i++){const ph=pr(u,hv+i*.08,b+.9+i*.05);if(ph<=0||ph>=1)continue;ctx.save();ctx.globalAlpha=1-ph;ctx.fillStyle=K.mavi;ctx.beginPath();ctx.arc(425+Math.sin(i*2)*8,520-ph*330+Math.sin(T*6+i)*4,6,0,7);ctx.fill();ctx.restore();}\nink(ln([500,230],[500,150],6),{w:6,seed:7,pp:eo(pr(u,hv,hv+.5))});ink(ln([500,150],[760,150],10),{w:6,seed:8,pp:eo(pr(u,hv+.3,hv+.9))});\nconst pm=eo(pr(u,hv+.5,hv+1.1));ctx.save();ctx.globalAlpha=pm;golge(()=>dolgu([[760,110],[860,110],[860,200],[760,200]],['#c9a266','#8c6a36'],{c:K.m,w:4}),{x:5,y:8,blur:10});ctx.fillStyle=K.m;ctx.beginPath();ctx.arc(810,155,26+3*Math.sin(T*8),0,7);ctx.stroke();ctx.restore();etk('pompa',810,235,pm,{size:38});\nconst d=w('Dewar'),k=eo(pr(u,d-.2,d+.4));kart(60,560,420,96,{a:k});txt('James Dewar',270,625,50,{c:'#fff',a:k});\n"
+    },
+    {
+      "narration": "Boşluk ısıyı neredeyse hiç geçirmiyordu; şişenin içi uzun süre aynı sıcaklıkta kalıyordu.",
+      "ifade": "gulumsuyor",
+      "cizim": "zemin('atolye');kamera(1+.04*eo(pr(u,0,6)));isik(500,60,400);\nconst dis=[[260,120],[740,120],[740,600],[260,600]];golge(()=>dolgu(dis,['#dfeaf2','#a9bccb'],{c:K.m,w:5}),{x:6,y:10,blur:14});\ndolgu([[330,190],[670,190],[670,540],[330,540]],['#f4f8fb','#bfe3f2'],{c:K.m,w:4});\nconst b=w('Boşluk'),bp=eo(pr(u,b,b+.6));ctx.save();ctx.globalAlpha=bp*.5;ctx.fillStyle='#e9dfc9';ctx.fillRect(272,132,56,456);ctx.fillRect(672,132,56,456);ctx.restore();etk('boşluk',300,100,bp,{size:40});\nconst g=w('geçirmiyordu');for(let i=0;i<5;i++){const y=190+i*80,ph=(T*.7+i*.2)%1,x=60+ph*190;ctx.save();ctx.globalAlpha=eo(pr(u,.3,.8));ok([x,y],[x+60,y],{c:K.bordo,w:7,seed:20+i,pp:1});ctx.restore();}\nink(ln([250,160],[250,560],8),{w:6,c:K.bordo,seed:30,pp:eo(pr(u,g,g+.5))});etk('ısı',130,100,eo(pr(u,.3,.8)),{size:44,c:K.bordo});\nfor(let i=0;i<7;i++){const ph=(T*.5+i*.14)%1;ctx.save();ctx.globalAlpha=(1-ph)*.9;ctx.fillStyle='#8fd0ea';ctx.beginPath();ctx.arc(400+(i*41)%210+Math.sin(T*3+i)*6,500-ph*230,6+(i%3)*2,0,7);ctx.fill();ctx.restore();}\nconst u2=w('uzun'),s=w('sıcaklıkta');const q=eo(pr(u,u2,u2+.5));ctx.save();ctx.globalAlpha=q;ink(ln([780,230],[940,230],6),{w:5,c:K.s,seed:41,pp:q});ink(ln([780,230],[780,520],6),{w:5,c:K.s,seed:42,pp:q});ctx.restore();\nconst fl=[];for(let i=0;i<=20;i++)fl.push([780+i*8,350+Math.sin(i*.7+T*2)*3]);ink(fl,{w:6,c:'#3a79a6',seed:43,pp:eo(pr(u,u2+.3,s+.6))});etk('içerisi',860,570,q,{size:40});\n"
+    },
+    {
+      "narration": "Doğru cevap: sıvılaştırdığı gazlar. Dewar bu şişeyi onları soğuk saklamak için yaptı.",
+      "ifade": "gururlu",
+      "cizim": "const SISE=(x,y,s,a=1,sv)=>{ctx.save();ctx.globalAlpha*=a;const dis=[[x-70*s,y],[x+70*s,y],[x+90*s,y+60*s],[x+90*s,y+300*s],[x+60*s,y+340*s],[x-60*s,y+340*s],[x-90*s,y+300*s],[x-90*s,y+60*s]];golge(()=>dolgu(dis,['#dfeaf2','#a9bccb'],{c:K.m,w:4}),{x:6,y:10,blur:14});const ic=[[x-50*s,y+20*s],[x+50*s,y+20*s],[x+66*s,y+70*s],[x+66*s,y+290*s],[x+44*s,y+318*s],[x-44*s,y+318*s],[x-66*s,y+290*s],[x-66*s,y+70*s]];dolgu(ic,['#f4f8fb',sv||'#cfdce6'],{c:K.m,w:3});ctx.restore();};\nzemin('atolye');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,380);\nconst dg=w('Doğru'),da=eo(pr(u,dg,dg+.4));SISE(500,170,1.15,1,'#bfe3f2');tabanGolge(500,560,140,28,.3);\nconst g=w('gazlar'),ga=eo(pr(u,g-.1,g+.6));ctx.save();ctx.globalAlpha=ga;ctx.fillStyle='rgba(143,208,234,.85)';ctx.fillRect(440,330,120,190);ctx.restore();\nfor(let i=0;i<14;i++){const ph=(T*.5+i*.11)%1;ctx.save();ctx.globalAlpha=ga*(1-ph);ctx.fillStyle='#d8f1fb';ctx.beginPath();ctx.arc(445+(i*53)%110+Math.sin(T*4+i)*5,520-ph*200,5+(i%4)*2,0,7);ctx.fill();ctx.restore();}\nctx.save();ctx.globalAlpha=da;ctx.translate(200,250);ctx.rotate(-.18);damga('DOĞRU',0,0,da,{c:'#2f7d4f',size:70});ctx.restore();\nctx.save();ctx.globalAlpha=da;ink([[760,300],[800,350],[880,240]],{w:12,c:K.yesil,seed:9,pp:eo(pr(u,dg,dg+.6))});ctx.restore();\netk('sıvı gazlar',780,430,ga,{size:48});\nconst so=w('soğuk'),sa=eo(pr(u,so,so+.6));ctx.save();ctx.globalAlpha=sa;for(let i=0;i<6;i++){const a=i*Math.PI/3;ink(ln([780,520],[780+Math.cos(a)*50,520+Math.sin(a)*50],4),{w:5,c:K.mavi,seed:60+i});}ctx.restore();\nparcacik('kar',{adet:30,a:.5*sa});\n"
+    },
+    {
+      "narration": "Birkaç yıl sonra Almanya'da bir şirket onu termos adıyla satmaya başladı.",
+      "ifade": "merakli",
+      "cizim": "const SISE=(x,y,s,a=1,sv)=>{ctx.save();ctx.globalAlpha*=a;const dis=[[x-70*s,y],[x+70*s,y],[x+90*s,y+60*s],[x+90*s,y+300*s],[x+60*s,y+340*s],[x-60*s,y+340*s],[x-90*s,y+300*s],[x-90*s,y+60*s]];golge(()=>dolgu(dis,['#dfeaf2','#a9bccb'],{c:K.m,w:4}),{x:6,y:10,blur:14});const ic=[[x-50*s,y+20*s],[x+50*s,y+20*s],[x+66*s,y+70*s],[x+66*s,y+290*s],[x+44*s,y+318*s],[x-44*s,y+318*s],[x-66*s,y+290*s],[x-66*s,y+70*s]];dolgu(ic,['#f4f8fb',sv||'#cfdce6'],{c:K.m,w:3});ctx.restore();};\nzemin('atolye');kamera(1+.04*eo(pr(u,0,6)));isik(500,60,420);\nconst al=w('Almanya\\'da'),aa=eo(pr(u,al,al+.5));bayrak('de',70,60,aa*1.0);etk('Almanya',250,150,aa,{size:44,al:'left'});\ndolgu([[60,440],[940,440],[940,480],[60,480]],['#a67c44','#6e4c22'],{c:K.m,w:4});dolgu([[60,640],[940,640],[940,680],[60,680]],['#a67c44','#6e4c22'],{c:K.m,w:4});\nconst cols=[['#B5432F','#7d2a1b'],['#3a79a6','#244e70'],['#e0b13e','#9a7418']];const sat=w('satmaya');\nfor(let i=0;i<3;i++){const e=eo(pr(u,.2+i*.3,.9+i*.3)),xx=240+i*260;ctx.save();ctx.globalAlpha=e;golge(()=>dolgu([[xx-55,260],[xx+55,260],[xx+62,430],[xx-62,430]],['#e6ebef','#9aa3ad'],{c:K.m,w:4}),{x:5,y:8,blur:10});dolgu([[xx-55,225],[xx+55,225],[xx+55,265],[xx-55,265]],cols[i],{c:K.m,w:3});ctx.restore();\nconst f=eo(pr(u,sat+i*.15,sat+.5+i*.15));kart(xx-50,500+(1-f)*30,100,64,{a:f});txt('TL?',xx,548,34,{c:'#fff',a:f});}\nconst t=w('termos'),ta=eo(pr(u,t-.1,t+.4));ctx.save();ctx.translate(600,170);ctx.rotate(-.12);damga('TERMOS',0,0,ta,{c:'#B5432F',size:80});ctx.restore();\nparilti([[185,265],[185,425]],{w:5});parilti([[445,265],[445,425]],{w:5});\n"
+    },
+    {
+      "narration": "Tamamı ilgili videoda. Yeni hikâyeleri kaçırmamak için abone olup takip edin.",
+      "ifade": "gulumsuyor",
+      "cizim": "const SISE=(x,y,s,a=1,sv)=>{ctx.save();ctx.globalAlpha*=a;const dis=[[x-70*s,y],[x+70*s,y],[x+90*s,y+60*s],[x+90*s,y+300*s],[x+60*s,y+340*s],[x-60*s,y+340*s],[x-90*s,y+300*s],[x-90*s,y+60*s]];golge(()=>dolgu(dis,['#dfeaf2','#a9bccb'],{c:K.m,w:4}),{x:6,y:10,blur:14});const ic=[[x-50*s,y+20*s],[x+50*s,y+20*s],[x+66*s,y+70*s],[x+66*s,y+290*s],[x+44*s,y+318*s],[x-44*s,y+318*s],[x-66*s,y+290*s],[x-66*s,y+70*s]];dolgu(ic,['#f4f8fb',sv||'#cfdce6'],{c:K.m,w:3});ctx.restore();};\nzemin('masa');kamera(1+.04*eo(pr(u,0,4)));isik(500,60,420);\ntabanGolge(300,560,110,22,.3);SISE(300,230,.95,1,'#cfdce6');\nconst c=eo(pr(u,.1,.6));ctx.save();ctx.globalAlpha=c;golge(()=>dolgu([[560,400],[700,400],[688,520],[662,560],[598,560],[572,520]],['#fff3e0','#d9a05b'],{c:K.m,w:4}),{x:6,y:9,blur:12});dolgu([[568,412],[692,412],[684,450],[576,450]],['#B5432F','#8c2f20'],{w:2});ink(ell(700,460,34,28,14,-1.5,1.5),{w:5,seed:3});tabanGolge(630,568,70);ctx.restore();\nfor(let i=0;i<3;i++){const ph=(T*.5+i*.33)%1;ctx.save();ctx.globalAlpha=c*(1-ph)*.8;ink([[610+i*30,390-ph*70],[600+i*30,370-ph*70],[620+i*30,350-ph*70]],{w:3,c:K.s,amp:.4,seed:i});ctx.restore();}\nparilti([[245,300],[245,520]],{w:6});\nconst v=w('videoda'),va=eo(pr(u,v-.3,v+.4)),by=Math.sin(T*5)*6;kart(600,90+by,300,150,{a:va,fill:'rgba(20,14,8,.9)'});\nctx.save();ctx.globalAlpha=va;ctx.fillStyle=K.ak;ctx.beginPath();ctx.moveTo(720,125+by);ctx.lineTo(720,205+by);ctx.lineTo(790,165+by);ctx.closePath();ctx.fill();ctx.restore();\netk('ilgili video',750,285,va,{size:40});\nconst ab=w('abone'),aa=eo(pr(u,ab,ab+.5));ok([700,300],[700,350],{c:K.ak,w:6,seed:12,pp:aa});\n"
+    }
+  ]
+}

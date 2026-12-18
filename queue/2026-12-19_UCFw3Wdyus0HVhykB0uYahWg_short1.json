@@ -1,0 +1,263 @@
+{
+  "id": "2026-12-19_UCFw3Wdyus0HVhykB0uYahWg_short1",
+  "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+  "type": "short",
+  "publishAt": "2026-12-19T09:00:00.000Z",
+  "format": "dizi",
+  "dizi": "zincirli",
+  "dikey": true,
+  "acilis": false,
+  "hiz": 1.2,
+  "kurgu": true,
+  "bolum": {
+    "no": 12,
+    "ad": "Öfkeyi dizginle",
+    "mini": true
+  },
+  "ilgiliVideo": "2026-11-07_UCFw3Wdyus0HVhykB0uYahWg_long1",
+  "muzik": "gerilim",
+  "muzikSeviye": 0.1,
+  "tanitim": [
+    "Kralın sağ kolu",
+    "Toros'un uyarısı"
+  ],
+  "title": "Arın Sungur'a Neden Saldırmadı?",
+  "description": "Zincirli dizisinde Arın, Sungur'u kralın yanında görünce kılıcına uzanmadı. Sence onu ne durdurdu? Cevap videoda. (Kurgu animasyon dizi)\nSen olsan öfkeni tutar mıydın? Yorumlara yaz.",
+  "tags": [
+    "zincirli",
+    "çöp adam",
+    "animasyon",
+    "dizi",
+    "arın",
+    "toros"
+  ],
+  "topic": "Zincirli kesiti: Arın'ın Sungur'u kralın yanında görünce Toros'un uyarısıyla öfkesini dizginlemesi",
+  "deney": {
+    "id": "yayin-saati",
+    "kol": "A"
+  },
+  "oynatmaListesi": "Zincirli · 1. Sezon",
+  "kapanis": {
+    "baslik": "NE OLDU?",
+    "sonraki": "Devamı için abone ol ve beğen",
+    "soru": "Sen olsan öfkeni tutar mıydın?",
+    "a": "Tutardım",
+    "b": "Tutamazdım"
+  },
+  "soru": {
+    "metin": "Arın Sungur'a neden saldırmadı?",
+    "a": "Toros durdurdu",
+    "b": "Kılıcı yoktu",
+    "dogru": "a"
+  },
+  "ceviriler": {
+    "en": {
+      "title": "Why Didn't Arın Attack Sungur?",
+      "description": "In the series Zincirli, Arın sees Sungur beside the king and does not reach for his sword. What stopped him? Find out in the video. (Fictional animated series)\nWould you hold back your anger? Tell us in the comments."
+    }
+  },
+  "paket": {
+    "merak": "Sungur'u kralın yanında gören Arın neden saldırmadı?",
+    "cevap": "Toros öfkesini dizginlemesini söyledi",
+    "cevapSahne": 4,
+    "kapakAni": "1. sahne: dev ÖFKE yazısı, Arın'ın sıkılı yumruğu ve Sungur'un siluetinin yanında kral"
+  },
+  "kontrol": {
+    "O1": "evet: bkz. senaryo",
+    "O2": "evet: bkz. senaryo",
+    "O3": "evet: kurgu dizi, kurgu gerçek olay gibi sunulmuyor",
+    "O4": "evet: bkz. senaryo",
+    "O5": "evet: bkz. senaryo",
+    "O6": "evet: bkz. senaryo",
+    "O7": "evet: bkz. senaryo",
+    "O8": "evet: bkz. senaryo",
+    "O9": "evet: bkz. senaryo",
+    "O10": "evet: bkz. senaryo",
+    "O11": "evet: bkz. senaryo",
+    "O12": "evet: 6 etiket",
+    "S1": "evet: bkz. senaryo",
+    "S2": "evet: bkz. senaryo",
+    "S3": "evet: bkz. senaryo",
+    "S4": "evet: ilgiliVideo alanında Bölüm 2 videosu",
+    "S5": "evet: bkz. senaryo",
+    "S6": "evet: başlık 31 karakter",
+    "Y1": "evet: bkz. senaryo",
+    "Y2": "evet: bkz. senaryo",
+    "Y3": "evet: bkz. senaryo",
+    "Y4": "evet: bkz. senaryo"
+  },
+  "scenes": [
+    {
+      "mekan": "avlu",
+      "sure": 8,
+      "efektler": [
+        "titreyen-isik"
+      ],
+      "aciklama": "0-3 sn: Arın sıkılı yumruğuyla öne bakar. 3-8 sn: dev yazı ekranda kalır, Sungur'un siluetiyle yanındaki kral uzakta durur.",
+      "buyukYazi": {
+        "ust": "ÖFKE",
+        "alt": "Sungur kralın yanında"
+      },
+      "satirlar": [
+        {
+          "kim": "anlatici",
+          "metin": "Düşmanım kralın sağ koluydu. Sence neden saldırmadım? Toros mu durdurdu, kılıcım mı yoktu? Cevap sonda."
+        }
+      ],
+      "kadraj": [
+        {
+          "id": "arin",
+          "x": 0.3,
+          "yon": 1,
+          "poz": "kilic-hazir",
+          "ifade": "kizgin",
+          "esya": "kilic"
+        },
+        {
+          "id": "sungur",
+          "x": 0.7,
+          "yon": -1,
+          "poz": "dur",
+          "ifade": "supheli",
+          "esya": null
+        },
+        {
+          "id": "kral",
+          "x": 0.86,
+          "yon": -1,
+          "poz": "dur",
+          "ifade": "notr",
+          "esya": null
+        }
+      ]
+    },
+    {
+      "mekan": "zindan",
+      "sure": 6,
+      "efektler": [
+        "titreyen-isik"
+      ],
+      "aciklama": "0-2 sn: Arın duvara yaslanır. 2-4 sn: sıkılı yumruğunu duvara bastırır. 4-6 sn: omuzları titrer.",
+      "satirlar": [
+        {
+          "kim": "anlatici",
+          "metin": "O gece zindanda yumruğum titriyordu. Kanım kaynıyordu."
+        }
+      ],
+      "kadraj": [
+        {
+          "id": "arin",
+          "x": 0.5,
+          "yon": 1,
+          "poz": "korku",
+          "ifade": "kizgin",
+          "esya": null
+        }
+      ],
+      "yakinPlan": [
+        {
+          "id": "arin",
+          "hedef": "yuz",
+          "satir": 0,
+          "sn": 1.5,
+          "sure": 2.5,
+          "zoom": 3.0
+        }
+      ]
+    },
+    {
+      "mekan": "zindan",
+      "sure": 8,
+      "efektler": [
+        "titreyen-isik"
+      ],
+      "aciklama": "0-2 sn: Toros yavaşça Arın'a döner. 2-5 sn: eliyle Arın'ın omzunu tutar. 5-8 sn: Arın başını eğer.",
+      "satirlar": [
+        {
+          "kim": "toros",
+          "metin": "Öfken kılıcından hızlı olursa, kılıcın hep geç kalır. Dizginle onu, evlat."
+        },
+        {
+          "kim": "arin",
+          "metin": "Ama o orada, karşımdaydı…",
+          "ifade": "uzgun",
+          "once": 0.4
+        }
+      ],
+      "kadraj": [
+        {
+          "id": "arin",
+          "x": 0.36,
+          "yon": 1,
+          "poz": "dur",
+          "ifade": "kizgin",
+          "esya": "kilic"
+        },
+        {
+          "id": "toros",
+          "x": 0.64,
+          "yon": -1,
+          "poz": "dur",
+          "ifade": "dusunceli",
+          "esya": null
+        }
+      ]
+    },
+    {
+      "mekan": "zindan",
+      "sure": 8,
+      "efektler": [
+        "titreyen-isik"
+      ],
+      "aciklama": "0-3 sn: Arın derin nefes alır. 3-6 sn: yumruğunu yavaşça açar. 6-8 sn: Toros hafifçe başını sallar.",
+      "satirlar": [
+        {
+          "kim": "anlatici",
+          "metin": "Doğru cevap: Toros durdurdu. Öfkemi dizginledim; sabrın da bir kılıç olduğunu o gece öğrendim."
+        }
+      ],
+      "kadraj": [
+        {
+          "id": "arin",
+          "x": 0.36,
+          "yon": 1,
+          "poz": "dusun",
+          "ifade": "dusunceli",
+          "esya": "kilic"
+        },
+        {
+          "id": "toros",
+          "x": 0.64,
+          "yon": -1,
+          "poz": "dur",
+          "ifade": "notr",
+          "esya": null
+        }
+      ]
+    },
+    {
+      "mekan": "zindan",
+      "sure": 8,
+      "efektler": [
+        "titreyen-isik"
+      ],
+      "aciklama": "0-3 sn: Arın tek başına pencereye bakar. 3-8 sn: yüzü yumuşar, sonra sertleşir.",
+      "satirlar": [
+        {
+          "kim": "anlatici",
+          "metin": "Sen olsan o öfkeyi tutar mıydın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+        }
+      ],
+      "kadraj": [
+        {
+          "id": "arin",
+          "x": 0.5,
+          "yon": 1,
+          "poz": "dusun",
+          "ifade": "dusunceli",
+          "esya": null
+        }
+      ]
+    }
+  ]
+}
