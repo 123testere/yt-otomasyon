@@ -1,17 +1,5 @@
 [
   {
-    "id": "2026-12-18_UCJUP2lYvMuhcif8FavIXuYA_long1",
-    "channelId": "UCJUP2lYvMuhcif8FavIXuYA",
-    "type": "long",
-    "publishAt": "2026-12-18T15:00:00.000Z",
-    "targetWords": 1380,
-    "dil": "tr",
-    "masterV4": true,
-    "ceviriDilleri": [
-      "en"
-    ]
-  },
-  {
     "id": "2026-12-19_UCJUP2lYvMuhcif8FavIXuYA_short1",
     "channelId": "UCJUP2lYvMuhcif8FavIXuYA",
     "type": "short",
@@ -23,9 +11,8 @@
       "en"
     ],
     "deney": {
-      "id": "baslik-kalip",
-      "kol": "A",
-      "talimat": "Başlık bir soru olsun ve soru işaretiyle bitsin; rakam kullanma."
+      "id": "sure-kisa",
+      "kol": "A"
     }
   }
 ]
