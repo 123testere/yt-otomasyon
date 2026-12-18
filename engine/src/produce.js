@@ -21,6 +21,7 @@ import { kapaklariYayinla, studioGorevleri } from './lib/studio.js';
 import { sesSeviyesi } from './pipeline/ses-seviye.js';
 import { masalIkizi } from './lib/masal-kapi.js';
 import { uzunKapak } from './pipeline/cover.js';
+import { kapakUret, KapakHatasi } from './kapak/uret.js';
 
 const MAX_ATTEMPTS = 3;
 const KESIT_ONCE_MS = 10 * 60_000; // kesit en erken yayın saatinden 10 dk önce üretilir
@@ -130,7 +131,12 @@ async function main() {
     }, { merge: true });
 
     try {
+      // Kapak önce (2026-12-18): uzun videoda kapak kurallara uymazsa ya da çizilemezse video üretilmez.
+      const kapakGerek = job.type === 'long' && !['masal', 'kesit', 'duell', 'cizim25d', 'hazir'].includes(job.format);
+      const onKapak = kapakGerek ? await kapakUret({ job, settings, dir: path.join(workDir, `${job.id}-onkapak`) }) : null;
+      if (onKapak) console.log('  kapak hazır (kurallar geçti)');
       const built = await buildVideo(job, settings, { workDir, cacheDir });
+      if (onKapak) built.thumbnailPath = onKapak;
       // Shorts'a da dev kanca yazılı küçük resim (yüklenemezse video yine yayınlanır).
       if (job.type === 'short' && !built.thumbnailPath && job.format !== 'dizi' && job.format !== 'masal') {
         try {
@@ -261,6 +267,11 @@ async function main() {
         await ref.update({ status: 'waiting-quota', attempts: prev.attempts ?? 0, error: e.message, updatedAt: new Date() });
         await notify({ level: 'warn', title: 'YouTube kotası doldu', body: 'Kalan videolar yarın otomatik yüklenecek.' });
         break;
+      }
+      if (e instanceof KapakHatasi) {
+        await ref.update({ status: 'invalid', error: e.message.slice(0, 2000), updatedAt: new Date() });
+        move(file, FAILED_DIR);
+        continue;
       }
       if (e instanceof AuthError) {
         await firestore.doc(`channels/${job.channelId}`).update({ needsReconnect: true });

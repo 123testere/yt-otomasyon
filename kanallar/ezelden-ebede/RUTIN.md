@@ -56,6 +56,7 @@ Her ayeti **kuran.diyanet.gov.tr** üzerinden doğrula (WebFetch); erişemezsen 
 }
 ```
 - `{{BOLUMLER}}` yerine zaman damgalı bölüm listesini Actions yazar (Short'ta silinir).
+- **Kapak kuralları (2026-12-18, kullanıcı onaylı; `engine/src/kapak/kurallar.js`):** `thumbnailText` ve `kapaklar[].satirlar[0]` **soru** olur, "?" ile biter, cevabı vermez ("BATAN İLAH OLUR MU?" gibi). `kapak: {"konu": "kapakta görünen somut an (mağara ağzında uyuyan gençler)", "kanit": "309 YIL", "arka": "mağara-gece"}` zorunlu; `kanit` ≤16 karakter rakam/çelişki, kapakta kırmızı rozet olur; `arka` son 3 kapaktan farklı. Kapak karesinde **altyazı görünmemeli**: `sn`'yi iki satırın arasındaki boşluğa koy. Kurala uymayan iş doğrulayıcıdan geçmez.
 - `kapaklar[].sn`: videoda **gerçekten dolu, sağ yarısı sade** bir an (kestirmeyle: ilgili satırın sonuna yakın). Yalnız uzun video; 3 tane (A, B, C).
 - `kontrol` alanlarını `routine/MASTER-v4.md` bölüm 6 listesine göre dürüstçe doldur.
 

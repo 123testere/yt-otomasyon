@@ -20,6 +20,7 @@ import { kesitYorumHatalari, v4Hatalari, v4Kanal } from './lib/master-v4.js';
 import { masalHatalari } from './lib/masal-kapi.js';
 import { etkilesimHatalari } from './lib/etkilesim.js';
 import { format25dHatalari } from './lib/format-25d.js';
+import { kapakHatalari } from './kapak/kurallar.js';
 
 const WORD_TOLERANCE = 0.3;
 
@@ -546,6 +547,7 @@ export function validateJob(job, { fileId, needed, takenTitles, haberKontrol = f
   if (job.type === 'long') {
     req(typeof job.thumbnailText === 'string' && job.thumbnailText.trim() && job.thumbnailText.length <= 40,
       'thumbnailText 1-40 karakter olmalı');
+    errors.push(...kapakHatalari(job));
     if (job.format !== 'cizim' && job.format !== 'dizi') req(typeof job.thumbnailPrompt === 'string' && job.thumbnailPrompt.trim(), 'thumbnailPrompt eksik');
   }
 

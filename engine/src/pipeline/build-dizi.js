@@ -248,14 +248,16 @@ export async function diziKapak({ job, dir, text }) {
   if (yatay && !job.kapak?.dogal) {
     const yerler = [[0.72], [0.6, 0.86], [0.56, 0.74, 0.92], [0.55, 0.68, 0.81, 0.94]][Math.min(3, Math.max(0, sahne.kadraj.length - 1))];
     sahne.kadraj = sahne.kadraj.slice(0, 4).map((k, i) => ({
-      ...k, x: job.kapak?.kadraj ? k.x : yerler[i], hareket: undefined, olcek: job.kapak?.kadraj ? k.olcek ?? 1.5 : (k.olcek ?? 1) * (sahne.kadraj.length > 2 ? 1.3 : 1.5),
+      // Kapak analizi (2026-12-18): karakter küçük kalıyordu; daha büyük ve kapak.ifade ile duygulu
+      ...k, ...(job.kapak?.ifade && i === 0 ? { ifade: job.kapak.ifade } : {}),
+      x: job.kapak?.kadraj ? k.x : yerler[i], hareket: undefined, olcek: job.kapak?.kadraj ? k.olcek ?? 1.9 : (k.olcek ?? 1) * (sahne.kadraj.length > 2 ? 1.6 : 1.9),
       adimlar: (k.adimlar ?? []).map(({ x, ...a }) => a),
     }));
   }
   const png = await remotionStill(yatay ? 'DiziKareYatay' : 'DiziKare', {
     ...(yatay ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 }),
     scenes: [sahne], words: [], stil: dizi.stil ?? 'yuz', karakterler: dizi.karakterler, ozelMekanlar: ozelMekanlar(job), dizi: { ad: '' }, bolum: {},
-    kapanis: null, acilis: false, t: Number(job.kapak?.sn ?? 1.5), dur: 30, kapakYazi: kapakSatirlari(text), kapakVurgu: true,
+    kapanis: null, acilis: false, t: Number(job.kapak?.sn ?? 1.5), dur: 30, kapakYazi: kapakSatirlari(text), kapakVurgu: true, kapakRozet: job.kapak?.kanit ?? null,
   }, path.join(dir, 'kapak.png'), `${job.id}-kapak`);
   const jpg = path.join(dir, 'kapak.jpg');
   await kapakJpeg(png, jpg, { v4: v4Kanal(job.channelId), olcek: 'scale=1280:-2' });

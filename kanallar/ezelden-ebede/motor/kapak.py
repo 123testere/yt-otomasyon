@@ -31,6 +31,12 @@ def yap(src, out, satirlar):
             f = ImageFont.truetype(F, boy)
         d.text((170, y), s, font=f, fill=r, stroke_width=14, stroke_fill=kenar)
         y += int(boy * 1.12)
+    kanit = (job.get('kapak') or {}).get('kanit')
+    if kanit:  # Kapak analizi 2026-12-18: rakam/çelişki rozeti (sağ üst, kırmızı)
+        f = ImageFont.truetype(F, 170); t = str(kanit).upper()
+        w = d.textlength(t, font=f); x0 = 3840 - 170 - w - 90
+        d.rounded_rectangle((x0, 130, 3840 - 170, 130 + 260), radius=40, fill=(205, 38, 46))
+        d.text((x0 + 45, 160), t, font=f, fill=(255, 255, 255))
     im.save(out, quality=92)
 
 

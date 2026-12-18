@@ -776,6 +776,18 @@ export function DiziKare(props) {
         ctx.fillStyle = i === satirlar.length - 1 ? '#F2B45A' : '#FFFFFF'; ctx.fillText(s, W * 0.04, y0 + i * boy * 1.02); ctx.restore();
       });
     }
+    // Kapak kanıt rozeti (2026-12-18): rakam/çelişki, sağ üstte kırmızı zemin
+    if (props.kapakRozet) {
+      const t = String(props.kapakRozet).toLocaleUpperCase('tr');
+      const fs2 = H * 0.085;
+      ctx.save(); ctx.font = `900 ${fs2}px ${serif}`;
+      const tw = ctx.measureText(t).width, px = fs2 * 0.45, bw = tw + px * 2, bh = fs2 * 1.45;
+      const bx = W - W * 0.04 - bw, by = H * 0.06;
+      ctx.fillStyle = '#D7262E'; ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = fs2 * 0.4;
+      ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, fs2 * 0.25); ctx.fill();
+      ctx.shadowBlur = 0; ctx.fillStyle = '#FFFFFF'; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+      ctx.fillText(t, bx + px, by + bh / 2 + fs2 * 0.05); ctx.restore();
+    }
   }, [ready, props, fns, plakalar]);
   return <canvas ref={ref} width={W} height={H} />;
 }
