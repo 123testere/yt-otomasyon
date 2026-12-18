@@ -680,15 +680,6 @@
     ],
     "oylamalar": [
       {
-        "kaynak": "2026-12-14_UCFw3Wdyus0HVhykB0uYahWg_short1",
-        "baslik": "Bağışladığı Dev Ona 1 Söz Verdi",
-        "a": "Güvenirdim",
-        "b": "Güvenmezdim",
-        "oyA": 0,
-        "oyB": 0,
-        "yayin": "2026-12-14T09:00:00.000Z"
-      },
-      {
         "kaynak": "2026-12-15_UCFw3Wdyus0HVhykB0uYahWg_short1",
         "baslik": "Şampiyon Neden Sadece Hazırım Dedi?",
         "a": "Düşerdim",
@@ -898,10 +889,10 @@
   {
     "id": "UCJUP2lYvMuhcif8FavIXuYA",
     "title": "Kaan AI Lab",
-    "enabled": false,
+    "enabled": true,
     "settings": {
-      "enabled": false,
-      "contentFormat": "dizi",
+      "enabled": true,
+      "contentFormat": "belgesel",
       "niche": "teknoloji",
       "customNiche": "",
       "language": "tr",
@@ -925,11 +916,11 @@
       "subtitleColor": "sari",
       "long": {
         "days": [
-          1,
+          2,
           5
         ],
         "time": "18:00",
-        "minutes": 5
+        "minutes": 12
       },
       "shorts": {
         "times": [
@@ -938,14 +929,14 @@
         "seconds": 45,
         "source": "bagimsiz",
         "days": [
-          2,
+          3,
           6
         ]
       },
       "privacy": "public",
       "aiDisclosure": true,
-      "hashtags": "#yapayzeka #yapayzekahaberleri #ai",
-      "extraInstructions": "Günlük yapay zekâ haberleri. Haberi config/haberler-yapay-zeka.json listesinden seç (kaynak ve kaynakLink zorunlu), diziler/yz-gundem.json kurallarına uy. Güçlü kancayla başla, haberi 2-3 cümlede anlat, sonra 'bu gelecekte ne değiştirebilir?' merakını tahmin olarak söyle.",
+      "hashtags": "#yapayzeka #claude #youtubeotomasyon",
+      "extraInstructions": "kanallar/kaan-ai-lab/PLAN.md yönü geçerli: Claude ile kurduğumuz gerçek video sisteminin deneyleri, gerçek rakamlarla (denetim/*.json, config/performans.json, git kayıtları). Uydurma rakam ve \"kolay para\" vaadi yok. Uzun: 10-12 dk, ilk 15 sn sonuç + tek soru, her 60-90 sn açık döngü, her bölümde bir gerçek hata hikâyesi, rakamlar ekranda büyük, sonda izleyiciye bir sonraki deneyi seçtir. Konular PLAN.md bölüm listesinden sırayla (1. bölüm ve \"Kanallarım Neden İzlenmiyor? Denetçi Kurdum\" yayınlandı, tekrar etme). Shorts: son uzun videonun en çarpıcı rakamı, 30-45 sn, ilgiliVideo = o uzun video. Oynatma listesi: Claude ile Gerçek Deneyler.",
       "optimizasyon": {
         "deneyler": true,
         "kapakDegistir": true,
@@ -955,22 +946,22 @@
         "oynatmaListesi": true,
         "yorumCevap": false
       },
-      "diziShorts": "bagimsiz",
-      "haberAkisi": "yapay-zeka",
-      "dizi": "yz-gundem",
+      "diziShorts": null,
+      "haberAkisi": null,
+      "dizi": null,
       "masterV4": true,
       "masterV4Not": "Master Prompt v4 (2026-11-23) geçerli: routine/MASTER-v4.md. Her senaryoda kaynaklar, kontrol listesi; uzunda 3 başlık (≤50) + 3 kapak yazısı + oynatmaListesi; Shorts başlığı ≤40 ve ilgiliVideo.",
       "durdurmaNotu": "2026-11-26 kullanıcı: haber Shorts durduruldu; yeni format (gerçek verili 10-15 dk öğretici) hazırlanıyor"
     },
     "brief": {
-      "format": "dizi",
+      "format": "belgesel",
       "konu": "Teknoloji ve Yapay Zekâ",
       "dil": "Türkçe",
       "ton": "Enerjik, merak uyandıran, hızlı tempolu.",
       "karakter": null,
       "gorselStil": "Hareketli grafik + konu fotoğrafları",
       "cocukIcerigi": false,
-      "ekTalimat": "Günlük yapay zekâ haberleri. Haberi config/haberler-yapay-zeka.json listesinden seç (kaynak ve kaynakLink zorunlu), diziler/yz-gundem.json kurallarına uy. Güçlü kancayla başla, haberi 2-3 cümlede anlat, sonra 'bu gelecekte ne değiştirebilir?' merakını tahmin olarak söyle.",
+      "ekTalimat": "kanallar/kaan-ai-lab/PLAN.md yönü geçerli: Claude ile kurduğumuz gerçek video sisteminin deneyleri, gerçek rakamlarla (denetim/*.json, config/performans.json, git kayıtları). Uydurma rakam ve \"kolay para\" vaadi yok. Uzun: 10-12 dk, ilk 15 sn sonuç + tek soru, her 60-90 sn açık döngü, her bölümde bir gerçek hata hikâyesi, rakamlar ekranda büyük, sonda izleyiciye bir sonraki deneyi seçtir. Konular PLAN.md bölüm listesinden sırayla (1. bölüm ve \"Kanallarım Neden İzlenmiyor? Denetçi Kurdum\" yayınlandı, tekrar etme). Shorts: son uzun videonun en çarpıcı rakamı, 30-45 sn, ilgiliVideo = o uzun video. Oynatma listesi: Claude ile Gerçek Deneyler.",
       "videoSayisi": 171,
       "dersler": [
         "Kancayı soruyla aç: ilk cümlede izleyiciye doğrudan soru sormak bu kanalda daha çok izleyici tutuyor."
