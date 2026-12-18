@@ -410,6 +410,8 @@ const kelimeSay = (t) => String(t ?? '').trim().split(/\s+/).filter(Boolean).len
 // Derleme (sahnesiz) ve duell (kendi kontrolü var) hariç.
 // İzleyiciyi ilk saniyede kaçıran açılışlar (selam, tanıtım, "biliyor muydunuz", "bugün … anlatacağım")
 const YASAK_ACILIS = /^(merhaba|selam|hoş ?geldin|iyi akşamlar|bugün (size|sizlere|sana|bu videoda)|bu videoda|biliyor muydunuz|biliyor musunuz|did you know|hello|hi everyone|hallo|today we)/i;
+// Açılış analizi (2026-12-18, kullanıcı onaylı): izleyiciye hitap eden reklam açılışları %16-26 kalmada kaldı.
+const HITAP_ACILIS = /(\b(arıyorsun|istiyorsun|ister misin|ister miydin|arıyorsan|istiyorsan|bulamıyorsan)\b|vaktin yok mu)/i;
 const YASAK_CUMLE = /bugün[^.!?]{0,60}(anlatacağım|anlatıyorum|anlatacağız|konuşacağız|bakacağız)/i;
 
 export function cagriHatalari(job, slot) {
@@ -422,6 +424,7 @@ export function cagriHatalari(job, slot) {
   const ilkCumle = metinler[0].trim().split(/(?<=[.!?…])\s+/)[0];
   if (kelimeSay(ilkCumle) > 8) errors.push(`ilk 1 saniye: ilk cümle ${kelimeSay(ilkCumle)} kelime; en fazla 8 kelime, şaşırtıcı iddia ya da rakamla başla ("1735'te dökülen çan hiç çalmadı.")`);
   if (/\b(yarın|bu akşam|tamamı|tomorrow|tonight|morgen|heute abend)\b/i.test(ilkCumle)) errors.push('ilk 1 saniye: ilk cümle "yarın / bu akşam / tamamı …" duyurusu olamaz; hikâyenin en şaşırtıcı anıyla başla');
+  if (HITAP_ACILIS.test(ilkCumle)) errors.push('ilk 1 saniye: "… mı arıyorsun? / istiyorsun? / ister miydin? / bulamıyorsan" gibi izleyiciye hitap eden açılış yasak (kalma %16-26). Tanıdık bir şey + ters köşe gerçekle başla ("Pepsi\'nin ilk adı Pepsi değildi."), sonra iki somut şıklı soru sor');
   const ilk3 = metinler.slice(0, 3).join(' ');
   if (YASAK_CUMLE.test(ilk3)) errors.push('girişte "bugün … anlatacağım" gibi tanıtım cümlesi olmaz: anlatmaya doğrudan başla');
   // Master v4: "her 3-6 sn görsel değişim" kanıtı olmayan kural; v4 kanallarında uygulanmaz
