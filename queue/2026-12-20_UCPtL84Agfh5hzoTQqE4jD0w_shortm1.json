@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-20_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-20T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #23",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-12-01_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Mattel: resim çerçevesi yapan garaj atölyesinden oyuncak devine",
+ "title": "Mattel'in İlk Ürünü Oyuncak Değildi",
+ "description": "Markaların Hikâyesi #23\nMattel, kaynaklara göre 1945'te Los Angeles'ta bir garajda Harold Matson ile Ruth ve Elliot Handler tarafından kuruldu ve önce resim çerçevesi üretti. Çerçeve artıklarından yapılan oyuncak evi mobilyaları anlatılana göre çerçevelerden daha çok sattı.\n\nKaynaklar: Wikipedia (Mattel, Elliot Handler)\n\n#mattel #markalarınhikayesi #oyuncak",
+ "tags": [
+  "mattel",
+  "mattel tarihi",
+  "elliot handler",
+  "markaların hikayesi",
+  "lamba altında",
+  "oyuncak markası"
+ ],
+ "baslikKart": [
+  "Mattel'in ilk ürünü",
+  "oyuncak değildi"
+ ],
+ "soru": {
+  "metin": "İlk ürün neydi?",
+  "a": "Resim çerçevesi",
+  "b": "Oyuncak bebek",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Çocukken en sevdiğiniz oyuncak neydi?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Mattel'in ilk ürünü neydi: çerçeve mi, bebek mi?",
+  "cevap": "Resim çerçevesi",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: ÇERÇEVE? ve BEBEK? yazıları"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mattel",
+   "not": "1945 Los Angeles kuruluşu, Matson ve Handler'lar, resim çerçevesiyle başlangıç, çerçeve artıklarından oyuncak evi mobilyası, ad kökeni (kaynaklar farklı anlatıyor, bu yüzden 'kaynaklara göre')"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Elliot_Handler",
+   "not": "Elliot Handler'ın çerçeve artığı ahşaptan oyuncak evi mobilyası yapması"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Mattel's First Product Wasn't a Toy",
+   "description": "Story of Brands #23\nAccording to sources, Mattel was founded in 1945 in a Los Angeles garage by Harold Matson with Ruth and Elliot Handler, starting with picture frames. Dollhouse furniture made from frame scraps reportedly outsold the frames.\n\n#mattel #brandstory #toys"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "B"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; ad kökeni ve satış karşılaştırması 'kaynaklara göre' diye geçiyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Mattel'in ilk ürünü oyuncak değildi. Sence resim çerçevesi mi, oyuncak bebek mi? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const RAM=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);golge(()=>{dolgu([[-70*s,-55*s],[70*s,-55*s],[70*s,55*s],[-70*s,55*s]],['#C9A97A','#8A6A42'],{w:5});});ink(kutu(-70*s,-55*s,140*s,110*s),{close:true,w:4,seed:3});dolgu([[-50*s,-38*s],[50*s,-38*s],[50*s,38*s],[-50*s,38*s]],['#FBF6EA','#E6DBC4'],{w:3});ctx.restore();};\nzemin('atolye');kamera(1+.05*eo(pr(u,0,6)));isik(500,70,520,{a:.5});const q=w('Sence'),a1=w('çerçevesi'),a2=w('bebek');dolgu([[60,620],[940,620],[940,540],[60,540]],['#8a6a42','#4a3220'],{w:4});RAM(250,430,1.4,eo(pr(u,a1,a1+.5)),-.08);dolgu([[690,540],[700,360],[760,330],[820,360],[830,540]],['#F2C4B0','#C98A74'],{w:5});ink(ell(760,300,42,42,18),{close:true,fill:'#F2C4B0',w:4,seed:8});ctx.save();ctx.globalAlpha=eo(pr(u,a2,a2+.5));dolgu([[690,540],[700,360],[760,330],[820,360],[830,540]],['#F2C4B0','#C98A74'],{w:5});ctx.restore();damga('ÇERÇEVE?',250,220,eo(pr(u,a1,a1+.4)),{size:44});damga('BEBEK?',760,200,eo(pr(u,a2,a2+.4)),{size:44});txt('?',500,330,170,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});tabanGolge(500,560,400);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "1945'te Los Angeles'ta bir garajda üç ortak iş kurdu.",
+   "ifade": "anlatiyor",
+   "cizim": "zemin('gece');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,90,480,{a:.5});const y=w('1945'),g=w('garajda'),o=w('üç');dolgu([[0,700],[0,560],[1000,560],[1000,700]],['#6A5A3A','#3A3220'],{w:4});const k=eo(pr(u,g,g+.8));ctx.save();ctx.globalAlpha=k;dolgu([[220,560],[220,330],[780,330],[780,560]],['#B9A57E','#7A6A4A'],{w:5});dolgu([[190,330],[500,230],[810,330]],['#8A4A3A','#5A2A1E'],{w:5});dolgu([[320,560],[320,380],[680,380],[680,560]],['#3A2A1C','#1E140C'],{w:4});for(let i=0;i<6;i++)ln([320,400+i*28],[680,400+i*28],8)&&ink(ln([320,400+i*28],[680,400+i*28],8),{w:2,seed:40+i});ctx.restore();sayac(1945,500,140,90,y,y+1);for(let i=0;i<3;i++){const p=eo(pr(u,o+i*.2,o+.5+i*.2));ctx.save();ctx.globalAlpha=p;dolgu([[180+i*320,600],[190+i*320,540],[230+i*320,540],[240+i*320,600]],['#4A6A9A','#2A3A5A'],{w:3});ink(ell(210+i*320,515,22,22,14),{close:true,fill:'#F2C4B0',w:3,seed:50+i});ctx.restore();}etk('Los Angeles',500,660,eo(pr(u,w('Los'),w('Los')+.5)),{size:44});tabanGolge(500,565,300);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Adı, kaynaklara göre Matson'ın Matt'ı ile Elliot'ın El'inden geldi.",
+   "ifade": "anlatiyor",
+   "cizim": "zemin('belge');kamera(1+.04*eo(pr(u,0,6)));isik(500,70,500,{a:.5});const m=w('Matt'),e=w('El'),g=w('geldi');kart(150,200,300,150,{a:eo(pr(u,m,m+.4))});kart(550,200,300,150,{a:eo(pr(u,e,e+.4))});txt('MATT',300,300,70,{a:eo(pr(u,m,m+.4)),c:K.ak});txt('EL',700,300,70,{a:eo(pr(u,e,e+.4)),c:K.ak});etk('Matson',300,390,eo(pr(u,m,m+.5)),{size:40});etk('Elliot',700,390,eo(pr(u,e,e+.5)),{size:40});ok([300,420],[440,520],{pp:eo(pr(u,g-.6,g)),c:K.ak,w:5,seed:4});ok([700,420],[560,520],{pp:eo(pr(u,g-.6,g)),c:K.ak,w:5,seed:5});dolgu([[120,560],[120,520],[880,520],[880,560]],['#8A5A3A','#4A3220'],{w:4});for(let i=0;i<2;i++){ctx.save();ctx.globalAlpha=eo(pr(u,g-.4,g+.2));dolgu([[250+i*400,520],[250+i*400,470],[350+i*400,470],[350+i*400,520]],['#E6DBC4','#B8AA8A'],{w:4});ctx.restore();}golge(()=>dolgu([[430,520],[430,480],[570,480],[570,520]],['#F0BE4A','#C98A1E'],{w:4}));tabanGolge(500,565,380);txt('MATTEL',500,610,80,{a:eo(pr(u,g,g+.6)),c:K.bordo});parcacik('toz',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: resim çerçevesi. Artan ahşaptan oyuncak evi mobilyası yaptılar.",
+   "ifade": "gururlu",
+   "cizim": "const RAM=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);golge(()=>{dolgu([[-70*s,-55*s],[70*s,-55*s],[70*s,55*s],[-70*s,55*s]],['#C9A97A','#8A6A42'],{w:5});});ink(kutu(-70*s,-55*s,140*s,110*s),{close:true,w:4,seed:3});dolgu([[-50*s,-38*s],[50*s,-38*s],[50*s,38*s],[-50*s,38*s]],['#FBF6EA','#E6DBC4'],{w:3});ctx.restore();};\nzemin('atolye');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,70,520,{a:.5});const c=w('çerçevesi'),a=w('Artan'),m=w('mobilyası');dolgu([[60,620],[940,620],[940,540],[60,540]],['#8a6a42','#4a3220'],{w:4});RAM(220,430,1.1,eo(pr(u,c,c+.5)),-.06);const p=eo(pr(u,a,a+.8));for(let i=0;i<4;i++){ctx.save();ctx.globalAlpha=p;dolgu([[430+i*60,540],[430+i*60,515-i*4],[470+i*60,515-i*4],[470+i*60,540]],['#D9B07A','#9A6E3E'],{w:3});ctx.restore();}ctx.save();ctx.globalAlpha=eo(pr(u,m,m+.6));dolgu([[700,540],[700,470],[800,470],[800,540]],['#8A5A3A','#5A3A22'],{w:4});dolgu([[690,470],[690,440],[810,440],[810,470]],['#B5432F','#7A2A1E'],{w:4});dolgu([[720,440],[720,360],[780,360],[780,440]],['#C9A97A','#8A6A42'],{w:4});ctx.restore();ok([540,500],[680,500],{pp:eo(pr(u,m-.3,m+.2)),c:K.ak,w:5,seed:6});tabanGolge(500,560,420);parcacik('kivilcim',{adet:8,a:.4});"
+  },
+  {
+   "narration": "O mobilyalar, anlatılana göre, çerçevelerden daha çok sattı.",
+   "ifade": "gulumsuyor",
+   "cizim": "const RAM=(x,y,s,a,r)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r||0);golge(()=>{dolgu([[-70*s,-55*s],[70*s,-55*s],[70*s,55*s],[-70*s,55*s]],['#C9A97A','#8A6A42'],{w:5});});ink(kutu(-70*s,-55*s,140*s,110*s),{close:true,w:4,seed:3});dolgu([[-50*s,-38*s],[50*s,-38*s],[50*s,38*s],[-50*s,38*s]],['#FBF6EA','#E6DBC4'],{w:3});ctx.restore();};\nconst EV=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;dolgu([[x-50*s,y],[x-50*s,y-60*s],[x+50*s,y-60*s],[x+50*s,y]],['#E0B070','#A8743A'],{w:4});dolgu([[x-60*s,y-60*s],[x,y-110*s],[x+60*s,y-60*s]],['#B5432F','#7A2A1E'],{w:4});dolgu([[x-12*s,y],[x-12*s,y-32*s],[x+12*s,y-32*s],[x+12*s,y]],['#4A3220','#2A1A10'],{w:3});dolgu([[x+20*s,y-48*s],[x+20*s,y-30*s],[x+40*s,y-30*s],[x+40*s,y-48*s]],['#BFE3F0','#7FB3C8'],{w:3});ctx.restore();};\nzemin('sokak');kamera(1+.05*eo(pr(u,0,6)));isik(780,90,480,{a:.5});const s=w('mobilyalar'),d=w('çok'),c=w('çerçevelerden');dolgu([[0,700],[0,560],[1000,560],[1000,700]],['#B9A57E','#6A5A3A'],{w:4});for(let i=0;i<4;i++)RAM(120+i*50,520-i*10,.5,eo(pr(u,c,c+.4)),0);for(let i=0;i<6;i++)EV(430+(i%3)*150,500-Math.floor(i/3)*130+0,.8,eo(pr(u,s+i*.12,s+.5+i*.12)));const bw=eo(pr(u,d,d+.8));ink(kutu(100,590,300*(1-bw*.3),26),{close:true,fill:'#C9A97A',w:3,seed:11});ink(kutu(100,630,300+bw*500,26),{close:true,fill:'#B5432F',w:3,seed:12});etk('çerçeve',90,580,eo(pr(u,c,c+.4)),{size:36,al:'left'});etk('mobilya',90,672,bw,{size:36,al:'left'});tabanGolge(560,570,300);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Çocukken en sevdiğiniz oyuncak neydi? Yorumlara yazın. Tamamı ilgili videoda; abone olun, takip edin.",
+   "ifade": "merakli",
+   "cizim": "const EV=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;dolgu([[x-50*s,y],[x-50*s,y-60*s],[x+50*s,y-60*s],[x+50*s,y]],['#E0B070','#A8743A'],{w:4});dolgu([[x-60*s,y-60*s],[x,y-110*s],[x+60*s,y-60*s]],['#B5432F','#7A2A1E'],{w:4});dolgu([[x-12*s,y],[x-12*s,y-32*s],[x+12*s,y-32*s],[x+12*s,y]],['#4A3220','#2A1A10'],{w:3});dolgu([[x+20*s,y-48*s],[x+20*s,y-30*s],[x+40*s,y-30*s],[x+40*s,y-48*s]],['#BFE3F0','#7FB3C8'],{w:3});ctx.restore();};\nzemin('masa');kamera(1+.04*eo(pr(u,0,6)));isik(500,70,500,{a:.5});const q=w('hangi')||w('oyuncak');dolgu([[60,620],[940,620],[940,540],[60,540]],['#8a6a42','#4a3220'],{w:4});EV(300,540,1.5,eo(pr(u,0,.6)));dolgu([[620,540],[620,470],[760,470],[760,540]],['#8A5A3A','#5A3A22'],{w:4});dolgu([[610,470],[610,430],[770,430],[770,470]],['#B5432F','#7A2A1E'],{w:4});txt('?',500,200,200,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});tabanGolge(500,560,360);parcacik('toz',{adet:10,a:.4});"
+  }
+ ]
+}

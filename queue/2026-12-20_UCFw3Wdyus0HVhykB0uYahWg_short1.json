@@ -1,0 +1,281 @@
+{
+ "id": "2026-12-20_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-20T16:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 12,
+  "ad": "Su'nun cevabı",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-12-13_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Kule odasındaki pazarlık",
+  "Su'nun cevabı"
+ ],
+ "title": "Rehine Su, Sungur'a Ne Cevap Verdi?",
+ "description": "Zincirli dizisinde Su, kule odasında Sungur'un pazarlığına karşı ne dedi? Sence yalvardı mı, meydan mı okudu? Cevap videoda. Kurgu animasyon dizi.\nSen olsan korkar mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "su",
+  "sungur"
+ ],
+ "topic": "Zincirli kesiti: Su'nun kule odasında Sungur'un şartına cevap vermesi",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan korkar mıydın?",
+  "a": "Korkardım",
+  "b": "Korkmazdım"
+ },
+ "soru": {
+  "metin": "Su, Sungur'a ne yaptı?",
+  "a": "Yalvardı",
+  "b": "Meydan okudu",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "What Did Hostage Su Tell Sungur?",
+   "description": "In the series Zincirli, how did Su answer Sungur's bargain in the tower room? Did she beg or defy him? Find out in the video. (Fictional animated series)\nWould you be afraid? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Rehine Su, Sungur'un pazarlığına ne cevap verdi?",
+  "cevap": "Meydan okudu: Abim sana inanmaz",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev REHİN SU yazısı, zincirli Su ve Sungur"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu gerçek olay gibi sunulmuyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında Bölüm 12 videosu",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 34 karakter",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "kule-ic",
+   "sure": 8,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "buyukYazi": {
+    "ust": "REHİN SU",
+    "alt": "Sungur'a kafa tuttu"
+   },
+   "aciklama": "0-3 sn: Su pencerenin önünde dimdik durur, zinciri ışıkta parlar. 3-8 sn: Sungur ona yaklaşır, dev yazı ekranda kalır.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "zincirli",
+     "ifade": "kizgin",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Rehine alınan kız, Sungur'a kafa tuttu. Sence Su ne dedi? Yalvardı mı, meydan mı okudu? Cevap sonda."
+    }
+   ]
+  },
+  {
+   "mekan": "kule-ic",
+   "sure": 8,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "aciklama": "0-3 sn: Sungur Su'ya eğilir. 3-6 sn: eliyle pencereden arenayı gösterir. 6-8 sn: Su bileğini kendine çeker.",
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor",
+     "esya": null
+    },
+    {
+     "id": "su-genc",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "zincirli",
+     "ifade": "korkmus",
+     "esya": null,
+     "takilar": [
+      "yarim-bilezik"
+     ],
+     "adimlar": [
+      {
+       "sn": 0.3,
+       "poz": "goster"
+      }
+     ]
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "su-genc",
+     "hedef": "bilek",
+     "satir": 0,
+     "sn": 0.5,
+     "sure": 2.5,
+     "zoom": 3.4
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "sungur",
+     "metin": "Abin kaybederse seni bırakırım. Kazanırsa bu sarayda herkesin bir bedeli var.",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "kule-ic",
+   "sure": 7,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "aciklama": "0-3 sn: Sungur geri çekilir, Su gözlerini kırpmadan bakar. 3-7 sn: Su başını yavaşça kaldırır.",
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": null
+    },
+    {
+     "id": "su-genc",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "kizgin",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonradan Su bana anlattı. Sungur sözünü bir hançer gibi uzatmıştı. Su ise gözlerini bile kırpmadı."
+    }
+   ]
+  },
+  {
+   "mekan": "kule-ic",
+   "sure": 8,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "aciklama": "0-3 sn: Su dimdik doğrulur. 3-6 sn: Sungur'un yüzündeki gülümseme solar. 6-8 sn: Su başını hafifçe kaldırır.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "kizgin",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "su-genc",
+     "metin": "Abim sana inanmaz.",
+     "ifade": "kizgin"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: meydan okudu. Zincirli bir kız, bütün sarayın karşısında dimdik durdu.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "kule-ic",
+   "sure": 8,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "aciklama": "0-3 sn: Sungur dişlerini sıkar, arkasını döner. 3-8 sn: Su pencereden aşağıya, arenaya bakar.",
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "kizgin",
+     "esya": null
+    },
+    {
+     "id": "su-genc",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur'un gülümsemesi o gece ilk kez kayboldu. Sen olsan korkar mıydın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ]
+  }
+ ]
+}

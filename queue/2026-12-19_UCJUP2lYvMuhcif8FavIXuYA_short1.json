@@ -1,0 +1,141 @@
+{
+  "id": "2026-12-19_UCJUP2lYvMuhcif8FavIXuYA_short1",
+  "channelId": "UCJUP2lYvMuhcif8FavIXuYA",
+  "type": "short",
+  "publishAt": "2026-12-19T16:00:00.000Z",
+  "topic": "Denetçi videosunun 236 izlenmede kalması: tıklanma mı, izlenme mi zayıf",
+  "title": "Denetçi Videom 236 Kez İzlendi: Neden?",
+  "hookText": "236 izlenme: neden?",
+  "description": "Kanallarım Neden İzlenmiyor? Denetçi Kurdum videosu 236 kez izlendi; tıklanma oranı %1,44, ortalama izlenme yüzdesi %17,2 oldu. Sence izleyici nerede kayboldu? Rakamlar kanalın kendi YouTube Analytics kayıtlarından alındı (19 Aralık 2026).\n\n#yapayzeka #claude #otomasyon",
+  "tags": [
+    "claude",
+    "yapay zeka",
+    "youtube otomasyon",
+    "youtube analytics",
+    "izlenme",
+    "otomasyon"
+  ],
+  "oynatmaListesi": "Claude ile Gerçek Deneyler",
+  "ilgiliVideo": "2026-12-02_UCJUP2lYvMuhcif8FavIXuYA_long1",
+  "soru": {
+    "metin": "İzleyici nerede kayboldu?",
+    "a": "Tıklarken",
+    "b": "İzlerken",
+    "dogru": "b"
+  },
+  "paket": {
+    "merak": "Denetçi videosu neden 236 izlenmede kaldı: kapak mı, içerik mi?",
+    "cevap": "İzlerken: ortalama izlenme yüzdesi %17,2",
+    "cevapSahne": 5,
+    "kapakAni": "236 izlenme rakamı ilk sahnede"
+  },
+  "kaynaklar": [
+    {
+      "url": "https://github.com/123testere/yt-otomasyon/blob/main/config/performans.json",
+      "not": "Denetçi videosunun izlenme (236), tıklanma (%1,44) ve ortalama izlenme yüzdesi (%17,2) değerleri; kanal ortalaması %1,7 aynı dosyadaki nedenler metninden"
+    }
+  ],
+  "ceviriler": {
+    "en": {
+      "title": "My Audit Video Got 236 Views: Why?",
+      "description": "The video about why my channels weren't getting views got only 236 views. Click-through was 1.44% (channel average 1.7%) and average view duration 17.2%. Where did viewers drop off? Numbers from the channel's own YouTube Analytics.\n\n#ai #claude #automation"
+    }
+  },
+  "deney": {
+    "id": "sure-kisa",
+    "kol": "A"
+  },
+  "kontrol": {
+    "O1": "evet: bkz. senaryo",
+    "O2": "evet: bkz. senaryo",
+    "O3": "evet: rakamlar performans.json kaydından, kaynaklar alanında",
+    "O4": "evet: bkz. senaryo",
+    "O5": "evet: bkz. senaryo",
+    "O6": "evet: bkz. senaryo",
+    "O7": "evet: bkz. senaryo",
+    "O8": "evet: bkz. senaryo",
+    "O9": "evet: bkz. senaryo",
+    "O10": "evet: bkz. senaryo",
+    "O11": "evet: bkz. senaryo",
+    "O12": "evet: bkz. senaryo",
+    "S1": "evet: bkz. senaryo",
+    "S2": "evet: bkz. senaryo",
+    "S3": "evet: bkz. senaryo",
+    "S4": "evet: ilgiliVideo = denetçi uzun videosu",
+    "S5": "evet: bkz. senaryo",
+    "S6": "evet: bkz. senaryo",
+    "Y1": "evet: bkz. senaryo",
+    "Y2": "evet: bkz. senaryo",
+    "Y3": "evet: bkz. senaryo",
+    "Y4": "evet: bkz. senaryo"
+  },
+  "scenes": [
+    {
+      "narration": "Neden izlenmediğini anlatan video sadece 236 kez izlendi. Sence izleyici nerede kayboldu: tıklarken mi, izlerken mi? Cevap sonda.",
+      "visual": {
+        "query": "data dashboard analytics",
+        "prompt": "a computer monitor showing a flat low view-count graph in a dark studio, dramatic light",
+        "motion": {
+          "type": "stat",
+          "value": "236",
+          "label": "izlenme"
+        }
+      }
+    },
+    {
+      "narration": "Bu videoyu 2 Aralık'ta yükledim; kanallarımı denetleyen bir yapay zekâ denetçisini anlatıyordu.",
+      "visual": {
+        "query": "data dashboard analytics",
+        "prompt": "a viewer hesitating between two glowing screens in a dark room",
+        "motion": {
+          "type": "question",
+          "text": "Tıklarken mi, izlerken mi?"
+        }
+      }
+    },
+    {
+      "narration": "Kapak ve başlık yüzde 1,44 tıklanma getirdi. Kanalın ortalaması yüzde 1,7 idi.",
+      "visual": {
+        "query": "data dashboard analytics",
+        "prompt": "analytics dashboard with a small percentage figure",
+        "motion": {
+          "type": "compare",
+          "left": {
+            "title": "Bu video",
+            "value": "%1,44"
+          },
+          "right": {
+            "title": "Kanal ort.",
+            "value": "%1,7"
+          }
+        }
+      }
+    },
+    {
+      "narration": "Doğru cevap: izlerken. Videoyu açanlar ortalama yalnızca yüzde 17,2 kadarını izledi.",
+      "visual": {
+        "query": "data dashboard analytics",
+        "prompt": "a progress bar stopping early on a video player",
+        "motion": {
+          "type": "stat",
+          "value": "%17,2",
+          "label": "ortalama izlenme"
+        }
+      }
+    },
+    {
+      "narration": "Yani sorun kapaktan çok izleme tarafındaydı. Bu dersi yeni videolara uyguluyorum.",
+      "visual": {
+        "query": "data dashboard analytics",
+        "prompt": "a notebook with a checklist next to a laptop"
+      }
+    },
+    {
+      "narration": "Tamamı ilgili videoda. Yeni deneyleri kaçırmamak için abone olup takip edin.",
+      "visual": {
+        "query": "data dashboard analytics",
+        "prompt": "a subscribe-style glowing button on dark futuristic background"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1200 @@
+{
+ "id": "2026-12-20_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "long",
+ "publishAt": "2026-12-20T15:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "kurgu": true,
+ "bolum": {
+  "no": 13,
+  "ad": "Gölge Dövüşü"
+ },
+ "tanitim": [
+  "Kumun altındaki zincir",
+  "Yerde yatan şampiyon",
+  "Kırılan kılıç"
+ ],
+ "title": "Şampiyon Yerde Yatarken Neden Gülümsedi?",
+ "titleAlt": "Kılıcı Ortadan Kırılan Şampiyon Ne Yaptı?",
+ "basliklar": [
+  "Şampiyon Yerde Yatarken Neden Gülümsedi?",
+  "Kumun Altına Zincir Gizleyen Kimdi?",
+  "Kılıcı Ortadan Kırılan Şampiyon Ne Yaptı?"
+ ],
+ "description": "Zincirli 13. bölümde Arın arenada Sungur'a karşı çıkar; kumun altına gizlenmiş bir zincir onu düşürür ve kılıcı ortadan ikiye kırılır. Arın neden yerde kaldı? Cevap videoda. Kurgu animasyon dizi.\nSence Arın yerde neden kaldı? Yorumlara yaz.\n\n#zincirli #animasyon #dizi",
+ "tags": [
+  "zincirli",
+  "animasyon dizi",
+  "çöp adam animasyon",
+  "gladyatör hikayesi",
+  "arın ve sungur",
+  "bölüm bölüm"
+ ],
+ "topic": "Arın ve Sungur arenada: gizli zincir, kırılan kılıç",
+ "thumbnailText": "KUMDA NE VARDI?",
+ "thumbnailTextAlt": "KİM KIRDI KILICI?",
+ "thumbnailTextAlt2": "NEDEN GÜLDÜ?",
+ "kapak": {
+  "sahne": 0,
+  "sn": 2,
+  "konu": "Arın dizlerinin üstünde, önünde ortadan kırılmış kılıç, karşıda gülümseyen Sungur",
+  "kanit": "KIRIK KILIÇ",
+  "ifade": "saskin",
+  "arka": "arena kumu, gün doğumu"
+ },
+ "kapaklar": [
+  {
+   "sahne": 0,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "diz-cok",
+     "ifade": "saskin",
+     "esya": null,
+     "olcek": 1.8
+    },
+    {
+     "id": "sungur",
+     "x": 0.88,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "gulumsuyor",
+     "esya": "kilic",
+     "olcek": 1.7
+    }
+   ]
+  },
+  {
+   "sahne": 5,
+   "sn": 3,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dus",
+     "ifade": "saskin",
+     "esya": null,
+     "olcek": 1.8
+    },
+    {
+     "id": "sungur",
+     "x": 0.88,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor",
+     "esya": "kilic",
+     "olcek": 1.7
+    }
+   ]
+  },
+  {
+   "sahne": 15,
+   "sn": 3,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "blok",
+     "ifade": "korkmus",
+     "esya": "kilic",
+     "olcek": 1.8
+    },
+    {
+     "id": "sungur",
+     "x": 0.88,
+     "yon": -1,
+     "poz": "kilic-indir",
+     "ifade": "kizgin",
+     "esya": "kilic",
+     "olcek": 1.7
+    }
+   ]
+  }
+ ],
+ "paket": {
+  "merak": "Arın kılıcı kırılırken neden gülümsedi, yerde neden kaldı?",
+  "cevap": "Zaman kazanmak için; plan hazırdı",
+  "cevapSahne": 13,
+  "kapakAni": "Kırık kılıç parçaları ve gülümseyen Arın, sahne 1 ve 16"
+ },
+ "soru": {
+  "metin": "Arın neden yerde kaldı?",
+  "a": "Kalkamadı",
+  "b": "Zaman kazandı",
+  "dogru": "b"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.1,
+ "kapanis": {
+  "baslik": "DEVAMI",
+  "sonraki": "Bölüm 14: Babanın Dersi — Arın ne yapacak?",
+  "soru": "Sence Arın kalkmalı mıydı?"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Why Did the Champion Smile on the Ground?",
+   "description": "In Chained episode 13, Arın faces Sungur in the arena; a chain hidden under the sand drops him and his sword breaks in two. Why did he stay down? Find out in the video. Fictional animated series.\nWhy do you think Arın stayed down? Tell us in the comments.\n\n#chained #animation #series"
+  }
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay gibi sunulmuyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "U1": "evet: bkz. senaryo",
+  "U2": "evet: bkz. senaryo",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "arena",
+   "kisim": "Soğuk Açılış",
+   "kalabalik": 1,
+   "efektler": [
+    "beyaz-cakma"
+   ],
+   "muzik": "gerilim",
+   "buyukYazi": {
+    "ust": "KIRIK KILIÇ",
+    "alt": "ve bir gülümseme"
+   },
+   "aciklama": "0-3 sn: Arın dizlerinin üstüne çöker, kırık kılıç parçaları kumda durur. 3-8 sn: Sungur kılıcını kaldırmış, gülümseyerek ona bakar. 8-16 sn: Arın başını kaldırır ve o da gülümser.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "diz-cok",
+     "ifade": "gulumsuyor",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "gulumsuyor",
+     "esya": "kilic"
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.4,
+     "aci": 1.2
+    },
+    {
+     "tip": "kilic",
+     "x": 0.5,
+     "aci": -0.9
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kılıcım ortadan kırıldı. Ben gülümsedim."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sence neden yerde kaldım? Zincire takıldığım için mi, yoksa zaman kazanmak için mi? Cevap sonda.",
+     "once": 0.4
+    },
+    {
+     "kim": "sungur",
+     "metin": "Şampiyonlar yenilirken gülümsemez.",
+     "ifade": "gulumsuyor",
+     "once": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kumun kokusu, kalabalığın nefesi, bileğimdeki kelepçenin soğuğu. Her şey o sabah, demir kapı kapanırken başlamıştı.",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Tribünlerden yükselen uğultu kulaklarımı doldurdu. Boynumdan terin soğuk bir damla gibi indiğini hissediyordum.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kisim": "Kapı Kapandı",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Sabahın Sözü"
+   },
+   "kalabalik": 1,
+   "muzik": "gerilim",
+   "aciklama": "0-4 sn: Arın ve Sungur arenanın ortasında karşılaşır, kalabalık uğuldar. 4-9 sn: Sungur kılıcını omzuna dayar, Arın kılıcını yere indirir. 9-14 sn: ikisi birbirini ölçerek yarım daire çizer.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic",
+     "takilar": [
+      "kelepce"
+     ]
+    },
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Demir kapı arkamızda kapandığında kalabalık sustu. Sonra bir deniz gibi geri geldi."
+    },
+    {
+     "kim": "sungur",
+     "metin": "Sözümüzü hatırla, şampiyon. Birkaç hamle, bir düşüş, biter.",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "kim": "arin",
+     "metin": "Önce sen sözünü hatırla. Su'ya bir zarar gelirse bu kum seni de yutar.",
+     "ifade": "kizgin",
+     "once": 0.3
+    },
+    {
+     "kim": "sungur",
+     "metin": "Sungur sözünü tutar.",
+     "ifade": "supheli"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sungur sözünün değerini on beş yıl önce köyüm yanarken öğrenmiştim. Yine de başka çarem yoktu.",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sungur'un yüzünde kazanmış bir adamın rahatlığı vardı. Benim yüzümde ise beklemekten başka bir şey yoktu.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "loca",
+   "muzik": "duygusal",
+   "aciklama": "0-3 sn: Su kralın locasında oturur, bileğindeki zincir parlar. 3-7 sn: Su elini kaldırır, zincirin yanında yarım bilezik görünür. 7-12 sn: Su gözlerini aşağıya, abisine çevirir.",
+   "kadraj": [
+    {
+     "id": "su-genc",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "zincirli",
+     "ifade": "korkmus",
+     "esya": null,
+     "takilar": [
+      "yarim-bilezik"
+     ],
+     "adimlar": [
+      {
+       "sn": 0.4,
+       "poz": "goster"
+      }
+     ]
+    },
+    {
+     "id": "kral",
+     "x": 0.88,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "su-genc",
+     "hedef": "bilek",
+     "satir": 0,
+     "sn": 1.2,
+     "sure": 3.0,
+     "zoom": 3.4
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Başımı kaldırdım. Locada Su vardı. Bileğinde bir zincir, zincirin yanında yarım bileziğimizin öteki parçası."
+    },
+    {
+     "kim": "su-genc",
+     "metin": "Abi, benim için kaybetme!",
+     "ifade": "korkmus",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sesi kalabalığın içinde kayboldu ama ben duydum. Kaybetmem gerekiyordu, kaybetmemem de. İki yol da aynı yere çıkıyordu.",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kral yanında oturmuş, sanki bir oyun seyrediyormuş gibi gülümsüyordu. Su'nun omzundaki muhafız elini hiç çekmedi.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "muzik": "duygusal",
+   "aciklama": "0-4 sn: Arın gözlerini kapatır, Sungur sabırsızca kılıcını çevirir. 4-9 sn: Arın gözlerini açar, derin nefes alır. 9-12 sn: kılıcını iki eliyle kavrar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": "kilic"
+    },
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Gözlerimi kapadım. Toros'un sesi kulağımdaydı. Son kez kalkıp kalkmadığına bakar."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bugün mesele kalkıp kalkmamak değildi. Mesele, ne zaman kalkacağımı seçebilmekti.",
+     "once": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Hocam bana kılıç kullanmayı değil, kılıcı ne zaman bırakacağımı öğretmişti. O bilgiyi şimdiye kadar saklamıştım.",
+     "once": 0.3
+    },
+    {
+     "kim": "sungur",
+     "metin": "Hazır mısın? Bu kum seni sevmeyecek.",
+     "ifade": "gulumsuyor",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kisim": "Kumun Altı",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "Kumun Altı"
+   },
+   "kalabalik": 1,
+   "efektler": [
+    "beyaz-cakma"
+   ],
+   "muzik": "epik",
+   "aciklama": "0-2 sn: Sungur koşarak saldırır. 2-3,2 sn: kılıcını kaldırıp indirir, Arın blok yapar, kıvılcım çıkar. 3,2-7 sn: Arın geri çekilir, Sungur etrafında dolanır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "blok",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "kos",
+     "ifade": "kizgin",
+     "esya": "kilic",
+     "hareket": {
+      "x0": 0.95,
+      "x1": 0.5,
+      "sure": 1.4,
+      "kos": true
+     },
+     "adimlar": [
+      {
+       "sn": 1.6,
+       "poz": "kilic-kaldir"
+      },
+      {
+       "sn": 2.4,
+       "poz": "kilic-indir"
+      },
+      {
+       "sn": 2.55,
+       "poz": "darbe",
+       "darbe": true
+      }
+     ]
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "sungur",
+     "metin": "Savun bakalım, şampiyon!",
+     "ifade": "kizgin"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "İlk vuruş kılıcımda patladı. Elim uyuştu, ama ayağım yerinden kıpırdamadı.",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sungur etrafımda dönüyordu. Bir kedinin, kuşun çevresinde dolanması gibi. Beni kuma doğru itiyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kalabalık her vuruşta bağırıyordu ama ben yalnızca ayaklarımın altındaki zemini dinliyordum. Taş değil, gevşek kumdu. Bir şey yanlıştı.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "efektler": [
+    "agir-cekim"
+   ],
+   "muzik": "gerilim",
+   "aciklama": "0-2 sn: Arın geriye bir adım atar. 2-3 sn: kumun altından bir zincir fırlayıp ayağına dolanır. 3-4,5 sn: Arın düşer. 4,5-8 sn: kılıcı elinden kayar, yerde kalır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": "kilic",
+     "adimlar": [
+      {
+       "sn": 2.0,
+       "poz": "dus",
+       "esya": null
+      },
+      {
+       "sn": 3.4,
+       "poz": "yerde"
+      }
+     ]
+    },
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor",
+     "esya": "kilic"
+    }
+   ],
+   "zincir": {
+    "a": "sungur",
+    "b": "arin",
+    "sn": 2.0
+   },
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.5,
+     "aci": 0.4,
+     "ucus": {
+      "x0": 0.35,
+      "sn0": 3.0,
+      "sn1": 3.8
+     }
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üçüncü adımda kum ayağımın altında kıpırdadı. Kumun altından bir zincir fırladı ve bileğime dolandı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Düştüm. Kılıcım elimden kayıp kumda döndü.",
+     "once": 0.5
+    },
+    {
+     "kim": "sungur",
+     "metin": "Bir şampiyon, kendi ayağına takılır.",
+     "ifade": "gulumsuyor",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kalabalık tek bir ağızdan haykırdı. Kulaklarım uğuldadı, gözlerim bir an karardı.",
+     "once": 0.4
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "muzik": "gerilim",
+   "aciklama": "0-3 sn: Arın dirseklerinin üstünde doğrulmaya çalışır. 3-6 sn: Sungur kılıcının ucunu Arın'ın göğsünün önüne uzatır. 6-10 sn: Arın kumu yumruğuyla sıkar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "kizgin",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "gulumsuyor",
+     "esya": "kilic"
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "yuz",
+     "satir": 1,
+     "sn": 0.5,
+     "sure": 2.5,
+     "zoom": 3.0
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Avucumda kum vardı. Bu zemin bu sabah için hazırlanmıştı. Sungur beni yenmeyecekti, beni dizecekti."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Öfke boğazıma çıktı. Ama Toros'u hatırladım. Öfke, kılıcın en eski düşmanıdır.",
+     "once": 0.4
+    },
+    {
+     "kim": "sungur",
+     "metin": "Yalvarmanı beklemiyorum, şampiyon. Yalnızca düşmeni bekliyorum.",
+     "ifade": "gulumsuyor",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kisim": "Yatan Şampiyon",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "Yatan Şampiyon"
+   },
+   "kalabalik": 1,
+   "muzik": "gerilim",
+   "aciklama": "0-4 sn: Arın yerde, ayağındaki zinciri yoklar. 4-8 sn: zincirin kilidine dokunur, başını sallar. 8-13 sn: yeniden yere uzanır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "dusunceli",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ayağımdaki zinciri elledim. Kilidi basitti, bir an içinde çözerdim."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ama çözersem Sungur'un elindeki tek kozu bozmuş olurdum. Su'nun zinciri o an daha sıkı kapanırdı.",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sungur beni yerde görmek istiyordu. Peki ben ona bu zevki neden veriyordum?",
+     "once": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Zincirin halkaları kumda gri bir yılan gibiydi. Yenilgi dediğin bazen çok sessiz gelir.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "loca",
+   "muzik": "gerilim",
+   "aciklama": "0-4 sn: kral başını yana yatırıp Sungur'a bakar. 4-9 sn: kral elini kaldırıp sabırsızca sallar. 9-13 sn: Su zincirli elini sıkar.",
+   "kadraj": [
+    {
+     "id": "kral",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "supheli",
+     "esya": null
+    },
+    {
+     "id": "su-genc",
+     "x": 0.82,
+     "yon": -1,
+     "poz": "zincirli",
+     "ifade": "korkmus",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "kral",
+     "metin": "Bitir şunu, Sungur. Seyirci sıkılmaya başladı.",
+     "ifade": "supheli"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kralın sesi locadan arenaya bir buz gibi indi. Seyirci sıkılmamıştı, kral sıkılmıştı."
+    },
+    {
+     "kim": "su-genc",
+     "metin": "Lütfen, biraz daha beklesin.",
+     "ifade": "korkmus",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sungur kralın sözünü duydu ama vuruşu geciktirdi. Bu bende bir kuşku uyandırdı. Neden bu kadar yavaştı?",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "muzik": "gizemli",
+   "aciklama": "0-4 sn: Arın yerden tribüne bakar. 4-8 sn: tribünün alt sırasında Kargan fısıltıyla yan tarafa döner. 8-12 sn: Kargan başını bir kez öne eğer.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "fisilti",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.88,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "fisilti",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "kargan",
+     "hedef": "yuz",
+     "satir": 1,
+     "sn": 0.5,
+     "sure": 2.5,
+     "zoom": 2.8
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Gözlerim tribüne kaydı. En alt sırada, kalabalığın arasında Kargan duruyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bana bakmıyordu, ama bakıyordu. Yanındakilerle bir şey fısıldaştı ve bir kez başını eğdi.",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yalnızca bir baş hareketi, ama on beş yıl hücrede birlikte yaşamış iki adam için bir sözcük kadar açıktı.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "muzik": "gerilim",
+   "aciklama": "0-4 sn: Sungur eğilir, Arın'ın yüzüne yaklaşır. 4-9 sn: Arın sessizce ona bakar. 9-13 sn: Sungur doğrulur, dişlerini sıkar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "notr",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "egil",
+     "ifade": "supheli",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "sungur",
+     "metin": "Biraz daha, şampiyon. Kalabalık seni böyle görsün.",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "kim": "arin",
+     "metin": "Elini kardeşimin bileğinden çek.",
+     "ifade": "kizgin",
+     "once": 0.3
+    },
+    {
+     "kim": "sungur",
+     "metin": "Kılıcını bırak, ben de zinciri gevşeteyim.",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kılıcıma baktım. Parmaklarım ona bir kıskaçla yapışmıştı. Bırakmadım. Bırakmış gibi yaptım.",
+     "once": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kalabalık bizi izliyordu. Yüzlerce göz bir tek hamleyi bekliyordu. Ben ise tam tersini yaptım: hamle yapmadım.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "muzik": "gerilim",
+   "aciklama": "0-4 sn: Sungur kılıcını yavaşça iki eliyle başının üstüne kaldırır. 4-8 sn: Arın hareketsiz yatar. 8-11 sn: gözü bir an tribüne kayar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "notr",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "kilic-kaldir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur kılıcını kaldırdı. Güneş keskin kenarında parladı.",
+     "once": 0.2
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kalkmadım.",
+     "once": 0.8
+    },
+    {
+     "kim": "anlatici",
+     "metin": "İçimden Toros'un sayısını tuttum. Bir. İki. Üç. Ve o üçüncü saniyede bütün tribün aynı anda nefes aldı.",
+     "once": 0.5
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sungur'un gölgesi yüzümü kapattı. Soğuk bir bulut gibi üzerime çöktü.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "muzik": "duygusal",
+   "buyukYazi": {
+    "ust": "ZAMAN",
+    "alt": "kazandım"
+   },
+   "aciklama": "0-4 sn: Arın yerde hafifçe gülümser. 4-9 sn: Sungur kılıcı indirmeden durur. 9-14 sn: Arın tribüne bir kez bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "gulumsuyor",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "kilic-kaldir",
+     "ifade": "supheli",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: zaman kazanmak için. Zincir beni düşürdü, ama yerde kalmak benim seçimimdi."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yerdeyken kimse beni tehdit saymıyordu. Ben de yalnızca tribüne bakıyordum. Kargan'ın başı yeniden bir kez eğildi. Plan yerindeydi, benden tek istenen zamandı.",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "İşte kılıcım kırılırken gülümsememin sebebi buydu.",
+     "once": 0.4
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "muzik": "gizemli",
+   "aciklama": "0-4 sn: Sungur kılıcı indirmeden Arın'a dikkatle bakar. 4-9 sn: tribüne doğru döner, gözleri kısılır. 9-13 sn: yeniden Arın'a eğilir.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "notr",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "sungur",
+     "metin": "Neden kalkmıyorsun?",
+     "ifade": "supheli"
+    },
+    {
+     "kim": "arin",
+     "metin": "Yerde kalmamı sen istemedin mi?",
+     "ifade": "notr",
+     "once": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sungur bir an düşündü. Gözleri tribüne gitti, sonra bana döndü. Bir şeyin yolunda gitmediğini sezmişti.",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kral locasında kıpırdandı. Muhafızlar birbirine baktı. Küçücük bir çatlak açılmıştı ve Sungur o çatlağı görmüştü.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "muzik": "gerilim",
+   "aciklama": "0-3 sn: Sungur sinirle yere vurur. 3-7 sn: Arın dizlerinin üstüne yarı doğrulur. 7-12 sn: Sungur kılıcını ona çevirir.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "kalk",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "sungur",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "sungur",
+     "metin": "Kalk! Kalk da seni kendi ellerimle düşüreyim!",
+     "ifade": "kizgin"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sesindeki kırılma, planını gösteriyordu. Sungur kalabalığa bir yenilgi gösterisi sunacaktı, ben ise ona bir zaman kaybı sunuyordum.",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yavaşça dizlerimin üstüne doğruldum. Tam o an, Sungur'un yüzündeki sabrı yitirdiğini gördüm.",
+     "once": 0.3
+    },
+    {
+     "kim": "kral",
+     "metin": "Sungur, bu bir infaz değil, bir gösteri. Gösteriyi tamamla.",
+     "ifade": "kizgin",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "efektler": [
+    "agir-cekim",
+    "beyaz-cakma"
+   ],
+   "muzik": "epik",
+   "aciklama": "0-1,5 sn: Sungur kılıcını kaldırır. 1,5-2,5 sn: kılıç iner, Arın kılıcıyla karşılar. 2,5-4 sn: Arın'ın kılıcı ortadan ikiye kırılır, parçalar uçar. 4-8 sn: Arın dizlerinin üstüne çöker.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "blok",
+     "ifade": "saskin",
+     "esya": "kilic",
+     "adimlar": [
+      {
+       "sn": 2.55,
+       "poz": "diz-cok",
+       "esya": null
+      }
+     ]
+    },
+    {
+     "id": "sungur",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "kilic-kaldir",
+     "ifade": "kizgin",
+     "esya": "kilic",
+     "adimlar": [
+      {
+       "sn": 1.5,
+       "poz": "kilic-indir"
+      },
+      {
+       "sn": 1.65,
+       "poz": "darbe",
+       "darbe": true
+      }
+     ]
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.2,
+     "aci": 0.8,
+     "ucus": {
+      "x0": 0.4,
+      "sn0": 1.7,
+      "sn1": 2.5
+     }
+    },
+    {
+     "tip": "kilic",
+     "x": 0.5,
+     "aci": -1.0,
+     "ucus": {
+      "x0": 0.4,
+      "sn0": 1.7,
+      "sn1": 2.6
+     }
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur kılıcını bütün gücüyle indirdi. Ben kılıcımı kaldırdım."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kılıcım ortadan ikiye kırıldı.",
+     "once": 0.5
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Parçalar kuma saplanırken kalabalığın sesi bir an kesildi.",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "O an ne yapacağımı biliyordum. Kılıcımı kaldırmadım, yalnızca karşıladım. Demir, demire çarptığında bir zil gibi çınladı.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "muzik": "gerilim",
+   "aciklama": "0-4 sn: Arın elinde kalan sapa bakar. 4-8 sn: başını kaldırıp locaya, Su'ya bakar. 8-12 sn: Sungur kırık kılıca bakıp yavaşça kılıcını Arın'a doğrultur.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "diz-cok",
+     "ifade": "dusunceli",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "gulumsuyor",
+     "esya": "kilic"
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.42,
+     "aci": 1.1
+    },
+    {
+     "tip": "kilic",
+     "x": 0.5,
+     "aci": -0.8
+    }
+   ],
+   "yakinPlan": [
+    {
+     "x": 0.46,
+     "y": 0.0,
+     "satir": 0,
+     "sn": 0.5,
+     "sure": 2.5,
+     "zoom": 3.0
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Elimde yalnızca kılıcın sapı kalmıştı. Kumda iki kırık parça, karşımda gülümseyen Sungur."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Locaya baktım. Su ağlamıyordu, sadece bileğindeki zincire bakıyordu. Küçücük bir umut hâlâ yanıyordu.",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sungur kırık kılıcıma baktı. Sonra ağır ağır kendi kılıcını bana çevirdi.",
+     "once": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kalabalık nefesini tuttu. Kral ayağa kalktı. Sungur'un gülümsemesi biraz daha genişledi.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "efektler": [
+    "beyaz-cakma"
+   ],
+   "muzik": "gerilim",
+   "aciklama": "0-4 sn: Sungur kılıcının ucunu Arın'a doğrultmuş bekler. 4-9 sn: Arın başını kaldırıp gülümser. 9-12 sn: tribünde bir siluet hareket eder.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "diz-cok",
+     "ifade": "gulumsuyor",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kılıcım kırıldı ama hesap bitmedi. Bu planı Sungur'un kuramayacağı kadar çok kişi paylaşıyordu."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sence tribündeki hareket neydi? Sungur bunu fark edecek miydi? Yeni hikâyeleri kaçırmamak için abone olup takip edin.",
+     "once": 0.4
+    }
+   ]
+  }
+ ]
+}
