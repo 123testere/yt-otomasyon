@@ -1,1 +1,69 @@
-[]
+[
+  {
+    "id": "2026-12-21_UCFw3Wdyus0HVhykB0uYahWg_short1",
+    "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+    "type": "short",
+    "publishAt": "2026-12-21T09:00:00.000Z",
+    "targetWords": 86,
+    "dil": "tr",
+    "masterV4": true,
+    "format": "dizi",
+    "dizi": "zincirli",
+    "dikey": true,
+    "ceviriDilleri": [
+      "en"
+    ],
+    "bolum": {
+      "no": 13,
+      "mini": true
+    },
+    "deney": {
+      "id": "yayin-saati",
+      "kol": "A"
+    }
+  },
+  {
+    "id": "2026-12-21_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+    "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+    "type": "short",
+    "publishAt": "2026-12-21T15:00:00.000Z",
+    "targetWords": 86,
+    "dil": "tr",
+    "seri": {
+      "id": "markalar",
+      "ad": "Markaların Hikâyesi",
+      "no": 24
+    },
+    "masterV4": true,
+    "format": "cizim",
+    "ceviriDilleri": [
+      "en"
+    ],
+    "deney": {
+      "id": "sure-kisa",
+      "kol": "A"
+    }
+  },
+  {
+    "id": "2026-12-21_UCIa1D1I2HwWzylJDvNayeHw_short1",
+    "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+    "type": "short",
+    "publishAt": "2026-12-21T16:00:00.000Z",
+    "targetWords": 86,
+    "dil": "tr",
+    "masterV4": true,
+    "format": "dizi",
+    "dizi": "oyun-hikayeleri",
+    "dikey": true,
+    "ceviriDilleri": [
+      "en"
+    ],
+    "bolum": {
+      "no": 45
+    },
+    "deney": {
+      "id": "yayin-saati",
+      "kol": "B"
+    }
+  }
+]
