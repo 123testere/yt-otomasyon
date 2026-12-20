@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-21_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-21T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #24",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Hermès: çanta değil, at koşum takımı atölyesi olarak doğdu",
+ "title": "Hermès'in İlk İşi Çanta Değildi",
+ "description": "Markaların Hikâyesi #24\nHermès, kaynaklara göre 1837'de Paris'te Thierry Hermès'in açtığı bir atölyeyle başladı ve ilk işi atlar için deri koşum takımı yapmaktı. Atlı arabaların yerini otomobiller alınca marka deri çanta ve eşarp gibi ürünlerle tanındı.\n\nKaynaklar: Wikipedia (Hermès)\n\n#hermes #markalarınhikayesi #deri",
+ "tags": [
+  "hermès",
+  "hermès tarihi",
+  "thierry hermès",
+  "markaların hikayesi",
+  "lamba altında",
+  "lüks markalar"
+ ],
+ "baslikKart": [
+  "Hermès'in ilk işi",
+  "çanta değildi"
+ ],
+ "soru": {
+  "metin": "İlk iş neydi?",
+  "a": "At koşumu",
+  "b": "İpek eşarp",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Hiç atlı arabaya bindiniz mi?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Hermès'in ilk işi neydi: at koşumu mu, ipek eşarp mı?",
+  "cevap": "At koşum takımı",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: KOŞUM? ve EŞARP? yazıları"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Herm%C3%A8s",
+   "not": "1837'de Paris'te Thierry Hermès tarafından kuruluş, at koşum takımı atölyesi olarak başlangıç, sonradan deri çanta ve eşarp (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Hermès' First Job Wasn't Handbags",
+   "description": "Story of Brands #24\nAccording to sources, Hermès began in 1837 as a Paris workshop founded by Thierry Hermès, making leather harnesses for horses. Once cars replaced carriages, the brand became known for leather bags and scarves.\n\n#hermes #brandstory #leather"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; yalnız kuruluş yılı, yer, kurucu adı ve ilk iş kullanıldı; ağ erişimi olmadığından kaynak açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 32 karakter",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Hermès'in ilk işi çanta değildi. Sence at koşum takımı mı, ipek eşarp mı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const HAL=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ink(ell(x,y,90*s,70*s,24),{close:true,w:10,c:'#5A3018',seed:3});ink(ell(x,y,50*s,36*s,20),{close:true,w:6,c:'#C9A15A',seed:4});dolgu([[x-130*s,y+70*s],[x-130*s,y+110*s],[x+130*s,y+110*s],[x+130*s,y+70*s]],['#8A4A2A','#4A2412'],{w:4});for(let i=0;i<6;i++)ink(ln([x-110*s+i*44*s,y+70*s],[x-110*s+i*44*s,y+110*s],4),{w:3,c:'#C9A15A',seed:10+i});ctx.restore();};\nzemin('atolye');kamera(1+.05*eo(pr(u,0,6)));isik(500,70,520,{a:.5});const q=w('Sence'),a1=w('koşum'),a2=w('eşarp'),cn=w('çanta');dolgu([[60,640],[940,640],[940,580],[60,580]],['#8a6a42','#4a3220'],{w:4});HAL(260,400,1.3,eo(pr(u,a1,a1+.5)));ctx.save();ctx.globalAlpha=eo(pr(u,a2,a2+.5));const sc=[];for(let i=0;i<=12;i++)sc.push([600+i*26,330+Math.sin(i*.7+T*3)*18]);const sd=sc.slice().reverse().map(p=>[p[0],p[1]+130]);dolgu(sc.concat(sd),['#E8B64A','#B5432F'],{w:4});ctx.restore();ctx.save();ctx.globalAlpha=eo(pr(u,cn,cn+.4))*.9;dolgu([[430,600],[430,520],[570,520],[570,600]],['#B9A57E','#7A6A4A'],{w:4});ink(ell(500,520,34,34,14,3.14,6.28),{w:5,seed:7});ink(ln([420,510],[580,610],6),{w:8,c:K.bordo,seed:8,pp:eo(pr(u,cn+.2,cn+.6))});ctx.restore();damga('KOŞUM?',260,230,eo(pr(u,a1,a1+.4)),{size:44});damga('EŞARP?',740,230,eo(pr(u,a2,a2+.4)),{size:44});txt('?',500,330,170,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});tabanGolge(500,590,420);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "1837'de Paris'te Thierry Hermès küçük bir atölye açtı.",
+   "ifade": "anlatiyor",
+   "cizim": "zemin('sokak');kamera(1.05-.03*eo(pr(u,0,6)));isik(780,80,420,{a:.45});const y=w('1837'),pa=w('Paris'),th=w('Thierry'),at=w('atölye');sayac(1837,500,120,90,y,y+1);const k=eo(pr(u,pa,pa+.8));ctx.save();ctx.globalAlpha=k;dolgu([[160,600],[160,300],[840,300],[840,600]],['#C9B58E','#8A7650'],{w:5});dolgu([[140,300],[500,220],[860,300]],['#6A5A4A','#3A2E24'],{w:5});dolgu([[430,600],[430,400],[570,400],[570,600]],['#4A3220','#2A1A10'],{w:4});for(let i=0;i<2;i++)dolgu([[220+i*480,470],[220+i*480,380],[300+i*480,380],[300+i*480,470]],['#BFE3F0','#7FB3C8'],{w:3});ctx.restore();const ta=eo(pr(u,at,at+.6));ctx.save();ctx.globalAlpha=ta;dolgu([[380,360],[380,320],[620,320],[620,360]],['#E8B64A','#B8862E'],{w:4});etk('ATÖLYE',500,352,ta,{size:36});ctx.restore();const p=eo(pr(u,th,th+.6));ctx.save();ctx.globalAlpha=p;dolgu([[630,610],[640,530],[700,530],[710,610]],['#4A3A5A','#2A2038'],{w:4});ink(ell(670,505,26,26,14),{close:true,fill:'#F2C4B0',w:3,seed:9});dolgu([[646,490],[646,455],[694,455],[694,490]],['#2A2A30','#101014'],{w:3});ctx.restore();etk('Paris',200,660,k,{size:44});etk('Thierry Hermès',720,660,p,{size:40});dolgu([[0,700],[0,610],[1000,610],[1000,700]],['#6A5A4A','#3A3024'],{w:4});tabanGolge(670,612,60);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Müşterileri, kaynaklara göre, atlı arabalarla gezen soylulardı.",
+   "ifade": "anlatiyor",
+   "cizim": "zemin('sokak');kamera(1+.05*eo(pr(u,0,6)));isik(500,70,520,{a:.4});const so=w('soylular'),ar=w('arabalarla'),ks=w('Müşterileri');dolgu([[0,700],[0,590],[1000,590],[1000,700]],['#7A6A52','#3A3024'],{w:4});const cx=-300+620*eo(pr(u,ks,ar+1.6));ctx.save();ctx.translate(cx,0);dolgu([[160,560],[160,420],[420,420],[440,470],[440,560]],['#2A3A5A','#141C30'],{w:5});dolgu([[200,420],[200,340],[380,340],[380,420]],['#3A4A6A','#1E2A42'],{w:4});dolgu([[230,410],[230,360],[350,360],[350,410]],['#BFE3F0','#7FB3C8'],{w:3});for(let i=0;i<2;i++){const wx=230+i*170;ink(ell(wx,565,50,50,24),{close:true,w:7,c:'#2A1A10',seed:20+i});for(let j=0;j<6;j++){const a=T*3+j*1.047;ink(ln([wx,565],[wx+Math.cos(a)*48,565+Math.sin(a)*48],3),{w:3,c:'#5A3A22',seed:30+j});}}ctx.restore();const s1=eo(pr(u,so,so+.6));ctx.save();ctx.globalAlpha=s1;dolgu([[690,600],[700,500],[780,500],[790,600]],['#3A2A4A','#1E1426'],{w:4});ink(ell(740,475,28,28,14),{close:true,fill:'#F2C4B0',w:3,seed:11});dolgu([[716,462],[716,420],[764,420],[764,462]],['#2A2A30','#101014'],{w:3});dolgu([[705,462],[705,456],[775,456],[775,462]],['#2A2A30','#101014'],{w:3});ctx.restore();etk('soylular',740,660,s1,{size:44});tabanGolge(500,600,420);parcacik('toz',{adet:12,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: at koşum takımı. Atlar için deri koşumlar dikiyordu.",
+   "ifade": "gururlu",
+   "cizim": "zemin('atolye');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,70,520,{a:.5});const ko=w('koşum'),de=w('deri'),di=w('dikiyordu'),dg=w('Doğru');dolgu([[60,640],[940,640],[940,590],[60,590]],['#8a6a42','#4a3220'],{w:4});const at=eo(pr(u,dg,dg+.6));ctx.save();ctx.globalAlpha=at;dolgu([[300,540],[300,430],[520,420],[600,440],[610,540],[580,540],[570,470],[360,470],[350,540]],['#8A5A3A','#4A2E1E'],{w:5});dolgu([[600,440],[640,360],[700,330],[740,350],[720,400],[640,460]],['#8A5A3A','#4A2E1E'],{w:5});ink(ell(715,352,6,6,8),{close:true,fill:'#141414',w:2,seed:5});ctx.restore();const kp=eo(pr(u,ko,ko+.7));ink(ln([420,430],[430,540],8),{w:9,c:'#C9A15A',seed:6,pp:kp});ink(ln([560,430],[570,540],8),{w:9,c:'#C9A15A',seed:7,pp:kp});ink(ell(680,380,34,40,16,4,7.3),{w:9,c:'#C9A15A',seed:8,pp:kp});ink(ln([420,430],[560,430],8),{w:9,c:'#C9A15A',seed:9,pp:kp});const dk=w('dikiyordu');for(let i=0;i<8;i++){const p=eo(pr(u,di+i*.08,di+.2+i*.08));ink(ln([428+i*17,420],[428+i*17,440],3),{w:3,c:K.m,seed:40+i,pp:p});}dolgu([[110,590],[110,540],[260,540],[260,590]],['#9A5A32','#5A3018'],{w:4});etk('deri',185,640,eo(pr(u,de,de+.5)),{size:40});damga('KOŞUM',500,200,eo(pr(u,dg,dg+.4)),{size:56});tabanGolge(450,545,300);parcacik('kivilcim',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Arabalar çoğalınca iş değişti; bugün marka deri çantalarıyla anılıyor. Hiç atlı arabaya bindiniz mi? Yorumlara yazın. Tamamı ilgili videoda; abone olun, takip edin.",
+   "ifade": "merakli",
+   "cizim": "zemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,70,520,{a:.5});const ar=w('Arabalar'),ca=w('çantalarıyla'),is=w('değişti');const x=-260+1300*eo(pr(u,ar,ar+2.2));dolgu([[0,640],[0,560],[1000,560],[1000,640]],['#6A5A4A','#3A3024'],{w:4});ctx.save();ctx.translate(x,0);dolgu([[0,520],[0,470],[60,440],[160,440],[220,470],[250,470],[250,520]],['#B5432F','#7A2A1E'],{w:5});dolgu([[75,445],[75,415],[150,415],[150,445]],['#BFE3F0','#7FB3C8'],{w:3});for(let i=0;i<2;i++)ink(ell(55+i*140,530,26,26,16),{close:true,fill:'#1E140C',w:4,seed:50+i});ctx.restore();const b=eo(pr(u,ca,ca+.7));ctx.save();ctx.globalAlpha=b;dolgu([[380,480],[380,300],[700,300],[700,480]],['#C98A3A','#7A4A1A'],{w:6});dolgu([[380,300],[400,260],[680,260],[700,300]],['#B9742C','#6A3A12'],{w:5});ink(ell(540,250,70,60,20,3.14,6.28),{w:9,c:'#5A3018',seed:12});ink(kutu(515,330,50,44),{close:true,fill:'#E8C86A',w:4,seed:13});ctx.restore();parilti([[515,330],[565,374]]);etk('deri çanta',540,540,b,{size:44});const d=eo(pr(u,is,is+.5));damga('DEĞİŞTİ',250,200,d,{size:48});tabanGolge(540,485,300);parcacik('toz',{adet:10,a:.4});"
+  }
+ ]
+}

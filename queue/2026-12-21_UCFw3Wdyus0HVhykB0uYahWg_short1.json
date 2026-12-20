@@ -1,0 +1,283 @@
+{
+ "id": "2026-12-21_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-21T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 13,
+  "ad": "Kralın eli",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-11-07_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Boğazdaki kılıç",
+  "Kralın eli"
+ ],
+ "title": "Kılıç Boynundayken Kral Elini Kaldırdı",
+ "description": "Zincirli dizisinde kılıç Arın'ın boynundayken kral elini kaldırdı. Sence neden? Öfkesi mi geçti, kalabalıktan mı çekindi? Cevap videoda. Kurgu animasyon dizi.\nSen kral olsan Arın'ı bağışlar mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kral moran"
+ ],
+ "topic": "Zincirli kesiti: kral Moran'ın Arın'ı öldürtmeyip şampiyon ilan etmesi",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen kral olsan Arın'ı bağışlar mıydın?",
+  "a": "Bağışlardım",
+  "b": "Bağışlamazdım"
+ },
+ "soru": {
+  "metin": "Kral Arın'ı neden öldürtmedi?",
+  "a": "Öfkesi geçti",
+  "b": "Kalabalıktan çekindi",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "The Sword Was at His Throat. Then the King Raised a Hand",
+   "description": "In the series Zincirli, the blade was at Arin's throat when the king raised his hand. Why? Did his anger fade, or did he fear the crowd? Find out in the video. (Fictional animated series)\nWould you have spared Arin? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Kılıç boğazındayken kral neden elini kaldırdı?",
+  "cevap": "Kalabalıktan çekindi",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev KRALIN ELİ yazısı, boynuna kılıç dayalı Arın ve eli havada kral"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu gerçek olay gibi sunulmuyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında Bölüm 2 videosu",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 38 karakter",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "loca",
+   "sure": 8,
+   "kalabalik": 1,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "buyukYazi": {
+    "ust": "KRALIN ELİ",
+    "alt": "kılıç boynumdayken"
+   },
+   "aciklama": "0-3 sn: Muhafız kılıcı Arın'ın boynuna dayar. 3-8 sn: Kral elini yavaşça kaldırır, dev yazı ekranda kalır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "korku",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.45,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "kral",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "kizgin",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kılıç boynumdaydı. Kral elini kaldırdı. Sence neden? Öfkesi mi geçti, kalabalıktan mı çekindi? Cevap sonda."
+    }
+   ]
+  },
+  {
+   "mekan": "loca",
+   "sure": 6,
+   "kalabalik": 1,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "aciklama": "0-3 sn: Kral Moran yumruklarını sıkar, omuzları titrer. 3-6 sn: Arın başını kaldırıp krala bakar.",
+   "kadraj": [
+    {
+     "id": "kral",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "eller-belde",
+     "ifade": "kizgin",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "endiseli",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Muhafızlar beni locaya sürüklemişti. Kral Moran öfkeden titriyordu."
+    }
+   ]
+  },
+  {
+   "mekan": "loca",
+   "sure": 6,
+   "kalabalik": 1,
+   "aciklama": "0-3 sn: Kalabalık ayağa kalkar, kollar havada. 3-6 sn: Kral arkasına dönüp tribünlere bakar, eli yavaşça iner.",
+   "kadraj": [
+    {
+     "id": "kral",
+     "x": 0.65,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "supheli",
+     "esya": null
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "notr",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Aşağıda kalabalık adımı haykırıyordu. Kral susup onlara baktı."
+    }
+   ]
+  },
+  {
+   "mekan": "loca",
+   "sure": 8,
+   "kalabalik": 1,
+   "efektler": [
+    "beyaz-cakma"
+   ],
+   "aciklama": "0-3 sn: Kral Arın'ın önüne yürür. 3-5 sn: gülümsemesi taşlaşır. 5-8 sn: elini Arın'ın omzuna koyar.",
+   "kadraj": [
+    {
+     "id": "kral",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor",
+     "esya": null,
+     "hareket": {
+      "x0": 0.8,
+      "x1": 0.6,
+      "sure": 2
+     }
+    },
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "kral",
+     "hedef": "yuz",
+     "satir": 1,
+     "sn": 0.2,
+     "sure": 2.5,
+     "zoom": 3.0
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: kalabalıktan çekindi."
+    },
+    {
+     "kim": "kral",
+     "metin": "Şampiyonum.",
+     "ifade": "gulumsuyor",
+     "once": 0.4
+    }
+   ]
+  },
+  {
+   "mekan": "loca",
+   "sure": 8,
+   "kalabalik": 1,
+   "aciklama": "0-4 sn: Arın krala bakarken kral tribüne el sallar. 4-8 sn: Arın bileğindeki kırık zincire bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null
+    },
+    {
+     "id": "kral",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ama kimse beni bağışlamamıştı; kral yalnızca kalabalığı dinlemişti. Yeni hikâyeleri kaçırmamak için abone olun, takip edin."
+    }
+   ]
+  }
+ ]
+}
