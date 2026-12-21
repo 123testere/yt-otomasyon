@@ -1,0 +1,781 @@
+{
+ "id": "2026-12-22_UCJUP2lYvMuhcif8FavIXuYA_long1",
+ "channelId": "UCJUP2lYvMuhcif8FavIXuYA",
+ "type": "long",
+ "publishAt": "2026-12-22T15:00:00.000Z",
+ "format": "belgesel",
+ "topic": "Yapay zekâyla kurulan video sisteminde yayın öncesi kontrol kapısı ve sildiğimiz kurallar",
+ "title": "Bilgisayarım Kendi Videomu Neden Reddetti?",
+ "basliklar": [
+  "Bilgisayarım Kendi Videomu Neden Reddetti?",
+  "Bir Video Yayına Girmeden Neleri Geçmeli?",
+  "Tek Kural Tutmazsa Video Neden Çıkmıyor?"
+ ],
+ "titleAlt": "Tek Kural Tutmazsa Video Neden Çıkmıyor?",
+ "hookText": "Video reddedildi",
+ "description": "Yapay zekâyla kurduğum video sisteminin yayın öncesi kontrol kapısını açıyorum: Bir senaryo hangi kurallardan geçiyor, hangi kuralları kanıtsız diye sildim, kapak ve açılış kuralları hangi ölçümlerden çıktı? Sence uzun bir video yayından önce kaç maddelik listeden geçiyor? Cevap videonun ikinci yarısında. Rakamlar sistemin kendi kayıtlarından ve kural dosyalarından.\n\n#yapayzeka #youtubeotomasyon #claude",
+ "tags": [
+  "yapay zeka",
+  "youtube otomasyon",
+  "claude",
+  "yapay zeka ile video",
+  "yayın kontrolü",
+  "kanal deneyleri"
+ ],
+ "thumbnailText": "NEDEN REDDEDİLDİ?",
+ "thumbnailTextAlt": "HANGİSİ TUTMADI?",
+ "thumbnailTextAlt2": "KİM KARAR VERİYOR?",
+ "thumbnailPrompt": "a glowing red stop gate in front of a dark control room with monitors, dramatic high contrast lighting, main object on the right side of the frame",
+ "kapak": {
+  "konu": "Kırmızı RED damgası basılmış video senaryosu ve kapı",
+  "kanit": "1 KURAL = RED",
+  "arka": "koyu pano, kırmızı durdurma kapısı"
+ },
+ "soru": {
+  "metin": "Uzun video kaç maddeden geçer?",
+  "a": "25 madde",
+  "b": "12 madde",
+  "dogru": "a"
+ },
+ "oynatmaListesi": "Claude ile Gerçek Deneyler",
+ "kaynaklar": [
+  {
+   "url": "https://github.com/123testere/yt-otomasyon",
+   "not": "routine/MASTER-v4.md ve config/master-v4.json: kontrol listesi maddeleri (O1-O12, U1-U9, S1-S6, Y1-Y4), başlık/etiket/ses/kapak sınırları, kural olmayanlar listesi; routine/PROMPT.md: kapak ve açılış ölçümleri (30 uzun video, 94 Shorts); failed/ klasöründeki iş sayısı"
+  },
+  {
+   "url": "https://support.google.com/youtube/answer/1311392",
+   "not": "YouTube'un özgün olmayan / tekrarlı içerik politikası (ağ erişimi olmadığından açılamadı; kural metni routine/DENETCI.md'deki A1 kaydından alındı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "Why Did My Computer Reject My Own Video?",
+   "description": "I open the pre-publish gate of the video system I built with AI: which rules a script must pass, which rules I deleted for lacking proof, and where the thumbnail and opening rules came from. How many checks does a long video go through before it can be published? Find out in the second half.\n\n#ai #youtubeautomation #claude"
+  }
+ },
+ "paket": {
+  "merak": "Yapay zekâ kendi videomu neden reddetti ve bir video yayından önce kaç maddeden geçiyor?",
+  "cevap": "25 maddelik kontrol listesi",
+  "cevapSahne": 43,
+  "kapakAni": "Kırmızı RED damgalı senaryo ve kapalı yayın kapısı panosu"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "U1": "evet: bkz. senaryo",
+  "U2": "evet: bkz. senaryo",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: rakamlar repodaki kural dosyalarından ve kendi ölçümlerimizden; kaynak bağlantılarından biri ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli",
+  "O12": "evet: 6 etiket"
+ },
+ "scenes": [
+  {
+   "narration": "Bilgisayarım kendi videomu neden reddetti? Yazdığım senaryo yayın kapısından geçemedi ve hiçbir video üretilmedi.",
+   "visual": {
+    "query": "computer error screen",
+    "prompt": "a dark desk with a laptop showing a red stop sign on screen, dramatic light, close-up",
+    "motion": {
+     "type": "title",
+     "text": "Reddedildi",
+     "sub": "yayın kapısı"
+    }
+   },
+   "bolum": {
+    "ad": "Giriş"
+   }
+  },
+  {
+   "narration": "Sence uzun bir video yayına girmeden önce kaç maddelik listeden geçiyor? On iki mi, yirmi beş mi? Cevap videonun ikinci yarısında.",
+   "visual": {
+    "query": "checklist clipboard",
+    "prompt": "a clipboard with a long checklist on a dark desk, warm lamp, top-down view",
+    "motion": {
+     "type": "question",
+     "text": "Kaç maddelik listeden geçer?"
+    }
+   }
+  },
+  {
+   "narration": "İlk videoda sistemin 27 günde 181 video yüklediğini göstermiştim. Bu videoda sistemin en az konuşulan parçasını gösteriyorum: durdurma düğmesi.",
+   "visual": {
+    "query": "emergency stop button",
+    "prompt": "a large red emergency stop button on a control panel, industrial light, close-up",
+    "motion": {
+     "type": "stat",
+     "value": "181",
+     "label": "ilk videoda yüklenen video"
+    }
+   }
+  },
+  {
+   "narration": "Çünkü bir otomasyonun asıl işi video yapmak değil. Yanlış videoyu yayından önce durdurmak.",
+   "visual": {
+    "query": "factory conveyor inspection",
+    "prompt": "a quality inspection gate on a conveyor belt with a hand stopping one box, dramatic light",
+    "motion": {
+     "type": "title",
+     "text": "Asıl iş: durdurmak"
+    }
+   }
+  },
+  {
+   "narration": "Sistem şöyle işliyor. Yapay zekâ bir senaryo dosyası yazıyor. O dosya yayın öncesi bir doğrulayıcıdan geçiyor. Tek bir kural bile tutmazsa dosya geri dönüyor.",
+   "visual": {
+    "query": "code editor json",
+    "prompt": "a code editor with a json file on a dark monitor, glowing text, over the shoulder view",
+    "motion": {
+     "type": "list",
+     "title": "Kapı",
+     "items": [
+      "Senaryo yazılır",
+      "Doğrulayıcıya girer",
+      "Tutmazsa geri döner"
+     ]
+    }
+   },
+   "bolum": {
+    "ad": "Kapı nasıl çalışır?"
+   }
+  },
+  {
+   "narration": "Motor da bazı eksikleri ayrıca yakalıyor. Mesela kontrol listesinde eksik ya da hayır yazan bir madde varsa iş reddediliyor.",
+   "visual": {
+    "query": "red x on form",
+    "prompt": "a paper form with a red cross mark and a pen on a desk, soft light, close-up",
+    "motion": {
+     "type": "icon",
+     "emoji": "✋",
+     "text": "İş reddedilir"
+    }
+   }
+  },
+  {
+   "narration": "Dosyada zorunlu bir alan var: kontrol. Her madde için evet yazıyorsun ve nasıl yaptığını açıklıyorsun. Hayır diyeceksen önce senaryoyu düzeltiyorsun.",
+   "visual": {
+    "query": "checklist green ticks",
+    "prompt": "a handwritten checklist with green ticks on lined paper, warm desk lamp, close-up",
+    "motion": {
+     "type": "list",
+     "title": "Kontrol alanı",
+     "items": [
+      "Her madde: evet",
+      "Nasıl yapıldı yazılır",
+      "Hayır: düzelt"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Bugün failed klasöründe dört iş var. Sistem hiç hata yapmıyor demiyorum; bazı işler gerçekten yarı yolda kaldı. Her birinin sebebi ayrı, burada tek tek saymıyorum.",
+   "visual": {
+    "query": "folder archive shelf",
+    "prompt": "rows of labeled archive folders on a dark shelf, one folder pulled out, dramatic light",
+    "motion": {
+     "type": "stat",
+     "value": "4",
+     "label": "failed klasöründeki iş"
+    }
+   }
+  },
+  {
+   "narration": "Peki kapı canımı sıktı mı? Evet. Bazen bir senaryoyu birden fazla kez düzeltmem gerekiyor. Ama yayına çıkmış yanlış bir videoyu düzeltmek, çok daha pahalı.",
+   "visual": {
+    "query": "tired developer night",
+    "prompt": "a developer rubbing eyes in front of a glowing monitor at night, warm lamp, cinematic",
+    "motion": {
+     "type": "icon",
+     "emoji": "🛠️",
+     "text": "Önce düzelt, sonra yayınla"
+    }
+   }
+  },
+  {
+   "narration": "Kuralların toplandığı dosyanın adı Master Prompt v4. Benim hazırladığım bir belgeye dayanıyor ve içinde yalnızca kanıtlı olduğunu düşündüğüm kurallar duruyor.",
+   "visual": {
+    "query": "document pages binder",
+    "prompt": "a thick binder of printed rules with sticky tabs on a desk, lamp light, close-up",
+    "motion": {
+     "type": "title",
+     "text": "Master Prompt v4",
+     "sub": "yalnız kanıtlı kurallar"
+    }
+   }
+  },
+  {
+   "narration": "Her kuralın yanında bir etiket var: ya YouTube'un resmî açıklaması ya da büyük bir veri araştırması. Etiketi olmayan yöntem kural olmuyor.",
+   "visual": {
+    "query": "label tag paper",
+    "prompt": "small paper tags tied to a row of documents, shallow depth of field, warm light",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Resmî açıklama",
+      "value": "R"
+     },
+     "right": {
+      "title": "Veri araştırması",
+      "value": "V"
+     }
+    }
+   },
+   "bolum": {
+    "ad": "Kurallar nereden geliyor?"
+   }
+  },
+  {
+   "narration": "Örnek: aynı şablonu alıp yalnızca konu kelimesini değiştirmek, YouTube'un özgün olmayan içerik politikasına aykırı sayılıyor. Bu yüzden her videonun kendi sorusu ve kendi açılışı olmak zorunda.",
+   "visual": {
+    "query": "identical stamped papers",
+    "prompt": "a stack of identical printed pages with one word circled in red, desk light, top-down view",
+    "motion": {
+     "type": "list",
+     "title": "Özgünlük",
+     "items": [
+      "Kendi sorusu",
+      "Kendi açılışı",
+      "Kendi anlatısı"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Başlık en fazla elli karakter. Shorts başlığı en fazla kırk. Etiket en fazla altı. Bunlar keyfî sayılar değil; dosyada her birinin bir gerekçesi duruyor.",
+   "visual": {
+    "query": "ruler measuring",
+    "prompt": "a ruler measuring a line of printed letters, macro shot, soft light",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Başlık",
+      "value": "50"
+     },
+     "right": {
+      "title": "Shorts başlığı",
+      "value": "40"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Ses seviyesi eksi on dört LUFS civarında, tepe eksi bir desibel. Motor sesi son adımda ölçüyor ve ayarlıyor. Konuşma, müziğin üstünde net kalmalı.",
+   "visual": {
+    "query": "audio waveform monitor",
+    "prompt": "an audio waveform on a dark studio monitor with level meters, blue glow",
+    "motion": {
+     "type": "stat",
+     "value": "−14 LUFS",
+     "label": "hedef ses seviyesi"
+    }
+   }
+  },
+  {
+   "narration": "Kapak 3840'a 2160 çözünürlükte olmalı ve sağ alt köşe boş kalmalı, çünkü orada süre rozeti duruyor.",
+   "visual": {
+    "query": "video thumbnail grid",
+    "prompt": "a grid of blank video thumbnails with one corner highlighted, dark background, dramatic light",
+    "motion": {
+     "type": "stat",
+     "value": "3840×2160",
+     "label": "kapak çözünürlüğü"
+    }
+   }
+  },
+  {
+   "narration": "Altyazı otomatiğe bırakılmıyor. Her videoya doğru yazılmış bir SRT dosyası yükleniyor.",
+   "visual": {
+    "query": "subtitle text screen",
+    "prompt": "a monitor showing lines of subtitle text with timestamps, close-up, cool light",
+    "motion": {
+     "type": "icon",
+     "emoji": "💬",
+     "text": "Elle doğrulanan altyazı"
+    }
+   }
+  },
+  {
+   "narration": "Müzikte de aynı kural geçerli: yalnızca kendi ürettiğimiz ya da lisanslı müzik. Sentetik ya da klonlanmış ses kullandığımızı da yüklemede beyan ediyoruz.",
+   "visual": {
+    "query": "studio headphones microphone",
+    "prompt": "studio headphones and a microphone on a dark desk, soft blue light",
+    "motion": {
+     "type": "list",
+     "title": "Ses ve müzik",
+     "items": [
+      "Kendi ürettiğimiz müzik",
+      "Lisanslı müzik",
+      "Sentetik ses beyan edilir"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "İzleyiciye bir şey vaat ederek beğeni ya da abone toplamak yasak. Beğenmeni ya da abone olmanı istemek ise serbest; sadece koşul koymuyoruz.",
+   "visual": {
+    "query": "gift box crossed",
+    "prompt": "a small gift box with a red cross over it on a dark table, spotlight",
+    "motion": {
+     "type": "list",
+     "title": "Etkileşim",
+     "items": [
+      "Beğen: serbest",
+      "Abone ol: serbest",
+      "Koşullu istek: yasak"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Bir de dürüstlük kuralı var: bir bilgiyi kaynakla doğrulayamıyorsan doğrulanmalı diye işaretliyorsun. O işaret dosyada kalırsa motor işi reddediyor.",
+   "visual": {
+    "query": "highlighted sentence marker",
+    "prompt": "a printed paragraph with one sentence highlighted in yellow marker, macro shot",
+    "motion": {
+     "type": "title",
+     "text": "DOĞRULANMALI",
+     "sub": "işareti kalırsa video çıkmaz"
+    }
+   }
+  },
+  {
+   "narration": "Bu yüzden her senaryoda bir kaynaklar listesi var: bağlantı ve o bağlantının hangi bilgiyi doğruladığı. Bir kaynağı açamadıysam, bunu da dosyaya not ediyorum.",
+   "visual": {
+    "query": "web links notes",
+    "prompt": "a notebook with written web addresses and short notes next to a laptop, warm light",
+    "motion": {
+     "type": "list",
+     "title": "Kaynaklar",
+     "items": [
+      "Bağlantı",
+      "Doğruladığı bilgi",
+      "Açılamadıysa not"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Uzun videolarda üç başlık ve üç kapak yazısı hazırlıyoruz. Bunlar Studio'da A B testine giriyor ve hangisinin kalacağına izleme süresi payı karar veriyor. Test sürerken hiçbirini değiştirmiyoruz.",
+   "visual": {
+    "query": "split test screens",
+    "prompt": "three monitors side by side showing different layouts, dark room, cool light",
+    "motion": {
+     "type": "list",
+     "title": "Üç paket",
+     "items": [
+      "3 başlık",
+      "3 kapak yazısı",
+      "İzleme süresi karar verir"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Studio'dan elle yapılan işler de var: A B testi, bitiş ekranı, ilgili video. Bunlar için sistem videoyu en az yirmi dört saat sonraya zamanlıyor ve bana bir görev listesi gönderiyor.",
+   "visual": {
+    "query": "phone notification task list",
+    "prompt": "a phone on a desk showing a task list notification, dark room, warm light",
+    "motion": {
+     "type": "stat",
+     "value": "24 saat",
+     "label": "Studio işleri için bekleme"
+    }
+   }
+  },
+  {
+   "narration": "Zayıf giden bir videoyu silmiyoruz, aynısını da yeniden yüklemiyoruz. Önce başlığı ve kapağı yeniden paketleniyor, sonuç birkaç hafta bekleniyor.",
+   "visual": {
+    "query": "repackaging gift wrap hands",
+    "prompt": "hands rewrapping a plain box with fresh paper on a workbench, warm light, close-up",
+    "motion": {
+     "type": "title",
+     "text": "Silme yok",
+     "sub": "yeniden paketle"
+    }
+   }
+  },
+  {
+   "narration": "Şimdi hata hikâyesi. Sistemin ilk haftalarında bir sürü kuralım vardı ve hepsini doğru sanıyordum.",
+   "visual": {
+    "query": "crossed out notes",
+    "prompt": "a notebook page full of rules with several crossed out, dramatic light, close-up",
+    "motion": {
+     "type": "title",
+     "text": "Burada yanıldım"
+    }
+   },
+   "bolum": {
+    "ad": "Sildiğim kurallar"
+   }
+  },
+  {
+   "narration": "Mesela her gün aynı saatte yayın yapmak. Her gün bir Shorts. Yedinci günde karar vermek. Hepsi kulağa çok mantıklı geliyordu.",
+   "visual": {
+    "query": "calendar days",
+    "prompt": "a wall calendar with one hour circled on every day, warm light, close-up",
+    "motion": {
+     "type": "list",
+     "title": "Eski kurallar",
+     "items": [
+      "Hep aynı saat",
+      "Günde bir Shorts",
+      "7. günde karar"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "O dönemde bir kural da benden çıktı: tek bir videoda ne kadar çok kural uygularsam o kadar iyi olur diye düşündüm. Sonuçta videolar birbirine benzemeye başladı.",
+   "visual": {
+    "query": "same looking thumbnails",
+    "prompt": "many near identical video thumbnails in a grid on a dark screen, cool light",
+    "motion": {
+     "type": "icon",
+     "emoji": "🧩",
+     "text": "Hepsi birbirine benzedi"
+    }
+   }
+  },
+  {
+   "narration": "Sonra kendime sordum: bu kuralın kanıtı nerede? Çoğu zaman cevap, bir başkasının tavsiyesiydi. Kanıt değil.",
+   "visual": {
+    "query": "question mark sticky note",
+    "prompt": "a sticky note with a question mark on a monitor edge, soft light, shallow depth of field",
+    "motion": {
+     "type": "question",
+     "text": "Kanıtı nerede?"
+    }
+   }
+  },
+  {
+   "narration": "Kanıtı olmayan her kuralı v4'ün kural olmayanlar listesine taşıdım. Shorts'ta seçmeli soru kartı, açıklamanın ilk yüz elli karakteri, kapakta yüz zorunluluğu; hepsi o listeye girdi.",
+   "visual": {
+    "query": "moving boxes shelf",
+    "prompt": "a hand moving a cardboard box onto a high shelf in a dim storeroom, dramatic light",
+    "motion": {
+     "type": "stat",
+     "value": "0",
+     "label": "kanıtsız kural kaldı"
+    }
+   }
+  },
+  {
+   "narration": "Yanıldığım şuydu: bir şeyi sistemde kural yapınca, o kuralın doğru olduğunu kanıtlamış olmuyorsun. Sadece onu her videoda tekrarlamaya başlıyorsun.",
+   "visual": {
+    "query": "repeating pattern stamps",
+    "prompt": "rows of identical rubber stamp marks on paper, top-down view, soft light",
+    "motion": {
+     "type": "title",
+     "text": "Kural koymak",
+     "sub": "kanıtlamak değil"
+    }
+   }
+  },
+  {
+   "narration": "Peki o listeden ne kaldı? Yalnızca resmî açıklamaya ya da büyük bir veri araştırmasına dayanan maddeler kaldı.",
+   "visual": {
+    "query": "filtered documents funnel",
+    "prompt": "a funnel with many paper sheets going in and few coming out, dark background, spotlight",
+    "motion": {
+     "type": "icon",
+     "emoji": "🔎",
+     "text": "Elenen kurallar"
+    }
+   }
+  },
+  {
+   "narration": "Kapağın da kendi kapısı var. Otuz uzun videonun kapağına tek tek baktım ve sonuç sert çıktı.",
+   "visual": {
+    "query": "thumbnail wall screens",
+    "prompt": "a wall of many small video thumbnails on dark monitors, cinematic light",
+    "motion": {
+     "type": "stat",
+     "value": "30",
+     "label": "incelenen uzun video"
+    }
+   },
+   "bolum": {
+    "ad": "Kapak kapısı"
+   }
+  },
+  {
+   "narration": "Tek bir kapak türü işe yaradı: büyük bir soru, yanında gerçek bir rakam ve cevabı vermeyen bir yazı. Tıklanma yüzde 5,8.",
+   "visual": {
+    "query": "big question mark neon",
+    "prompt": "a big glowing question mark on a dark wall, high contrast, right side of frame",
+    "motion": {
+     "type": "stat",
+     "value": "%5,8",
+     "label": "işe yarayan kapak"
+    }
+   }
+  },
+  {
+   "narration": "Cevabı veren düz yazılar tutmadı. Öğrenci yaptı yazan kapak yüzde 0,17, stüdyo kapandı yazan kapak yüzde 0,56 aldı.",
+   "visual": {
+    "query": "low bar chart",
+    "prompt": "a short bar next to a tall bar on a dark chart, minimal, dramatic light",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Öğrenci yaptı",
+      "value": "%0,17"
+     },
+     "right": {
+      "title": "Stüdyo kapandı",
+      "value": "%0,56"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Bu yüzden kapak yazısı bir soruyla bitmeli ve cevabı içermemeli. Kapak bu kurala uymazsa video hiç üretilmiyor.",
+   "visual": {
+    "query": "locked door",
+    "prompt": "a heavy locked door with a glowing red light above it, dark corridor, dramatic",
+    "motion": {
+     "type": "list",
+     "title": "Kapak kapısı",
+     "items": [
+      "Soru işaretiyle biter",
+      "Cevabı vermez",
+      "En fazla 4 kelime"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Aynı arka planı tekrar etmek de yasak. Son üç kapaktan biriyle aynı mekân çıkarsa motor işi geri çeviriyor.",
+   "visual": {
+    "query": "repeated identical rooms",
+    "prompt": "three identical empty rooms in a row seen from a corridor, symmetrical, cool light",
+    "motion": {
+     "type": "icon",
+     "emoji": "🖼️",
+     "text": "Aynı arka plan yasak"
+    }
+   }
+  },
+  {
+   "narration": "Burada da yanılmıştım: kapak yazılarım hep cevabı söylüyordu, çünkü cevabı söylemek dürüst görünüyordu. Oysa merak bırakmak da dürüst. Önemli olan, videonun vaadini tutması.",
+   "visual": {
+    "query": "two doors choice",
+    "prompt": "two doors in a dark hallway, one slightly open with light, cinematic",
+    "motion": {
+     "type": "title",
+     "text": "Merak bırakmak",
+     "sub": "yalan değil"
+    }
+   }
+  },
+  {
+   "narration": "Açılış için de bir kapı var. İzleyicinin yarısı ilk bir iki saniyede kaydırıyordu, bu yüzden ilk cümle en fazla sekiz kelime olmak zorunda.",
+   "visual": {
+    "query": "finger scrolling phone",
+    "prompt": "a thumb scrolling a phone screen quickly, motion blur, dark room",
+    "motion": {
+     "type": "stat",
+     "value": "8",
+     "label": "ilk cümlede en çok kelime"
+    }
+   },
+   "bolum": {
+    "ad": "Açılış kapısı"
+   }
+  },
+  {
+   "narration": "Doksan dört Shorts ölçtük. Tanıdık bir şeyle başlayıp ters köşe bir gerçek söyleyenlerde izleyicinin yüzde 56 ile 64'ü kaldı.",
+   "visual": {
+    "query": "analytics chart rising",
+    "prompt": "a rising line chart on a dark dashboard, glowing blue, close-up",
+    "motion": {
+     "type": "stat",
+     "value": "%56-64",
+     "label": "ters köşe açılışta kalma"
+    }
+   }
+  },
+  {
+   "narration": "Reklam gibi, izleyiciye hitap eden açılışlarda ise yüzde 16 ile 26 kaldı.",
+   "visual": {
+    "query": "falling line chart",
+    "prompt": "a falling line chart on a dark dashboard, red glow, close-up",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Ters köşe",
+      "value": "%56-64"
+     },
+     "right": {
+      "title": "Reklam açılışı",
+      "value": "%16-26"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Bu iki sayı yüzünden doğrulayıcıya bir cümle eklendi: izleyiciye hitap eden reklam gibi bir açılış bulursa senaryoyu reddet.",
+   "visual": {
+    "query": "code line added",
+    "prompt": "a single highlighted line of code in a dark editor, glowing, close-up",
+    "motion": {
+     "type": "icon",
+     "emoji": "⚙️",
+     "text": "Yeni kural eklendi"
+    }
+   }
+  },
+  {
+   "narration": "Bu videonun açılış cümlesi de o kapıdan geçti. Beş kelime ve bir soru.",
+   "visual": {
+    "query": "five dots row",
+    "prompt": "five glowing dots in a row on a dark background, minimal",
+    "motion": {
+     "type": "stat",
+     "value": "5",
+     "label": "kelimelik açılış"
+    }
+   }
+  },
+  {
+   "narration": "Şimdi başa dönelim. Sence uzun bir video yayına girmeden önce kaç maddelik listeden geçiyor? On iki mi, yirmi beş mi?",
+   "visual": {
+    "query": "old clock countdown",
+    "prompt": "an old wall clock with long shadows in a dark room, cinematic",
+    "motion": {
+     "type": "question",
+     "text": "12 madde mi, 25 madde mi?"
+    }
+   },
+   "bolum": {
+    "ad": "Cevap ve sıradaki deney"
+   }
+  },
+  {
+   "narration": "Doğru cevap: 25 madde. Ortak on iki madde, uzun videoya özel dokuz madde ve yayın ritmi için dört madde.",
+   "visual": {
+    "query": "big number twenty five",
+    "prompt": "a giant glowing number on a dark wall, dramatic light",
+    "motion": {
+     "type": "stat",
+     "value": "25",
+     "label": "uzun video kontrol maddesi"
+    }
+   }
+  },
+  {
+   "narration": "Shorts için liste biraz daha kısa: ortak on iki madde, Shorts'a özel altı madde ve ritim için dört madde. Toplam yirmi iki.",
+   "visual": {
+    "query": "two lists compare",
+    "prompt": "two checklists of different length side by side on a desk, top-down view",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Uzun video",
+      "value": "25"
+     },
+     "right": {
+      "title": "Shorts",
+      "value": "22"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Bu listeyi geçmek, videonun izleneceği anlamına gelmiyor. Kapı yalnızca yasaklı hatayı yayından önce yakalıyor.",
+   "visual": {
+    "query": "passed gate empty road",
+    "prompt": "an open gate leading to an empty road at dusk, wide shot, cinematic",
+    "motion": {
+     "type": "title",
+     "text": "Geçmek ≠ izlenmek"
+    }
+   }
+  },
+  {
+   "narration": "İzlenmeyi hâlâ içerik belirliyor: konu, açılış, kapak. İlk videodaki elli dört bin izlenme ve kırk üç abone, bunun en acı örneğiydi.",
+   "visual": {
+    "query": "analytics screen numbers",
+    "prompt": "a dark dashboard with large view and subscriber numbers, over the shoulder view",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Izlenme",
+      "value": "54.576"
+     },
+     "right": {
+      "title": "Abone",
+      "value": "43"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Yani kapı bir garanti değil, bir emniyet kemeri. Kazayı önlemiyor ama bazı hataları yola çıkmadan durduruyor.",
+   "visual": {
+    "query": "seat belt buckle",
+    "prompt": "a car seat belt buckle clicking, macro shot, dark interior",
+    "motion": {
+     "type": "icon",
+     "emoji": "🔒",
+     "text": "Garanti değil, emniyet"
+    }
+   }
+  },
+  {
+   "narration": "Sıradaki deney için sana soruyorum: arka plan sesi konuşmayı neden bastırıyor, onu mu ölçeyim, yoksa ücretsiz video fabrikasının kotalarını mı?",
+   "visual": {
+    "query": "two path signs",
+    "prompt": "a signpost with two arrows pointing different directions at dusk, cinematic",
+    "motion": {
+     "type": "question",
+     "text": "Hangisini ölçeyim?"
+    }
+   }
+  },
+  {
+   "narration": "Yorumlara hangisini istediğini yaz. En çok yazılanı gerçek rakamlarıyla anlatacağım. Videoyu beğenirsen çok sevinirim.",
+   "visual": {
+    "query": "comment bubbles",
+    "prompt": "glowing comment bubbles floating over a dark city, cinematic",
+    "motion": {
+     "type": "list",
+     "title": "Sıradaki deney",
+     "items": [
+      "Arka plan sesi",
+      "Ücretsiz fabrika"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Yeni deneyleri kaçırmamak için abone olup takip et. Bir sonraki deneyde görüşmek üzere.",
+   "visual": {
+    "query": "empty desk lamp",
+    "prompt": "an empty desk with a single lamp turned on, minimal, calm",
+    "motion": {
+     "type": "title",
+     "text": "Sıradaki deney sende"
+    }
+   }
+  }
+ ]
+}

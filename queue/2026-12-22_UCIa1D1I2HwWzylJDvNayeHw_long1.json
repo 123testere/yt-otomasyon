@@ -1,0 +1,1637 @@
+{
+ "id": "2026-12-22_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "long",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "hiz": 1.12,
+ "publishAt": "2026-12-22T15:00:00.000Z",
+ "bolum": {
+  "no": 46,
+  "ad": "The Sims"
+ },
+ "tanitim": [
+  "Yangın ve fikir",
+  "Simlish dili",
+  "Cevap sonda"
+ ],
+ "title": "The Sims'in Fikri Bir Yangından mı Çıktı?",
+ "basliklar": [
+  "The Sims'in Fikri Bir Yangından mı Çıktı?",
+  "The Sims Neden Hâlâ Aranıyor?",
+  "The Sims'te Konuşulan Dil Neden Uydurma?"
+ ],
+ "titleAlt": "The Sims Neden Hâlâ Aranıyor?",
+ "topic": "The Sims'in doğuşu, Will Wright'ın evini kaybetmesi, Simlish ve bugün yasal oynanışı",
+ "description": "The Sims bugün nasıl yasal oynanır ve fikri nereden çıktı? Will Wright'ın 1991'de evini kaybetmesinden 2000'deki çıkışa, uydurma Simlish diline ve serinin bugününe kısa hikâyesi. Sence fikir bir yangından mı çıktı, yoksa mimarlık dersinden mi? Cevap videonun ikinci yarısında.\n\n#thesims #efsaneoyunlar #oyunhikayeleri",
+ "tags": [
+  "the sims",
+  "will wright",
+  "maxis",
+  "simlish",
+  "efsane oyunlar",
+  "oyun hikayeleri"
+ ],
+ "thumbnailText": "FİKİR NEREDEN ÇIKTI?",
+ "thumbnailTextAlt": "NEDEN ÖLMEDİ?",
+ "thumbnailTextAlt2": "BU DİL NEDİR?",
+ "kapak": {
+  "sahne": 0,
+  "sn": 2,
+  "konu": "Maket bir ev ve içinde ışıklı odalar, yanında yanmış bir ev siluetinin gölgesi",
+  "kanit": "1991",
+  "ifade": "saskin",
+  "arka": "maket-evi-masasi-aksam"
+ },
+ "kapaklar": [
+  {
+   "sahne": 0,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 22,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 46,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "olcek": 1.8
+    }
+   ]
+  }
+ ],
+ "soru": {
+  "metin": "The Sims'in fikri nereden çıktı?",
+  "a": "Ev yangınından",
+  "b": "Mimarlık dersinden",
+  "dogru": "a"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "muzik": "oyun",
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Cuma: bir efsane oyunun daha hikâyesi",
+  "soru": "İlk Sim'ine ne ad vermiştin?"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Sims_(video_game)",
+   "not": "Şubat 2000 çıkışı, Maxis ve Electronic Arts, ihtiyaç sistemi, Simlish, genişleme paketleri (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Will_Wright_(game_designer)",
+   "not": "SimCity (1989), Maxis'in 1987'de kuruluşu, 1991 Oakland yangınında evin kaybı ve oyunun çıkış noktası, Dollhouse çalışma adı (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Sims",
+   "not": "Serinin 2004, 2009 ve 2014 oyunları, 2022'de dördüncü oyunun temel sürümünün ücretsiz olması, The Sims Legacy Collection'ın 2025'te Steam'de satışa çıkması (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "Was The Sims Born From a House Fire?",
+   "description": "How did The Sims begin, and how can you play it legally today? From Will Wright losing his home in 1991 to the 2000 release, the made-up Simlish language and the series today. Did the idea come from a fire or from an architecture class? Find out in the video.\n\n#thesims #legendarygames #gamestories"
+  }
+ },
+ "paket": {
+  "merak": "The Sims'in fikri bir yangından mı, mimarlık dersinden mi çıktı?",
+  "cevap": "Will Wright'ın evini yangında kaybetmesi",
+  "cevapSahne": 47,
+  "kapakAni": "1. sahne: ışıklı maket ev ve şaşkın oyuncu, dev FİKİR NEREDEN ÇIKTI? yazısı"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "U1": "evet: bkz. senaryo",
+  "U2": "evet: bkz. senaryo",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; emin olunmayan ayrıntı 'anlatılana göre / kaynaklara göre' ile; ağ erişimi olmadığından kaynaklar açılamadı, yayın öncesi gözden geçirilmeli",
+  "O12": "evet: 6 etiket"
+ },
+ "scenes": [
+  {
+   "mekan": "maket-evi-masasi-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Evi yanan bir adam bir oyun yaptı. Sence fikir nereden çıktı? Yangından mı, mimarlık dersinden mi? Cevap videonun ikinci yarısında."
+    }
+   ],
+   "aciklama": "0-3,9 sn: Oyuncu ekrana işaret eder. 3,9-7,7 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Soğuk Açılış",
+   "buyukYazi": {
+    "ust": "EVİ YANDI",
+    "alt": "sonra bir oyun yaptı"
+   }
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunun adı The Sims. İçinde evler, mutfaklar, koltuklar var. Ama kazanılacak bir kupa yok."
+    }
+   ],
+   "aciklama": "0-2,7 sn: Oyuncu kıpırdamadan bakar. 2,7-5,4 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2000'de çıkan bu oyunun üstünden yirmi altı yıl geçti ve insanlar bugün hâlâ onu arıyor."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Oyuncu ekrana işaret eder. 2,9-5,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2000",
+    "alt": "The Sims çıktı"
+   }
+  },
+  {
+   "mekan": "maket-evi-masasi-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Hikâye bir bilgisayardan değil, bir yangından başlıyor. Gelin o güne dönelim."
+    }
+   ],
+   "aciklama": "0-2,1 sn: Oyuncu kıpırdamadan bakar. 2,1-4,2 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Önce adamı tanıyalım. Will Wright, bir oyun tasarımcısı. 1989'da SimCity adlı şehir kurma oyunuyla adını duyurdu."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Geliştirici ekrana işaret eder. 3,1-6,2 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "kisim": "Doğuş",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Yangın ve Maket"
+   },
+   "buyukYazi": {
+    "ust": "1989",
+    "alt": "SimCity"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "SimCity'de kazanmak yoktu. Şehri kurarsın, büyütürsün, bozulunca düzeltirsin. Wright bu tür oyunlara yazılım oyuncağı diyordu."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Geliştirici ekrana işaret eder. 2,9-5,8 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Anlatılana göre onu Maxis adlı şirkette görürüz. 1987'de Wright ve ortağı Jeff Braun'un kurduğu küçük stüdyo, bu garip oyunları yapıyordu."
+    }
+   ],
+   "aciklama": "0-3,9 sn: Geliştirici kıpırdamadan bakar. 3,9-7,7 sn: Tasarımcı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "1987",
+    "alt": "Maxis kuruldu"
+   }
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonra 1991 geldi. Kaliforniya'da, Oakland tepelerinde büyük bir yangın çıktı ve çok sayıda ev küle döndü."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Oyuncu ekrana işaret eder. 3,1-6,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "1991",
+    "alt": "Oakland yangını"
+   }
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "O evlerden biri Wright'ındı. Anlatılana göre eşyalarının büyük kısmını kaybetti."
+    }
+   ],
+   "aciklama": "0-2,0 sn: Oyuncu kıpırdamadan bakar. 2,0-4,0 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şimdi sıfırdan bir ev düzmesi gerekiyordu. Perde, yatak, koltuk. Seçtiği her eşya hayatını yeniden kurmaktı."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Oyuncu ekrana işaret eder. 2,9-5,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "maket-evi-masasi-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Anlatılana göre fikir tam burada filizlendi: insanlar eşyalarıyla kendilerini anlatıyordu. Peki bir oyun bunu gösterebilir miydi?"
+    }
+   ],
+   "aciklama": "0-3,1 sn: Oyuncu kıpırdamadan bakar. 3,1-6,2 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "maket-evi-masasi-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yangından sonra insan, kaybettiği şeylere bakar. Ama anlatılana göre Wright'ın bakışı farklıydı: yeniden seçmek, yeniden başlamaktı."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Oyuncu ekrana işaret eder. 3,1-6,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "maket-evi-masasi-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Düşün: elinde hiçbir şey yok ve bütün bir evi sıfırdan dolduruyorsun. Hangi koltuk? Hangi renk perde? Her seçim, sana ait bir cümle."
+    }
+   ],
+   "aciklama": "0-4,2 sn: Oyuncu kıpırdamadan bakar. 4,2-8,5 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "maket-evi-masasi-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İlk fikir aslında insan bile değildi. Anlatılana göre önce bir ev tasarlama oyunuydu: mimari, mobilya, oda düzeni."
+    }
+   ],
+   "aciklama": "0-3,2 sn: Oyuncu ekrana işaret eder. 3,2-6,5 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "maket-evi-masasi-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonra bir şey eklendi: o evde yaşayan küçük insanlar. Önce ev vardı, sonra içindekiler hikâyeyi taşıdı."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Oyuncu kıpırdamadan bakar. 3,1-6,2 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "maket-evi-masasi-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Çalışma adının Dollhouse, yani bebek evi olduğu söylenir. Evcilik oyunu gibi duyulan bir fikir. Ama ortada ciddi bir tasarım vardı."
+    }
+   ],
+   "aciklama": "0-3,9 sn: Oyuncu ekrana işaret eder. 3,9-7,7 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunda önce yapı modu vardır: duvar çekersin, kapı ve pencere koyarsın. Sonra satın alma modu gelir ve ev eşyayla dolar."
+    }
+   ],
+   "aciklama": "0-3,9 sn: Geliştirici ekrana işaret eder. 3,9-7,7 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonra karakterini yaratırsın. Düzenli mi, dışa dönük mü, oyuncu mu? Aynı ev, farklı insanlarla bambaşka bir hikâyeye dönüşür."
+    }
+   ],
+   "aciklama": "0-3,5 sn: Geliştirici kıpırdamadan bakar. 3,5-6,9 sn: Tasarımcı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu fikre herkes ilk günden inanmadı. Evcilik oyununu kim alır, diye düşünenler olduğu anlatılır."
+    }
+   ],
+   "aciklama": "0-2,7 sn: Geliştirici kıpırdamadan bakar. 2,7-5,4 sn: Tasarımcı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Evcilik Oyunu Kim Alır?",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "Şüpheli Fikir"
+   }
+  },
+  {
+   "mekan": "kucuk-studyo-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Çünkü oyun denince çoğu zaman savaş, uzay gemisi ve yarış akla geliyordu. Sıradan bir günün oyunu hiç yaygın değildi."
+    }
+   ],
+   "aciklama": "0-3,6 sn: Geliştirici ekrana işaret eder. 3,6-7,3 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "yazilim-ofisi-subat-2000-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şirketin kaderi de o sırada değişti: 1997'de Electronic Arts, Maxis'i satın aldı."
+    }
+   ],
+   "aciklama": "0-2,3 sn: Geliştirici kıpırdamadan bakar. 2,3-4,6 sn: Tasarımcı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "1997",
+    "alt": "EA, Maxis'i aldı"
+   }
+  },
+  {
+   "mekan": "yazilim-ofisi-subat-2000-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Wright'ın ekibi çalışmaya devam etti. Küçük bir odada, gece vardiyalarında, ev ve insan fikrini oyuna çevirmeye uğraştılar."
+    }
+   ],
+   "aciklama": "0-3,2 sn: Oyuncu ekrana işaret eder. 3,2-6,5 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "yazilim-ofisi-subat-2000-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunu garip yapan şuydu: karakterler boş duran kuklalar değildi. Her birinin ihtiyaçları vardı."
+    }
+   ],
+   "aciklama": "0-2,5 sn: Oyuncu kıpırdamadan bakar. 2,5-5,0 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "yazilim-ofisi-subat-2000-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Acıkırlar, uykuları gelir, yıkanmak isterler, canları sıkılır. Ekranın köşesindeki renkli çubuklar bunu gösterir."
+    }
+   ],
+   "aciklama": "0-2,5 sn: Oyuncu ekrana işaret eder. 2,5-5,0 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "İHTİYAÇ",
+    "alt": "çubukları"
+   }
+  },
+  {
+   "mekan": "yazilim-ofisi-subat-2000-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İşte tuhaf kısım: oyun seni kazanmaya değil, bakmaya zorlar. Karakter acıkırsa ve sen ilgilenmezsen, keyfi bozulur."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Oyuncu kıpırdamadan bakar. 3,1-6,2 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "yazilim-ofisi-subat-2000-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Mutfakta yemeği yakıp küçük bir yangın çıkarmak bile mümkündür. Evi yanan adamın oyununda bu bir ironi mi, bilinçli bir şaka mı? Bunu bilmiyoruz."
+    }
+   ],
+   "aciklama": "0-4,4 sn: Oyuncu ekrana işaret eder. 4,4-8,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyuncu bir tanrı gibi izler ama hiçbir şey zorunlu değildir. Kazanmak yok, oyunu bitirmek yok."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Oyuncu kıpırdamadan bakar. 2,9-5,8 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki insanlar neden sevdi? Cevabın bir parçası şu: kendi hikâyeni kendin yazıyordun."
+    }
+   ],
+   "aciklama": "0-2,3 sn: Oyuncu ekrana işaret eder. 2,3-4,6 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun 2000'de, Şubat ayında çıktı. Başta sıradan bir ev oyunu gibi görünen fikir, anlatılana göre çok ilgi gördü."
+    }
+   ],
+   "aciklama": "0-3,5 sn: Geliştirici ekrana işaret eder. 3,5-6,9 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "kisim": "Çıkış ve Yankı",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "Evcilik Büyüdü"
+   },
+   "buyukYazi": {
+    "ust": "ŞUBAT 2000",
+    "alt": "oyun çıktı"
+   }
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre oyun, bir dönem en çok satan bilgisayar oyunları arasına girdi. Rakamları tek tek saymıyorum, çünkü emin olmadığım sayıyı söylemem."
+    }
+   ],
+   "aciklama": "0-4,0 sn: Geliştirici kıpırdamadan bakar. 4,0-8,1 sn: Tasarımcı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir de dili vardı. Karakterler Türkçe de, İngilizce de değil, uydurma bir dille konuşuyordu: Simlish."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Oyuncu ekrana işaret eder. 2,9-5,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "SIMLISH",
+    "alt": "uydurma bir dil"
+   }
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Gerçek bir dil olmadığı için her ülkenin oyuncusu aynı sesleri duyuyordu. Anlamak yerine hissediyordun."
+    }
+   ],
+   "aciklama": "0-2,7 sn: Oyuncu kıpırdamadan bakar. 2,7-5,4 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu sesleri duyunca bir şeyi anladığını sanırsın. Neşe, kızgınlık, aşk, sıkıntı; hepsi tondan çıkar. Peki dil olmadan duygu nasıl anlatılır?"
+    }
+   ],
+   "aciklama": "0-3,9 sn: Oyuncu ekrana işaret eder. 3,9-7,7 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonra yeni paketler geldi: yeni eşyalar, yeni mahalleler, yeni meslekler."
+    }
+   ],
+   "aciklama": "0-2,0 sn: Oyuncu ekrana işaret eder. 2,0-4,0 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Paketlerle oyuncuya yeni yapacak işler de geldi: tatile çıkmak, evcil hayvan beslemek, ünlü olmak."
+    }
+   ],
+   "aciklama": "0-2,7 sn: Oyuncu kıpırdamadan bakar. 2,7-5,4 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Her paket evcilik oyununu biraz daha büyük bir hayata çevirdi. Ama kalp hep aynı kaldı: küçük insanların küçük hikâyeleri."
+    }
+   ],
+   "aciklama": "0-3,6 sn: Oyuncu kıpırdamadan bakar. 3,6-7,3 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki bizim tarafta ne oldu? Birçok kişinin ilk Sim'i, ev bilgisayarının başında, kardeşle sıra beklenerek yaratıldı."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Oyuncu ekrana işaret eder. 3,1-6,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu bir istatistik değil, ortak bir anı. Adını koyduğun ilk Sim hâlâ aklında mı?"
+    }
+   ],
+   "aciklama": "0-2,7 sn: Oyuncu kıpırdamadan bakar. 2,7-5,4 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir arkadaşın evine gidip onun Sim'inin duş alışını izlemek bile eğlenceydi. Sonra herkes kendi evini kurmak isterdi. Bu birçok kişinin anısı."
+    }
+   ],
+   "aciklama": "0-4,0 sn: Oyuncu ekrana işaret eder. 4,0-8,1 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Seri büyüdü. İkinci oyun 2004'te, üçüncüsü 2009'da, dördüncüsü 2014'te geldi."
+    }
+   ],
+   "aciklama": "0-2,0 sn: Oyuncu ekrana işaret eder. 2,0-4,0 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Seri Büyüdü",
+   "kart": {
+    "ust": "DÖRDÜNCÜ KISIM",
+    "alt": "Yeni Oyunlar"
+   },
+   "buyukYazi": {
+    "ust": "2004-2009-2014",
+    "alt": "yeni oyunlar"
+   }
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Dördüncü oyunun temel sürümü 2022'de ücretsiz oldu. Yani bu, hâlâ yaşayan bir serinin hikâyesi."
+    }
+   ],
+   "aciklama": "0-2,7 sn: Oyuncu kıpırdamadan bakar. 2,7-5,4 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2022",
+    "alt": "temel oyun ücretsiz"
+   }
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Her yeni oyunda grafikler ve hareketler değişti. Ama fikir değişmedi: sıradan bir hayatı oyuncağa çevirmek."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Oyuncu ekrana işaret eder. 2,9-5,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki ilk oyun? Resmî ve yasal yoldan oynamak istersen aranacak isim: The Sims Legacy Collection."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Oyuncu ekrana işaret eder. 2,9-5,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Bugün Nasıl Oynanır?",
+   "kart": {
+    "ust": "BEŞİNCİ KISIM",
+    "alt": "Cevap Zamanı"
+   }
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2025'te Steam'de bu adla yeniden satışa çıkarıldığı bildirildi. Fiyatına ve oynanabilirlik durumuna mağaza sayfasından bak."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Oyuncu kıpırdamadan bakar. 2,9-5,8 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Korsan sürüm ya da yama dosyası arama. Hem risklidir hem yasal değildir. Resmî mağaza yeter."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Oyuncu ekrana işaret eder. 2,9-5,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "maket-evi-masasi-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şimdi başa dönelim. Sence The Sims'in fikri nereden çıkmıştı? Yangından mı, mimarlık dersinden mi?"
+    }
+   ],
+   "aciklama": "0-2,7 sn: Oyuncu kıpırdamadan bakar. 2,7-5,4 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "maket-evi-masasi-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: ev yangınından. Anlatılana göre Will Wright'ın evini kaybedip eşyalarını yeniden seçmesi, oyunun çıkış noktasıydı."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Oyuncu ekrana işaret eder. 3,1-6,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "DOĞRU CEVAP",
+    "alt": "ev yangını"
+   }
+  },
+  {
+   "mekan": "maket-evi-masasi-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yangın, bir adamın evini yıktı. Ama aynı adam, yıkılan hayatı küçük bir oyunda yeniden kurmayı seçti."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Oyuncu kıpırdamadan bakar. 3,1-6,2 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Belki de en şaşırtıcı yanı bu: en sıradan şeyler, yani yemek, uyku ve bir oda, dünyayı saran bir oyuna dönüştü."
+    }
+   ],
+   "aciklama": "0-3,9 sn: Geliştirici ekrana işaret eder. 3,9-7,7 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Düşün: bir oyun yapmak için önce bir şey kaybetmek mi gerekir? Hayır. Ama kaybettiğin şeyden bir oyun çıkarabilirsin."
+    }
+   ],
+   "aciklama": "0-3,5 sn: Geliştirici kıpırdamadan bakar. 3,5-6,9 sn: Tasarımcı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.36,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu videoyu hazırlarken kaynaklardaki gibi davrandık. Emin olmadığımız rakamı ya da tarihi yazmadık."
+    }
+   ],
+   "aciklama": "0-2,5 sn: Geliştirici ekrana işaret eder. 2,5-5,0 sn: Tasarımcı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şimdi sana soruyorum: ilk Sim'ini nasıl yaratmıştın, adı neydi, ilk işi ne oldu? Yorumlara yaz."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Oyuncu ekrana işaret eder. 2,9-5,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir de şunu sorayım: sıradaki oyun hikâyesi sence hangisi olmalı? Counter-Strike mi, Red Alert mi, PES mi? Yorumlara yaz."
+    }
+   ],
+   "aciklama": "0-3,6 sn: Oyuncu ekrana işaret eder. 3,6-7,3 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Cuma günü bir efsane oyunun daha hikâyesi seni bekliyor. Yeni oyun hikâyelerini kaçırmamak için abone olup takip et, videoyu beğen."
+    }
+   ],
+   "aciklama": "0-3,9 sn: Oyuncu ekrana işaret eder. 3,9-7,7 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  }
+ ]
+}

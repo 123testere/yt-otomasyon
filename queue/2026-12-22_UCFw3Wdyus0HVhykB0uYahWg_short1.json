@@ -1,0 +1,267 @@
+{
+ "id": "2026-12-22_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-22T16:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 13,
+  "ad": "Kumun altı",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-12-20_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Kumun altındaki zincir",
+  "Yerde bekleyen şampiyon"
+ ],
+ "title": "Kumun Altında Ne Gizliydi?",
+ "description": "Zincirli dizisinde Arın arenada kumun altındaki bir zincire takılıp yere düştü. Sence neden hemen kalkmadı? Canı mı yandı, yoksa zaman mı kazanıyordu? Cevap videoda. Kurgu animasyon dizi.\nSen olsan yerde kalır mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kara sungur"
+ ],
+ "topic": "Zincirli kesiti: Arın'ın arenada kumun altındaki zincire takılıp yerde zaman kazanması",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan yerde kalır mıydın?",
+  "a": "Kalırdım",
+  "b": "Kalkardım"
+ },
+ "soru": {
+  "metin": "Arın neden hemen kalkmadı?",
+  "a": "Canı çok yandı",
+  "b": "Zaman kazandı",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "What Was Hidden Under the Sand?",
+   "description": "In the series Zincirli, Arin caught his foot on a chain hidden under the arena sand and fell. Why didn't he get up right away? Was he hurt, or buying time? Find out in the video. (Fictional animated series)\nWould you have stayed down? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Arın kumun altındaki zincire takıldıktan sonra neden hemen kalkmadı?",
+  "cevap": "Zaman kazanıyordu",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev KUMUN ALTI yazısı, yerde yatan Arın ve üstünde duran Sungur"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu gerçek olay gibi sunulmuyor",
+  "S4": "evet: ilgiliVideo alanında Bölüm 13 videosu",
+  "S6": "evet: başlık 26 karakter",
+  "O12": "evet: 6 etiket"
+ },
+ "scenes": [
+  {
+   "mekan": "arena",
+   "sure": 8,
+   "kalabalik": 1,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "buyukYazi": {
+    "ust": "KUMUN ALTI",
+    "alt": "zincir vardı"
+   },
+   "aciklama": "0-3 sn: Arın arenada yerde yatar, Sungur üstünde durur. 3-8 sn: kalabalık uğuldar, Arın başını kaldırıp Sungur'a bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "gulumsuyor",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kumun altında zincir vardı. Beni düşüren kılıç değildi. Sence neden hemen kalkmadım? Canım mı yandı, zaman mı kazanıyordum? Cevap sonda."
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 6,
+   "kalabalik": 1,
+   "anilan": {
+    "zincir": "kumun altında saklıydı"
+   },
+   "aciklama": "0-3 sn: Arın ve Sungur birbirine doğru yürür. 3-6 sn: Arın'ın ayağı takılır, sendeler.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic",
+     "hareket": {
+      "x0": 0.2,
+      "x1": 0.38,
+      "sure": 3
+     }
+    },
+    {
+     "id": "sungur",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    }
+   ],
+   "adimlar": [],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur'la teke tek dövüşüyorduk. Ayağım kumun altına gizlenmiş bir zincire takıldı ve yere yığıldım."
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 6,
+   "kalabalik": 1,
+   "aciklama": "0-3 sn: kalabalık ayağa kalkar, kollar havada. 3-6 sn: Sungur kılıcını yavaşça kaldırır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "endiseli",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "kilic-kaldir",
+     "ifade": "gulumsuyor",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kalabalık nefesini tuttu. Sungur kılıcını kaldırdı."
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 8,
+   "kalabalik": 1,
+   "aciklama": "0-3 sn: Arın yerde kıpırdamadan tribüne bakar. 3-8 sn: Sungur kaşlarını çatar, kılıcı havada kalır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "dusunceli",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "kilic-kaldir",
+     "ifade": "supheli",
+     "esya": "kilic"
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.3,
+     "sure": 2.5,
+     "zoom": 3.0
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: zaman kazanıyordum. Yerdeyken kimse beni tehdit saymıyordu, ben de sessizce tribüne baktım."
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 6,
+   "kalabalik": 1,
+   "aciklama": "0-3 sn: Arın dizlerinin üstüne doğrulur. 3-6 sn: Sungur bir adım geri çekilir.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "kalk",
+     "ifade": "notr",
+     "esya": null
+    },
+    {
+     "id": "sungur",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen olsan yerde kalır mıydın? Yeni hikâyeleri kaçırmamak için abone olun, takip edin."
+    }
+   ]
+  }
+ ]
+}

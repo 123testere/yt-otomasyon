@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-22_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-22T15:00:00.000Z",
+ "format": "cizim",
+ "rozet": "Eşyaların Hikâyesi #103",
+ "oynatmaListesi": "Evdeki Eşyaların Hikayesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Balonlu naylonun 1957'de duvar kâğıdı olarak tasarlanması, sonradan ambalaj olması",
+ "title": "Balonlu Naylon Duvar Kâğıdı Olacaktı",
+ "hookText": "Paket için değil",
+ "description": "Eşyaların Hikâyesi #103\nBalonlu naylon, kaynaklara göre, 1957'de ABD'de iki mühendis tarafından dokulu bir duvar kâğıdı olarak tasarlandı; ürün bu işte tutmadı ve sonradan kırılgan eşyaları sarıp koruyan ambalaj malzemesine dönüştü. Hikâyenin tamamı ilgili videoda.\n\n#balonlunaylon #icat #eşyalarınhikayesi",
+ "tags": [
+  "balonlu naylon",
+  "balonlu naylon tarihi",
+  "alfred fielding",
+  "marc chavannes",
+  "eşyaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Balonlu naylon",
+  "duvar kâğıdı olacaktı"
+ ],
+ "soru": {
+  "metin": "Balonlu naylonun ilk amacı neydi?",
+  "a": "Duvar kâğıdı",
+  "b": "Sera yalıtımı",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin evde hâlâ balonlu naylon patlatan var mı?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Balonlu naylon ilk başta ne olacaktı: duvar kâğıdı mı, sera yalıtımı mı?",
+  "cevap": "Duvar kâğıdı",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: balonlu naylon levha ve yanında DUVAR KÂĞIDI? ile SERA? kartları"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bubble_wrap",
+   "not": "1957'de Alfred Fielding ve Marc Chavannes'in dokulu plastik duvar kâğıdı olarak geliştirmesi, bu işte tutmaması, sonradan ambalaj olması (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriler": {
+  "en": {
+   "title": "Bubble Wrap Was Meant to Be Wallpaper",
+   "description": "Things' Stories #103\nAccording to sources, bubble wrap was designed in 1957 in the US by two engineers as textured wallpaper. It didn't catch on for that, and later became packaging that protects fragile items. The full story is in the related video.\n\n#bubblewrap #invention #thingsstories"
+  }
+ },
+ "deney": {
+  "id": "muzik-seviye",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; yalnız 1957, iki mühendisin adı, duvar kâğıdı amacı ve sonradan ambalaj olması kullanıldı; kaynak ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli",
+  "O12": "evet: 6 etiket",
+  "S6": "evet: başlık 35 karakter"
+ },
+ "scenes": [
+  {
+   "narration": "Balonlu naylonun ilk işi paket sarmak değildi. Sence neydi? Duvar kâğıdı mı, sera yalıtımı mı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const BUB=(x0,y0,cols,rows,r,a,t0)=>{for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const x=x0+i*r*2.1,y=y0+j*r*2.1,d=Math.max(0,Math.min(1,a*(cols*rows)-(j*cols+i)*.9));if(d<=0)continue;ctx.save();ctx.globalAlpha=Math.min(1,d);ink(ell(x,y,r,r,14),{close:true,fill:'rgba(220,240,250,.55)',w:3,c:'#6A8AA0',seed:i+j*7});ink(ell(x-r*.3,y-r*.3,r*.25,r*.18,8),{close:true,fill:'rgba(255,255,255,.9)',w:1,c:'#fff',seed:3});ctx.restore();}};zemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,70,520,{a:.5});const q=w('Sence'),d1=w('Duvar'),s1=w('sera');dolgu([[100,560],[900,560],[900,300],[100,300]],['#DCEBF3','#A9C4D4'],{w:4});BUB(150,340,12,3,18,eo(pr(u,0,1.6)),0);const k1=eo(pr(u,d1,d1+.5));ctx.save();ctx.globalAlpha=k1;dolgu([[130,90],[130,230],[340,230],[340,90]],['#E9D7A8','#C8A86A'],{w:4});for(let i=0;i<4;i++)ink(ln([160+i*45,100],[160+i*45,220],6),{w:3,c:'#B58A4A',seed:30+i});ctx.restore();damga('DUVAR KÂĞIDI?',235,60,k1,{size:36});const k2=eo(pr(u,s1,s1+.5));ctx.save();ctx.globalAlpha=k2;dolgu([[620,230],[620,120],[820,120],[820,230]],['#CFEAD8','#8CC0A0'],{w:4});dolgu([[600,120],[720,60],[840,120]],['#9AA8B0','#5F6C74'],{w:4});ctx.restore();damga('SERA?',720,40,k2,{size:36});txt('?',500,520,150,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});tabanGolge(500,565,430);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "1957'de iki mühendis, Alfred Fielding ve Marc Chavannes, kaynaklara göre ABD'de balonlu bir plastik malzeme üretti.",
+   "ifade": "anlatiyor",
+   "cizim": "const BUB=(x0,y0,cols,rows,r,a,t0)=>{for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const x=x0+i*r*2.1,y=y0+j*r*2.1,d=Math.max(0,Math.min(1,a*(cols*rows)-(j*cols+i)*.9));if(d<=0)continue;ctx.save();ctx.globalAlpha=Math.min(1,d);ink(ell(x,y,r,r,14),{close:true,fill:'rgba(220,240,250,.55)',w:3,c:'#6A8AA0',seed:i+j*7});ink(ell(x-r*.3,y-r*.3,r*.25,r*.18,8),{close:true,fill:'rgba(255,255,255,.9)',w:1,c:'#fff',seed:3});ctx.restore();}};zemin('atolye');kamera(1.05-.03*eo(pr(u,0,6)));isik(780,80,420,{a:.45});const y=w('1957'),a1=w('Alfred'),a2=w('Marc'),pl=w('plastik');sayac(1957,500,110,90,y,y+1);const P=(x,c,t)=>{const e=eo(pr(u,t,t+.6));ctx.save();ctx.globalAlpha=e;dolgu([[x-40,610],[x-34,480],[x+34,480],[x+40,610]],[c,'#2A2A38'],{w:4});ink(ell(x,450,28,28,14),{close:true,fill:'#F2C4B0',w:3,seed:9});dolgu([[x-30,432],[x-30,408],[x+30,408],[x+30,432]],['#3A2A1A','#1A100A'],{w:3});ctx.restore();};P(190,'#3A6AA8',a1);P(810,'#A84A3A',a2);etk('Alfred Fielding',190,660,eo(pr(u,a1,a1+.5)),{size:36});etk('Marc Chavannes',810,660,eo(pr(u,a2,a2+.5)),{size:36});dolgu([[330,610],[330,330],[670,330],[670,610]],['#9AA3AA','#4A5258'],{w:5});dolgu([[360,470],[360,380],[640,380],[640,470]],['#1C2024','#0C0E10'],{w:3});const pp=eo(pr(u,pl,pl+1.2));BUB(380,405,6,1,20,pp,0);for(let i=0;i<4;i++)ink(ln([350,520+i*20],[650,520+i*20],6),{w:3,c:'#6A727A',seed:5+i});tabanGolge(500,615,300);parcacik('kivilcim',{adet:6,a:.4});"
+  },
+  {
+   "narration": "Hedefleri, kaynaklara göre, evlerin duvarına yapıştırılacak dokulu bir duvar kâğıdıydı.",
+   "ifade": "gulumsuyor",
+   "cizim": "const BUB=(x0,y0,cols,rows,r,a,t0)=>{for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const x=x0+i*r*2.1,y=y0+j*r*2.1,d=Math.max(0,Math.min(1,a*(cols*rows)-(j*cols+i)*.9));if(d<=0)continue;ctx.save();ctx.globalAlpha=Math.min(1,d);ink(ell(x,y,r,r,14),{close:true,fill:'rgba(220,240,250,.55)',w:3,c:'#6A8AA0',seed:i+j*7});ink(ell(x-r*.3,y-r*.3,r*.25,r*.18,8),{close:true,fill:'rgba(255,255,255,.9)',w:1,c:'#fff',seed:3});ctx.restore();}};zemin('atolye');kamera(1+.05*eo(pr(u,0,6)));isik(500,70,520,{a:.4});const ev=w('evlerin'),dv=w('duvarına'),kg=w('kâğıdıydı'),dk=w('dokulu');dolgu([[0,600],[0,60],[1000,60],[1000,600]],['#E8DCC0','#BFAE88'],{w:4});const ru=eo(pr(u,dv,dv+1.4));dolgu([[160,60],[160,60+520*ru],[520,60+520*ru],[520,60]],['#EAF3F8','#BCD3E0'],{w:3});BUB(180,95,8,Math.max(1,Math.round(8*ru)),19,eo(pr(u,dk,dk+1.2)),0);dolgu([[600,560],[600,420],[760,420],[760,560]],['#C9A26A','#7A5A32'],{w:4});ink(ell(680,420,80,22,16),{close:true,fill:'#E8D0A0',w:4,seed:12});const ek=eo(pr(u,ev,ev+.6));ctx.save();ctx.globalAlpha=ek;dolgu([[800,600],[800,300],[960,300],[960,600]],['#B9946A','#6A4A2E'],{w:4});dolgu([[780,300],[880,230],[980,300]],['#8A3A2E','#5A2418'],{w:4});ctx.restore();damga('DUVAR KÂĞIDI',500,640,eo(pr(u,kg,kg+.4)),{size:44});dolgu([[0,700],[0,600],[1000,600],[1000,700]],['#6A5A4A','#3A3024'],{w:4});tabanGolge(680,562,100);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: duvar kâğıdı. Ama ürün duvar kâğıdı olarak tutmadı.",
+   "ifade": "dusunceli",
+   "cizim": "const BUB=(x0,y0,cols,rows,r,a,t0)=>{for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const x=x0+i*r*2.1,y=y0+j*r*2.1,d=Math.max(0,Math.min(1,a*(cols*rows)-(j*cols+i)*.9));if(d<=0)continue;ctx.save();ctx.globalAlpha=Math.min(1,d);ink(ell(x,y,r,r,14),{close:true,fill:'rgba(220,240,250,.55)',w:3,c:'#6A8AA0',seed:i+j*7});ink(ell(x-r*.3,y-r*.3,r*.25,r*.18,8),{close:true,fill:'rgba(255,255,255,.9)',w:1,c:'#fff',seed:3});ctx.restore();}};zemin('atolye');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,70,520,{a:.45});const dc=w('Doğru'),tt=w('tutmadı');dolgu([[0,620],[0,60],[1000,60],[1000,620]],['#E6DAC0','#BDAC86'],{w:4});dolgu([[200,60],[200,620],[800,620],[800,60]],['#EAF3F8','#BCD3E0'],{w:3});BUB(215,90,13,9,20,1,0);for(let k=0;k<6;k++){const pt=tt-.8+k*.18,ph=pr(u,pt,pt+.5);if(ph<=0||ph>=1)continue;const px=300+k*90,py=200+(k%3)*130;ctx.save();ctx.globalAlpha=1-ph;ink(ell(px,py,20+ph*30,20+ph*30,14),{w:3,c:'#6A8AA0',seed:k});ctx.restore();}const e1=eo(pr(u,dc,dc+.5));kart(60,640,880,50,{a:e1,c:'#2E7D4F'});txt('DOĞRU CEVAP: DUVAR KÂĞIDI',500,678,36,{c:'#fff',a:e1,w:900});damga('TUTMADI',500,330,eo(pr(u,tt,tt+.4)),{size:90});tabanGolge(500,625,380);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Sera yalıtımı olarak da denendiği söylenir. Asıl iş ise kırılgan eşyaları sarıp korumak oldu.",
+   "ifade": "gururlu",
+   "cizim": "const BUB=(x0,y0,cols,rows,r,a,t0)=>{for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const x=x0+i*r*2.1,y=y0+j*r*2.1,d=Math.max(0,Math.min(1,a*(cols*rows)-(j*cols+i)*.9));if(d<=0)continue;ctx.save();ctx.globalAlpha=Math.min(1,d);ink(ell(x,y,r,r,14),{close:true,fill:'rgba(220,240,250,.55)',w:3,c:'#6A8AA0',seed:i+j*7});ink(ell(x-r*.3,y-r*.3,r*.25,r*.18,8),{close:true,fill:'rgba(255,255,255,.9)',w:1,c:'#fff',seed:3});ctx.restore();}};zemin('atolye');kamera(1+.05*eo(pr(u,0,6)));isik(300,90,420,{a:.45});const se=w('Sera'),kr=w('kırılgan'),sa=w('sarıp');dolgu([[60,330],[60,170],[300,170],[300,330]],['#CFEAD8','#8CC0A0'],{w:4});dolgu([[40,170],[180,100],[320,170]],['#9AA8B0','#5F6C74'],{w:4});for(let i=0;i<3;i++)ink(ell(110+i*60,300,16,20,12),{close:true,fill:'#5FA060',w:3,seed:20+i});etk('sera',180,370,eo(pr(u,se,se+.5)),{size:36});const bx=eo(pr(u,kr,kr+.6));ctx.save();ctx.globalAlpha=bx;dolgu([[520,610],[520,430],[860,430],[860,610]],['#C9A26A','#7A5A32'],{w:5});ctx.restore();const vz=eo(pr(u,kr,kr+.7));ctx.save();ctx.globalAlpha=vz;ink([[640,430],[620,360],[650,300],[700,300],[730,360],[710,430]],{close:true,fill:'#D8A84A',w:4,seed:33});ctx.restore();const sw=eo(pr(u,sa,sa+1.1));ctx.save();ctx.globalAlpha=sw;ink(ell(675,370,70,95,18),{close:true,fill:'rgba(220,240,250,.55)',w:4,c:'#6A8AA0',seed:34});ctx.restore();BUB(612,320,5,Math.max(1,Math.round(4*sw)),12,sw,0);const dy=Math.abs(Math.sin(T*3))*8;tabanGolge(690,612,170);etk('kırılgan eşya',690,660,eo(pr(u,kr,kr+.5)),{size:36});parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Asıl hikâye ilgili videoda. Yeni hikâyeleri kaçırmamak için abone olup takip edin.",
+   "ifade": "gulumsuyor",
+   "cizim": "const BUB=(x0,y0,cols,rows,r,a,t0)=>{for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const x=x0+i*r*2.1,y=y0+j*r*2.1,d=Math.max(0,Math.min(1,a*(cols*rows)-(j*cols+i)*.9));if(d<=0)continue;ctx.save();ctx.globalAlpha=Math.min(1,d);ink(ell(x,y,r,r,14),{close:true,fill:'rgba(220,240,250,.55)',w:3,c:'#6A8AA0',seed:i+j*7});ink(ell(x-r*.3,y-r*.3,r*.25,r*.18,8),{close:true,fill:'rgba(255,255,255,.9)',w:1,c:'#fff',seed:3});ctx.restore();}};zemin('masa');kamera(1+.04*eo(pr(u,0,6)));isik(500,70,520,{a:.5});dolgu([[100,580],[900,580],[900,260],[100,260]],['#DCEBF3','#A9C4D4'],{w:4});BUB(130,290,14,4,18,1,0);const pk=w('hikâye'),ab=w('abone');for(let k=0;k<3;k++){const ph=pr(u,pk+k*.4,pk+k*.4+.5);if(ph>0&&ph<1){ctx.save();ctx.globalAlpha=1-ph;ink(ell(250+k*250,380,22+ph*28,22+ph*28,14),{w:3,c:'#6A8AA0',seed:k});ctx.restore();}}txt('?',500,200,200,{c:K.ak,a:.6+.4*Math.sin(T*5)});damga('TAMAMI İLGİLİ VİDEODA',500,640,eo(pr(u,pk,pk+.5)),{size:40});tabanGolge(500,585,420);parcacik('toz',{adet:10,a:.4});"
+  }
+ ]
+}
