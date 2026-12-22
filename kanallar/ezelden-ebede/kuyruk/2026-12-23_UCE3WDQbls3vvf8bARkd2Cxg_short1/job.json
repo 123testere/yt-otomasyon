@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-23_UCE3WDQbls3vvf8bARkd2Cxg_short1",
+  "channelId": "UCE3WDQbls3vvf8bARkd2Cxg",
+  "type": "short",
+  "topic": "Hz. Süleyman ve karınca: bir karınca orduyu görünce konuştu; Süleyman kızdı mı, gülümseyip dua mı etti? (Neml 27:17-19)",
+  "title": "Karınca Konuştu, Süleyman Ne Yaptı?",
+  "description": "Bir karınca, Hz. Süleyman'ın ordusu vadiye gelince konuştu. Süleyman ona kızdı mı, yoksa gülümseyip dua mı etti? Neml suresindeki karınca vadisi, karıncanın 'farkında olmadan' sözü ve Süleyman'ın şükür duası.\n\nAyetler (Diyanet İşleri Başkanlığı meali; videoda anlamı özetlenmiştir): Neml 27:17-19\nKaynaklar:\n• Neml 27:17: https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/neml-suresi-27/ayet-17/diyanet-isleri-meali-yeni-1\n• Neml 27:18: https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/neml-suresi-27/ayet-18/diyanet-isleri-meali-yeni-1\n• Neml 27:19: https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/neml-suresi-27/ayet-19/diyanet-isleri-meali-yeni-1\n• TDV İslâm Ansiklopedisi, \"Neml Sûresi\" maddesi: https://islamansiklopedisi.org.tr/neml-suresi\n\nVideoda peygamberler, sahabe ve melekler tasvir edilmez; yalnız mekân, nesne, ışık ve hat kullanılır.\nBu video sana bir şey kattıysa beğen, abone ol ve sevdiğin birine gönder.\n\n#kuran #islam",
+  "tags": ["hz süleyman", "süleyman ve karınca", "neml suresi", "peygamber kıssaları", "kuran", "ezelden ebede"],
+  "thumbnailText": "KARINCA NE DEDİ?",
+  "thumbnailTextAlt": "SÜLEYMAN KIZDI MI?",
+  "thumbnailTextAlt2": "VADİDEKİ SES?",
+  "kapak": {
+    "konu": "toprak vadide büyük karınca, arkada toz bulutu ve sancaklar",
+    "kanit": "1 KARINCA",
+    "arka": "vadi-toprak"
+  },
+  "ilgiliVideo": "https://youtu.be/ZzoInoiY7o8",
+  "kaynaklar": [
+    {"url": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/neml-suresi-27/ayet-17/diyanet-isleri-meali-yeni-1", "not": "Neml 27:17: Süleyman'ın cinlerden, insanlardan ve kuşlardan oluşan ordularının toplanıp düzen içinde sevk edilmesi. Site bu oturumun ağ izinlerinde olmadığı için açılamadı; meal kelimesi kelimesine değil anlamı verildi, ekranda '(özet)' yazıyor"},
+    {"url": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/neml-suresi-27/ayet-18/diyanet-isleri-meali-yeni-1", "not": "Neml 27:18: karınca vadisine gelindiğinde bir karıncanın 'Ey karıncalar, yuvalarınıza girin; Süleyman ve orduları farkına varmadan sizi ezmesin' demesi (Arapça: yâ eyyühe'n-neml udhulû mesâkinekum ... ve hum lâ yeş'urûn). Açılamadı; özetlendi, ekranda '(özet)'"},
+    {"url": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/neml-suresi-27/ayet-19/diyanet-isleri-meali-yeni-1", "not": "Neml 27:19: Süleyman'ın karıncanın sözüne gülümsemesi (fe tebesseme dâhiken min kavlihâ) ve 'Rabbim, bana ve anne babama verdiğin nimete şükretmemi ... ilham et' duası. Açılamadı; özetlendi, ekranda '(özet)'"},
+    {"url": "https://islamansiklopedisi.org.tr/neml-suresi", "not": "Surenin adını karınca kıssasından aldığı ve Süleyman kıssasının genel çerçevesi"}
+  ],
+  "paket": {
+    "merak": "Bir karınca Süleyman'ın ordusunu görünce konuştu; Süleyman kızdı mı?",
+    "cevap": "Hayır; ayete göre karıncanın sözüne gülümsedi ve anne babasına da verilen nimete şükretmeyi dileyen bir dua etti. Karınca da orduya kötü niyet yüklemedi, 'farkında olmadan' dedi",
+    "cevapSahne": 5,
+    "kapakAni": "Krem kâğıtta toprak vadide büyük karınca; üstte kırmızı soru işareti"
+  },
+  "kontrol": {
+    "O1": "evet: kendi metnimiz ve kendi kalem çizim sahnemiz (bu iş için yeni sahne dosyası)",
+    "O2": "evet: yasak tür yok; şok/felaket yok",
+    "O3": "evet: ayetler sure:ayet numarasıyla (Neml 27:17-19); kuran.diyanet.gov.tr bu oturumdan açılamadığı için mealler 'anlamı' diye özetlendi ve ekranda '(özet)' yazıyor; hadis kullanılmadı",
+    "O4": "evet: açılış sorusu 5. satırda ('Cevap: ikincisi', 66/106. kelime, ikinci yarı) cevaplanıyor",
+    "O5": "evet: klon ses, sentetik içerik beyanı motorda",
+    "O6": "evet: koşullu etkileşim yok",
+    "O7": "evet: kendi ürettiğimiz 'huzur' müziği",
+    "O8": "evet: Actions -14 LUFS'e ayarlar",
+    "O9": "evet: Türkçe SRT Actions'ta üretilir",
+    "O10": "evet: din ve felsefe nişi",
+    "O11": "evet: yeni konu (Neml suresi, Süleyman ve karınca); önceki konular: tevhid, Kehf, ezel-ebed, hayret, zaman, Yûsuf, Gazâlî, İbrâhim, Yûnus",
+    "O12": "evet: 6 etiket",
+    "S1": "evet: ilk karede boyalı vadi, soru işareti ve büyük karınca; ilk cümle olay + ters köşe ('Bir karınca ... konuştu')",
+    "S2": "evet: 1080x1920; yazılar ≤900 px, üst %12 ve alt %20 dışında; Hz. Süleyman hiçbir biçimde çizilmiyor, ordu yalnız toz bulutu, sancak ve uçan kuşlarla; Allah için yalnız hat; insan figürü yok",
+    "S3": "evet: 106 kelime, 9 satır (~45-50 sn)",
+    "S4": "evet: ilgiliVideo = peygamber kıssası uzun videosu 'Kuyudan Saraya: Talih mi, Sabır mı?'; son satır tek çağrı",
+    "S5": "evet: bağımsız mini konu, uzun videonun kesiti değil",
+    "S6": "evet: başlık 35 karakter"
+  },
+  "publishAt": "2026-12-23T09:00:00.000Z"
+}
