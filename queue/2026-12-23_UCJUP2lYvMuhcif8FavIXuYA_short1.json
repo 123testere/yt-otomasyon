@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-23_UCJUP2lYvMuhcif8FavIXuYA_short1",
+ "channelId": "UCJUP2lYvMuhcif8FavIXuYA",
+ "type": "short",
+ "publishAt": "2026-12-23T16:00:00.000Z",
+ "format": "belgesel",
+ "topic": "Cevabı yazan kapağın yüzde 0,17, soru soran kapağın yüzde 5,8 tıklanması",
+ "title": "Cevabı Yazan Kapak Neden Tutmadı?",
+ "hookText": "Yüzde 0,17 tıklandı",
+ "description": "Otuz uzun videonun kapağını tek tek inceledim: cevabı yazan kapaklar yüzde 0,17 ve yüzde 0,56 tıklandı, soru soran ve yanında gerçek rakam olan kapak yüzde 5,8. Sence hangisi tuttu? Rakamlar kanalın kendi ölçümlerinden.\n\n#yapayzeka #claude #youtubekapak",
+ "tags": [
+  "claude",
+  "yapay zeka",
+  "youtube kapak",
+  "tıklanma oranı",
+  "youtube otomasyon",
+  "kanal deneyleri"
+ ],
+ "oynatmaListesi": "Claude ile Gerçek Deneyler",
+ "ilgiliVideo": "2026-12-22_UCJUP2lYvMuhcif8FavIXuYA_long1",
+ "soru": {
+  "metin": "Hangi kapak tutuyor?",
+  "a": "Soru soran",
+  "b": "Cevap veren",
+  "dogru": "a"
+ },
+ "paket": {
+  "merak": "Cevabı yazan kapak neden tıklanmadı, tutan kapak soru muydu cevap mı?",
+  "cevap": "Soru soran kapak: yüzde 5,8 tıklanma",
+  "cevapSahne": 4,
+  "kapakAni": "İlk sahne: soru işaretli kapak ve cevaplı kapak yan yana"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/routine/PROMPT.md",
+   "not": "30 uzun videonun kapak ölçümü: tutan kapak yüzde 5,8; 'ÖĞRENCİ YAPTI' yüzde 0,17; 'STÜDYO KAPANDI' yüzde 0,56 (kanalın kendi kayıtları; GitHub bağlantısı ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Why Didn't the Cover That Gave the Answer Work?",
+   "description": "I checked the covers of thirty long videos one by one: covers that gave the answer got 0.17% and 0.56% clicks, while a question cover with a real number got 5.8%. Which one worked? Figures come from the channel's own measurements.\n\n#ai #claude #youtubethumbnail"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "B"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; rakamlar kanalın kendi ölçümlerinden; kaynak açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında; çağrı son sahnede",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 32 karakter",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Cevabı yazan kapak neden tıklanmadı? Sence tutan kapak soru muydu, cevap mı? Cevap sonda.",
+   "visual": {
+    "query": "data dashboard analytics",
+    "prompt": "two video thumbnails side by side on a dark monitor, one with a question mark, dramatic light",
+    "motion": {
+     "type": "question",
+     "text": "Soru mu, cevap mı?"
+    }
+   }
+  },
+  {
+   "narration": "Otuz uzun videonun kapağına tek tek baktım.",
+   "visual": {
+    "query": "data dashboard analytics",
+    "prompt": "a grid of thirty small video thumbnails on a dark screen",
+    "motion": {
+     "type": "stat",
+     "value": "30",
+     "label": "uzun video kapağı"
+    }
+   }
+  },
+  {
+   "narration": "Öğrenci yaptı yazan kapak yüzde 0,17, stüdyo kapandı yazan kapak yüzde 0,56 tıklandı.",
+   "visual": {
+    "query": "data dashboard analytics",
+    "prompt": "two low click-through bars on an analytics dashboard",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Öğrenci yaptı",
+      "value": "%0,17"
+     },
+     "right": {
+      "title": "Stüdyo kapandı",
+      "value": "%0,56"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Doğru cevap: soru soran. Yanında gerçek rakam olan kapak yüzde 5,8 tıklandı.",
+   "visual": {
+    "query": "data dashboard analytics",
+    "prompt": "a tall bright bar rising on an analytics dashboard in a dark studio",
+    "motion": {
+     "type": "stat",
+     "value": "%5,8",
+     "label": "soru + gerçek rakam"
+    }
+   }
+  },
+  {
+   "narration": "Tamamı ilgili videoda. Yeni deneyleri kaçırmamak için abone olup takip edin.",
+   "visual": {
+    "query": "data dashboard analytics",
+    "prompt": "a subscribe-style glowing button on dark futuristic background"
+   }
+  }
+ ]
+}

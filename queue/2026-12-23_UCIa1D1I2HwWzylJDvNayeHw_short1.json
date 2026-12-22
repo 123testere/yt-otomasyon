@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-23_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "publishAt": "2026-12-23T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "bolum": {
+  "no": 47,
+  "ad": "Top 3"
+ },
+ "ilgiliVideo": "2026-12-22_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "title": "DayZ Önce Oyun Değil, Bir Moddu 🎮",
+ "description": "Garry's Mod, DayZ ve Team Fortress: üçü de önce başka bir oyunun modu olarak doğdu. Sence hangisi Quake'in modundan çıktı? Yorumlara yaz!\n\n#modlar #dayz #teamfortress",
+ "tags": [
+  "oyun modları",
+  "dayz",
+  "garry's mod",
+  "team fortress",
+  "mod tarihi",
+  "oyun hikayeleri"
+ ],
+ "topic": "Önce mod olarak doğup oyun olan üç oyun",
+ "soru": {
+  "metin": "Hangisi Quake'in modundan çıktı?",
+  "a": "Team Fortress",
+  "b": "Left 4 Dead",
+  "dogru": "a"
+ },
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "ceviriler": {
+  "en": {
+   "title": "DayZ Was a Mod Before It Was a Game 🎮",
+   "description": "Garry's Mod, DayZ and Team Fortress: all three started as mods of other games. Which one came from a Quake mod? Tell us in the comments!\n\n#mods #dayz #teamfortress"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN MODUN?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "En çok oynadığın mod hangisiydi?"
+ },
+ "tanitim": [
+  "Mod olarak doğan 3 oyun",
+  "Hangisi Quake modu?"
+ ],
+ "paket": {
+  "merak": "Hangi oyun Quake'in modu olarak doğdu: Team Fortress mi, Left 4 Dead mi?",
+  "cevap": "Team Fortress",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev MOD OLARAK DOĞDU yazısı, gece odasında monitör başındaki geliştirici"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Garry%27s_Mod",
+   "not": "Half-Life 2 modu olarak çıkışı, Garry Newman, sonradan Steam'de ayrı oyun olarak satışı (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/DayZ_(mod)",
+   "not": "Arma 2 modu olarak doğuşu, Dean Hall, sonradan bağımsız oyun (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Team_Fortress_(mod)",
+   "not": "1996'da Quake modu olarak başlaması (açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; yalnız oyun adı, mod olduğu oyun ve 1996 yılı kullanıldı; ağ erişimi olmadığından kaynaklar açılamadı",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında; çağrı son sahnede",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "mod-yapimcisi-gece-odasi",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "MOD ÖNCE",
+    "alt": "sonra oyun oldu"
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "DayZ önce oyun değil, bir moddu. Sence Quake'in modundan hangisi çıktı? Team Fortress mi, Left 4 Dead mi? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici monitörün başında kod yazar. 4-9 sn: dev yazı ekranda kalır, ekranda ışıklar yanıp söner.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "siralama",
+   "sira": {
+    "no": 3,
+    "ad": "Garry's Mod",
+    "tur": "Kum havuzu oyunu",
+    "maddeler": [
+     "Half-Life 2 modu",
+     "Garry Newman yaptı",
+     "Sonra Steam'de satıldı"
+    ]
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üçüncü sırada Garry's Mod: Half-Life 2'nin moduydu, Garry Newman yaptı, sonra Steam'de satışa çıktı."
+    }
+   ],
+   "aciklama": "0-5 sn: sıralama kartı belirir, üç madde sırayla gelir."
+  },
+  {
+   "mekan": "siralama",
+   "sira": {
+    "no": 2,
+    "ad": "DayZ",
+    "tur": "Hayatta kalma oyunu",
+    "maddeler": [
+     "Arma 2 modu",
+     "Dean Hall yaptı",
+     "Sonra kendi oyunu oldu"
+    ]
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İkinci sırada DayZ: Arma 2'nin modu olarak çıktı, sonra kendi oyunu oldu."
+    }
+   ],
+   "aciklama": "0-5 sn: sıralama kartı belirir, üç madde sırayla gelir."
+  },
+  {
+   "mekan": "siralama",
+   "sira": {
+    "no": 1,
+    "ad": "Team Fortress",
+    "tur": "Takım savaşı oyunu",
+    "maddeler": [
+     "1996'da Quake modu",
+     "Sınıflı takım savaşı",
+     "Sonra Valve'e geçti"
+    ]
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Birinci sırada Team Fortress! Doğru cevap: Team Fortress. 1996'da Quake'in modu olarak başladı."
+    }
+   ],
+   "aciklama": "0-5 sn: sıralama kartı belirir, üç madde sırayla gelir.",
+   "efektler": [
+    "beyaz-cakma"
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "kalabalik": 1,
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "En çok oynadığın mod hangisiydi, yorumlara yaz; yeni listeler için abone ol, takip et ve beğen!"
+    }
+   ],
+   "aciklama": "0-3 sn: kalabalık alkışlar, oyuncu kupayı kaldırır. 3-6 sn: el sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  }
+ ]
+}

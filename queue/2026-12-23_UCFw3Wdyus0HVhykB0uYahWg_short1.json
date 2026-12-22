@@ -1,0 +1,280 @@
+{
+ "id": "2026-12-23_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-23T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 13,
+  "ad": "Gece ziyareti",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-12-20_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Gece yarısı ziyaret",
+  "Kargan neden geldi?"
+ ],
+ "title": "Kargan Hücremin Önünde Neden Bekledi?",
+ "description": "Zincirli dizisinde yenilmez dev Kargan gece yarısı Arın'ın hücresinin önünde belirdi. Sence neden geldi? Öç almaya mı, yoksa yardım etmeye mi? Cevap videoda. Kurgu animasyon dizi.\nSen olsan ona güvenir miydin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kargan"
+ ],
+ "topic": "Zincirli kesiti: Kargan'ın gece yarısı Arın'ın hücresine gelip yardım teklif etmesi",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan ona güvenir miydin?",
+  "a": "Güvenirdim",
+  "b": "Güvenmezdim"
+ },
+ "soru": {
+  "metin": "Kargan neden geldi?",
+  "a": "Öç almaya",
+  "b": "Yardım etmeye",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Why Did Kargan Wait Outside My Cell?",
+   "description": "In the series Zincirli, the unbeaten giant Kargan appeared outside Arin's cell at midnight. Why did he come? To take revenge, or to help? Find out in the video. (Fictional animated series)\nWould you have trusted him? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Yenilmez dev Kargan gece yarısı Arın'ın hücresine neden geldi: öç almaya mı, yardım etmeye mi?",
+  "cevap": "Yardım etmeye",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev KARGAN GELDİ yazısı, hücre kapısında bekleyen Kargan ve içeride Arın"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu gerçek olay gibi sunulmuyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında Zincirli uzun videosu",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 37 karakter",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "zindan",
+   "sure": 8,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "buyukYazi": {
+    "ust": "KARGAN GELDİ",
+    "alt": "gece yarısı hücreme"
+   },
+   "aciklama": "0-3 sn: Kargan karanlıkta hücrenin önüne yürür. 3-8 sn: Arın duvara yaslanıp ona bakar, dev yazı ekranda kalır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr",
+     "esya": null,
+     "hareket": {
+      "x0": 1.0,
+      "x1": 0.7,
+      "sure": 2
+     }
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kargan gece yarısı hücreme geldi. Sence neden? Öç almaya mı, yardım etmeye mi? Cevap sonda."
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Arın dizlerini toplayıp oturur. 3-6 sn: Kargan kapıya yaslanıp sessizce bekler.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "endiseli",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur bana kaybetmemi emretmişti. Kargan kapıya yaslanıp hiçbir şey söylemedi."
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "aciklama": "0-3 sn: Nöbetçi muhafız koridordan yaklaşır. 3-6 sn: Kargan omuzunu kapıya verip muhafızın görüş alanını kapatır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.25,
+     "yon": 1,
+     "poz": "korku",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.55,
+     "yon": 1,
+     "poz": "blok",
+     "ifade": "supheli",
+     "esya": null
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.9,
+     "yon": -1,
+     "poz": "yuru",
+     "ifade": "notr",
+     "esya": "mesale",
+     "hareket": {
+      "x0": 1.2,
+      "x1": 0.9,
+      "sure": 2
+     }
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir muhafız yaklaştı. Kargan omzuyla koridoru kapattı; nöbetçi başını bile çevirmedi."
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 8,
+   "aciklama": "0-3 sn: Kargan Arın'a döner. 3-8 sn: elini uzatır, Arın başını kaldırıp ona bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "fisilti",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "kargan",
+     "hedef": "yuz",
+     "satir": 1,
+     "sn": 0.2,
+     "sure": 2.5,
+     "zoom": 3.0
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: yardım etmeye gelmişti."
+    },
+    {
+     "kim": "kargan",
+     "metin": "Zindan seninle.",
+     "ifade": "fisilti",
+     "once": 0.4
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Arın ayağa kalkar. 3-6 sn: ikisi omuz omuza hücre kapısına bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": -1,
+     "poz": "kalk",
+     "ifade": "dusunceli",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Arenada karşıma çıkan dev şimdi yanımdaydı. Sen olsan ona güvenir miydin? Yeni hikâyeleri kaçırmamak için abone olun, takip edin."
+    }
+   ]
+  }
+ ]
+}
