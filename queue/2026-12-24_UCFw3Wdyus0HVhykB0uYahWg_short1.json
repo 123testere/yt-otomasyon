@@ -1,0 +1,328 @@
+{
+ "id": "2026-12-24_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-24T16:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 13,
+  "ad": "Sahte dövüş",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-12-20_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Sahte dövüş",
+  "Kral fark etti mi?"
+ ],
+ "title": "Sahte Dövüşü Kral Fark Etti mi?",
+ "description": "Zincirli dizisinde Arın ve Kargan arenada vuruyormuş gibi yaptı. Kral fark etti mi? Cevap videoda. Kurgu animasyon dizi.\nSen olsan sahte dövüşü sürdürür müydün? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kargan"
+ ],
+ "topic": "Zincirli kesiti: Arın ve Kargan arenada sahte dövüş yapar, kral fark eder",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan sürdürür müydün?",
+  "a": "Sürdürürdüm",
+  "b": "Bırakırdım"
+ },
+ "soru": {
+  "metin": "Kral sahte dövüşü fark etti mi?",
+  "a": "Fark etti",
+  "b": "Etmedi",
+  "dogru": "a"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Did the King Spot the Fake Fight?",
+   "description": "In the series Zincirli, Arin and Kargan pretend to fight in the arena. Did the king notice? Find out in the video. (Fictional animated series)\nWould you have kept the act going? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Arın ve Kargan'ın sahte dövüşünü kral fark etti mi?",
+  "cevap": "Fark etti",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev SAHTE DÖVÜŞ yazısı, arenada kılıç çarpışması ve kıvılcım"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu gerçek olay gibi sunulmuyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında Zincirli uzun videosu",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "buyukYazi": {
+    "ust": "SAHTE DÖVÜŞ",
+    "alt": "kral fark edecek mi?"
+   },
+   "aciklama": "0-2 sn: Arın ve Kargan arenanın ortasında karşı karşıya durur, kılıçlarını kaldırır. 2-5 sn: Kargan savurur, Arın kalkanla karşılar, kıvılcım uçar. 5-7 sn: ikisi birbirine göz ucuyla bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "endiseli",
+     "esya": "kilic+kalkan",
+     "adimlar": [
+      {
+       "satir": 0,
+       "sn": 2.6,
+       "poz": "blok"
+      },
+      {
+       "satir": 0,
+       "sn": 2.9,
+       "darbe": true
+      }
+     ]
+    },
+    {
+     "id": "kargan",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "notr",
+     "esya": "kilic",
+     "adimlar": [
+      {
+       "satir": 0,
+       "sn": 1.6,
+       "poz": "kilic-kaldir"
+      },
+      {
+       "satir": 0,
+       "sn": 2.3,
+       "poz": "kilic-indir"
+      }
+     ]
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İkimiz de vuruyormuş gibi yaptık. Kral fark edecek mi? Cevap sonda."
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "efektler": [
+    "agir-cekim"
+   ],
+   "aciklama": "0-2 sn: Kargan kılıcı yukarıdan indirir. 2-3,5 sn: Arın kalkanı kaldırır, çarpma ile kıvılcım uçar. 3,5-7 sn: kalabalık ayağa kalkar, ikisi geri çekilir.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic+kalkan",
+     "adimlar": [
+      {
+       "satir": 0,
+       "sn": 2.2,
+       "poz": "blok"
+      },
+      {
+       "satir": 0,
+       "sn": 2.5,
+       "darbe": true
+      },
+      {
+       "satir": 0,
+       "sn": 4,
+       "poz": "kilic-hazir",
+       "x": 0.3
+      }
+     ]
+    },
+    {
+     "id": "kargan",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "kilic-kaldir",
+     "ifade": "kizgin",
+     "esya": "kilic",
+     "adimlar": [
+      {
+       "satir": 0,
+       "sn": 2,
+       "poz": "kilic-indir"
+      },
+      {
+       "satir": 0,
+       "sn": 4,
+       "poz": "kilic-hazir",
+       "x": 0.7
+      }
+     ]
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kargan kılıcını savurdu, ben kalkanla karşıladım. Kıvılcım uçuştu, kalabalık bağırdı."
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 6,
+   "kalabalik": 0.8,
+   "aciklama": "0-2 sn: Kargan yan vuruş yapar. 2-3 sn: Arın kalkanıyla karşılar, kıvılcım çıkar. 3-6 sn: Arın kalkanın ortasına bakar, şaşkın.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.34,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "saskin",
+     "esya": "kilic+kalkan",
+     "adimlar": [
+      {
+       "satir": 0,
+       "sn": 2.2,
+       "poz": "blok"
+      },
+      {
+       "satir": 0,
+       "sn": 2.5,
+       "darbe": true
+      }
+     ]
+    },
+    {
+     "id": "kargan",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "supheli",
+     "esya": "kilic",
+     "adimlar": [
+      {
+       "satir": 0,
+       "sn": 1.6,
+       "poz": "kilic-kaldir"
+      },
+      {
+       "satir": 0,
+       "sn": 2.2,
+       "poz": "kilic-indir"
+      }
+     ]
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Her darbe kalkanımın tam ortasına indi. Bu kadar düzgün bir dövüş mü olur?"
+    }
+   ]
+  },
+  {
+   "mekan": "loca",
+   "sure": 7,
+   "aciklama": "0-3 sn: Kral locada öne eğilir, gözlerini kısar. 3-7 sn: yüzüne yaklaşılır, kral kollarını kavuşturur.",
+   "kadraj": [
+    {
+     "id": "kral",
+     "x": 0.5,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "supheli",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "kral",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.4,
+     "sure": 3.5,
+     "zoom": 3.0
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: fark etti. Kral locada öne eğilip gözlerini kıstı."
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "aciklama": "0-3 sn: Arın ve Kargan kılıçlarını indirip loca tarafına bakar. 3-7 sn: ikisi omuz omuza durur.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "endiseli",
+     "esya": "kilic+kalkan"
+    },
+    {
+     "id": "kargan",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen olsan sahte dövüşü sürdürür müydün? Yeni hikâyeleri kaçırmamak için abone olun, takip edin."
+    }
+   ]
+  }
+ ]
+}

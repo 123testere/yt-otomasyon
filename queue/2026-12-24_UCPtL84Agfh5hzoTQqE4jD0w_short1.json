@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-24_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-24T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "esyalar",
+ "rozet": "Eşyaların Hikâyesi #105",
+ "oynatmaListesi": "Evdeki Eşyaların Hikayesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Teflon: 1938'de tesadüfen bulundu, ilk kullanımı atom projesindeki contalar",
+ "title": "Teflon İlk Önce Nerede Kullanıldı?",
+ "description": "Eşyaların Hikâyesi #105\nTeflon 1938'de DuPont'ta soğutucu gaz araştırması sırasında tesadüfen bulundu; savaş yıllarında atom projesindeki contalarda kullanıldığı söylenir.\n\nKaynaklar: Wikipedia (Polytetrafluoroethylene)\n\n#teflon #eşyalarınhikayesi #tarih",
+ "tags": [
+  "teflon",
+  "teflon tava",
+  "roy plunkett",
+  "dupont",
+  "eşyaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Teflon ilk önce",
+  "nerede kullanıldı?"
+ ],
+ "soru": {
+  "metin": "Teflon ilk önce nerede kullanıldı?",
+  "a": "Tavada",
+  "b": "Atom projesinde",
+  "dogru": "b"
+ },
+ "kapanis": {
+  "soru": "Sizin evde teflon tava var mı?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Teflon ilk önce nerede kullanıldı: tavada mı, atom projesinde mi?",
+  "cevap": "Atom projesi (savaş yıllarında conta olarak kullanıldığı söylenir)",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: tava ve atom simgesi, TAVA? ve ATOM? kartları"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Polytetrafluoroethylene",
+   "not": "1938 Roy Plunkett, DuPont, soğutucu gaz araştırması sırasında tesadüfen bulundu; Manhattan Projesi'nde aşındırıcı gazlara karşı conta/kaplama olarak kullanımı. Ağ erişimi olmadan yazıldı, yayın öncesi gözden geçirilmeli."
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Where Was Teflon First Used?",
+   "description": "Story of Everyday Things #105\nTeflon was found by accident in 1938 at DuPont while researching refrigerant gases; during the war years it is said to have been used in seals for the atomic project.\n\n#teflon #history"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "muzik-seviye",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; kesin olmayan kısım 'söylenir' diye geçiyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında markaların hikâyesi uzun videosu",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Teflon ilk önce tavada kullanılmadı. Peki nerede? Sence tavada mı, atom projesinde mi? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const TUP=(x,y,s,a,c)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-40*s,y-110*s],[x+40*s,y-110*s],[x+44*s,y+130*s],[x-44*s,y+130*s]],[c||'#7a8794','#38434f'],{w:3});dolgu([[x-16*s,y-150*s],[x+16*s,y-150*s],[x+16*s,y-110*s],[x-16*s,y-110*s]],['#c9a24a','#7a5a1e'],{w:3});});ink(ln([x-34*s,y-50*s],[x+34*s,y-50*s],4),{w:3,c:'#d5dde5',seed:2});ink(ln([x-36*s,y+60*s],[x+36*s,y+60*s],4),{w:3,c:'#d5dde5',seed:3});ctx.restore();};\nconst PAN=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x+90*s,y-8*s],[x+250*s,y-18*s],[x+250*s,y+2*s],[x+90*s,y+12*s]],['#5a4028','#2a1a0c'],{w:3});dolgu(ell(x,y,110*s,34*s,28),['#4a4f57','#1c2026'],{w:4});dolgu(ell(x,y+4*s,92*s,24*s,28),['#2b2f35','#14171b'],{w:2});});ctx.restore();};\nconst ATOM=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);for(let i=0;i<3;i++){ctx.save();ctx.rotate(i*Math.PI/3+T*.5);ink(ell(0,0,90*s,32*s,30),{close:true,w:4,c:K.ak,seed:50+i});ctx.restore();}ctx.beginPath();ctx.arc(0,0,16*s,0,7);ctx.fillStyle=K.ak;ctx.fill();ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,60,520,{a:.5});const q=w('Sence'),t1=w('tavada'),t2=w('atom');\ndolgu([[40,610],[960,610],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});\nPAN(80,400,1.15,eo(pr(u,t1,t1+.5)));tabanGolge(220,560,150);\nATOM(740,380,1.2,eo(pr(u,t2,t2+.5)));\nkart(80,70,330,90,{a:eo(pr(u,t1,t1+.4)),c:'#2b5fd9'});txt('TAVA?',245,135,52,{c:'#fff',w:900,a:eo(pr(u,t1,t1+.4))});\nkart(590,70,360,90,{a:eo(pr(u,t2,t2+.4)),c:'#BA0C2F'});txt('ATOM?',770,135,52,{c:'#fff',w:900,a:eo(pr(u,t2,t2+.4))});\ntxt('?',500,420,190,{c:K.ak,a:eo(pr(u,q,q+.3))*(.6+.4*Math.sin(T*5))});parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "1938'de DuPont kimyageri Roy Plunkett, buzdolapları için yeni bir soğutucu gaz arıyordu.",
+   "ifade": "anlatiyor",
+   "cizim": "const TUP=(x,y,s,a,c)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-40*s,y-110*s],[x+40*s,y-110*s],[x+44*s,y+130*s],[x-44*s,y+130*s]],[c||'#7a8794','#38434f'],{w:3});dolgu([[x-16*s,y-150*s],[x+16*s,y-150*s],[x+16*s,y-110*s],[x-16*s,y-110*s]],['#c9a24a','#7a5a1e'],{w:3});});ink(ln([x-34*s,y-50*s],[x+34*s,y-50*s],4),{w:3,c:'#d5dde5',seed:2});ink(ln([x-36*s,y+60*s],[x+36*s,y+60*s],4),{w:3,c:'#d5dde5',seed:3});ctx.restore();};\nconst PAN=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x+90*s,y-8*s],[x+250*s,y-18*s],[x+250*s,y+2*s],[x+90*s,y+12*s]],['#5a4028','#2a1a0c'],{w:3});dolgu(ell(x,y,110*s,34*s,28),['#4a4f57','#1c2026'],{w:4});dolgu(ell(x,y+4*s,92*s,24*s,28),['#2b2f35','#14171b'],{w:2});});ctx.restore();};\nconst ATOM=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);for(let i=0;i<3;i++){ctx.save();ctx.rotate(i*Math.PI/3+T*.5);ink(ell(0,0,90*s,32*s,30),{close:true,w:4,c:K.ak,seed:50+i});ctx.restore();}ctx.beginPath();ctx.arc(0,0,16*s,0,7);ctx.fillStyle=K.ak;ctx.fill();ctx.restore();};\nzemin('atolye');kamera(1.04-.03*eo(pr(u,0,6)));isik(780,70,500,{a:.5});const y0=w('1938'),pl=w('Plunkett'),g0=w('gaz');\ndolgu([[40,600],[960,600],[960,545],[40,545]],['#7a5a38','#3e2a18'],{w:4});\ntxt('DuPont Laboratuvarı',500,90,46,{c:'#f4e9d2',w:900,a:eo(pr(u,0,.5))});\nsayac(1938,200,230,90,y0,y0+1,{c:K.ak});\ndolgu([[360,150],[520,150],[520,540],[360,540]],['#e9edf0','#aeb8c0'],{w:4});dolgu([[375,170],[505,170],[505,320],[375,320]],['#cfd8de','#8d9aa4'],{w:2});\nink(ln([440,170],[440,320],6),{w:3,c:'#6b7782'});\nTUP(660,380,1.0,eo(pr(u,g0-.3,g0+.3)),'#7a8794');TUP(780,400,.85,eo(pr(u,g0,g0+.4)),'#8e9aa6');\nconst k=eo(pr(u,pl,pl+.5));kart(60,300,260,70,{a:k,fill:'rgba(25,16,8,.92)'});if(k>0)txt('Roy Plunkett',190,350,38,{c:'#fff',w:900,a:k});\nink([[400,440],[430,480],[470,440],[510,480]],{w:4,c:'#4fb3d9',amp:.4,pp:eo(pr(u,g0,g0+.8)),seed:9});\ntabanGolge(660,520,90);tabanGolge(780,520,80);parilti([[660,300],[780,330]]);"
+  },
+  {
+   "narration": "Gaz tüpünü kestiğinde gaz yoktu; içinde beyaz, kaygan bir toz duruyordu.",
+   "ifade": "saskin",
+   "cizim": "const TUP=(x,y,s,a,c)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-40*s,y-110*s],[x+40*s,y-110*s],[x+44*s,y+130*s],[x-44*s,y+130*s]],[c||'#7a8794','#38434f'],{w:3});dolgu([[x-16*s,y-150*s],[x+16*s,y-150*s],[x+16*s,y-110*s],[x-16*s,y-110*s]],['#c9a24a','#7a5a1e'],{w:3});});ink(ln([x-34*s,y-50*s],[x+34*s,y-50*s],4),{w:3,c:'#d5dde5',seed:2});ink(ln([x-36*s,y+60*s],[x+36*s,y+60*s],4),{w:3,c:'#d5dde5',seed:3});ctx.restore();};\nconst PAN=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x+90*s,y-8*s],[x+250*s,y-18*s],[x+250*s,y+2*s],[x+90*s,y+12*s]],['#5a4028','#2a1a0c'],{w:3});dolgu(ell(x,y,110*s,34*s,28),['#4a4f57','#1c2026'],{w:4});dolgu(ell(x,y+4*s,92*s,24*s,28),['#2b2f35','#14171b'],{w:2});});ctx.restore();};\nconst ATOM=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);for(let i=0;i<3;i++){ctx.save();ctx.rotate(i*Math.PI/3+T*.5);ink(ell(0,0,90*s,32*s,30),{close:true,w:4,c:K.ak,seed:50+i});ctx.restore();}ctx.beginPath();ctx.arc(0,0,16*s,0,7);ctx.fillStyle=K.ak;ctx.fill();ctx.restore();};\nzemin('atolye');kamera(1+.06*eo(pr(u,0,6)),600,400);isik(560,60,540,{a:.55});const kes=w('kestiğinde'),toz=w('beyaz'),kay=w('kaygan');\ndolgu([[40,610],[960,610],[960,560],[40,560]],['#7a5a38','#3e2a18'],{w:4});\nconst a=eo(pr(u,kes,kes+.8));ctx.save();ctx.translate(380,380);ctx.rotate(-.35-a*.15);TUP(0,0,1.15,1,'#7a8794');ctx.restore();\nink(ln([300,330],[480,420],10),{w:5,c:'#e23b2e',pp:eo(pr(u,kes,kes+.5)),seed:5});\nconst p=eo(pr(u,toz,toz+.9));dolgu([[560,560],[640,500],[760,470],[860,500],[920,560]],['#fbfbf6','#d6d6cc'],{w:3});\ndolgu(ell(740,520,150*p+1,45*p+1,24),['#ffffff','#dedfd5'],{w:2});\nfor(let i=0;i<14;i++){const ph=(T*.7+i*.17)%1;ctx.save();ctx.globalAlpha=(1-ph)*.9*p;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(640+i*18+Math.sin(T*3+i)*6,470-ph*120,4,0,7);ctx.fill();ctx.restore();}\nkart(560,90,380,90,{a:eo(pr(u,kay,kay+.4)),fill:'rgba(25,16,8,.9)'});txt('KAYGAN TOZ',750,152,44,{c:'#fff',w:900,a:eo(pr(u,kay,kay+.4))});\ntabanGolge(420,560,110);parilti([[740,440]]);"
+  },
+  {
+   "narration": "Doğru cevap: atom projesi. Savaş yıllarında aşındırıcı gazlara dayanan contalarda kullanıldığı söylenir.",
+   "ifade": "gulumsuyor",
+   "cizim": "const TUP=(x,y,s,a,c)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-40*s,y-110*s],[x+40*s,y-110*s],[x+44*s,y+130*s],[x-44*s,y+130*s]],[c||'#7a8794','#38434f'],{w:3});dolgu([[x-16*s,y-150*s],[x+16*s,y-150*s],[x+16*s,y-110*s],[x-16*s,y-110*s]],['#c9a24a','#7a5a1e'],{w:3});});ink(ln([x-34*s,y-50*s],[x+34*s,y-50*s],4),{w:3,c:'#d5dde5',seed:2});ink(ln([x-36*s,y+60*s],[x+36*s,y+60*s],4),{w:3,c:'#d5dde5',seed:3});ctx.restore();};\nconst PAN=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x+90*s,y-8*s],[x+250*s,y-18*s],[x+250*s,y+2*s],[x+90*s,y+12*s]],['#5a4028','#2a1a0c'],{w:3});dolgu(ell(x,y,110*s,34*s,28),['#4a4f57','#1c2026'],{w:4});dolgu(ell(x,y+4*s,92*s,24*s,28),['#2b2f35','#14171b'],{w:2});});ctx.restore();};\nconst ATOM=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);for(let i=0;i<3;i++){ctx.save();ctx.rotate(i*Math.PI/3+T*.5);ink(ell(0,0,90*s,32*s,30),{close:true,w:4,c:K.ak,seed:50+i});ctx.restore();}ctx.beginPath();ctx.arc(0,0,16*s,0,7);ctx.fillStyle=K.ak;ctx.fill();ctx.restore();};\nzemin('belge');kamera(1.04-.03*eo(pr(u,0,6)));isik(500,70,520,{a:.5});const d=w('Doğru'),at=w('atom'),ct=w('conta'),ga=w('gazlara');\ntxt('2',230,170,110,{c:K.ak,a:eo(pr(u,d,d+.4))});\nkart(330,90,600,100,{a:eo(pr(u,d,d+.4)),fill:'rgba(25,16,8,.92)'});txt('ATOM PROJESİ',630,160,56,{c:'#fff',w:900,a:eo(pr(u,d,d+.4))});\nATOM(240,420,1.15,eo(pr(u,at,at+.5)));\nconst ca=eo(pr(u,ct,ct+.6));ctx.save();ctx.globalAlpha=ca;golge(()=>{dolgu(ell(640,430,130,130,32),['#3a3f46','#14171b'],{w:5});dolgu(ell(640,430,70,70,28),['#f2ead6','#d8cdb0'],{w:3});});ctx.restore();\nfor(let i=0;i<5;i++){const ph=(T*.5+i*.2)%1;ctx.save();ctx.globalAlpha=(1-ph)*.8*eo(pr(u,ga,ga+.5));ink([[560+i*40,430],[580+i*40,380-ph*60],[560+i*40,330-ph*90]],{w:3,c:'#6aa84f',amp:.4,seed:i});ctx.restore();}\netk('conta',640,620,eo(pr(u,ct,ct+.5)),{size:40});\ndamga('SAVAŞ YILLARI',500,660,eo(pr(u,at,at+.5)),{size:36});tabanGolge(640,570,130);parilti([[640,300]]);"
+  },
+  {
+   "narration": "Tavaya çok sonra girdi.",
+   "ifade": "anlatiyor",
+   "cizim": "const TUP=(x,y,s,a,c)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-40*s,y-110*s],[x+40*s,y-110*s],[x+44*s,y+130*s],[x-44*s,y+130*s]],[c||'#7a8794','#38434f'],{w:3});dolgu([[x-16*s,y-150*s],[x+16*s,y-150*s],[x+16*s,y-110*s],[x-16*s,y-110*s]],['#c9a24a','#7a5a1e'],{w:3});});ink(ln([x-34*s,y-50*s],[x+34*s,y-50*s],4),{w:3,c:'#d5dde5',seed:2});ink(ln([x-36*s,y+60*s],[x+36*s,y+60*s],4),{w:3,c:'#d5dde5',seed:3});ctx.restore();};\nconst PAN=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x+90*s,y-8*s],[x+250*s,y-18*s],[x+250*s,y+2*s],[x+90*s,y+12*s]],['#5a4028','#2a1a0c'],{w:3});dolgu(ell(x,y,110*s,34*s,28),['#4a4f57','#1c2026'],{w:4});dolgu(ell(x,y+4*s,92*s,24*s,28),['#2b2f35','#14171b'],{w:2});});ctx.restore();};\nconst ATOM=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);for(let i=0;i<3;i++){ctx.save();ctx.rotate(i*Math.PI/3+T*.5);ink(ell(0,0,90*s,32*s,30),{close:true,w:4,c:K.ak,seed:50+i});ctx.restore();}ctx.beginPath();ctx.arc(0,0,16*s,0,7);ctx.fillStyle=K.ak;ctx.fill();ctx.restore();};\nzemin('masa');kamera(1.03+.03*eo(pr(u,0,6)));isik(300,60,520,{a:.5});const ta=w('Tavaya'),so=w('sonra'),gi=w('girdi');\ndolgu([[40,610],[960,610],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});\nconst e=eo(pr(u,ta,ta+.6));PAN(250,400,1.5*e+.01,1);\ndolgu(ell(330,400,150*e+1,38*e+1,28),['#1d2127','#0d0f12'],{w:2});\nink(ln([180,380],[480,380],10),{w:4,c:'#8a8f98',pp:eo(pr(u,ta,ta+.8)),seed:8});\nfor(let i=0;i<6;i++){const ph=(T*.4+i*.17)%1;ctx.save();ctx.globalAlpha=(1-ph)*.6*e;ink([[250+i*45,360],[260+i*45,320-ph*50],[245+i*45,280-ph*90]],{w:3,c:'#e8e0cc',amp:.5,seed:20+i});ctx.restore();}\nconst so_=eo(pr(u,so,so+.5));kart(560,100,380,90,{a:so_,c:'#2b5fd9'});txt('ÇOK SONRA',750,162,48,{c:'#fff',w:900,a:so_});\ntabanGolge(330,580,170);parcacik('toz',{adet:8,a:.35});"
+  },
+  {
+   "narration": "Tamamı ilgili videoda; abone olun, takip edin.",
+   "ifade": "gururlu",
+   "cizim": "const TUP=(x,y,s,a,c)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x-40*s,y-110*s],[x+40*s,y-110*s],[x+44*s,y+130*s],[x-44*s,y+130*s]],[c||'#7a8794','#38434f'],{w:3});dolgu([[x-16*s,y-150*s],[x+16*s,y-150*s],[x+16*s,y-110*s],[x-16*s,y-110*s]],['#c9a24a','#7a5a1e'],{w:3});});ink(ln([x-34*s,y-50*s],[x+34*s,y-50*s],4),{w:3,c:'#d5dde5',seed:2});ink(ln([x-36*s,y+60*s],[x+36*s,y+60*s],4),{w:3,c:'#d5dde5',seed:3});ctx.restore();};\nconst PAN=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>{dolgu([[x+90*s,y-8*s],[x+250*s,y-18*s],[x+250*s,y+2*s],[x+90*s,y+12*s]],['#5a4028','#2a1a0c'],{w:3});dolgu(ell(x,y,110*s,34*s,28),['#4a4f57','#1c2026'],{w:4});dolgu(ell(x,y+4*s,92*s,24*s,28),['#2b2f35','#14171b'],{w:2});});ctx.restore();};\nconst ATOM=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);for(let i=0;i<3;i++){ctx.save();ctx.rotate(i*Math.PI/3+T*.5);ink(ell(0,0,90*s,32*s,30),{close:true,w:4,c:K.ak,seed:50+i});ctx.restore();}ctx.beginPath();ctx.arc(0,0,16*s,0,7);ctx.fillStyle=K.ak;ctx.fill();ctx.restore();};\nzemin('gece');kamera(1+.05*eo(pr(u,0,6)));isik(500,50,520,{a:.5});const ab=w('ilgili'),tm=w('Tamamı');\nconst a=eo(pr(u,0,.5));PAN(130,420,.95,a);ATOM(780,400,.95,a);\ndolgu([[400,300],[600,300],[600,330],[400,330]],['#e8b838','#a8801c'],{w:3});\nkart(180,70,640,100,{a:eo(pr(u,tm,tm+.4)),fill:'rgba(25,16,8,.92)'});txt('TAMAMI İLGİLİ VİDEODA',500,140,40,{c:'#fff',w:900,a:eo(pr(u,tm,tm+.4))});\nink(ok([500,520],[500,630],{pp:eo(pr(u,ab,ab+.6)),c:K.ak,w:6}),{w:5});\ntxt('?',500,420,150,{c:K.ak,a:.6+.4*Math.sin(T*4)});tabanGolge(250,560,150);tabanGolge(780,560,100);parilti([[780,400]]);"
+  }
+ ]
+}
