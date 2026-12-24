@@ -1,0 +1,1556 @@
+{
+ "id": "2026-12-25_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "long",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "hiz": 1.12,
+ "publishAt": "2026-12-25T15:00:00.000Z",
+ "bolum": {
+  "no": 48,
+  "ad": "Red Alert 2"
+ },
+ "tanitim": [
+  "Westwood'un hikâyesi",
+  "İki ordu, bir oyun",
+  "Cevap sonda"
+ ],
+ "title": "Red Alert 2'yi Yapan Stüdyo Neden Kapandı?",
+ "basliklar": [
+  "Red Alert 2'yi Yapan Stüdyo Neden Kapandı?",
+  "Red Alert 2 Neden Hâlâ Aranıyor?",
+  "Red Alert 2'nin Yapımcısına Ne Oldu?"
+ ],
+ "titleAlt": "Red Alert 2 Neden Hâlâ Aranıyor?",
+ "topic": "Red Alert 2'nin doğuşu, Westwood stüdyosunun EA tarafından kapatılması ve bugün yasal oynanışı",
+ "description": "Red Alert 2 bugün nasıl yasal oynanır ve onu yapan Westwood stüdyosuna ne oldu? 1985'te Las Vegas'ta kurulan stüdyodan Ekim 2000'de çıkan oyuna, 2003'teki kapanışa kısa hikâye. Sence stüdyoyu EA mı kapattı, yoksa iflas mı etti? Cevap videonun ikinci yarısında.\n\n#redalert2 #efsaneoyunlar #oyunhikayeleri",
+ "tags": [
+  "red alert 2",
+  "command and conquer",
+  "westwood",
+  "yuri's revenge",
+  "efsane oyunlar",
+  "oyun hikayeleri"
+ ],
+ "thumbnailText": "STÜDYO NEREDE?",
+ "thumbnailTextAlt": "KİM BİTİRDİ?",
+ "thumbnailTextAlt2": "26 YIL SONRA?",
+ "kapak": {
+  "sahne": 0,
+  "sn": 2,
+  "konu": "Kırmızı ve mavi iki ordu simgesi, Las Vegas gece penceresi ve boş masa",
+  "kanit": "2000",
+  "ifade": "saskin",
+  "arka": "mahalle-lan-salonu-2001-aksam"
+ },
+ "kapaklar": [
+  {
+   "sahne": 0,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 24,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 45,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "olcek": 1.8
+    }
+   ]
+  }
+ ],
+ "soru": {
+  "metin": "Westwood'u kim kapattı?",
+  "a": "EA kapattı",
+  "b": "İflas etti",
+  "dogru": "a"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "muzik": "oyun",
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Salı: bir efsane oyunun daha hikâyesi",
+  "soru": "Hangi tarafı tutardın: Sovyetler mi, Müttefikler mi?"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Red_Alert_2",
+   "not": "Ekim 2000 çıkışı, Müttefikler ve Sovyetler, Yuri's Revenge (2001) genişleme paketi ve üçüncü taraf (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Westwood_Studios",
+   "not": "1985'te Las Vegas'ta Brett Sperry ve Louis Castle tarafından kuruluş, Dune II (1992), Command and Conquer (1995), Red Alert (1996), 1998'de EA'nın satın alması, 2003'te kapatılması ve Petroglyph'in kuruluşu (açılamadı; yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Command_%26_Conquer:_The_Ultimate_Collection",
+   "not": "The Ultimate Collection paketinin Red Alert 2 ve Yuri's Revenge'i içerdiği (açılamadı; bulunabilirlik ve fiyat mağazadan kontrol edilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Why Did the Studio Behind Red Alert 2 Close?",
+   "description": "How can you play Red Alert 2 legally today, and what happened to Westwood, the studio behind it? From a small company founded in Las Vegas in 1985 to the October 2000 release and the 2003 closure. Did EA close it, or did it go bankrupt? Find out in the second half.\n\n#redalert2 #legendarygames #gamestories"
+  }
+ },
+ "paket": {
+  "merak": "Red Alert 2'yi yapan stüdyoyu EA mı kapattı, yoksa iflas mı etti?",
+  "cevap": "Electronic Arts stüdyoyu 2003'te kapattı",
+  "cevapSahne": 36,
+  "kapakAni": "1. sahne: dev ARTIK YOK yazısı ve şaşkın oyuncu"
+ },
+ "scenes": [
+  {
+   "mekan": "mahalle-lan-salonu-2001-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Red Alert 2'yi yapan stüdyo artık yok. Sence ne oldu? EA mı kapattı, stüdyo iflas mı etti? Cevap videonun ikinci yarısında."
+    }
+   ],
+   "aciklama": "0-4,0 sn: ilk karakter anlatılan şeye işaret eder. 4,0-8,1 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Soğuk Açılış",
+   "buyukYazi": {
+    "ust": "ARTIK YOK",
+    "alt": "oyunu yapan stüdyo"
+   }
+  },
+  {
+   "mekan": "mahalle-lan-salonu-2001-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ekranda iki ordu var: Sovyetler ve Müttefikler. Yan yana oturup ikisini de denemiş çok insan var."
+    }
+   ],
+   "aciklama": "0-3,1 sn: ilk karakter dinler ve başını çevirir. 3,1-6,2 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunun adı Command and Conquer Red Alert 2. Ekim 2000'de çıktı. Üstünden yirmi altı yıl geçti ve insanlar bugün hâlâ onu arıyor."
+    }
+   ],
+   "aciklama": "0-4,2 sn: ilk karakter dinler ve başını çevirir. 4,2-8,5 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "dusunceli"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2000",
+    "alt": "Red Alert 2 çıktı"
+   }
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki bu oyun nasıl doğdu, neden bir kuşağın gençliğine girdi ve onu yapan stüdyoya ne oldu? Gelin başladığı yere gidelim: Las Vegas, 1985."
+    }
+   ],
+   "aciklama": "0-4,4 sn: ilk karakter dinler ve başını çevirir. 4,4-8,8 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "las-vegas-yazilim-ofisi-1985-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Las Vegas, 1985. Brett Sperry ve Louis Castle, Westwood adında küçük bir yazılım şirketi kurdular. Anlatılana göre işe iki kişilik bir masayla başladılar."
+    }
+   ],
+   "aciklama": "0-4,4 sn: ilk karakter anlatılan şeye işaret eder. 4,4-8,8 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Doğuş",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Küçük Bir Masa"
+   },
+   "buyukYazi": {
+    "ust": "1985",
+    "alt": "Westwood kuruldu"
+   }
+  },
+  {
+   "mekan": "las-vegas-yazilim-ofisi-1985-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İlk yıllarında kaynaklara göre çoğunlukla başka firmalar için oyun hazırladılar. Yani başkasının adıyla çalışan bir ekiptiler."
+    }
+   ],
+   "aciklama": "0-3,1 sn: ilk karakter dinler ve başını çevirir. 3,1-6,2 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "las-vegas-yazilim-ofisi-1985-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "O yıllarda bir oyun çoğu zaman küçük bir ekibin gece yarılarına kadar ekran başında çalışmasıyla çıkıyordu. Disketler elden ele dolaşır, her hata bir gece daha demekti."
+    }
+   ],
+   "aciklama": "0-5,0 sn: ilk karakter dinler ve başını çevirir. 5,0-10,0 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonra bir dönüm noktası geldi: 1992'de çıkan Dune II. Kaynaklara göre gerçek zamanlı strateji türünün kalıbını bu oyun oturttu."
+    }
+   ],
+   "aciklama": "0-3,6 sn: ilk karakter anlatılan şeye işaret eder. 3,6-7,3 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "1992",
+    "alt": "Dune II"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Gerçek zamanlı ne demek? Sıra beklemek yok. İki taraf aynı anda hareket eder, kaynak toplar, üs kurar ve saniyeler her şeyi belirler."
+    }
+   ],
+   "aciklama": "0-4,2 sn: ilk karakter dinler ve başını çevirir. 4,2-8,5 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "1995'te Command and Conquer geldi. 1996'da Red Alert. Bu seride Sovyetler ile Müttefikler, alternatif bir tarihte karşı karşıya geliyordu."
+    }
+   ],
+   "aciklama": "0-3,6 sn: ilk karakter dinler ve başını çevirir. 3,6-7,3 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "1996",
+    "alt": "Red Alert"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Westwood'un bir imzası daha vardı: görev aralarındaki canlı oyuncu görüntüleri. Gerçek aktörlerle çekilmiş kısa filmler, oyuna sinema tadı katıyordu."
+    }
+   ],
+   "aciklama": "0-3,6 sn: ilk karakter dinler ve başını çevirir. 3,6-7,3 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Müziği de imza gibiydi. Kaynaklara göre seriyi besteleyen isim Frank Klepacki'ydi. Sert gitarlı parçalar oyunun temposunu belirliyordu."
+    }
+   ],
+   "aciklama": "0-3,2 sn: ilk karakter anlatılan şeye işaret eder. 3,2-6,5 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şimdi sana bir soru bırakayım ve cevabı sonra vereyim: bu kadar tanınmış bir stüdyo neden kapanır? Önce oyunun kendisine bakalım."
+    }
+   ],
+   "aciklama": "0-3,9 sn: ilk karakter dinler ve başını çevirir. 3,9-7,7 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ekim 2000. Red Alert 2 çıkıyor. İkinci oyunda hikâye yine alternatif bir tarihte geçiyor: bu sefer Sovyetler Amerika'ya çıkarma yapıyor."
+    }
+   ],
+   "aciklama": "0-3,9 sn: ilk karakter dinler ve başını çevirir. 3,9-7,7 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kisim": "Red Alert 2",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "İki Ordu"
+   },
+   "kalabalik": 1,
+   "buyukYazi": {
+    "ust": "EKİM 2000",
+    "alt": "Red Alert 2"
+   }
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunun bir de hikâye modu vardı. Her görevin başında bir komutan çıkar, ne yapman gerektiğini yüzüne bakarak anlatırdı. Oyun, bir film kıvamında açılırdı."
+    }
+   ],
+   "aciklama": "0-4,4 sn: ilk karakter anlatılan şeye işaret eder. 4,4-8,8 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İki taraf vardı: Müttefikler ve Sovyetler. Her tarafın kendi binaları, kendi askerleri ve kendi özel silahı vardı."
+    }
+   ],
+   "aciklama": "0-3,2 sn: ilk karakter dinler ve başını çevirir. 3,2-6,5 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sovyet tarafında Tesla bobinleri vardı: yaklaşan düşmana elektrik fırlatan kuleler. Müttefiklerde ise ışığı kırarak ateş eden Prizma kulesi."
+    }
+   ],
+   "aciklama": "0-3,5 sn: ilk karakter dinler ve başını çevirir. 3,5-6,9 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Gökyüzü için de ayrı bir hikâye vardı. Sovyetlerin yavaş ve dev hava gemisi Kirov, tepene geldiğinde bütün oyun nefesini tutardı."
+    }
+   ],
+   "aciklama": "0-3,9 sn: ilk karakter dinler ve başını çevirir. 3,9-7,7 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Müttefiklerde ise zaman oyunun parçasıydı. Chronosphere ile birlikler bir yerden kaybolup başka bir yerde beliriyordu."
+    }
+   ],
+   "aciklama": "0-2,9 sn: ilk karakter anlatılan şeye işaret eder. 2,9-5,8 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2001'de Yuri's Revenge genişleme paketi çıktı. Üçüncü bir taraf, Yuri, askerleri zihin kontrolüyle ele geçiriyordu."
+    }
+   ],
+   "aciklama": "0-2,9 sn: ilk karakter dinler ve başını çevirir. 2,9-5,8 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2001",
+    "alt": "Yuri's Revenge"
+   }
+  },
+  {
+   "mekan": "mahalle-lan-salonu-2001-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu oyun neden bizim kuşağın oyunu oldu? Cevabın bir kısmı internet kafelerde ve mahalle salonlarında saklı."
+    }
+   ],
+   "aciklama": "0-3,1 sn: ilk karakter dinler ve başını çevirir. 3,1-6,2 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Türkiye'de Efsane",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "Çay ve Klavye"
+   }
+  },
+  {
+   "mekan": "mahalle-lan-salonu-2001-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir salona girerdin. Yan yana oturan iki arkadaş ağda aynı haritada karşı karşıya gelirdi. Aynı odada rakip olmak ayrı bir heyecandı."
+    }
+   ],
+   "aciklama": "0-4,0 sn: ilk karakter anlatılan şeye işaret eder. 4,0-8,1 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Burada net bir oyuncu sayısı ya da satış rakamı vermeyeceğim, çünkü bunu doğrulayan bir kaynağım yok. Ama bu videoyu izleyenlerin çoğunun kendi hatırası var."
+    }
+   ],
+   "aciklama": "0-4,6 sn: ilk karakter dinler ve başını çevirir. 4,6-9,2 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Klavyenin yanında ince belli çay bardağı, ekranda kırmızı bir ordu. Rakibine nükleer füze fırlatmadan önce beş dakika kimseyle konuşmazdın."
+    }
+   ],
+   "aciklama": "0-3,6 sn: ilk karakter dinler ve başını çevirir. 3,6-7,3 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "mahalle-lan-salonu-2001-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üstelik oyun bir saatte öğrenilir, bir ömürde tüketilemezdi. İlk maçta kaybettiğin rakibin yöntemini görürdün, ikincisinde onu deneyen sen olurdun."
+    }
+   ],
+   "aciklama": "0-3,6 sn: ilk karakter dinler ve başını çevirir. 3,6-7,3 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "mahalle-lan-salonu-2001-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun sadece savaşmak değildi. Bir tarafı seçerken bir tarz seçiyordun: sabırlı savunmacı mı, yoksa hızlı saldırgan mı?"
+    }
+   ],
+   "aciklama": "0-3,2 sn: ilk karakter anlatılan şeye işaret eder. 3,2-6,5 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sence hangi taraf daha çok oynanırdı? Bunu bilmiyorum. Ama yorumlarda bu tartışmanın nasıl bittiğini görmek isterim."
+    }
+   ],
+   "aciklama": "0-3,1 sn: ilk karakter dinler ve başını çevirir. 3,1-6,2 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "mahalle-lan-salonu-2001-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir arkadaşının anlattığı oyun, bir sonraki hafta senin de favorin olurdu. Efsane oyunlar çoğu zaman böyle büyür: ağızdan ağza."
+    }
+   ],
+   "aciklama": "0-3,6 sn: ilk karakter dinler ve başını çevirir. 3,6-7,3 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "espor-arena",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ve bir gün insanlar oyunu izlemeye de başladı. Rekabet büyüdükçe iyi oyuncuların adı mahalleden mahalleye yayılırdı."
+    }
+   ],
+   "aciklama": "0-3,1 sn: ilk karakter anlatılan şeye işaret eder. 3,1-6,2 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şimdi hikâyenin en zor kısmına geliyoruz. Çünkü bu kadar sevilen bir oyunun arkasındaki stüdyo, sevgiyle ayakta kalamadı."
+    }
+   ],
+   "aciklama": "0-3,2 sn: ilk karakter dinler ve başını çevirir. 3,2-6,5 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Patlama ve Kriz",
+   "kart": {
+    "ust": "DÖRDÜNCÜ KISIM",
+    "alt": "Büyük Ortak"
+   }
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Büyük şirketlerde bir stüdyonun kaderini çoğu zaman yalnızca stüdyo belirlemez. Bunu bir kural gibi değil, sık görülen bir durum olarak söylüyorum."
+    }
+   ],
+   "aciklama": "0-4,0 sn: ilk karakter dinler ve başını çevirir. 4,0-8,1 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Başarı büyüdükçe stüdyo da büyüdü. Westwood'un adı artık gerçek zamanlı strateji denince akla gelen ilk isimlerdendi."
+    }
+   ],
+   "aciklama": "0-3,1 sn: ilk karakter dinler ve başını çevirir. 3,1-6,2 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "1998'de bir ortak geldi. Electronic Arts, Westwood'u satın aldı. Küçük ve başarılı stüdyo, büyük ve paralı yayıncı."
+    }
+   ],
+   "aciklama": "0-3,2 sn: ilk karakter anlatılan şeye işaret eder. 3,2-6,5 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "notr"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "dusunceli"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "1998",
+    "alt": "EA satın aldı"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Red Alert 2 ve Yuri's Revenge, Westwood'un EA çatısı altındaki yıllarında çıktı. Yani oyunlar hâlâ yapılıyordu ve hâlâ seviliyordu."
+    }
+   ],
+   "aciklama": "0-3,6 sn: ilk karakter dinler ve başını çevirir. 3,6-7,3 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "supheli"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki sonra ne oldu? Önce soruyu hatırlayalım. EA mı kapattı, yoksa stüdyo iflas mı etti?"
+    }
+   ],
+   "aciklama": "0-2,9 sn: ilk karakter dinler ve başını çevirir. 2,9-5,8 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: EA kapattı. Kaynaklara göre Electronic Arts, Westwood'u 2003'te kapattı."
+    }
+   ],
+   "aciklama": "0-2,1 sn: ilk karakter anlatılan şeye işaret eder. 2,1-4,2 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "supheli"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2003",
+    "alt": "Westwood kapandı"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre ekibin bir kısmı EA'nın başka stüdyolarına geçti, bir kısmı da Petroglyph adlı yeni bir stüdyo kurdu."
+    }
+   ],
+   "aciklama": "0-3,5 sn: ilk karakter dinler ve başını çevirir. 3,5-6,9 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yani cevap iflas değildi. Stüdyo, kendi sahibinin kararıyla kapandı."
+    }
+   ],
+   "aciklama": "0-1,8 sn: ilk karakter dinler ve başını çevirir. 1,8-3,5 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "saskin"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-magazasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu hikâye oyun dünyasında yabancı değil. Bir isim büyük bir şirketin çatısına girince, kendi kaderine karar vermek çoğu zaman zorlaşır."
+    }
+   ],
+   "aciklama": "0-3,9 sn: ilk karakter dinler ve başını çevirir. 3,9-7,7 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "notr"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Westwood kapandı ama oyunların sevgisi kapanmadı. Seri adıyla başka ellerde devam etti. Bu videoda onların hepsine girmeyeceğim."
+    }
+   ],
+   "aciklama": "0-3,2 sn: ilk karakter anlatılan şeye işaret eder. 3,2-6,5 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.64,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir şey daha var: stüdyonun kapanış tarihi, oyunun doğuş tarihinden yalnızca üç yıl sonra. 2000'de çıkan oyun, 2003'te stüdyoyu taşımaya yetmedi."
+    }
+   ],
+   "aciklama": "0-4,0 sn: ilk karakter dinler ve başını çevirir. 4,0-8,1 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bunu şöyle okuyorum: iyi bir oyun, iyi bir iş kararı demek değildir. Oyun ayakta kalır, ama onu yapan çatı çökebilir."
+    }
+   ],
+   "aciklama": "0-3,9 sn: ilk karakter dinler ve başını çevirir. 3,9-7,7 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şimdi bugüne gelelim. Oyun yirmi altı yıl sonra hâlâ aranıyor. Peki bugün Red Alert 2'yi nasıl oynarsın?"
+    }
+   ],
+   "aciklama": "0-3,2 sn: ilk karakter anlatılan şeye işaret eder. 3,2-6,5 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "kisim": "Bugün Nasıl Oynanır?",
+   "kart": {
+    "ust": "BEŞİNCİ KISIM",
+    "alt": "Cevap Zamanı"
+   }
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Korsan indirme, crack ve yama dosyalarını anlatmıyorum. Bu kanalda yalnızca yasal yolu söylüyorum."
+    }
+   ],
+   "aciklama": "0-2,5 sn: ilk karakter dinler ve başını çevirir. 2,5-5,0 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yasal yol, EA'nın Command and Conquer The Ultimate Collection paketi. Kaynaklara göre içinde Red Alert 2 ve Yuri's Revenge de var."
+    }
+   ],
+   "aciklama": "0-4,0 sn: ilk karakter dinler ve başını çevirir. 4,0-8,1 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Eski bir oyunu bugün çalıştırırken sabırlı ol. Ekran çözünürlüğü, ses ve ağ ayarları yıllar içinde çok değişti. Paketin mağaza sayfasındaki notları bu yüzden önemli."
+    }
+   ],
+   "aciklama": "0-4,6 sn: ilk karakter dinler ve başını çevirir. 4,6-9,2 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Mağazada bulunabilirlik ve fiyat zamanla değişir. Satın almadan önce mağaza sayfasını, sistem gereksinimlerini ve yorumları oku."
+    }
+   ],
+   "aciklama": "0-3,1 sn: ilk karakter anlatılan şeye işaret eder. 3,1-6,2 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kısaca: Red Alert 2 Ekim 2000'de çıktı. Westwood 1998'de EA'ya satıldı ve 2003'te kapatıldı. Oyun ise yirmi altı yıl sonra hâlâ aranıyor."
+    }
+   ],
+   "aciklama": "0-4,2 sn: ilk karakter dinler ve başını çevirir. 4,2-8,5 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Cevabı hatırlıyor musun? Stüdyoyu iflas değil, kendi sahibi EA kapattı. Oyun zamana dayandı, çatı dayanmadı."
+    }
+   ],
+   "aciklama": "0-2,9 sn: ilk karakter dinler ve başını çevirir. 2,9-5,8 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "kalabalik": 1
+  },
+  {
+   "mekan": "mahalle-lan-salonu-2001-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şimdi sıra sende. İnternet kafede ya da mahalle salonunda Red Alert 2'de hangi tarafı tutardın? Sovyetler mi, Müttefikler mi? Yorumlara yaz."
+    }
+   ],
+   "aciklama": "0-4,0 sn: ilk karakter anlatılan şeye işaret eder. 4,0-8,1 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Salı günü bir efsane oyunun daha hikâyesi seni bekliyor. Yeni oyun hikâyelerini kaçırmamak için abone olup takip et, videoyu beğen."
+    }
+   ],
+   "aciklama": "0-3,9 sn: ilk karakter dinler ve başını çevirir. 3,9-7,7 sn: diğer karakter ona dönüp bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "saskin"
+    }
+   ],
+   "kalabalik": 1
+  }
+ ],
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; emin olunmayan ayrıntı 'kaynaklara göre / anlatılana göre' ile; oyuncu sayısı ve satış rakamı kullanılmadı; ağ erişimi olmadığından kaynaklar açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "U1": "evet: bkz. senaryo",
+  "U2": "evet: bkz. senaryo",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ }
+}

@@ -1,0 +1,631 @@
+{
+ "id": "2026-12-25_UCJUP2lYvMuhcif8FavIXuYA_long1",
+ "channelId": "UCJUP2lYvMuhcif8FavIXuYA",
+ "type": "long",
+ "publishAt": "2026-12-25T15:00:00.000Z",
+ "format": "belgesel",
+ "topic": "Zincirli dizisinde anlatımda geçen nesnenin ekranda olmadığını yakalayan detay kapısı ve 49 eski dosyanın ölçümü",
+ "title": "Anlatıcı Testi Dedi, Ekranda Testi Yoktu",
+ "basliklar": [
+  "Anlatıcı Testi Dedi, Ekranda Testi Yoktu",
+  "49 Bölümden 20'si Yeni Kapıyı Geçemedi",
+  "Yapay Zekâ Hangi Nesneyi Çizmeyi Unuttu?"
+ ],
+ "titleAlt": "Yapay Zekâ Hangi Nesneyi Çizmeyi Unuttu?",
+ "hookText": "Testi dedi, yoktu",
+ "description": "Anlatıcı testi dedi ama ekranda testi yoktu: yapay zekâyla kurduğum dizide söylenen nesnenin görünmesini zorunlu kılan detay kapısını, arşivdeki 49 Zincirli dosyasına çalıştırdım. Sence kaçı bu kapıdan geçemezdi? Cevap videonun ikinci yarısında. Rakamlar depodaki dosyalardan ve kod çıktısından alındı; ölçüm kesin hüküm değil, bugünkü kapının sertliğiyle yapıldı.\n\n#yapayzeka #claude #youtubeotomasyon",
+ "tags": [
+  "yapay zeka",
+  "claude",
+  "youtube otomasyon",
+  "yapay zeka ile video",
+  "animasyon dizisi",
+  "kanal deneyleri"
+ ],
+ "thumbnailText": "TESTİ NEREDE?",
+ "thumbnailTextAlt": "KİM UNUTTU?",
+ "thumbnailTextAlt2": "EKRANDA NE YOK?",
+ "thumbnailPrompt": "an empty outstretched stick figure hand on the right side of the frame in a dark dungeon, a red question mark glowing, dramatic high contrast lighting",
+ "kapak": {
+  "konu": "Boş uzanmış çöp adam eli ve kırmızı işaretli boş kare",
+  "kanit": "48 HATA",
+  "arka": "koyu zindan, kırmızı işaret"
+ },
+ "soru": {
+  "metin": "Kaç eski bölüm takılırdı?",
+  "a": "20 bölüm",
+  "b": "5 bölüm",
+  "dogru": "a"
+ },
+ "oynatmaListesi": "Claude ile Gerçek Deneyler",
+ "kaynaklar": [
+  {
+   "url": "https://github.com/123testere/yt-otomasyon",
+   "not": "engine/src/lib/detay-kapisi.js (20 nesne, 7 yakın plan nesnesi, en fazla 3 anılan, uzun bölümde en az 4 ve Shorts'ta en az 1 yakın plan), routine/bolumler/dizi.md ayrıntı kuralı (2026-11-25), diziler/zincirli.json ve done/ klasöründeki 49 Zincirli dosyasına kapının çalıştırılması: 20 dosya, 48 hata, 27 ekranda olmayan nesne, 21 yakın plan hatası; 13 uzun bölümün 9'u, 36 Shorts'un 11'i"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/kanallar/kaan-ai-lab/PLAN.md",
+   "not": "27 günde 181 video yüklendi (ilk videodaki sistem kayıtları)"
+  }
+ ],
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Narrator Said Jug, No Jug on Screen",
+   "description": "The narrator said jug, but there was no jug on screen. I ran the detail gate I built with AI on 49 archived episodes of my animated series Zincirli. How many would fail today? Find out in the second half. Numbers come from repo files and code output; this is a measurement with today's gate, not a final verdict.\n\n#ai #claude #youtubeautomation"
+  }
+ },
+ "paket": {
+  "merak": "Anlatıcı testi derken ekranda neden testi yoktu ve 49 eski dosyanın kaçı yeni kapıdan geçemezdi?",
+  "cevap": "49 dosyanın 20'si kapıdan dönerdi",
+  "cevapSahne": 26,
+  "kapakAni": "Boş uzanmış çöp adam eli: anlatıcı testi derken ekranda hiçbir şey yok"
+ },
+ "kurgu": false,
+ "scenes": [
+  {
+   "narration": "Anlatıcı testi dedi, ekranda testi yoktu. Yapay zekâyla kurduğum dizide bu hatadan kaç tane var? Bu videoda eski bölümlerime yeni kontrol kapısını uyguladım ve sayıyı ilk kez birlikte göreceğiz.",
+   "visual": {
+    "query": "empty hand close up",
+    "prompt": "a stick figure cartoon character holding out an empty hand on a dark dungeon background, dramatic light, close-up",
+    "motion": {
+     "type": "title",
+     "text": "Testi dedi, testi yoktu"
+    }
+   },
+   "bolum": {
+    "ad": "Giriş"
+   }
+  },
+  {
+   "narration": "Sence 49 eski bölümden kaçı bu kapıdan geçemezdi? 20 mi, yoksa sadece 5 mi? Cevap videonun ikinci yarısında.",
+   "visual": {
+    "query": "checklist clipboard",
+    "prompt": "a clipboard with a long checklist and red marks on a dark desk, warm lamp, top-down view",
+    "motion": {
+     "type": "question",
+     "text": "49 bölümden kaçı geçemezdi?"
+    }
+   }
+  },
+  {
+   "narration": "Konu şu: bir yapay zekâ anlatıcısı bir nesneyi söylüyor, çizim kodu o nesneyi ekrana koymayı unutuyor. İzleyici bunu bir cümle olarak değil, bir tuhaflık olarak hissediyor. Bu videoda o tuhaflığı sayıya çevireceğiz.",
+   "visual": {
+    "query": "strange scene",
+    "prompt": "a dark animated scene where a character gestures at nothing, dramatic light"
+   }
+  },
+  {
+   "narration": "Kısaca kim olduğumu hatırlatayım. Claude ile kurduğum video sistemi 27 günde 181 video yükledi. Bu kanalda her deneyi kendi kayıtlarımla gösteriyorum: tutan da var, tutmayan da.",
+   "visual": {
+    "query": "video editing monitors",
+    "prompt": "a dark room with several monitors showing video timelines, blue light, cinematic",
+    "motion": {
+     "type": "stat",
+     "value": "181",
+     "label": "27 günde yüklenen video"
+    }
+   }
+  },
+  {
+   "narration": "Bugünün kaydı, depodaki küçük bir dosya: detay kapısı. Yetmiş bir satır. Ama bu dosya yüzünden bir bölüm ya yayına çıkıyor, ya da hiç üretilmiyor.",
+   "visual": {
+    "query": "source code screen",
+    "prompt": "a dark monitor showing a short block of code with a red highlighted line, close-up, shallow depth of field",
+    "motion": {
+     "type": "stat",
+     "value": "71",
+     "label": "satırlık kapı dosyası"
+    }
+   }
+  },
+  {
+   "narration": "Önce sorunu anlatayım. Dizinin adı Zincirli. Çöp adamlarla anlatılan bir destan ve her sahnesi kodla çiziliyor. Anlatıcı bir cümle söylüyor, kod da o sahnedeki karakterleri ve eşyaları ekrana koyuyor.",
+   "visual": {
+    "query": "animation storyboard",
+    "prompt": "a storyboard of stick figure animation frames pinned on a dark wall, soft lamp light"
+   },
+   "bolum": {
+    "ad": "Söz ile görüntü"
+   }
+  },
+  {
+   "narration": "Kod, yalnızca kendisine verilen listeyi çizer. Listeye testi yazılmadıysa, anlatıcı testi ne kadar güzel söylerse söylesin ekranda testi olmaz. Söz bir şey diyor, görüntü başka bir şey.",
+   "visual": {
+    "query": "two screens mismatch",
+    "prompt": "two monitors side by side, one with text and one with an empty scene, dark desk, dramatic light",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Söylenen",
+      "value": "testi"
+     },
+     "right": {
+      "title": "Görünen",
+      "value": "yok"
+     }
+    }
+   }
+  },
+  {
+   "narration": "İzleyici bunu her zaman bilinçli fark etmez. Ama boş bir eli izlerken hikâyeye güveni azalır. Ben de kapıyı bu yüzden istedim: söylenen her somut nesne, o an ekranda bir yerde dursun.",
+   "visual": {
+    "query": "audience watching screen",
+    "prompt": "silhouettes of viewers watching a glowing screen in a dark room, cinematic"
+   }
+  },
+  {
+   "narration": "Kural dosyasında tuhaf bir ayrıntı var: kontrol edilen yirmi nesnenin ilk sırasında testi duruyor. Kuralı yazarken aklımdaki ilk örnek buymuş.",
+   "visual": {
+    "query": "clay water jug",
+    "prompt": "a clay water jug on a wooden table next to a lamp, warm light, close-up",
+    "motion": {
+     "type": "icon",
+     "emoji": "🏺",
+     "text": "Listedeki ilk nesne"
+    }
+   }
+  },
+  {
+   "narration": "Kapı şöyle çalışıyor. Dizi dosyasında detay kapısı açıksa, her sahnenin anlatımı taranır. Listedeki bir kelime geçiyorsa, o nesnenin sahnede görünmesi gerekir. Görünmüyorsa video üretilmez.",
+   "visual": {
+    "query": "security gate barrier",
+    "prompt": "a red and white barrier gate closing on a dark road at night, dramatic light"
+   },
+   "bolum": {
+    "ad": "Kapı nasıl çalışıyor"
+   }
+  },
+  {
+   "narration": "Liste yirmi kalemden oluşuyor. Eşyalar, takılar ve yerdeki nesneler birlikte sayılıyor. Kılıç da var, bilezik de var, anahtar da, meşale de.",
+   "visual": {
+    "query": "objects on table",
+    "prompt": "a table with a sword, a bracelet, a key and a torch arranged neatly, dark background, top-down",
+    "motion": {
+     "type": "list",
+     "title": "Listeden dört",
+     "items": [
+      "Testi",
+      "Bilezik",
+      "Kılıç",
+      "Anahtar"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Bir nesne üç yerden birinde görünebilir. Karakterin elinde ya da bileğinde, boynunda, ya da yerde. Kod bunlara bakıyor. Hiçbirinde yoksa hata veriyor ve hangi alanla göstermem gerektiğini söylüyor.",
+   "visual": {
+    "query": "hand holding object",
+    "prompt": "a stick figure holding a jug in one hand, bracelet on the other wrist, dark background"
+   }
+  },
+  {
+   "narration": "Küçük nesneler için ayrı bir kural var. Yedi nesne küçük ayrıntı sayılıyor: testi, mektup, şişe, bilezik, yüzük, kolye ve anahtar. Bunlar geçiyorsa kamera ona yaklaşmak zorunda.",
+   "visual": {
+    "query": "macro bracelet",
+    "prompt": "extreme close-up of a small bracelet on a wrist, shallow depth of field, warm light",
+    "motion": {
+     "type": "stat",
+     "value": "7",
+     "label": "yakın plan isteyen nesne"
+    }
+   }
+  },
+  {
+   "narration": "Ayrıca her uzun bölümde en az dört, her Shorts'ta en az bir yakın plan şart. Gözün hiç boş bir kareye uzun uzun bakmaması için.",
+   "visual": {
+    "query": "camera zoom",
+    "prompt": "a camera lens zooming into a small detail on a dark set, cinematic",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Uzun bölüm",
+      "value": "4"
+     },
+     "right": {
+      "title": "Shorts",
+      "value": "1"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Bir de eşyanın bir hayatı olması kuralı var. Testi elinde girdiyse ya elinde çıkar ya da yere konur. Bir sonraki sahnede testi havada kaybolmaz.",
+   "visual": {
+    "query": "jug on ground",
+    "prompt": "a clay jug placed on a stone floor in a dim cellar, warm torch light"
+   }
+  },
+  {
+   "narration": "Sayı kuralı da var. Anlatımda beş muhafız saldırdı diyorsam, o sahnede kadrajda beş muhafız olmak zorunda. Çünkü sayı, ekrandaki kişi demek. Bunu kapı değil, genel doğrulayıcı kontrol ediyor.",
+   "visual": {
+    "query": "five guards",
+    "prompt": "five stick figure guards standing in a row in a stone arena, dramatic light",
+    "motion": {
+     "type": "stat",
+     "value": "5",
+     "label": "muhafız = 5 figür"
+    }
+   }
+  },
+  {
+   "narration": "Yazarken kendime tek bir soru soruyorum. Her somut ad için: bu şu an ekranda nerede? Cevabım yoksa cümleyi değiştiriyorum. Elinde mi, bileğinde mi, yerde mi? Üçü de değilse, cümle yanlış.",
+   "visual": {
+    "query": "writer at desk",
+    "prompt": "a person writing a script at a desk under a lamp, dark room, warm light",
+    "motion": {
+     "type": "question",
+     "text": "Bu şu an ekranda nerede?"
+    }
+   }
+  },
+  {
+   "narration": "Bazı eşyalar karakterin tanımından kendiliğinden geliyor. Arın'ın bileğindeki kırık zincirli kelepçe ve genç Su'nun yarım bileziği öyle. Bunları her sahnede yeniden yazmıyorum, ama anlatımda geçtiklerinde ekranda olmaları gerekiyor.",
+   "visual": {
+    "query": "wrist shackle",
+    "prompt": "a close-up of a broken iron shackle on a wrist, dark background, warm light"
+   }
+  },
+  {
+   "narration": "Kapı reddedince ne oluyor? Rutin senaryoyu yazarken aynı kontrolü çalıştırıyor. Hata varsa dosyayı düzeltmeden dal açamıyorum. Motor da üretimden önce aynı kontrolü yapıyor. Yani hatalı sahne sese ve görüntüye dönüşmeden duruyor.",
+   "visual": {
+    "query": "production line stop",
+    "prompt": "a factory line with one red stop light on a dark floor, cinematic"
+   }
+  },
+  {
+   "narration": "Kapının bir kaçış kapısı da var. Anı ya da mecaz anlatıyorsam, eşya ekranda olmasa da sahneye nedenini yazıp geçebiliyorum. Ama videoda en fazla üç kez. Çünkü kaçış kapısı açık kalırsa kapı işe yaramaz.",
+   "visual": {
+    "query": "open door light",
+    "prompt": "an open door with light spilling into a dark room, minimal",
+    "motion": {
+     "type": "stat",
+     "value": "3",
+     "label": "en fazla kaçış hakkı"
+    }
+   }
+  },
+  {
+   "narration": "Kapının kör noktası da var ve bunu saklamayacağım. Yalnızca yazıya bakıyor. Kılıç kelimesi mecazen geçse bile ekranda kılıç istiyor. Listede olmayan bir nesneyi ise hiç görmüyor.",
+   "visual": {
+    "query": "magnifying glass text",
+    "prompt": "a magnifying glass over a line of text on paper, dark desk, lamp light",
+    "motion": {
+     "type": "title",
+     "text": "Kapı kelimeye bakar",
+     "sub": "anlama bakmaz"
+    }
+   }
+  },
+  {
+   "narration": "Şimdi asıl deney. Kapı 25 Kasım'da kural olarak yazıldı. Ondan önceki bölümler kapıya hiç girmedi. Ben de bugünkü kapıyı arşivdeki Zincirli dosyalarına çalıştırdım. Tahmin etmedim, ölçtüm.",
+   "visual": {
+    "query": "archive folders",
+    "prompt": "rows of old archive folders in a dim room, lamp light"
+   },
+   "bolum": {
+    "ad": "Eski bölümleri ölçmek"
+   }
+  },
+  {
+   "narration": "Sahneleri olan 49 Zincirli dosyası vardı: 13 uzun bölüm ve 36 Shorts. Kodu her dosyaya tek tek çalıştırdım ve çıkan her hatayı tek tek saydım.",
+   "visual": {
+    "query": "data table screen",
+    "prompt": "a dark monitor showing a table of numbers, blue glow, close-up",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Uzun bölüm",
+      "value": "13"
+     },
+     "right": {
+      "title": "Shorts",
+      "value": "36"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Ölçüm şöyle yapıldı: depodaki kapı fonksiyonunu, arşivdeki dosyalara tek tek çalıştırdım. Hiçbir eski dosyayı değiştirmedim, yalnızca kodun ne diyeceğine baktım. Sonucu tahmin etmeyin, ben de etmedim.",
+   "visual": {
+    "query": "terminal script run",
+    "prompt": "a terminal running a script over a list of files, dark screen, green text, close-up",
+    "motion": {
+     "type": "question",
+     "text": "Sence kaçı takılır?"
+    }
+   }
+  },
+  {
+   "narration": "Hatanın nasıl göründüğünü de göstereyim. Kod, 7 Kasım'daki uzun bölümde şunu yazdı: sahne 15, anlatımda kılıç geçiyor ama ekranda yok. Bana hangi alanla göstermem gerektiğini de söyledi.",
+   "visual": {
+    "query": "error message",
+    "prompt": "a close-up of a red error message line on a dark terminal, dramatic light",
+    "motion": {
+     "type": "title",
+     "text": "Sahne 15: kılıç ekranda yok"
+    }
+   }
+  },
+  {
+   "narration": "Ve sonuç geldi. Doğru cevap: 20. Kırk dokuz dosyanın yirmisi bugünkü kapıdan geçemezdi. Yani her beş dosyadan ikisi.",
+   "visual": {
+    "query": "red stamp rejected",
+    "prompt": "a large red rejected stamp on a paper, dark desk, dramatic light",
+    "motion": {
+     "type": "stat",
+     "value": "20 / 49",
+     "label": "bugünkü kapıdan dönerdi"
+    }
+   }
+  },
+  {
+   "narration": "Toplam 48 hata çıktı. Bunların 27'si tam aradığım şey: anlatımda geçen ama ekranda olmayan nesne. Yirmisi, yakın plan eksikliği. Biri de küçük ayrıntının yakın planının olmaması.",
+   "visual": {
+    "query": "error list screen",
+    "prompt": "a screen full of red error lines on black background, close-up",
+    "motion": {
+     "type": "list",
+     "title": "48 hatanın dağılımı",
+     "items": [
+      "27 ekranda yok",
+      "20 yakın plan eksik",
+      "1 küçük ayrıntı"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "En çok takılan nesne kılıçtı: on kez. Anlatıcı kılıç diyor, ama elde kılıç yok. Sonra bilezik beş kez, fener üç kez, kalkan, meşale, zincir ve dökülen su ikişer kez, testi ise tek kez.",
+   "visual": {
+    "query": "sword on ground",
+    "prompt": "a sword lying on stone floor in a dim arena, dramatic light",
+    "motion": {
+     "type": "stat",
+     "value": "10",
+     "label": "kılıç hatası"
+    }
+   }
+  },
+  {
+   "narration": "Uzun bölümlerde tablo daha kötü. On üç uzun bölümün dokuzu kapıdan dönerdi. Toplam 32 hata, bunların 22'si ekranda olmayan nesne. Shorts'ta ise 36 dosyanın 11'i takılıyor.",
+   "visual": {
+    "query": "long film reel",
+    "prompt": "a film reel unrolling across a dark table, warm light",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Uzun bölüm",
+      "value": "9 / 13"
+     },
+     "right": {
+      "title": "Shorts",
+      "value": "11 / 36"
+     }
+    }
+   }
+  },
+  {
+   "narration": "En kötü dosya 26 Kasım'daki uzun bölüm: tek başına 6 hata. 8 Kasım ve 23 Kasım'daki uzun bölümler beşer hata aldı. Üç bölümün üçünde de bir şey ortak: sahnelerde nesne anlatılıyor ama çizilmiyor.",
+   "visual": {
+    "query": "three torn pages",
+    "prompt": "three script pages with red marks fanned out on a dark desk, lamp light",
+    "motion": {
+     "type": "list",
+     "title": "En çok hata alanlar",
+     "items": [
+      "26 Kasım uzun: 6",
+      "8 Kasım uzun: 5",
+      "23 Kasım uzun: 5"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Nedenini her dosyada tek tek incelemedim. En olası açıklama, bir nesnenin bir sahnede düşüp ya da elden çıkıp sonraki sahnelerde anlatımda yaşamaya devam etmesi. Eşyanın bir hayatı olması kuralının tam da önlemek istediği şey bu.",
+   "visual": {
+    "query": "dropped sword",
+    "prompt": "a sword lying forgotten on the ground while a figure walks away in the background, dim light"
+   }
+  },
+  {
+   "narration": "Uzun bölümlerde ortalama yirmi sahne var. Yirmi sahneyi insan gözüyle tek tek karşılaştırmak mümkün ama her gün yapılacak iş değil. Kod ise bunu yorulmadan, her dosyada aynı sertlikle yapıyor.",
+   "visual": {
+    "query": "tireless machine",
+    "prompt": "a lamp lit control room with a computer screen scrolling through scenes quickly, blue glow",
+    "motion": {
+     "type": "stat",
+     "value": "20",
+     "label": "uzun bölümde ortalama sahne"
+    }
+   }
+  },
+  {
+   "narration": "Burada dürüst olmam lazım. Bunlar kesin bozuk video sayısı değil. Kapı kelimeyi görüyor, nesne arıyor. Bazı cümlelerde kılıç mecaz ya da bir anı olabilir. Yani 20, bugünkü kapının sertliğiyle ölçülen bir sayı.",
+   "visual": {
+    "query": "scale balance",
+    "prompt": "a balance scale on a dark desk with lamp light, minimal",
+    "motion": {
+     "type": "title",
+     "text": "Bu kapının ölçüsü",
+     "sub": "kesin hüküm değil"
+    }
+   }
+  },
+  {
+   "narration": "Ama örüntü açık. Hatalar 7 Kasım ile 26 Kasım arasındaki dosyalarda. Kapıdan hatasız geçen ilk dosya 27 Kasım'da. Ondan sonraki her dosya temiz.",
+   "visual": {
+    "query": "calendar pages",
+    "prompt": "a wall calendar with November dates, red marks, lamp light",
+    "motion": {
+     "type": "timeline",
+     "items": [
+      {
+       "year": "7 Kas",
+       "label": "ilk hatalı dosya"
+      },
+      {
+       "year": "25 Kas",
+       "label": "kural yazıldı"
+      },
+      {
+       "year": "27 Kas",
+       "label": "ilk temiz dosya"
+      }
+     ],
+     "highlight": 2
+    }
+   }
+  },
+  {
+   "narration": "Burada ikinci dürüstlük gerekiyor. Yeni dosyalar zaten kapıya göre yazıldığı için temiz çıkıyor. Bu, kapının izleyiciyi büyüttüğünü kanıtlamıyor. Yalnızca kuralın yazıldığı günden beri uygulandığını gösteriyor.",
+   "visual": {
+    "query": "careful analysis",
+    "prompt": "a person pointing at a chart on a dark wall with a red pen, dramatic light"
+   }
+  },
+  {
+   "narration": "İzlenme etkisini bu videoda söylemeyeceğim, çünkü onu henüz ayrı ve temiz bir deneyle ölçmedim. Ölçtüğümde, çıkan sayı ne olursa olsun burada göstereceğim.",
+   "visual": {
+    "query": "analytics dashboard",
+    "prompt": "a dark dashboard with empty chart axes waiting for data, blue glow",
+    "motion": {
+     "type": "title",
+     "text": "İzlenme etkisi: ölçülmedi",
+     "sub": "ölçünce göstereceğim"
+    }
+   }
+  },
+  {
+   "narration": "Kapı neyi yapmıyor, onu da söyleyeyim. Animasyonun güzel olup olmadığına bakmıyor. Başlığa ve kapağa dokunmuyor. Ses karışımını da kontrol etmiyor. Yalnızca tek bir soruyu soruyor: söylenen nesne gösteriliyor mu?",
+   "visual": {
+    "query": "narrow checklist",
+    "prompt": "a single checkbox ticked on a dark paper, close-up, warm light",
+    "motion": {
+     "type": "title",
+     "text": "Kapı tek soru sorar",
+     "sub": "gösteriliyor mu?"
+    }
+   }
+  },
+  {
+   "narration": "Alternatif olarak başka bir yapay zekâya bitmiş videoyu izletip eksik nesneleri sormak da mümkün. Bunu denemedim, o yüzden iyi ya da kötü demiyorum. Şimdilik kelime listesi basit, ucuz ve her seferinde aynı sonucu veriyor.",
+   "visual": {
+    "query": "two approaches",
+    "prompt": "two parallel paths in a dark room, one simple and one complex, cinematic",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Kelime listesi",
+      "value": "kullanıyorum"
+     },
+     "right": {
+      "title": "Video izleten YZ",
+      "value": "denemedim"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Sen de Bölüm Bölüm kanalında bir Shorts izlerken bunu deneyebilirsin. Anlatıcı bir nesne söylediğinde ekrana bak ve nesneyi ara. Bulamadığın bir an olursa, yorumlara hangi bölüm olduğunu yaz. Ben de arşivde o sahneyi bulayım.",
+   "visual": {
+    "query": "viewer phone",
+    "prompt": "a viewer holding a phone close to face watching a short video in a dark room"
+   }
+  },
+  {
+   "narration": "Bu deneyden kendime üç ders çıkardım. Birincisi: söz ve görüntü iki ayrı dosyadır ve aynı hata hem insanda hem yapay zekâda çıkar. İkincisi: kuralı yazmak yetmez, eski işlere de uygulamak gerekir.",
+   "visual": {
+    "query": "notebook lessons",
+    "prompt": "an open notebook with three numbered lessons under a desk lamp, close-up",
+    "motion": {
+     "type": "list",
+     "title": "Dersler",
+     "items": [
+      "Söz ve görüntü ayrı",
+      "Eskiye de uygula",
+      "Kapı acımasız"
+     ]
+    }
+   },
+   "bolum": {
+    "ad": "Ne öğrendim"
+   }
+  },
+  {
+   "narration": "Üçüncüsü: kapı, kuralın okunmuş halinden çok daha acımasız. Ben yazarken doğru yaptığımı sandığım sahneleri, kod tek tek yakaladı.",
+   "visual": {
+    "query": "red pen corrections",
+    "prompt": "red pen corrections on a printed script page, dark desk, lamp light"
+   }
+  },
+  {
+   "narration": "Bu yüzden şunu yapmaya devam edeceğim: her yeni kuralı önce arşive çalıştırıp ölçeceğim. Sonra karar vereceğim. Bu videonun rakamlarının hepsi depodaki dosyalardan ve kod çıktısından geldi.",
+   "visual": {
+    "query": "terminal output",
+    "prompt": "a terminal window with green text output on a dark screen, close-up",
+    "motion": {
+     "type": "stat",
+     "value": "48",
+     "label": "ölçülen hata"
+    }
+   }
+  },
+  {
+   "narration": "Sıradaki deneyi sen seç. Arka plan sesi neden konuşmayı bastırdı hikâyesini mi anlatayım, yoksa ücretsiz video fabrikasının nasıl kurulduğunu mu? Yorumlara yaz.",
+   "visual": {
+    "query": "two paths choice",
+    "prompt": "a fork in a path lit by a single lamp in the dark, cinematic",
+    "motion": {
+     "type": "list",
+     "title": "Sıradaki deney",
+     "items": [
+      "Arka plan sesi",
+      "Ücretsiz fabrika"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "En çok yazılanı gerçek rakamlarıyla anlatacağım. Videoyu beğenmen de bana yardımcı olur. Yeni deneyleri kaçırmamak için abone olup takip et.",
+   "visual": {
+    "query": "empty desk lamp",
+    "prompt": "an empty desk with a single lamp turned on, minimal, calm",
+    "motion": {
+     "type": "title",
+     "text": "Sıradaki deney sende"
+    }
+   }
+  }
+ ],
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: rakamlar depodaki dosyalardan ve kapının eski dosyalara çalıştırılmasından; ağ erişimi olmadığından dış kaynak açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "U1": "evet: basliklar alanında 3 başlık, 3 kapak yazısı",
+  "U2": "evet: bkz. senaryo",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: bkz. senaryo",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ }
+}

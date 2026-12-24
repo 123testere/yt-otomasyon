@@ -1,0 +1,266 @@
+{
+ "id": "2026-12-25_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-25T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 13,
+  "ad": "Kargan'ın çocukluğu",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-12-20_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "duygusal",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Zincirli bir gece",
+  "Kargan kimdi?"
+ ],
+ "title": "Yenilmez Kargan Çocukken Kimdi?",
+ "description": "Zincirli dizisinde yenilmez dev Kargan, Arın'a çocukluğunu anlattı. Sence çocukken kimdi? Doğuştan savaşçı mı, satılmış bir köy çocuğu mu? Cevap videoda. Kurgu animasyon dizi.\nSen olsan ona güvenir miydin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kargan"
+ ],
+ "topic": "Zincirli kesiti: Kargan'ın çocukken köyünden satıldığını Arın'a anlatması",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan ona güvenir miydin?",
+  "a": "Güvenirdim",
+  "b": "Güvenmezdim"
+ },
+ "soru": {
+  "metin": "Kargan çocukken kimdi?",
+  "a": "Doğuştan savaşçı",
+  "b": "Satılmış köy çocuğu",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Who Was Unbeaten Kargan as a Child?",
+   "description": "In the series Zincirli, the unbeaten giant Kargan told Arin about his childhood. Who was he as a child? A born warrior, or a village boy who was sold? Find out in the video. (Fictional animated series)\nWould you have trusted him? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Yenilmez dev Kargan çocukken kimdi: doğuştan savaşçı mı, satılmış bir köy çocuğu mu?",
+  "cevap": "Satılmış bir köy çocuğu",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev KARGAN KİMDİ? yazısı, zindanda Arın ve Kargan karşı karşıya"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu gerçek olay gibi sunulmuyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında Zincirli uzun videosu",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 37 karakter",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "zindan",
+   "sure": 8,
+   "aciklama": "0-3 sn: Kargan zindanda duvara yaslı durur. 3-8 sn: Arın ona bakar, dev yazı ekranda kalır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yenilmez Kargan bir zamanlar köy çocuğuydu. Sence çocukken kimdi? Doğuştan savaşçı mı, satılmış bir köy çocuğu mu? Cevap sonda."
+    }
+   ],
+   "efektler": [
+    "titreyen-isik"
+   ],
+   "buyukYazi": {
+    "ust": "KARGAN KİMDİ?",
+    "alt": "çocukken"
+   }
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Kargan yere oturur. 3-6 sn: Arın ona doğru yürür ve yanına çöker.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli",
+     "esya": null,
+     "hareket": {
+      "x0": 0.15,
+      "x1": 0.3,
+      "sure": 2
+     }
+    },
+    {
+     "id": "kargan",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "uzgun",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "O gece zincirli uyuyamadık. Kargan sustu, sonra konuştu."
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 7,
+   "aciklama": "0-2 sn: Kargan elini yere yakın tutar. 2-6 sn: çocuk boyunu gösterir, Arın şaşkın bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "uzgun",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "kargan",
+     "metin": "Bu boydaydım. Beni kervana bindirdiler.",
+     "ifade": "uzgun",
+     "once": 0.3
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "kargan",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.2,
+     "sure": 2.5,
+     "zoom": 3.0
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 8,
+   "aciklama": "0-3 sn: Kargan Arın'a döner. 3-8 sn: Arın başını kaldırıp ona bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "fisilti",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: satılmış bir köy çocuğu."
+    },
+    {
+     "kim": "kargan",
+     "metin": "Köyüm yoktu artık, Arın.",
+     "ifade": "uzgun",
+     "once": 0.4
+    }
+   ]
+  },
+  {
+   "mekan": "zindan",
+   "sure": 6,
+   "aciklama": "0-3 sn: Arın ayağa kalkar. 3-6 sn: ikisi omuz omuza duvara yaslanır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": -1,
+     "poz": "kalk",
+     "ifade": "dusunceli",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yenilmez sandığım dev de benim gibi bir çocuktu. Sen olsan ona güvenir miydin? Yeni hikâyeleri kaçırmamak için abone olun, takip edin."
+    }
+   ]
+  }
+ ]
+}
