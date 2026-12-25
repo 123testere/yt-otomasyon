@@ -1,0 +1,227 @@
+{
+ "id": "2026-12-26_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "publishAt": "2026-12-26T16:00:00.000Z",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "bolum": {
+  "no": 49,
+  "ad": "Flappy Bird"
+ },
+ "ilgiliVideo": "2026-12-25_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "title": "Flappy Bird'ü Neden Kendisi Kaldırdı?",
+ "description": "Flappy Bird tam en tepedeyken yapımcısı tarafından mağazalardan kaldırıldı. Sence neden: para mı yetmedi, bağımlılık mı yaptı? Cevap videoda, yorumlara yaz!\n\n#flappybird #mobiloyun #oyunhikayeleri",
+ "tags": [
+  "flappy bird",
+  "flappy bird hikayesi",
+  "mobil oyun",
+  "dong nguyen",
+  "oyun hikayeleri",
+  "oyun tarihi"
+ ],
+ "topic": "Flappy Bird'ün yapımcısı tarafından en tepedeyken kaldırılması",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "ceviriler": {
+  "en": {
+   "title": "Why Did Flappy Bird's Creator Pull It?",
+   "description": "Flappy Bird was removed from the app stores by its own creator at its peak. Why: not enough money, or because it was addictive? Find out in the video and tell us in the comments!\n\n#flappybird #mobilegames #gamestories"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN SKORUN?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Flappy Bird'de en yüksek skorun kaçtı?"
+ },
+ "tanitim": [
+  "Tepede kaldırılan oyun",
+  "Neden kaldırdı?"
+ ],
+ "soru": {
+  "metin": "Yapımcı oyunu neden kaldırdı?",
+  "a": "Para yetmedi",
+  "b": "Bağımlılık yaptı",
+  "dogru": "b"
+ },
+ "paket": {
+  "merak": "Flappy Bird'ün yapımcısı oyunu en tepedeyken neden kaldırdı: para mı yetmedi, bağımlılık mı yaptı?",
+  "cevap": "Oyunun bağımlılık yaptığını söyledi",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev NEDEN KALDIRDI? yazısı, gece odasında düşünen geliştirici"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Flappy_Bird",
+   "not": "2013'te çıkış, geliştirici Dong Nguyen, Şubat 2014'te mağazalardan kaldırılması, bağımlılık gerekçesi ve günde yaklaşık 50 bin dolar reklam geliri bildirimi (ağ erişimi olmadığından açılamadı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; 2013 çıkış, Şubat 2014 kaldırılma, bağımlılık gerekçesi, günlük gelir 'bildirildi' diye hedge'li; ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında; çağrı son sahnede",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "telefon-isikli-gece-masasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Flappy Bird'ü yapımcısı en tepedeyken kaldırdı. Sence neden? Para mı yetmedi, bağımlılık mı yaptı? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-4 sn: geliştirici masada telefona bakar. 4-8 sn: dev yazı ekranda kalır, telefonun ışığı titrer.",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "NEDEN KALDIRDI",
+    "alt": "en tepedeyken"
+   },
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "grafik",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun çok tutmuştu. Günde yaklaşık 50 bin dolar reklam geliri kazandığı bildirildi."
+    }
+   ],
+   "aciklama": "0-3 sn: grafik çubukları yükselir. 3-6 sn: dev rakam ekranda belirir.",
+   "veri": [
+    1,
+    2,
+    5,
+    12,
+    30
+   ],
+   "buyukYazi": {
+    "ust": "50 BİN $",
+    "alt": "günde, reklamdan"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şubat 2014'te geliştirici Dong Nguyen oyunu mağazalardan kaldırdı."
+    }
+   ],
+   "aciklama": "0-3 sn: geliştirici ofiste durur, ellerini iki yana açar. 3-6 sn: başını eğer.",
+   "buyukYazi": {
+    "ust": "ŞUBAT 2014"
+   },
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "endiseli"
+    }
+   ]
+  },
+  {
+   "mekan": "telefon-isikli-gece-masasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: bağımlılık. Kendi açıklamasına göre oyun insanları bağımlı yapıyordu."
+    }
+   ],
+   "aciklama": "0-3 sn: geliştirici telefonu masaya bırakır. 3-7 sn: ekran ışığı söner.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Önceden indirenler ise oynamaya devam etti."
+    }
+   ],
+   "aciklama": "0-3 sn: oyuncu elinde oyun koluyla gülümser, yan taraftaki oyuncu şaşırır.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor",
+     "esya": "oyun-kolu"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": "oyun-kolu"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen Flappy Bird'de kaç boru geçtin? Yorumlara yaz; yeni hikâyeleri kaçırmamak için abone ol, takip et ve beğen!"
+    }
+   ],
+   "aciklama": "0-3 sn: kalabalık alkışlar, oyuncu kupayı kaldırır. 3-7 sn: el sallar.",
+   "kalabalik": 1,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  }
+ ]
+}

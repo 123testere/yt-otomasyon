@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-26_UCJUP2lYvMuhcif8FavIXuYA_short1",
+ "channelId": "UCJUP2lYvMuhcif8FavIXuYA",
+ "type": "short",
+ "publishAt": "2026-12-26T16:00:00.000Z",
+ "format": "belgesel",
+ "topic": "Detay kapısına göre 49 eski dosyada en çok eksik çıkan nesne: kılıç, 10 kez",
+ "title": "Kapı En Çok Hangi Nesneyi Yakaladı?",
+ "hookText": "10 kez ekranda yoktu",
+ "description": "Kendi kuralımı 49 eski Zincirli dosyasına çalıştırdım: anlatıcı bir nesneyi söylüyor ama ekranda yok. Sence en çok hangisi eksik çıktı: kılıç mı, bilezik mi? Rakamlar kanalın kendi ölçümünden.\n\n#yapayzeka #claude #deney",
+ "tags": [
+  "claude",
+  "yapay zeka",
+  "video otomasyonu",
+  "kanal deneyleri",
+  "detay kapısı",
+  "zincirli"
+ ],
+ "oynatmaListesi": "Claude ile Gerçek Deneyler",
+ "ilgiliVideo": "2026-12-25_UCJUP2lYvMuhcif8FavIXuYA_long1",
+ "soru": {
+  "metin": "En çok hangi nesne eksikti?",
+  "a": "Kılıç",
+  "b": "Bilezik",
+  "dogru": "a"
+ },
+ "paket": {
+  "merak": "49 eski dosyada anlatıcının söylediği ama ekranda olmayan nesne en çok hangisiydi?",
+  "cevap": "Kılıç: 10 kez",
+  "cevapSahne": 4,
+  "kapakAni": "İlk sahne: kılıç ve bilezik soru işaretiyle yan yana"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://github.com/123testere/yt-otomasyon",
+   "not": "Detay kapısının 49 Zincirli dosyasına çalıştırılması: en çok eksik kılıç 10 kez, bilezik 5 kez (uzun videodaki ölçüm anlatımından; depo bağlantısı ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Which Object Did the Gate Catch Most?",
+   "description": "I ran my own rule on 49 old Zincirli files: the narrator names an object but it is not on screen. Which was missing most: the sword or the bracelet? Figures come from the channel's own measurement.\n\n#ai #claude #experiment"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: rakamlar kanalın kendi ölçümünden (uzun video); kaynak açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında; çağrı son sahnede",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Kendi kuralım 49 eski videoyu yakaladı. Sence en çok hangi nesne ekranda yoktu? Kılıç mı, bilezik mi? Cevap sonda.",
+   "visual": {
+    "query": "code editor dark screen",
+    "prompt": "a sword and a bracelet side by side with a large question mark on a dark monitor",
+    "motion": {
+     "type": "question",
+     "text": "Kılıç mı, bilezik mi?"
+    }
+   }
+  },
+  {
+   "narration": "Anlatıcı bir nesneyi söylüyor, çizim kodu onu ekrana koymayı unutuyor.",
+   "visual": {
+    "query": "video editing timeline",
+    "prompt": "a narrator waveform above an empty animation frame on a dark screen",
+    "motion": {
+     "type": "title",
+     "text": "Söylendi, çizilmedi",
+     "sub": "49 eski dosya"
+    }
+   }
+  },
+  {
+   "narration": "Kapıyı tek tek her eski dosyaya çalıştırdım. Toplam 48 hata çıktı.",
+   "visual": {
+    "query": "data dashboard analytics",
+    "prompt": "a dark dashboard counting errors with a bright red number",
+    "motion": {
+     "type": "stat",
+     "value": "48",
+     "label": "hata"
+    }
+   }
+  },
+  {
+   "narration": "Doğru cevap: kılıç. On kez anlatıcı kılıç dedi, ama elde kılıç yoktu. Bilezik beş kez.",
+   "visual": {
+    "query": "data dashboard analytics",
+    "prompt": "a tall bar next to a shorter bar on an analytics dashboard in a dark studio",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Kılıç",
+      "value": "10"
+     },
+     "right": {
+      "title": "Bilezik",
+      "value": "5"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Tamamı ilgili videoda. Yeni deneyleri kaçırmamak için abone olup takip edin.",
+   "visual": {
+    "query": "data dashboard analytics",
+    "prompt": "a glowing subscribe-style button on a dark futuristic background"
+   }
+  }
+ ]
+}

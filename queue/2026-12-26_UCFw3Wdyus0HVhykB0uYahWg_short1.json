@@ -1,0 +1,255 @@
+{
+ "id": "2026-12-26_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-26T16:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 13,
+  "ad": "Kralın kararı",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-11-07_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Kral neden vazgeçti?",
+  "Kalabalığın sesi"
+ ],
+ "title": "Alkışlar Arın'ın Canını Kurtardı mı?",
+ "description": "Zincirli dizisinde kral, arenadaki köleyi neden öldürtmedi? İsyandan mı korktu, yoksa ona mı acıdı? Cevap videoda. Kurgu animasyon dizi.\nSen olsan krala güvenir miydin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kral moran"
+ ],
+ "topic": "Zincirli kesiti: kralın kalabalık yüzünden Arın'ı öldürtmemesi",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan krala güvenir miydin?",
+  "a": "Güvenirdim",
+  "b": "Güvenmezdim"
+ },
+ "soru": {
+  "metin": "Kral onu neden öldürtmedi?",
+  "a": "İsyandan korktu",
+  "b": "Ona acıdı",
+  "dogru": "a"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Did the Applause Save Arin's Life?",
+   "description": "In the series Zincirli, why did the king not have the arena slave executed? Did he fear a revolt, or pity him? Find out in the video. (Fictional animated series)\nWould you have trusted the king? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Kral Arın'ı neden öldürtmedi: isyandan mı korktu, acıdı mı?",
+  "cevap": "Halkın isyanından korktu",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev KRAL NEDEN? yazısı, arenada Arın ve muhafızlar"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu gerçek olay gibi sunulmuyor; satırlar Bölüm 2'den",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında; çağrı son sahnede",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "sure": 8,
+   "aciklama": "0-3 sn: Arın dizlerinin üstünde, iki muhafız iki yanında durur. 3-8 sn: dev yazı ekranda kalır, Arın başını kaldırır.",
+   "kadraj": [
+    {
+     "id": "muhafiz",
+     "x": 0.22,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "diz-cok",
+     "ifade": "korkmus",
+     "esya": null
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.78,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "KRAL NEDEN?",
+    "alt": "öldürtmedi"
+   },
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kral beni öldüremezdi. Sence neden? İsyandan mı korktu, bana mı acıdı? Cevap sonda."
+    }
+   ]
+  },
+  {
+   "mekan": "loca",
+   "sure": 6,
+   "aciklama": "0-2 sn: Sungur öne eğilir ve konuşur. 2-6 sn: Kral elini kaldırır, kalabalığa döner.",
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "supheli",
+     "esya": null
+    },
+    {
+     "id": "kral",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "sungur",
+     "metin": "Majesteleri, cezası bellidir."
+    },
+    {
+     "kim": "kral",
+     "metin": "Bekle. Kalabalığın sesini duymuyor musun?",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "sure": 7,
+   "aciklama": "0-3 sn: Arın ayağa kalkar, tribünler ayaktadır. 3-7 sn: Arın şaşkınlıkla etrafına bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "kalk",
+     "ifade": "saskin",
+     "esya": null
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 2.5,
+     "sure": 2.5,
+     "zoom": 3.0
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Tribünler ayaktaydı. Ölüm istemiyorlardı. Adımı haykırıyorlardı."
+    }
+   ]
+  },
+  {
+   "mekan": "loca",
+   "sure": 8,
+   "aciklama": "0-2 sn: Kral Arın'a bakar. 2-8 sn: kralın eli yukarıda, Sungur geri çekilir.",
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.28,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "kizgin",
+     "esya": null
+    },
+    {
+     "id": "kral",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "kizgin",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: isyandan korktu."
+    },
+    {
+     "kim": "kral",
+     "metin": "Öldürsem isyan çıkar. O hâlde yaşa. Arın, arenanın şampiyonudur!",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "kalabalik": 1,
+   "sure": 9,
+   "aciklama": "0-4 sn: Arın tek başına arenanın ortasında durur, kalabalık alkışlar. 4-9 sn: Arın kralın locasına bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ölümden bir ilanla kurtulmuştum. Ama kralların hediyesi çoğu zaman bir tuzaktır. Sen olsan krala güvenir miydin? Yeni hikâyeleri kaçırmamak için abone olun, takip edin."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-26_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-26T15:00:00.000Z",
+ "format": "cizim",
+ "rozet": "Eşyaların Hikâyesi #107",
+ "oynatmaListesi": "Evdeki Eşyaların Hikayesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "WD-40 adındaki 40: formülün kırkıncı denemede tutması",
+ "title": "WD-40'taki 40 Neyin Sayısı?",
+ "description": "Eşyaların Hikâyesi #107\nŞirketin anlattığına göre WD-40, 1953'te Kaliforniya'da bir kimya firmasında kırkıncı denemede tutan bir formülden doğdu; adı da suyu uzaklaştırma anlamına gelen Water Displacement'in kısaltması.\n\nKaynaklar: Wikipedia (WD-40)\n\n#wd40 #eşyalarınhikayesi #icatlar",
+ "tags": [
+  "wd-40",
+  "wd-40 hikayesi",
+  "kırkıncı deneme",
+  "eşyaların hikayesi",
+  "lamba altında",
+  "icat hikayeleri"
+ ],
+ "baslikKart": [
+  "WD-40'taki 40",
+  "neyin sayısı?"
+ ],
+ "soru": {
+  "metin": "40 neyi gösteriyor?",
+  "a": "40 ülke",
+  "b": "40. deneme",
+  "dogru": "b"
+ },
+ "kapanis": {
+  "soru": "Sizin evde hâlâ bir WD-40 kutusu var mı?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "WD-40'taki 40 neyi gösteriyor: 40 ülkeyi mi, kırkıncı denemeyi mi?",
+  "cevap": "Kırkıncı deneme",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: 40 ÜLKE? ve 40. DENEME? yazıları, mavi sarı kutu"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/WD-40",
+   "not": "1953'te Rocket Chemical Company'nin San Diego'da geliştirdiği formül, adının Water Displacement ve kırkıncı deneme anlatısı (şirket anlatısı olarak 'söylenene göre' diye geçer; ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "What Does the 40 in WD-40 Count?",
+   "description": "Story of Everyday Things #107\nAccording to the company, WD-40 came from a formula that worked on the fortieth try in 1953 in California; the name stands for Water Displacement.\n\n#wd40 #inventions #history"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "muzik-seviye",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; 1953 ve kırkıncı deneme anlatısı söylenene göre diye hedge edildi; ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında; çağrı son sahnede",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 27 karakter",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "WD-40'ın adındaki 40 tesadüf değil. Sence neyi gösteriyor? 40 ülkeyi mi, kırkıncı denemeyi mi? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const CAN=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);dolgu([[-45,0],[-45,-170],[45,-170],[45,0]],['#2F6FB5','#173F70'],{w:4});dolgu([[-45,-95],[-45,-135],[45,-135],[45,-95]],['#F2C230','#C99A12'],{w:3});txt('WD',0,-105,30,{c:K.m});dolgu([[-30,-170],[-30,-195],[30,-195],[30,-170]],['#555','#222'],{w:3});dolgu([[-6,-195],[-6,-212],[22,-212],[22,-195]],['#D8D8D8','#888'],{w:3});parilti([[-38,-160],[-38,-20]]);ctx.restore();};zemin('atolye');kamera(1+.05*eo(pr(u,0,6)));isik(500,90,520,{a:.5});const a=w('40'),b=w('ülkeyi'),c=w('denemeyi');dolgu([[0,700],[0,590],[1000,590],[1000,700]],['#6A5238','#3A2A1C'],{w:4});CAN(500+Math.sin(T*2)*5,590,2.1,eo(pr(u,0,.5)));sayac(40,500,120,100,a,a+.8);damga('ÜLKE?',190,330,eo(pr(u,b,b+.4)),{size:46});damga('DENEME?',810,330,eo(pr(u,c,c+.4)),{size:46});for(let i=0;i<6;i++){ink(ell(190,420+i*10,40,10,12),{close:true,w:3,seed:20+i,pp:eo(pr(u,b,b+.6))});}for(let i=0;i<4;i++){const x=720+i*50;ink(kutu(x,450,36,60),{close:true,w:3,fill:'#EFE4CB',seed:30+i,pp:eo(pr(u,c+i*.1,c+.6+i*.1))});}tabanGolge(500,600,160);parcacik('toz',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Şirketin anlattığına göre 1953'te Kaliforniya'da küçük bir kimya firması paslanmayı önleyecek bir sıvı arıyordu.",
+   "ifade": "anlatiyor",
+   "cizim": "zemin('atolye');kamera(1.05-.03*eo(pr(u,0,6)));isik(780,90,420,{a:.45});const y=w('1953'),k=w('Kaliforniya'),p=w('paslanmayı'),s=w('sıvı');sayac(1953,500,110,90,y,y+1);dolgu([[0,700],[0,600],[1000,600],[1000,700]],['#6A5238','#3A2A1C'],{w:4});const f=eo(pr(u,k,k+.7));ctx.save();ctx.globalAlpha=f;dolgu([[80,600],[80,330],[420,330],[420,600]],['#C9B58E','#8A7650'],{w:5});dolgu([[70,330],[250,250],[430,330]],['#6A5A4A','#3A2E24'],{w:5});dolgu([[200,600],[200,470],[280,470],[280,600]],['#4A3220','#2A1A10'],{w:4});dolgu(kutu(110,380,70,60),['#BFE3F0','#7FB3C8'],{w:3});ctx.restore();etk('Kaliforniya',250,670,f,{size:42});const r=eo(pr(u,p,p+.8));dolgu([[560,600],[560,480],[860,480],[860,600]],['#8A8A90','#4A4A52'],{w:5});ctx.save();ctx.globalAlpha=r;for(let i=0;i<9;i++){ctx.fillStyle='#8A4A22';ctx.beginPath();ctx.arc(590+h(i)*240,500+h(i+9)*90,6+h(i+3)*7,0,7);ctx.fill();}ctx.restore();etk('pas',710,460,r,{size:40});const q=eo(pr(u,s,s+.6));dolgu([[880,600],[880,540],[950,540],[950,600]],['#9FD3E8','#4A8CA8'],{w:4});ctx.save();ctx.globalAlpha=q;ink([[915,540],[915,500+Math.sin(T*4)*6],[915,480]],{w:5,c:K.mavi,seed:41});ctx.restore();tabanGolge(700,610,260);parcacik('toz',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Adı, İngilizce suyu uzaklaştırma demek olan Water Displacement'in kısaltması.",
+   "ifade": "anlatiyor",
+   "cizim": "const CAN=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);dolgu([[-45,0],[-45,-170],[45,-170],[45,0]],['#2F6FB5','#173F70'],{w:4});dolgu([[-45,-95],[-45,-135],[45,-135],[45,-95]],['#F2C230','#C99A12'],{w:3});txt('WD',0,-105,30,{c:K.m});dolgu([[-30,-170],[-30,-195],[30,-195],[30,-170]],['#555','#222'],{w:3});dolgu([[-6,-195],[-6,-212],[22,-212],[22,-195]],['#D8D8D8','#888'],{w:3});parilti([[-38,-160],[-38,-20]]);ctx.restore();};zemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,90,500,{a:.5});const a=w('suyu'),b=w('Water'),c=w('kısaltması');dolgu([[0,700],[0,590],[1000,590],[1000,700]],['#8a6a42','#4a3220'],{w:4});CAN(250,590,1.7,eo(pr(u,0,.5)));const e=eo(pr(u,a,a+.8));ctx.save();ctx.globalAlpha=e;for(let i=0;i<7;i++){const x=470+i*70,y=330+((T*90+i*40)%260);ctx.fillStyle=K.mavi;ctx.beginPath();ctx.arc(x,y,12,0,7);ctx.fill();}ctx.restore();dolgu([[440,600],[440,560],[1000,560],[1000,600]],['#9A9AA2','#5A5A62'],{w:3});const f=eo(pr(u,b,b+.5));txt('W',420,200,90,{c:K.ak,a:f});etk('Water',560,200,f,{size:54,al:'left'});const g=eo(pr(u,c,c+.5));etk('Displacement',560,270,g,{size:54,al:'left'});damga('WD',800,420,g,{size:48});tabanGolge(250,600,110);parcacik('kabarcik',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: kırkıncı deneme. Söylenene göre formül ancak kırkıncı denemede tuttu.",
+   "ifade": "gururlu",
+   "cizim": "const CAN=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);dolgu([[-45,0],[-45,-170],[45,-170],[45,0]],['#2F6FB5','#173F70'],{w:4});dolgu([[-45,-95],[-45,-135],[45,-135],[45,-95]],['#F2C230','#C99A12'],{w:3});txt('WD',0,-105,30,{c:K.m});dolgu([[-30,-170],[-30,-195],[30,-195],[30,-170]],['#555','#222'],{w:3});dolgu([[-6,-195],[-6,-212],[22,-212],[22,-195]],['#D8D8D8','#888'],{w:3});parilti([[-38,-160],[-38,-20]]);ctx.restore();};zemin('atolye');kamera(1.06-.03*eo(pr(u,0,6)));isik(500,80,520,{a:.5});const a=w('kırkıncı'),b=w('formül'),c=w('tuttu');dolgu([[0,700],[0,590],[1000,590],[1000,700]],['#6A5238','#3A2A1C'],{w:4});for(let i=0;i<10;i++){const q=eo(pr(u,i*.18,i*.18+.4));ctx.save();ctx.globalAlpha=q*(i==9?1:.55);ink(ln([60+i*30,610],[60+i*30,540],4),{w:4,c:i==9?K.ak:K.s,seed:50+i});ctx.restore();}sayac(40,300,330,110,a,a+1);etk('deneme',300,400,eo(pr(u,a,a+.5)),{size:44});const t2=eo(pr(u,c,c+.6));CAN(700,590,1.8,t2);ctx.save();ctx.globalAlpha=t2;ink(ell(700,330,60,60,24),{close:true,w:7,c:K.yesil,seed:11});ink([[670,330],[692,356],[735,300]],{w:8,c:K.yesil,seed:12});ctx.restore();damga('40. DENEME',500,160,eo(pr(u,b,b+.5)),{size:44});tabanGolge(700,600,120);parcacik('kivilcim',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Sizin evde de menteşe gıcırdayınca bununla yağlayan biri var mı? Yeni hikâyeleri kaçırmamak için abone olun, takip edin.",
+   "ifade": "merakli",
+   "cizim": "const CAN=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);dolgu([[-45,0],[-45,-170],[45,-170],[45,0]],['#2F6FB5','#173F70'],{w:4});dolgu([[-45,-95],[-45,-135],[45,-135],[45,-95]],['#F2C230','#C99A12'],{w:3});txt('WD',0,-105,30,{c:K.m});dolgu([[-30,-170],[-30,-195],[30,-195],[30,-170]],['#555','#222'],{w:3});dolgu([[-6,-195],[-6,-212],[22,-212],[22,-195]],['#D8D8D8','#888'],{w:3});parilti([[-38,-160],[-38,-20]]);ctx.restore();};zemin('gece');kamera(1+.05*eo(pr(u,0,6)));isik(500,100,500,{a:.5});const a=w('menteşe'),b=w('gıcırdayınca'),c=w('abone');dolgu([[0,700],[0,590],[1000,590],[1000,700]],['#2A2A3A','#12121C'],{w:4});dolgu([[560,590],[560,250],[860,250],[860,590]],['#8A6A42','#4A3220'],{w:5});const m=eo(pr(u,a,a+.5));ctx.save();ctx.globalAlpha=m;dolgu([[552,300],[552,360],[568,360],[568,300]],['#B8893B','#6A4A1A'],{w:3});dolgu([[552,470],[552,530],[568,530],[568,470]],['#B8893B','#6A4A1A'],{w:3});ctx.restore();ctx.save();ctx.translate(560,590);ctx.rotate(-Math.sin(T*3)*.03*eo(pr(u,b,b+.6)));ctx.translate(-560,-590);ctx.restore();CAN(300,590,1.8,eo(pr(u,0,.5)));txt('?',MX,200,170,{c:K.ak,a:eo(pr(u,b,b+.6))});etk('abone olun',500,670,eo(pr(u,c,c+.5)),{size:40});tabanGolge(300,600,120);parcacik('yaprak',{adet:6,a:.4});"
+  }
+ ]
+}
