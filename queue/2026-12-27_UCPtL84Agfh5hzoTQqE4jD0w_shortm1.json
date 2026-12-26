@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-27_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-27T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #27",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Nokia'nın ilk işi telefon değil, kâğıt hamuru değirmeniydi",
+ "title": "Nokia'nın İlk İşi Telefon Değildi",
+ "description": "Markaların Hikâyesi #27\nŞirketin anlatılan geçmişine göre Nokia, 1865'te Finlandiya'da kâğıt hamuru yapan bir değirmen olarak başladı; lastik ve kablo işleri sonradan geldi, telefon ise çok daha sonra.\n\nKaynaklar: Wikipedia (Nokia)\n\n#nokia #markalarınhikayesi #markalar",
+ "tags": [
+  "nokia",
+  "nokia hikayesi",
+  "nokia ilk işi",
+  "markaların hikayesi",
+  "lamba altında",
+  "marka hikayeleri"
+ ],
+ "baslikKart": [
+  "Nokia'nın ilk işi",
+  "telefon değildi"
+ ],
+ "soru": {
+  "metin": "Nokia'nın ilk işi neydi?",
+  "a": "Kâğıt hamuru",
+  "b": "Lastik çizme",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin evde hâlâ eski bir Nokia var mı?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Nokia'nın ilk işi neydi: kâğıt hamuru mu, lastik çizme mi?",
+  "cevap": "Kâğıt hamuru",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: eski bir cep telefonu ve KÂĞIT HAMURU? / LASTİK ÇİZME? yazıları"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Nokia",
+   "not": "1865'te Finlandiya'da kâğıt hamuru değirmeni olarak kuruluş, adın Nokianvirta nehrinden gelmesi, lastik ve kablo kolları (söylenene göre diye geçer; ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Nokia's First Business Wasn't Phones",
+   "description": "Brands' Stories #27\nAccording to the company's history, Nokia began in 1865 in Finland as a wood pulp mill; rubber and cable businesses came later, phones much later.\n\n#nokia #brands #history"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "muzik-seviye",
+  "kol": "B"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; 1865 kuruluş, kâğıt hamuru ve ad kökeni 'söylenene göre' diye geçer; ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında; çağrı son sahnede",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Nokia'nın ilk işi telefon değildi. Sence neydi? Kâğıt hamuru mu, lastik çizme mi? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const TEL=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);dolgu([[-55,0],[-55,-200],[55,-200],[55,0]],[\"#3E5C86\",\"#1F3350\"],{w:4});dolgu([[-40,-170],[-40,-110],[40,-110],[40,-170]],[\"#B8D6A0\",\"#7FA06A\"],{w:3});for(let i=0;i<3;i++)for(let j=0;j<3;j++)dolgu([[-38+i*27,-95+j*26],[-38+i*27,-75+j*26],[-14+i*27,-75+j*26],[-14+i*27,-95+j*26]],[\"#D8D8D8\",\"#8A8A8A\"],{w:2});dolgu([[-3,-200],[-3,-225],[3,-225],[3,-200]],[\"#555\",\"#222\"],{w:2});parilti([[-48,-190],[-48,-20]]);ctx.restore();};zemin(\"masa\");kamera(1+.05*eo(pr(u,0,6)));isik(500,90,520,{a:.5});const a=w(\"telefon\"),b=w(\"hamuru\"),c=w(\"çizme\");dolgu([[0,700],[0,590],[1000,590],[1000,700]],[\"#8a6a42\",\"#4a3220\"],{w:4});TEL(500+Math.sin(T*2)*4,590,1.9,eo(pr(u,0,.5)));const q=eo(pr(u,a,a+.5));ctx.save();ctx.globalAlpha=q;ink([[300,200],[700,560]],{w:10,c:K.bordo,seed:3,pp:eo(pr(u,a,a+.5))});ink([[700,200],[300,560]],{w:10,c:K.bordo,seed:4,pp:eo(pr(u,a,a+.5))});ctx.restore();damga(\"KÂĞIT HAMURU?\",230,150,eo(pr(u,b,b+.4)),{size:40});damga(\"LASTİK ÇİZME?\",780,150,eo(pr(u,c,c+.4)),{size:40});tabanGolge(500,600,150);parcacik(\"toz\",{adet:8,a:.4});"
+  },
+  {
+   "narration": "Söylenene göre 1865'te Finlandiya'da bir mühendis, odundan kâğıt hamuru yapan bir değirmen kurdu.",
+   "ifade": "anlatiyor",
+   "cizim": "zemin(\"gok\");kamera(1.05-.03*eo(pr(u,0,6)));isik(800,90,420,{a:.45});const y=w(\"1865\"),f=w(\"Finlandiya\"),m=w(\"mühendis\"),o=w(\"odundan\"),d=w(\"değirmen\");sayac(1865,500,110,90,y,y+1);dolgu([[0,700],[0,560],[1000,560],[1000,700]],[\"#6A8A4A\",\"#3A5A2A\"],{w:4});const e=eo(pr(u,d,d+.8));ctx.save();ctx.globalAlpha=e;dolgu([[300,560],[300,360],[620,360],[620,560]],[\"#C9A878\",\"#8A6A44\"],{w:5});dolgu([[280,360],[460,260],[640,360]],[\"#7A4A32\",\"#4A2A1C\"],{w:5});dolgu([[430,560],[430,450],[500,450],[500,560]],[\"#4A3220\",\"#2A1A10\"],{w:4});dolgu([[330,410],[330,460],[380,460],[380,410]],[\"#BFE3F0\",\"#7FB3C8\"],{w:3});ctx.translate(700,470);ctx.rotate(T*2);for(let i=0;i<4;i++){ink(ln([0,0],[Math.cos(i*1.57)*70,Math.sin(i*1.57)*70],4),{w:6,seed:60+i});}ctx.restore();const g=eo(pr(u,o,o+.7));for(let i=0;i<5;i++){ctx.save();ctx.globalAlpha=g;dolgu([[90+i*30,540],[90+i*30,500],[150+i*30,500],[150+i*30,540]],[\"#A8794A\",\"#6A4A2A\"],{w:3});ctx.restore();}etk(\"Finlandiya\",250,660,eo(pr(u,f,f+.5)),{size:42});etk(\"mühendis\",800,650,eo(pr(u,m,m+.5)),{size:42});tabanGolge(460,570,200);parcacik(\"kar\",{adet:10,a:.5});"
+  },
+  {
+   "narration": "Şirket adını sonradan, bölgedeki Nokianvirta nehrinden aldı; telefon ise çok daha sonra geldi.",
+   "ifade": "anlatiyor",
+   "cizim": "zemin(\"deniz\");kamera(1+.05*eo(pr(u,0,6)));isik(300,100,480,{a:.45});const n=w(\"Nokianvirta\"),s=w(\"sonradan\"),t=w(\"telefon\");dolgu([[0,700],[0,430],[1000,430],[1000,700]],[\"#6FA3C8\",\"#2F5F88\"],{w:4});for(let i=0;i<6;i++){const q=[];for(let k=0;k<=14;k++)q.push([k*70,470+i*40+Math.sin(k*.8+T*2+i)*10]);ink(q,{w:3,c:K.mavi,seed:70+i,pp:eo(pr(u,n+i*.1,n+.8+i*.1))});}dolgu([[0,430],[0,380],[1000,380],[1000,430]],[\"#6A8A4A\",\"#3A5A2A\"],{w:4});etk(\"Nokianvirta\",500,330,eo(pr(u,n,n+.5)),{size:50});const z=eo(pr(u,s,s+.8));ink(ln([140,200],[860,200],20),{w:4,pp:z});sayac(1865,200,140,48,0,1);txt(\"telefon\",800,260,44,{a:eo(pr(u,t,t+.5)),c:K.ak});for(let i=0;i<3;i++){dolgu([[60+i*70,390],[90+i*70,300],[120+i*70,390]],[\"#4F7A3A\",\"#244A1E\"],{w:3});}dolgu([[760,440],[800,490],[960,490],[1000,440]],[\"#A8794A\",\"#5A3A22\"],{w:4});dolgu([[880,440],[880,360],[890,360],[890,440]],[\"#6A4A2A\",\"#3A2412\"],{w:2});ctx.save();ctx.globalAlpha=.7;ctx.beginPath();ctx.arc(150,120,50,0,7);ctx.fillStyle=\"#F2C230\";ctx.fill();ctx.restore();tabanGolge(880,495,110);parcacik(\"kabarcik\",{adet:10,a:.5});"
+  },
+  {
+   "narration": "Doğru cevap: kâğıt hamuru. Lastik çizme ve kablo işleri de sonradan gelen kollardı.",
+   "ifade": "gururlu",
+   "cizim": "zemin(\"atolye\");kamera(1+.05*eo(pr(u,0,6)));isik(500,90,500,{a:.5});const a=w(\"kâğıt\"),b=w(\"Lastik\"),c=w(\"kablo\");dolgu([[0,700],[0,590],[1000,590],[1000,700]],[\"#6A5238\",\"#3A2A1C\"],{w:4});const p=eo(pr(u,a,a+.6));ctx.save();ctx.globalAlpha=p;for(let i=0;i<4;i++)dolgu([[100+i*20,590-i*40],[100+i*20,550-i*40],[320-i*20,550-i*40],[320-i*20,590-i*40]],[\"#F2E8D0\",\"#D8CCAA\"],{w:3});ctx.restore();etk(\"kâğıt hamuru\",210,400,p,{size:44});damga(\"DOĞRU\",500,130,p,{size:60});const r=eo(pr(u,b,b+.6));ctx.save();ctx.globalAlpha=r;dolgu([[460,590],[460,450],[520,450],[520,520],[600,540],[600,590]],[\"#2A2A2A\",\"#0A0A0A\"],{w:4});ctx.restore();etk(\"lastik çizme\",530,640,r,{size:40});const k=eo(pr(u,c,c+.6));ctx.save();ctx.globalAlpha=k;ink(ell(800,520,70,40,16,0,6.28),{w:8,c:K.bordo,seed:80,pp:k});ink(ell(800,520,40,22,16,0,6.28),{w:8,c:K.bordo,seed:81,pp:k});ctx.restore();etk(\"kablo\",800,620,k,{size:40});dolgu([[380,590],[380,540],[440,540],[440,590]],[\"#A8794A\",\"#5A3A22\"],{w:3});dolgu([[620,590],[620,545],[670,545],[670,590]],[\"#A8794A\",\"#5A3A22\"],{w:3});tabanGolge(500,600,300);parcacik(\"toz\",{adet:8,a:.4});"
+  },
+  {
+   "narration": "Sizin evde hâlâ eski bir Nokia var mı? Yeni hikâyeleri kaçırmamak için abone olun, takip edin.",
+   "ifade": "merakli",
+   "cizim": "const TEL=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);dolgu([[-55,0],[-55,-200],[55,-200],[55,0]],[\"#3E5C86\",\"#1F3350\"],{w:4});dolgu([[-40,-170],[-40,-110],[40,-110],[40,-170]],[\"#B8D6A0\",\"#7FA06A\"],{w:3});for(let i=0;i<3;i++)for(let j=0;j<3;j++)dolgu([[-38+i*27,-95+j*26],[-38+i*27,-75+j*26],[-14+i*27,-75+j*26],[-14+i*27,-95+j*26]],[\"#D8D8D8\",\"#8A8A8A\"],{w:2});dolgu([[-3,-200],[-3,-225],[3,-225],[3,-200]],[\"#555\",\"#222\"],{w:2});parilti([[-48,-190],[-48,-20]]);ctx.restore();};zemin(\"gece\");kamera(1+.05*eo(pr(u,0,6)));isik(500,100,500,{a:.5});const a=w(\"Nokia\"),b=w(\"abone\");dolgu([[0,700],[0,590],[1000,590],[1000,700]],[\"#2A2A3A\",\"#12121C\"],{w:4});TEL(500+Math.sin(T*2)*4,590,2,eo(pr(u,0,.5)));dolgu([[760,590],[760,520],[900,520],[900,590]],[\"#5A4A8A\",\"#2A2050\"],{w:4});dolgu([[200,590],[200,540],[300,540],[300,590]],[\"#8A8A90\",\"#4A4A52\"],{w:4});txt(\"?\",MX,170,170,{c:K.ak,a:eo(pr(u,a,a+.6))});etk(\"abone olun\",500,670,eo(pr(u,b,b+.5)),{size:40});tabanGolge(500,600,150);parcacik(\"yaprak\",{adet:6,a:.4});"
+  }
+ ]
+}

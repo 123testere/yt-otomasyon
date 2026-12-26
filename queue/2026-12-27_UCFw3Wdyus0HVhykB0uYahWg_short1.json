@@ -1,0 +1,437 @@
+{
+ "id": "2026-12-27_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-27T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 13,
+  "ad": "Zincirli ikili",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-11-12_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Beş muhafız",
+  "Zincirli ikili"
+ ],
+ "title": "Beş Muhafıza Karşı Kim Kazandı?",
+ "description": "Zincirli dizisinde Arın ve Kargan zincirle bağlı hâlde beş muhafıza karşı durur. Kim ayakta kaldı? Cevap videoda. Kurgu animasyon dizi.\nSen olsan düşmanınla zincirlenince anlaşır mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kargan"
+ ],
+ "topic": "Zincirli kesiti: zincirli Arın ve Kargan beş muhafızı silahsızlandırır",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan anlaşır mıydın?",
+  "a": "Anlaşırdım",
+  "b": "Dövüşürdüm"
+ },
+ "soru": {
+  "metin": "Kim ayakta kaldı?",
+  "a": "Beş muhafız",
+  "b": "Zincirli ikili",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Who Beat Five Guards While Chained?",
+   "description": "In the series Zincirli, Arin and Kargan are chained together facing five guards. Who was left standing? Find out in the video. (Fictional animated series)\nWould you team up with an enemy chained to you? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Zincirle bağlı iki adam beş muhafıza karşı ayakta kaldı mı?",
+  "cevap": "Zincirli ikili kazandı",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: beş muhafız ve zincirli iki adam, dev 5 MUHAFIZ yazısı"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay gibi sunulmuyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında Zincirli 5. bölüm uzun videosu",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "buyukYazi": {
+    "ust": "5 MUHAFIZ",
+    "alt": "2 adam, 1 zincir"
+   },
+   "zincir": {
+    "a": "arin",
+    "b": "kargan",
+    "sn": 0.3
+   },
+   "aciklama": "0-3 sn: Arın ve Kargan zincirle bağlı, karşılarında beş muhafız kılıç çekmiş. 3-7 sn: muhafızlar çemberi daraltır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.26,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "endiseli",
+     "esya": "kilic+kalkan"
+    },
+    {
+     "id": "kargan",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "notr",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.58,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.78,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.88,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.73,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic",
+     "arka": true
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Beş muhafız, iki adam, tek zincir."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sence kim ayakta kaldı? Muhafızlar mı, biz mi? Cevap sonda."
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "zincir": {
+    "a": "arin",
+    "b": "kargan",
+    "sn": 0.5
+   },
+   "aciklama": "0-3 sn: Arın sola, Kargan sağa koşar, zincir gerilir. 3-5 sn: ikisi yere düşer. 5-7 sn: muhafızlar gülüşür.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "kos",
+     "ifade": "saskin",
+     "esya": null,
+     "adimlar": [
+      {
+       "satir": 0,
+       "sn": 3.2,
+       "poz": "dus"
+      }
+     ]
+    },
+    {
+     "id": "kargan",
+     "x": 0.5,
+     "yon": -1,
+     "poz": "kos",
+     "ifade": "saskin",
+     "esya": null,
+     "adimlar": [
+      {
+       "satir": 0,
+       "sn": 3.3,
+       "poz": "dus"
+      }
+     ]
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.78,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.88,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kargan sağa koştu, ben sola. Zincir gerildi, ikimiz de yere yapıştık."
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "zincir": {
+    "a": "arin",
+    "b": "kargan",
+    "sn": 0.4
+   },
+   "yakinPlan": [
+    {
+     "id": "kargan",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.5,
+     "sure": 2.5,
+     "zoom": 3.0
+    }
+   ],
+   "aciklama": "0-3 sn: Kargan zinciri iki elle yukarı kaldırır. 3-5 sn: Arın eğilerek altından geçer. 5-7 sn: muhafızlar şaşırır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "egil",
+     "ifade": "gulumsuyor",
+     "esya": null,
+     "adimlar": [
+      {
+       "satir": 0,
+       "sn": 3,
+       "poz": "kos",
+       "x": 0.45
+      }
+     ]
+    },
+    {
+     "id": "kargan",
+     "x": 0.45,
+     "yon": -1,
+     "poz": "kaldir",
+     "ifade": "gulumsuyor",
+     "esya": null
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.82,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üçüncü denemede ritim tuttuk. Kargan zinciri kaldırdı, ben altından kayıp geçtim."
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.6,
+     "aci": 0.8
+    },
+    {
+     "tip": "kilic",
+     "x": 0.68,
+     "aci": -0.5
+    },
+    {
+     "tip": "kilic",
+     "x": 0.76,
+     "aci": 1.1
+    },
+    {
+     "tip": "kilic",
+     "x": 0.84,
+     "aci": -0.9
+    },
+    {
+     "tip": "kilic",
+     "x": 0.9,
+     "aci": 0.4
+    }
+   ],
+   "aciklama": "0-3 sn: beş muhafızın kılıcı kumda yatar. 3-7 sn: Arın ve Kargan yan yana, muhafızlar şaşkın durur.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.28,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.42,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": null
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "dus",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.9,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": null,
+     "arka": true
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: biz. Beş kılıç kumda yatıyordu, kimsenin saçı bile incinmedi."
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "aciklama": "0-4 sn: Arın ve Kargan zincirli yan yana durur, birbirine bakar. 4-7 sn: ikisi de kameraya döner.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor",
+     "esya": null
+    },
+    {
+     "id": "kargan",
+     "x": 0.55,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor",
+     "esya": null
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen olsan zincirlendiğin düşmanınla dövüşür müydün, anlaşır mıydın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ]
+  }
+ ]
+}
