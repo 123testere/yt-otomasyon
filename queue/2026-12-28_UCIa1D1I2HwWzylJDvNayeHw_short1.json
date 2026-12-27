@@ -1,0 +1,213 @@
+{
+ "id": "2026-12-28_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "publishAt": "2026-12-28T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "bolum": {
+  "no": 50,
+  "ad": "Among Us"
+ },
+ "ilgiliVideo": "2026-12-25_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "title": "Among Us'ı İki Yıl Sonra Ne Patlattı?",
+ "description": "Among Us 2018'de çıktı ama asıl patlaması 2020'de geldi. Sence onu ne patlattı: yayıncılar mı, reklam mı? Cevap videoda, yorumlara yaz!\n\n#amongus #oyunhikayeleri #oyundünyası",
+ "tags": [
+  "among us",
+  "among us hikayesi",
+  "oyun hikayeleri",
+  "oyun tarihi",
+  "indie oyun",
+  "oyun yayıncıları"
+ ],
+ "topic": "Among Us'ın 2018'de çıkıp 2020'de patlaması",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "ceviriler": {
+  "en": {
+   "title": "What Made Among Us Blow Up Two Years Later?",
+   "description": "Among Us came out in 2018 but only exploded in 2020. What made it blow up: streamers or ads? Find out in the video and tell us in the comments!\n\n#amongus #gamestories #gaming"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN TAHMİNİN?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen Among Us'ı en son kiminle oynadın?"
+ },
+ "tanitim": [
+  "2018'de çıktı",
+  "2020'de patladı"
+ ],
+ "soru": {
+  "metin": "Among Us'ı ne patlattı?",
+  "a": "Yayıncılar",
+  "b": "Reklam",
+  "dogru": "a"
+ },
+ "paket": {
+  "merak": "Among Us 2018'de çıktı ama 2020'de patladı: yayıncılar mı, reklam mı patlattı?",
+  "cevap": "Yayıncılar",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev 2018 → 2020 yazısı, ofiste düşünen geliştirici"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Among_Us",
+   "not": "2018'de çıkış, ilk dönemde düşük oyuncu sayısı ve 2020'de ünlü yayıncılar sayesinde yükselişi (ağ erişimi olmadığından açılamadı; ifadeler 'söylenene göre' diye hedge'li, yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; 2018 çıkış ve 2020 yükselişi, ilk dönem düşük ilgi 'söylenene göre' diye geçer; ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Among Us 2018'de çıktı, 2020'de patladı. Sence ne patlattı? Yayıncılar mı, reklam mı? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-3 sn: geliştirici ofiste dev yazının önünde durur. 3-7 sn: başını kaşıyıp düşünür, yazı ekranda kalır.",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "2018 → 2020",
+    "alt": "Among Us"
+   },
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Küçük bir ekip oyunu 2018'de yayımladı. Söylenene göre ilk iki yıl oyuncu sayısı düşük kaldı."
+    }
+   ],
+   "aciklama": "0-3 sn: iki ekip arkadaşı bilgisayarın başında bekler. 3-6 sn: ikisi de omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    }
+   ]
+  },
+  {
+   "mekan": "grafik",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2020'de ünlü yayıncılar oyunu canlı yayında oynamaya başladı. Oyuncu sayısı kısa sürede fırladı."
+    }
+   ],
+   "aciklama": "0-3 sn: grafik çubukları sakin yükselir. 3-6 sn: son çubuk hızla fırlar, dev yıl ekranda belirir.",
+   "veri": [
+    1,
+    1,
+    2,
+    3,
+    10,
+    30
+   ],
+   "buyukYazi": {
+    "ust": "2020",
+    "alt": "oyuncu sayısı fırladı"
+   }
+  },
+  {
+   "mekan": "yayinci-odasi-2020-gece",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: yayıncılar. Arkadaşlarla yalan söyleyip birbirini yakalamak, izlemesi de oynaması da eğlenceliydi."
+    }
+   ],
+   "aciklama": "0-3 sn: yayıncı odasında iki oyuncu karşı karşıya gülümser ve şaşırır. 3-7 sn: biri öbürüne parmak sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor",
+     "esya": "oyun-kolu"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin",
+     "esya": "oyun-kolu"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen Among Us'ı en son kiminle oynadın? Yorumlara yaz; yeni hikâyeleri kaçırmamak için abone ol, takip et ve beğen!"
+    }
+   ],
+   "aciklama": "0-3 sn: kalabalık alkışlar, oyuncu kupayı kaldırır. 3-7 sn: el sallar.",
+   "kalabalik": 1,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  }
+ ]
+}

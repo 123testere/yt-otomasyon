@@ -1,0 +1,292 @@
+{
+ "id": "2026-12-28_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-28T16:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 14,
+  "ad": "Kızıl Loca",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-11-07_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.1,
+ "tanitim": [
+  "Beş kılıç",
+  "Kralın kararı"
+ ],
+ "title": "Kral Beni Neden Cezalandırmadı?",
+ "description": "Zincirli dizisinde Arın, beş kılıç boynundayken kralın kararını bekler. Kral onu cezalandırdı mı? Cevap videoda. Kurgu animasyon dizi.\nSen kral olsan Arın'ı bırakır mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kral moran"
+ ],
+ "topic": "Zincirli kesiti: Kral Moran Arın'ı cezalandırmak yerine şampiyon ilan eder",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen kral olsan ne yapardın?",
+  "a": "Bağışlardım",
+  "b": "Cezalandırırdım"
+ },
+ "soru": {
+  "metin": "Kral Arın'a ne yaptı?",
+  "a": "Cezalandırdı",
+  "b": "Şampiyon ilan etti",
+  "dogru": "b"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Why Didn't the King Punish Me?",
+   "description": "In the series Zincirli, Arin waits for the king's verdict with five swords at his neck. Did the king punish him? Find out in the video. (Fictional animated series)\nIf you were the king, would you let Arin go? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Beş kılıç boynundayken kral Arın'a ne yaptı: cezalandırdı mı, şampiyon mu ilan etti?",
+  "cevap": "Şampiyon ilan etti",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: beş muhafız ve dizlerinin üstündeki Arın, dev 5 KILIÇ yazısı"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu:true; gerçek olay gibi sunulmuyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında Zincirli 2. bölüm uzun videosu",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "buyukYazi": {
+    "ust": "5 KILIÇ",
+    "alt": "boynumda"
+   },
+   "aciklama": "0-3 sn: Arın dizlerinin üstünde, beş muhafız kılıç çekmiş çevresinde durur. 3-7 sn: kalabalık sessizce bekler, muhafızlar çemberi daraltır.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "diz-cok",
+     "ifade": "endiseli",
+     "esya": null
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.22,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.34,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.78,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.5,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic",
+     "arka": true
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Beş kılıç boynumdaydı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sence kral ne yaptı? Cezalandırdı mı, şampiyon mu ilan etti? Cevap sonda."
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "aciklama": "0-3 sn: muhafızlar Arın'ı yerde tutar. 3-6 sn: kalabalık ayağa kalkar, Arın başını kaldırıp şaşkın bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "diz-cok",
+     "ifade": "saskin",
+     "esya": null
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Muhafızlar beni dizlerimin üstüne çöktürdü. Kalabalık ayağa kalktı."
+    }
+   ]
+  },
+  {
+   "mekan": "loca",
+   "sure": 7,
+   "aciklama": "0-3 sn: Kral Moran locada kalabalığa bakar. 3-6 sn: elini yavaşça kaldırır.",
+   "kadraj": [
+    {
+     "id": "kral",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kral Moran kalabalığın sevgisini gördü. Elini kaldırdı."
+    }
+   ]
+  },
+  {
+   "mekan": "loca",
+   "sure": 7,
+   "aciklama": "0-2 sn: kral gülümseyerek ayağa kalkar. 2-6 sn: elini Arın'a doğrultur.",
+   "kadraj": [
+    {
+     "id": "kral",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "kral",
+     "metin": "O benim şampiyonum."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: şampiyon ilan etti. Beni cezalandırmadı, sahiplendi."
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "kral",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.5,
+     "sure": 2.5,
+     "zoom": 3.0
+    }
+   ]
+  },
+  {
+   "mekan": "arena",
+   "sure": 7,
+   "kalabalik": 1,
+   "aciklama": "0-3 sn: Arın ayağa kalkar, muhafızlar kılıçlarını indirir. 3-7 sn: Arın kameraya bakar.",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli",
+     "esya": null
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.25,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "kizgin",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kral beni bırakmamıştı, sahiplenmişti. Sen kral olsan beni bırakır mıydın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ]
+  }
+ ]
+}

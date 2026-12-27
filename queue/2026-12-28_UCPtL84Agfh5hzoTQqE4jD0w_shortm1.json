@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-28_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-28T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #28",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Starbucks'ın adının Moby-Dick romanındaki Starbuck karakterinden gelmesi",
+ "title": "Starbucks'ın Adı Kahveden Gelmiyor",
+ "description": "Markaların Hikâyesi #28\nStarbucks'ın adı, anlatılana göre kahveden değil, Moby-Dick romanındaki gemi zabiti Starbuck'tan geliyor; 1971'de Seattle'da kahve çekirdeği satan küçük bir dükkânla başladı.\n\nKaynaklar: Wikipedia (Starbucks)\n\n#starbucks #markalarınhikayesi #markalar",
+ "tags": [
+  "starbucks",
+  "starbucks hikayesi",
+  "starbucks adı",
+  "markaların hikayesi",
+  "lamba altında",
+  "marka hikayeleri"
+ ],
+ "baslikKart": [
+  "Starbucks'ın adı",
+  "kahveden gelmiyor"
+ ],
+ "soru": {
+  "metin": "Starbucks adını nereden aldı?",
+  "a": "Bir roman gemicisi",
+  "b": "Bir kahve çiftçisi",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "En sevdiğiniz markanın adı ne demek?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Starbucks'ın adı nereden geliyor: bir roman gemicisinden mi, bir kahve çiftçisinden mi?",
+  "cevap": "Bir roman gemicisi",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: buharı tüten bir kahve fincanı ve GEMİCİDEN Mİ? / ÇİFTÇİDEN Mİ? yazıları"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Starbucks",
+   "not": "1971'de Seattle'da kuruluş, kahve çekirdeği satan ilk dükkân ve adın Moby-Dick romanındaki Starbuck karakterinden gelmesi (söylenene göre diye geçer; ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Starbucks' Name Doesn't Come From Coffee",
+   "description": "Brands' Stories #28\nAccording to the story, Starbucks took its name not from coffee but from Starbuck, the first mate in Moby-Dick; it began in 1971 in Seattle as a small shop selling coffee beans.\n\n#starbucks #brands #history"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "muzik-seviye",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; 1971 Seattle kuruluşu ve ad kökeni 'söylenene göre' diye geçer; ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında; çağrı son sahnede",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Starbucks'ın adı kahveden gelmiyor. Sence nereden? Romandaki bir gemiciden mi, bir kahve çiftçisinden mi? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const CUP=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);dolgu([[-60,0],[-70,-130],[70,-130],[60,0]],[\"#F2EBDD\",\"#C9BBA0\"],{w:5});dolgu([[-66,-110],[66,-110],[68,-125],[-68,-125]],[\"#6A3F22\",\"#3A2012\"],{w:3});dolgu([[66,-100],[100,-98],[104,-50],[62,-40]],[\"#E6DBC4\",\"#B8A888\"],{w:4});dolgu([[-90,6],[-90,0],[90,0],[90,6]],[\"#8A6A44\",\"#5A4228\"],{w:3});parilti([[-58,-120],[-52,-10]]);ctx.restore();};zemin(\"gece\");kamera(1.04-.03*eo(pr(u,0,6)));isik(500,120,450,{a:.4});const n=w(\"nereden\"),g=w(\"gemiciden\"),c=w(\"çiftçisinden\");dolgu([[0,700],[0,570],[1000,570],[1000,700]],[\"#4A3A2A\",\"#2A1E14\"],{w:4});CUP(500,570,2.2,1);for(let i=0;i<4;i++){const ph=(T*.7+i*.25)%1,x=430+i*45,q=[];for(let j=0;j<=10;j++)q.push([x+Math.sin(j*.8+T*3+i)*14,290-j*14-ph*30]);ctx.save();ctx.globalAlpha=(1-ph)*.8;ink(q,{w:4,c:K.s,amp:.3});ctx.restore();}txt(\"?\",830,330,200,{c:K.ak,a:eo(pr(u,n,n+.5))});etk(\"gemiciden mi?\",230,660,eo(pr(u,g,g+.5)),{size:40});etk(\"çiftçiden mi?\",770,660,eo(pr(u,c,c+.5)),{size:40});tabanGolge(500,575,240);parcacik(\"toz\",{adet:8,a:.4});"
+  },
+  {
+   "narration": "1971'de Seattle'da üç arkadaş, kahve çekirdeği satan küçük bir dükkân açtı.",
+   "ifade": "anlatiyor",
+   "cizim": "zemin(\"sokak\");kamera(1+.04*eo(pr(u,0,6)));isik(820,90,380,{a:.4});const y=w(\"1971\"),s=w(\"Seattle\"),d=w(\"dükkân\"),c=w(\"çekirdeği\");sayac(1971,500,110,90,y,y+1);dolgu([[0,700],[0,590],[1000,590],[1000,700]],[\"#6A6A70\",\"#3A3A42\"],{w:4});const e=Math.max(.15,eo(pr(u,d-.3,d+.6)));ctx.save();ctx.globalAlpha=e;dolgu([[240,590],[240,340],[760,340],[760,590]],[\"#C98A5A\",\"#8A5A38\"],{w:6});dolgu([[220,340],[250,270],[750,270],[780,340]],[\"#A8432F\",\"#6A2418\"],{w:6});dolgu([[300,560],[300,410],[460,410],[460,560]],[\"#BFE3F0\",\"#7FB3C8\"],{w:4});dolgu([[540,590],[540,410],[640,410],[640,590]],[\"#4A3220\",\"#2A1A10\"],{w:4});ctx.restore();const k=eo(pr(u,c,c+.6));for(let i=0;i<3;i++){ctx.save();ctx.globalAlpha=k;dolgu([[800+i*50,590],[808+i*50,540],[840+i*50,540],[848+i*50,590]],[\"#C9A878\",\"#8A6A44\"],{w:3});ctx.restore();}etk(\"Seattle\",300,665,eo(pr(u,s,s+.5)),{size:44});tabanGolge(500,596,270);parcacik(\"yaprak\",{adet:6,a:.4});"
+  },
+  {
+   "narration": "Söylenene göre dükkâna isim ararken Moby-Dick romanındaki gemi zabiti Starbuck'ta karar kıldılar.",
+   "ifade": "merakli",
+   "cizim": "zemin(\"deniz\");kamera(1.02+.05*eo(pr(u,0,6)));const m=w(\"Moby\"),z=w(\"zabiti\"),s=w(\"Starbuck\");const bob=Math.sin(T*2)*8;ctx.save();ctx.translate(0,bob);dolgu([[200,470],[270,570],[740,570],[810,455]],[\"#8A5A38\",\"#4A2A1C\"],{w:6});ink(ln([500,470],[500,130],10),{w:7,seed:5});dolgu([[505,150],[505,430],[720,430],[650,150]],[\"#F2EBDD\",\"#C9BBA0\"],{w:5});dolgu([[495,200],[495,430],[300,430],[360,200]],[\"#F2EBDD\",\"#D8CBB0\"],{w:5});dolgu([[500,130],[500,95],[580,112]],[\"#A8432F\",\"#6A2418\"],{w:3});ctx.restore();for(let i=0;i<6;i++){const q=[];for(let j=0;j<=12;j++)q.push([j*85,600+Math.sin(j*.9+T*3+i)*12+i*18]);ink(q,{w:4,c:K.mavi,amp:.3,seed:20+i});}const wa=eo(pr(u,m,m+.7));ctx.save();ctx.globalAlpha=wa;dolgu([[870,640],[860,540],[820,470],[880,500],[920,470],[900,540],[910,640]],[\"#3A4A5A\",\"#1F2A36\"],{w:5});ctx.restore();etk(\"Moby-Dick\",230,120,eo(pr(u,m,m+.5)),{size:46});etk(\"Starbuck\",780,120,eo(pr(u,s,s+.5)),{size:46});if(u>z)parilti([[300,430],[360,200]]);tabanGolge(500,590,300);parcacik(\"kabarcik\",{adet:8,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: romandaki gemici. Söylenene göre ad, kahve tüccarlarının deniz yolculuklarını çağrıştırdığı için seçildi.",
+   "ifade": "gururlu",
+   "cizim": "const CUP=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);dolgu([[-60,0],[-70,-130],[70,-130],[60,0]],[\"#F2EBDD\",\"#C9BBA0\"],{w:5});dolgu([[-66,-110],[66,-110],[68,-125],[-68,-125]],[\"#6A3F22\",\"#3A2012\"],{w:3});dolgu([[66,-100],[100,-98],[104,-50],[62,-40]],[\"#E6DBC4\",\"#B8A888\"],{w:4});dolgu([[-90,6],[-90,0],[90,0],[90,6]],[\"#8A6A44\",\"#5A4228\"],{w:3});parilti([[-58,-120],[-52,-10]]);ctx.restore();};zemin(\"masa\");kamera(1+.05*eo(pr(u,0,6)));isik(500,100,500,{a:.5});const d=w(\"Doğru\"),g=w(\"gemici\"),t=w(\"yolculuklarını\");dolgu([[0,700],[0,600],[1000,600],[1000,700]],[\"#8A6A44\",\"#5A4228\"],{w:4});CUP(270,600,1.6,eo(pr(u,0,.5)));const bob=Math.sin(T*2.2)*6;ctx.save();ctx.translate(0,bob);dolgu([[500,500],[540,580],[860,580],[900,490]],[\"#8A5A38\",\"#4A2A1C\"],{w:5});ink(ln([700,495],[700,300],8),{w:6,seed:8});dolgu([[705,320],[705,480],[840,480],[800,320]],[\"#F2EBDD\",\"#C9BBA0\"],{w:4});ctx.restore();ink([[620,180],[670,240],[790,110]],{w:16,c:K.ak,pp:eo(pr(u,d,d+.6))});etk(\"gemici\",780,660,eo(pr(u,g,g+.5)),{size:44});ink(ln([420,630],[900,630],14),{w:3,c:K.s,dash:[10,10],pp:eo(pr(u,t,t+1))});tabanGolge(270,606,150);parcacik(\"toz\",{adet:6,a:.4});"
+  },
+  {
+   "narration": "Sizin en sevdiğiniz markanın adı ne demek? Yeni hikâyeleri kaçırmamak için abone olun, takip edin.",
+   "ifade": "merakli",
+   "cizim": "const CUP=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);dolgu([[-60,0],[-70,-130],[70,-130],[60,0]],[\"#F2EBDD\",\"#C9BBA0\"],{w:5});dolgu([[-66,-110],[66,-110],[68,-125],[-68,-125]],[\"#6A3F22\",\"#3A2012\"],{w:3});dolgu([[66,-100],[100,-98],[104,-50],[62,-40]],[\"#E6DBC4\",\"#B8A888\"],{w:4});dolgu([[-90,6],[-90,0],[90,0],[90,6]],[\"#8A6A44\",\"#5A4228\"],{w:3});parilti([[-58,-120],[-52,-10]]);ctx.restore();};zemin(\"gece\");kamera(1+.05*eo(pr(u,0,6)));isik(500,100,500,{a:.5});const a=w(\"markanın\"),b=w(\"abone\");dolgu([[0,700],[0,590],[1000,590],[1000,700]],[\"#2A2A3A\",\"#12121C\"],{w:4});CUP(500+Math.sin(T*2)*4,590,1.8,eo(pr(u,0,.5)));dolgu([[760,590],[760,520],[900,520],[900,590]],[\"#5A4A8A\",\"#2A2050\"],{w:4});dolgu([[100,590],[100,540],[220,540],[220,590]],[\"#8A8A90\",\"#4A4A52\"],{w:4});txt(\"?\",MX,170,170,{c:K.ak,a:eo(pr(u,a,a+.6))});etk(\"abone olun\",500,675,eo(pr(u,b,b+.5)),{size:40});tabanGolge(500,600,170);parcacik(\"yaprak\",{adet:6,a:.4});"
+  }
+ ]
+}
