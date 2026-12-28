@@ -1,0 +1,579 @@
+{
+ "id": "2026-12-29_UCJUP2lYvMuhcif8FavIXuYA_long1",
+ "channelId": "UCJUP2lYvMuhcif8FavIXuYA",
+ "type": "long",
+ "publishAt": "2026-12-29T15:00:00.000Z",
+ "format": "belgesel",
+ "topic": "Yapay zekâ video sisteminde müzik, anlatım ve efekt seslerinin ölçülmesi ve konuşurken müziğin kısılması",
+ "title": "Arka Plan Müziği Konuşmayı Neden Bastırdı?",
+ "basliklar": [
+  "Arka Plan Müziği Konuşmayı Neden Bastırdı?",
+  "Yapay Zekâ Videomun Sesini Nasıl Ölçüyor?",
+  "Konuşurken Müzik Ne Kadar Kısılmalı?"
+ ],
+ "titleAlt": "Yapay Zekâ Videomun Sesini Nasıl Ölçüyor?",
+ "hookText": "Müzik bastırıyordu",
+ "description": "Arka plan müziği konuşmayı neden bastırdı? Yapay zekâyla kurduğum video sisteminin ses karışımını açtım: anlatım eksi 18, müzik eksi 20, son miks eksi 14 LUFS ve konuşurken müziğin kaç kat kısıldığı. Sence yarı yarıya mı, on kat mı? Cevap videonun ikinci yarısında.\n\nKendi videon için kontrol listesi: son miks eksi 14 LUFS, anlatım eksi 18, müzik eksi 20, tepe eksi 1 dBTP. Rakamlar depodaki koddan alındı; Shorts müzik deneyinin sonucu bu videoda yok, ölçüm sürüyor.\n\n#yapayzeka #claude #videoüretimi",
+ "tags": [
+  "yapay zeka",
+  "claude",
+  "youtube otomasyon",
+  "ses karışımı",
+  "lufs",
+  "kanal deneyleri"
+ ],
+ "thumbnailText": "KİM BASTIRDI?",
+ "thumbnailTextAlt": "KAÇ DESİBEL KISILDI?",
+ "thumbnailTextAlt2": "-14 NE DEMEK?",
+ "thumbnailPrompt": "a glowing orange speech waveform being covered by a huge blue music wave on the right side of a dark audio editor screen, a red warning light, dramatic high contrast",
+ "kapak": {
+  "konu": "Turuncu konuşma dalgasını kaplayan dev mavi müzik dalgası, ses ölçer ibresi",
+  "kanit": "-14 LUFS",
+  "arka": "koyu ses ölçer panosu, mavi dalga"
+ },
+ "soru": {
+  "metin": "Konuşurken müzik kaç kat kısılıyor?",
+  "a": "2 kat",
+  "b": "10 kat",
+  "dogru": "a"
+ },
+ "oynatmaListesi": "Claude ile Gerçek Deneyler",
+ "kaynaklar": [
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/engine/src/pipeline/ses-seviye.js",
+   "not": "Son miks hedefi -14 LUFS ve -1 dBTP, iki geçişli ölçüm, hedefin 1,5 LU içinde kapı, dinamik kipte sessiz anlarda arka planın yükselmesi notu, sabit kazanç ve sınırlayıcı (5 ms giriş, 60 ms bırakma), parça seviyesinde tepe -1,5 dBTP sınırı"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/shared/ses-olaylari.js",
+   "not": "Anlatım -18 LUFS, müzik dosyası -20 LUFS, müzik tavanı 0,09, konuşurken müzik 0,5, ortam 0,35, efekt 0,34 → 0,16, ortam en çok -38 dB RMS; dosya başındaki 25 Kasım 2026 notu"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/remotion/src/Dizi.jsx",
+   "not": "Konuşma anlarında müziğin kısılması: kelime başlamadan 0,15 sn önce, bittikten 0,25 sn sonra; varsayılan müzik seviyesi 0,12"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/engine/src/pipeline/build-dizi.js",
+   "not": "Müzik seviyesinin Math.min ile 0,09 tavanına bağlanması; anlatım -18 ve müzik -20 LUFS parça dengeleme çağrıları"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/engine/src/lib/deney.js",
+   "not": "Shorts müzik seviyesi deneyinin B kolunun bir kademe kısık müzikle üretilmesi (deney 20 Aralık 2026'da başladı; sonuç bu videoda yok)"
+  }
+ ],
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Why Did the Background Music Drown Out My Voice?",
+   "description": "I opened the sound mix of my AI video system: narration at minus 18, music at minus 20, final mix at minus 14 LUFS, and how many times the music is lowered while someone speaks. Do you think half, or ten times? The answer comes in the second half.\n\nFree checklist: final mix minus 14 LUFS, narration minus 18, music minus 20, peak minus 1 dBTP. Numbers come from the code in the repo; the result of the Shorts music experiment is not in this video.\n\n#ai #claude #videoproduction"
+  }
+ },
+ "paket": {
+  "merak": "Arka plan müziği konuşmayı neden bastırdı ve konuşurken müzik kaç kat kısılıyor?",
+  "cevap": "2 kat (müzik 0,5 ile çarpılıyor)",
+  "cevapSahne": 24,
+  "kapakAni": "Turuncu konuşma dalgasını kaplayan dev mavi müzik dalgası: ilk sahnedeki ses ölçer ekranı"
+ },
+ "kurgu": false,
+ "scenes": [
+  {
+   "narration": "Müzik konuşmamı bastırıyordu. Bunu kendi videolarımda fark ettim. Sence müzik, ben konuşurken ne kadar kısılıyor? Yarı yarıya mı, on kat mı? Cevap videonun ikinci yarısında.",
+   "visual": {
+    "query": "sound waveform screen",
+    "prompt": "a dark editing screen with a glowing audio waveform where a loud blue wave covers a thin orange speech wave, dramatic contrast",
+    "motion": {
+     "type": "title",
+     "text": "Müzik konuşmayı bastırdı"
+    }
+   },
+   "bolum": {
+    "ad": "Giriş"
+   }
+  },
+  {
+   "narration": "Bu kanalda videoları yapay zekâyla üretiyorum. Görüntüyü kod çiziyor, sesi ElevenLabs okuyor. Müzik, ortam sesi ve efektler ise ayrı dosyalar. Sorun şu: bu dört ses aynı anda çalıyor ve hangisinin ne kadar yüksek olacağına birinin karar vermesi gerekiyor. O kişi şu an bir bilgisayar kodu.",
+   "visual": {
+    "query": "audio mixer",
+    "prompt": "a dark desk with four glowing audio faders labeled by colored lights, top-down view, warm lamp",
+    "motion": {
+     "type": "list",
+     "title": "Aynı anda çalan 4 ses",
+     "items": [
+      "Anlatım",
+      "Müzik",
+      "Ortam sesi",
+      "Efektler"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Bölüm Bölüm dizisinde her karakterin kendi sesi var. Anlatıcı, Arın ve diğer karakterler ElevenLabs'ten geliyor. Bir sahnede biri konuşuyorsa onun sesi önde olmalı. Yani kod, hangi anda kimin konuştuğunu bilmek ve geri kalan her şeyi ona göre ayarlamak zorunda.",
+   "visual": {
+    "query": "cartoon characters speaking",
+    "prompt": "two stick figure characters talking in a dark arena with glowing speech bubbles, cinematic"
+   }
+  },
+  {
+   "narration": "Bu videoda o kodu açıp gerçek sayılarına bakacağım. Kullandığım her sayı depodaki dosyalardan geliyor. Uydurma ölçüm yok. Emin olmadığım yerde bunu açıkça söyleyeceğim.",
+   "visual": {
+    "query": "code editor dark",
+    "prompt": "a dark code editor window with colorful numbers and a green check mark, close-up, soft glow",
+    "motion": {
+     "type": "title",
+     "text": "Sayılar koddan geliyor",
+     "sub": "uydurma ölçüm yok"
+    }
+   }
+  },
+  {
+   "narration": "Bunun önemli olmasının bir nedeni de izleyicinin nasıl dinlediği. Birçok kişi videoyu telefonun küçük hoparlöründen ya da kulaklıkla izliyor. Küçük bir hoparlörde müzik ve konuşma birbirine karıştığında, konuşmayı anlamak hemen zorlaşıyor.",
+   "visual": {
+    "query": "phone speaker",
+    "prompt": "a smartphone playing a video on a dark table, small sound waves coming from its speaker"
+   }
+  },
+  {
+   "narration": "İlk soru basit: yüksek ses ne demek? Bunun bir ölçüsü var, adı LUFS. Algılanan ses yüksekliğini ölçüyor. Eksi işaretli bir sayı ve ne kadar küçük eksiyse ses o kadar sessiz. Yani eksi 14, eksi 18'den daha yüksek.",
+   "visual": {
+    "query": "loudness meter",
+    "prompt": "a studio loudness meter with a needle and numbers on a dark panel, dramatic light",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Sessiz",
+      "value": "-18"
+     },
+     "right": {
+      "title": "Yüksek",
+      "value": "-14"
+     }
+    }
+   },
+   "bolum": {
+    "ad": "Yüksek ses neyle ölçülür?"
+   }
+  },
+  {
+   "narration": "LUFS'u şöyle düşünebilirsiniz: bir odadaki gürültünün ortalaması. Tek bir bağırış değil, kulağın bir süre boyunca ne kadar yüksek duyduğu. Bu yüzden iki ses aynı anda aynı sayıda desibelde olsa bile, biri sürekli, diğeri kısa olduğunda farklı algılanıyor.",
+   "visual": {
+    "query": "sound meter room",
+    "prompt": "a dark room with a faint average sound level meter glowing, minimalist"
+   }
+  },
+  {
+   "narration": "İki sayı arasındaki fark 4 birim. Buna LU deniyor. Aynı videoda iki sesin arasındaki bu fark, hangisinin öne çıkacağını belirliyor. Mesele tek bir sesin yüksekliği değil, seslerin birbirine göre durduğu yer.",
+   "visual": {
+    "query": "two speakers",
+    "prompt": "two small speakers side by side with one glowing brighter than the other, dark background"
+   }
+  },
+  {
+   "narration": "Dizi videolarımda kural şöyle yazılmış: anlatım eksi 18 LUFS'a getiriliyor. Müzik dosyası ise eksi 20 LUFS'a. Yani müzik daha çalmaya başlamadan konuşmadan 2 birim daha sessiz. Bu, ilk güvenlik katmanı.",
+   "visual": {
+    "query": "audio levels",
+    "prompt": "two audio level bars on a dark screen, the speech bar slightly taller than the music bar",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Anlatım",
+      "value": "-18 LUFS"
+     },
+     "right": {
+      "title": "Müzik",
+      "value": "-20 LUFS"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Müzik her sahnenin ruh haline göre seçiliyor. Dövüş sahnesinde epik, kaçışta gerilim, hüzünde duygusal. Ama hangisi seçilirse seçilsin aynı seviyeye çekiliyor, çünkü parçaların kendi yükseklikleri birbirinden farklı. Eşitlemeden karıştırırsanız bir sahnede müzik fısıldar, diğerinde bağırır.",
+   "visual": {
+    "query": "film score notes",
+    "prompt": "musical notes floating over a dark cinematic arena silhouette, warm glow"
+   }
+  },
+  {
+   "narration": "Bu karar 25 Kasım'da verilmiş. Kodun içinde o günün tarihiyle bir not var: arka plan sesleri çok yüksek. Yani müziğin ve ortam seslerinin öne çıktığını fark edip karışımı değiştirmişiz. Not kısa ama bir şeyi gösteriyor.",
+   "visual": {
+    "query": "code comment",
+    "prompt": "a close-up of a code file with a highlighted comment line, dark theme, warm light",
+    "motion": {
+     "type": "stat",
+     "value": "25 Kasım",
+     "label": "Not: arka plan sesleri çok yüksek"
+    }
+   }
+  },
+  {
+   "narration": "Gösterdiği şey şu: sesi ölçmeden karıştırmak, yapay zekâ videolarında en kolay atlanan adım. Görüntü güzel görünür, hikâye iyidir, ama izleyici ilk iş sesi duyar. Ses kötüyse video kapanır.",
+   "visual": {
+    "query": "headphones",
+    "prompt": "a pair of headphones on a dark desk with a glowing waveform reflection, moody lighting"
+   }
+  },
+  {
+   "narration": "Bu hedefin de bir dayanağı var. Master v4 kurallarında miksin yaklaşık eksi 14 LUFS ve tepenin eksi 1 dBTP olması yazıyor; bu kural YouTube'un kendi açıklamasına dayandırılıyor. Yani bu sayıları benim zevkim değil, bir kural belirliyor.",
+   "visual": {
+    "query": "rule book",
+    "prompt": "a rule book open on a dark desk with a highlighted line, warm lamp",
+    "motion": {
+     "type": "quote",
+     "text": "Miks yaklaşık eksi 14 LUFS, tepe eksi 1 dBTP.",
+     "author": "Master v4, O8 kuralı"
+    }
+   }
+  },
+  {
+   "narration": "Müziğin kendisine de bir tavan koymuşum. Dizi motorunda müzik seviyesi en fazla sıfır virgül sıfır dokuz olabiliyor. Bir senaryo ya da kanal ayarı bundan yüksek bir sayı yazsa bile kod en küçüğünü seçiyor.",
+   "visual": {
+    "query": "volume slider",
+    "prompt": "a volume slider on a dark panel with a red line marking the maximum, close-up",
+    "motion": {
+     "type": "stat",
+     "value": "0,09",
+     "label": "Müzik seviyesi tavanı"
+    }
+   },
+   "bolum": {
+    "ad": "Müziğin tavanı"
+   }
+  },
+  {
+   "narration": "Remotion'daki varsayılan müzik seviyesi sıfır virgül on iki. Sıfır virgül on iki ile sıfır virgül sıfır dokuz arasındaki fark yaklaşık 2,5 desibel. Küçük görünüyor. Ama müzik zaten konuşmanın altında çalıyor, her desibel anlatımı biraz daha öne çıkarıyor.",
+   "visual": {
+    "query": "two sliders",
+    "prompt": "two volume sliders one slightly lower than the other, dark panel, soft light",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Varsayılan",
+      "value": "0,12"
+     },
+     "right": {
+      "title": "Tavan",
+      "value": "0,09"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Parçalar karıştıktan sonra tüm videoya son bir ayar yapılıyor. Hedef eksi 14 LUFS, tepe noktası eksi 1 dBTP. Tepe, sesin en yüksek anlık noktası. Sınır aşılırsa ses bozulabiliyor, o yüzden bunun da bir tavanı var.",
+   "visual": {
+    "query": "audio peak meter",
+    "prompt": "an audio peak meter with a red zone at the top and a green bar below it, dark panel",
+    "motion": {
+     "type": "list",
+     "title": "Son miks hedefi",
+     "items": [
+      "-14 LUFS",
+      "Tepe -1 dBTP"
+     ]
+    }
+   },
+   "bolum": {
+    "ad": "Son miks: eksi 14"
+   }
+  },
+  {
+   "narration": "Bunu iki geçişte yapıyor. Önce tüm videoyu ölçüyor, sonra ölçtüğü değerlerle düzeltiyor. İş bitince bir kez daha ölçüyor. Yani kod yaptığı ayarı varsaymıyor, sonucu kendi kulağıyla, yani ölçerle kontrol ediyor.",
+   "visual": {
+    "query": "two pass process",
+    "prompt": "a dark diagram with two sequential steps: measure then correct, glowing lines",
+    "motion": {
+     "type": "timeline",
+     "items": [
+      {
+       "year": "1",
+       "label": "Ölç"
+      },
+      {
+       "year": "2",
+       "label": "Düzelt"
+      },
+      {
+       "year": "3",
+       "label": "Yeniden ölç"
+      }
+     ],
+     "highlight": 2
+    }
+   }
+  },
+  {
+   "narration": "Son ölçüm hedefin 1,5 birim dışındaysa ya da tepe sınırı aşılmışsa kod hata döndürüyor. Yani kural gerçekten bir kapı: ses hedefi tutturmuyorsa video temiz bir geçiş alamıyor, önce düzeltilmesi gerekiyor.",
+   "visual": {
+    "query": "gate barrier",
+    "prompt": "a closed metal gate with a red light in a dark corridor, dramatic"
+   }
+  },
+  {
+   "narration": "Burada ikinci hatamı anlatayım. Ses düzeltici dinamik kipe düşerse sessiz anlarda arka planı yükseltebiliyor. Yani kimse konuşmuyorken müzik ve ortam sesi birden yüksekleşiyor. Kodun içindeki bir not bu tuzağı tek cümleyle anlatıyor.",
+   "visual": {
+    "query": "quiet room",
+    "prompt": "a quiet dark room with a faint blue glow, a single microphone in the middle",
+    "motion": {
+     "type": "question",
+     "text": "Sessizlikte arka plan yükselirse?"
+    }
+   },
+   "bolum": {
+    "ad": "Sessiz anların tuzağı"
+   }
+  },
+  {
+   "narration": "Çözüm olarak böyle bir durumda sabit kazanç kullanılıyor. Önce tüm sese tek bir sabit kazanç uygulanıyor, ardından tepe sınırlayıcısı devreye giriyor. Sınırlayıcının ayarı 5 milisaniye giriş, 60 milisaniye bırakma.",
+   "visual": {
+    "query": "audio limiter",
+    "prompt": "an audio limiter plugin interface on a dark screen with a flat ceiling line over a waveform",
+    "motion": {
+     "type": "list",
+     "title": "Sınırlayıcı ayarı",
+     "items": [
+      "Giriş: 5 ms",
+      "Bırakma: 60 ms"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Sınırlı sürüm hedefe 1,5 birim içinde yaklaşırsa o kullanılıyor. Yaklaşmazsa ilk düzeltmenin sonucu kalıyor. Yani kod önce en güvenli yolu deniyor, olmazsa bir adım geri çekiliyor. Bunu bir hata olarak değil, bir sigorta olarak düşünebilirsiniz.",
+   "visual": {
+    "query": "safety net",
+    "prompt": "a rope safety net under a thin bridge in dark lighting, warm light"
+   }
+  },
+  {
+   "narration": "Bir güvenlik daha var. Her müzik ve anlatım parçası da tek tek hedefe çekiliyor, ama tepe eksi 1,5 desibeli geçecek kadar yükseltilmiyor. Ölçüm başarısız olursa dosya olduğu gibi kalıyor, video durmuyor.",
+   "visual": {
+    "query": "audio file wave",
+    "prompt": "two audio file waveforms with measurement lines, dark theme, clean look"
+   }
+  },
+  {
+   "narration": "Şimdi videonun başındaki soruya geliyorum. Konuşma sırasında müzik ne kadar kısılıyor? Kod, her kelimenin başlangıç ve bitiş zamanını biliyor. Bir kelime başlamadan saniyenin %15'i kadar önce müziği kısıyor, kelime bittikten saniyenin %25'i kadar sonra geri açıyor.",
+   "visual": {
+    "query": "speech timing",
+    "prompt": "a dark timeline with word blocks and a music bar dipping under each word, glowing lines",
+    "motion": {
+     "type": "timeline",
+     "items": [
+      {
+       "year": "-0,15 sn",
+       "label": "Kıs"
+      },
+      {
+       "year": "Kelime",
+       "label": "Konuş"
+      },
+      {
+       "year": "+0,25 sn",
+       "label": "Aç"
+      }
+     ],
+     "highlight": 1
+    }
+   },
+   "bolum": {
+    "ad": "Konuşurken kısılan sesler"
+   }
+  },
+  {
+   "narration": "Doğru cevap: müzik 2 kat kısılıyor. Konuşma sırasında müzik sıfır virgül beşle çarpılıyor, yani yarıya iniyor. Desibel olarak yaklaşık eksi 6. On kat kısmak çok daha ağır bir ayar olurdu ve müzik neredeyse kaybolurdu.",
+   "visual": {
+    "query": "music ducking",
+    "prompt": "a music bar halving in height under a bright speech bar, dark panel, dramatic",
+    "motion": {
+     "type": "stat",
+     "value": "2 kat",
+     "label": "Konuşurken müzik 0,5 ile çarpılıyor"
+    }
+   }
+  },
+  {
+   "narration": "Ortam sesi için ayrı bir kural var. Zindanda damla, arenada kalabalık, kanalda su sesi çalıyor. Ortam en fazla eksi 38 desibel RMS ile başlıyor. Biri konuşunca bunun da yüzde 35'i kalıyor, yani yaklaşık 9 desibel kısılıyor.",
+   "visual": {
+    "query": "ambient sound",
+    "prompt": "a dark dungeon corridor with drips of water and a faint torch glow",
+    "motion": {
+     "type": "list",
+     "title": "Ortam sesleri",
+     "items": [
+      "Damla",
+      "Kalabalık",
+      "Su",
+      "Rüzgâr"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Kılıç çarpması ya da adım sesi gibi efektler normalde sıfır virgül 34 seviyesinde. Konuşma sırasında sıfır virgül 16'ya iniyorlar. Bu da yaklaşık 6,5 desibellik bir kısma demek. Efekt dramı büyütür ama anlatımı ezmemeli.",
+   "visual": {
+    "query": "sword clash sparks",
+    "prompt": "sparks from two swords clashing in the dark, dramatic close-up",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Normal",
+      "value": "0,34"
+     },
+     "right": {
+      "title": "Konuşurken",
+      "value": "0,16"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Her mekânın ortam sesi de ayrı ayarlanıyor. Kanalda su sesi en yüksek, arenada kalabalık biraz daha sakin, avluda rüzgâr neredeyse hissedilmeyecek kadar kısık. Ortam sesi atmosfer katıyor, ama ne zaman konuşma başlasa arkaya çekilmeli.",
+   "visual": {
+    "query": "stone corridor dripping water",
+    "prompt": "a dark stone corridor with dripping water and distant torch light"
+   }
+  },
+  {
+   "narration": "Hepsini toplayınca konuşurken müzik, tavan olan sıfır virgül sıfır dokuzun yarısında, yani sıfır virgül sıfır 45'te çalıyor. Bu, tavandan yaklaşık 6 desibel aşağısı. Başlangıçtaki varsayılan sıfır virgül on ikiye göre ise yaklaşık 8,5 desibel daha sessiz.",
+   "visual": {
+    "query": "mixing console",
+    "prompt": "a close-up of a mixing console with faders in a row, dark moody light",
+    "motion": {
+     "type": "stat",
+     "value": "-8,5 dB",
+     "label": "Varsayılana göre konuşurken müzik"
+    }
+   }
+  },
+  {
+   "narration": "Bu kadar ayarın üstüne bir de deney açtım. Shorts videolarında müzik seviyesini iki kola ayırdım. A kolu şimdiki seviye. B kolu ise bir kademe daha kısık. İkisi de aynı kanalda, aynı kuralların içinde yayınlanıyor.",
+   "visual": {
+    "query": "ab test",
+    "prompt": "two screens side by side labeled A and B glowing on a dark desk",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "A",
+      "value": "Şimdiki"
+     },
+     "right": {
+      "title": "B",
+      "value": "1 kademe kısık"
+     }
+    }
+   },
+   "bolum": {
+    "ad": "Deney: bir kademe kısık"
+   }
+  },
+  {
+   "narration": "Deney 20 Aralık'ta başladı. Hipotezim şu: müzik biraz kısılınca anlatım daha net duyulur ve izleyici videoda daha uzun kalır. Bu bir hipotez, kanıt değil. Doğru çıkabilir, yanlış da çıkabilir.",
+   "visual": {
+    "query": "calendar december",
+    "prompt": "a dark desk calendar with one date circled in red, soft lamp light",
+    "motion": {
+     "type": "stat",
+     "value": "20 Aralık",
+     "label": "Deney başladı"
+    }
+   }
+  },
+  {
+   "narration": "Sonucu bu videoda söylemiyorum. Ölçüm bitmeden hüküm vermemek için kendime bir kural koydum: ilk 72 saatte karar yok, haftalar boyunca sabırla bakıyorum. Verisi gelince sonucu, iyi ya da kötü, gösteririm.",
+   "visual": {
+    "query": "patience clock",
+    "prompt": "a clock face on a dark background with a glowing 72 hour arc, minimalist",
+    "motion": {
+     "type": "title",
+     "text": "İlk 72 saatte karar yok",
+     "sub": "sabır kuralı"
+    }
+   }
+  },
+  {
+   "narration": "Deneyin zayıf yanını da söyleyeyim. Shorts videolarının izlenmeleri birbirinden çok farklı çıkabiliyor. Küçük bir örneklemle bir kademelik müzik farkının etkisini ayırt etmek zor. O yüzden sonuç gelse bile bunu kesin bir yasa gibi değil, bir ipucu olarak okuyacağım.",
+   "visual": {
+    "query": "small sample chart",
+    "prompt": "a scatter chart with few dots on a dark screen and a question mark"
+   }
+  },
+  {
+   "narration": "Bu videodan üç ders çıkardım. Birincisi: sesi ölçmeden yayınlama. İkincisi: konuşmayı her zaman müziğin önüne koy. Üçüncüsü: sessiz anlarda otomatik düzelticiye körü körüne güvenme, sonucu yeniden ölç.",
+   "visual": {
+    "query": "three lessons",
+    "prompt": "three glowing numbered cards on a dark desk, warm lamp",
+    "motion": {
+     "type": "list",
+     "title": "3 ders",
+     "items": [
+      "Önce ölç",
+      "Konuşma önde",
+      "Sonucu yeniden ölç"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Bu videonun hazırlığında en çok şuna şaşırdım: ses hatasının çoğu yapay zekâdan değil, ölçmeyi unutmaktan geliyor. Kod çalıştığı sürece sayılar tutarlı. Hata, o sayıların hiç kontrol edilmediği anlarda çıkıyor.",
+   "visual": {
+    "query": "checking numbers",
+    "prompt": "a magnifying glass over glowing numbers on a dark screen"
+   }
+  },
+  {
+   "narration": "İsterseniz kendi videonuzda deneyin: son miks hedefi eksi 14 LUFS, anlatım eksi 18, müzik eksi 20, tepe eksi 1. Bu sayıları açıklamaya da yazdım. Ücretsiz bir kontrol listesi olarak kullanabilirsiniz.",
+   "visual": {
+    "query": "checklist",
+    "prompt": "a printed checklist with four ticked boxes on a dark desk, top-down, warm light",
+    "motion": {
+     "type": "list",
+     "title": "Kendi videon için",
+     "items": [
+      "Son miks: -14 LUFS",
+      "Anlatım: -18",
+      "Müzik: -20",
+      "Tepe: -1 dBTP"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Bir sonraki deneyi siz seçin. Arka plan seslerini mi ölçelim, yoksa kapak yazılarını mı? Yorumlara yazın. Yeni deneyleri kaçırmamak için abone olun, takip edin.",
+   "visual": {
+    "query": "poll choice",
+    "prompt": "two glowing doors on a dark wall with one slightly open, mysterious light",
+    "motion": {
+     "type": "question",
+     "text": "Sıradaki deney hangisi olsun?"
+    }
+   }
+  }
+ ],
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: 5 kaynak kaynaklar alanında, rakamlar depodaki koddan; deney sonucu söylenmiyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "U1": "evet: basliklar alanında 3 başlık, her biri 50 karakter altında",
+  "U2": "evet: başlık 50 karakter altında",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: ilk bölüm ilk sahnede, 7 bölüm",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: oynatmaListesi alanında",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ }
+}

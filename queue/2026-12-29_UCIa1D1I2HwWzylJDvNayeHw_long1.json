@@ -1,0 +1,1377 @@
+{
+ "id": "2026-12-29_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "long",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "hiz": 1.12,
+ "publishAt": "2026-12-29T15:00:00.000Z",
+ "bolum": {
+  "no": 51,
+  "ad": "GTA Vice City"
+ },
+ "tanitim": [
+  "Ek paket fikri",
+  "1986 şehri",
+  "Cevap sonda"
+ ],
+ "title": "GTA Vice City Önce Ne Olacaktı?",
+ "basliklar": [
+  "GTA Vice City Önce Ne Olacaktı?",
+  "GTA Vice City Neden Hâlâ Aranıyor?",
+  "GTA Vice City'de Tommy'yi Kim Seslendirdi?"
+ ],
+ "titleAlt": "GTA Vice City Neden Hâlâ Aranıyor?",
+ "topic": "GTA Vice City'nin ek paket fikrinden 1986 şehrine, çıkışına ve bugün yasal oynanışına hikâyesi",
+ "description": "GTA Vice City bugün nasıl oynanır ve nasıl bir oyundu? 2001'deki GTA III'ün ardından bir ek paket olarak düşünülen fikrin 1986'da geçen kurgu bir kıyı şehrine, Tommy Vercetti'ye ve milyonlarca satışa dönüşen hikâyesi. Sence Vice City ilk başta ek paket miydi, tam oyun muydu? Cevap videonun ikinci yarısında.\n\n#gtavicecity #efsaneoyunlar #oyunhikayeleri",
+ "tags": [
+  "gta vice city",
+  "vice city",
+  "tommy vercetti",
+  "efsane oyunlar",
+  "oyun hikayeleri",
+  "gta"
+ ],
+ "thumbnailText": "ÖNCE NEYDİ?",
+ "thumbnailTextAlt": "KİM SESLENDİRDİ?",
+ "thumbnailTextAlt2": "NEDEN ARANIYOR?",
+ "kapak": {
+  "sahne": 0,
+  "sn": 2,
+  "konu": "Neon güneş diskinin önünde palmiyeler ve oyun kolu tutan şaşkın bir oyuncu",
+  "kanit": "1986 · 2002",
+  "ifade": "saskin",
+  "arka": "neon-miami-gecesi-1986"
+ },
+ "kapaklar": [
+  {
+   "sahne": 0,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 6,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 40,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "olcek": 1.8
+    }
+   ]
+  }
+ ],
+ "soru": {
+  "metin": "Vice City ilk başta neydi?",
+  "a": "Ek paket fikri",
+  "b": "Sıfırdan tam oyun",
+  "dogru": "a"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "muzik": "oyun",
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Cuma: bir efsane oyunun daha hikâyesi",
+  "soru": "Vice City'de ilk hangi radyoyu açtın?"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City",
+   "not": "Ekim 2002 PlayStation 2 çıkışı (27 ya da 29 Ekim, kaynaklar ayrışıyor), 1986'da geçen kurgu şehir, Miami'den esinlenme, Tommy Vercetti'nin ilk konuşan ana karakter olması ve Ray Liotta'nın sesi; arama sonucu özetiyle doğrulandı, sayfa ağ sınırı nedeniyle açılamadı"
+  },
+  {
+   "url": "https://www.giantbomb.com/grand-theft-auto-vice-city/3030-17036/releases/",
+   "not": "PC sürümünün 12 Mayıs 2003 tarihli yayını (arama sonucu özeti; kaynağa göre diye geçer)"
+  },
+  {
+   "url": "https://games.slashdot.org/story/03/02/27/2329225/gta-vice-city-sells-85-million-copies-in-3-months",
+   "not": "Take-Two'ya göre ilk üç ayda 8,5 milyon kopya (arama sonucu özeti)"
+  },
+  {
+   "url": "https://www.vgchartz.com/game/12527/grand-theft-auto-vice-city/sales",
+   "not": "Mart 2008 itibarıyla 17,5 milyon kopya (veri sitesi tahmini; metinde bir veri sitesine göre diye geçer)"
+  },
+  {
+   "url": "https://www.gamesradar.com/with-gta-6-taking-us-back-to-miami-heres-how-the-original-gta-vice-city-came-to-life",
+   "not": "Projenin GTA III için ek paket fikrinden büyümesi (arama özeti; anlatılana göre diye geçer). 2021 yeniden yapım koleksiyonunun çıkışında eleştirilmesi bu aramada doğrulanamadı; metinde kaynaklara göre diye hedge edildi, yayın öncesi gözden geçirilmeli. Üretim süresi kaynaklarda 9 ya da 18 ay diye ayrıştığı için söylenmedi"
+  }
+ ],
+ "kurgu": false,
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "What Was GTA Vice City Supposed to Be at First?",
+   "description": "How GTA Vice City started as an expansion pack idea for GTA III, then became a full game set in 1986 with Tommy Vercetti. Do you think it began as an expansion or a full game? The answer comes in the second half.\n\n#gtavicecity #retrogaming #gamestories"
+  }
+ },
+ "paket": {
+  "merak": "GTA Vice City ilk başta ek paket miydi, tam oyun muydu?",
+  "cevap": "Ek paket fikri",
+  "cevapSahne": 38,
+  "kapakAni": "1. sahne: neon güneş diski ve palmiyeler önünde şaşkın oyuncu, dev EK PAKET yazısı"
+ },
+ "scenes": [
+  {
+   "mekan": "neon-miami-gecesi-1986",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Vice City önce bir ek paketti. Sence nasıl tam bir oyuna dönüştü? Yeni bir şehirle mi, yeni bir motorla mı? Cevap videonun ikinci yarısında. Bu videoda cevabı tarihlerle ve rakamlarla adım adım göreceğiz."
+    }
+   ],
+   "aciklama": "0-4,6 sn: Oyuncu ekrana işaret eder. 4,6-9,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Soğuk Açılış",
+   "buyukYazi": {
+    "ust": "EK PAKET",
+    "alt": "tam oyun oldu"
+   }
+  },
+  {
+   "mekan": "neon-miami-gecesi-1986",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Neon ışıkları, palmiyeler, 1986. Bu şehir gerçekte yok. Ama Miami'den ilham aldığı söyleniyor. Bugün bile adı anıldığında akla ilk gelen şey bu neon görüntü."
+    }
+   ],
+   "aciklama": "0-2,5 sn: Oyuncu düşünür. 2,5-5,0 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun salonunda o yıllarda herkes aynı şeyi soruyordu: bu oyun nasıl bu kadar büyüdü? Cevap için önce oyunun nasıl doğduğuna bakmak gerekiyor."
+    }
+   ],
+   "aciklama": "0-2,7 sn: Oyuncu ekrana işaret eder. 2,7-5,4 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "tup-tv-salon-2002-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Cevap, tahmin edeceğinizden daha sade. Ama önce 2001 sonbaharına geri dönelim. O yıl çıkan oyun, Vice City'nin zeminini hazırlayan oyundu."
+    }
+   ],
+   "aciklama": "0-2,1 sn: Oyuncu kıpırdamadan bakar. 2,1-4,2 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2001",
+    "alt": "GTA III çıktı"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Her şey GTA III ile başladı. 2001'de çıkan bu oyun Liberty City adlı kurgu bir şehirde geçiyordu. Büyük bir şehir, serbest dolaşma ve görevler: seri bu formülle tanındı."
+    }
+   ],
+   "aciklama": "0-3,3 sn: Geliştirici ekrana işaret eder. 3,3-6,5 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Doğuş",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Ek Paket Fikri"
+   },
+   "buyukYazi": {
+    "ust": "2001",
+    "alt": "GTA III"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun bitince Rockstar'ın önünde klasik bir soru vardı: mutlu olan bu kadar oyuncuya yeni bir şey ver. Böyle bir başarıdan sonra yeni bir proje beklenen bir adımdı."
+    }
+   ],
+   "aciklama": "0-3,3 sn: Geliştirici ekrana işaret eder. 3,3-6,5 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Anlatılana göre ilk fikir basitti: GTA III için yeni görevler ve bazı yenilikler içeren bir ek paket hazırlamak. O yıllarda ek paketler, oyunculara kısa sürede yeni içerik sunmak için sık kullanılan bir yöntemdi."
+    }
+   ],
+   "aciklama": "0-3,5 sn: Geliştirici düşünür. 3,5-6,9 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ek paket, yeni bir oyundan çok daha hızlı yapılır. Aynı motor, aynı şehir, birkaç yeni görev. Ekip için bu hem zaman hem maliyet açısından rahat bir yol gibi görünüyordu."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Geliştirici ekrana işaret eder. 3,1-6,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir kaynağa göre iş, GTA III'ü bilgisayara taşımakla birlikte yürüyordu. Ekibin elinde zaten hazır bir motor vardı. Yani başlangıçta büyük bir devrimden çok, kolay bir uzantı düşünülüyordu."
+    }
+   ],
+   "aciklama": "0-3,3 sn: Geliştirici kıpırdamadan bakar. 3,3-6,5 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ama fikir büyüdükçe ek paket küçük kaldı. Bu kez eski şehre yeni görevler değil, yepyeni bir şehir fikri konuşulmaya başladı. Bir fikrin yönünü çoğu zaman tek bir toplantı değil, art arda gelen küçük kararlar değiştirir."
+    }
+   ],
+   "aciklama": "0-3,8 sn: Geliştirici ekrana işaret eder. 3,8-7,7 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "gelistirici",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.6,
+     "sure": 2.5,
+     "zoom": 3.0
+    }
+   ]
+  },
+  {
+   "mekan": "neon-miami-gecesi-1986",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Seçilen yer Vice City oldu. Gerçek Miami'den esinlenmiş, kurgu bir kıyı şehri. İsim de bu yüzden akılda kalıyor: kulağa hem eğlenceli hem tehlikeli geliyor."
+    }
+   ],
+   "aciklama": "0-2,3 sn: Oyuncu ekrana işaret eder. 2,3-4,6 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "VICE CITY",
+    "alt": "kurgu kıyı şehri"
+   }
+  },
+  {
+   "mekan": "neon-miami-gecesi-1986",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Zaman da farklıydı: 1986. Yani neon tabelalar, açık renkli gömlekler ve sentezleyici müziği. O dönemin renk paleti de bu fikre uyuyordu: pembe, turkuaz ve sarı."
+    }
+   ],
+   "aciklama": "0-2,5 sn: Oyuncu ekrana işaret eder. 2,5-5,0 sn: Arkadaşı kolunu kaldırıp sevinir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "1986",
+    "alt": "80'ler"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Serinin ilk konuşan ana kahramanı da bu oyunda geldi: Tommy Vercetti. Sesini Ray Liotta verdi. Karakterin bir sesi olması, oyunun sinema hissini güçlendirdi."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Geliştirici ekrana işaret eder. 2,9-5,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "TOMMY",
+    "alt": "Ray Liotta"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Önceki oyunun kahramanı hiç konuşmuyordu. Şimdi bir başrol sesi, hikâyeye ilk kez bir karakter kişiliği veriyordu. Bu fark küçük görünür, ama anlatımı baştan değiştirir."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Geliştirici düşünür. 3,1-6,2 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "neon-miami-gecesi-1986",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Radyo istasyonları da 80'lerin hissini taşıyordu. Araba bindiğinizde sokağın sesi değişiyordu. Oyuncu radyoyu değiştirdikçe şehrin havası da değişiyordu."
+    }
+   ],
+   "aciklama": "0-2,1 sn: Oyuncu ekrana işaret eder. 2,1-4,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "neon-miami-gecesi-1986",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yani bu bir ek paketin sıkıştırılmış hâli değil, kendi zamanı, kendi şehri ve kendi sesi olan bir oyundu. Oyuncular için kısa vadede en güçlü etki buydu: şehir bir dönemi hatırlatıyordu."
+    }
+   ],
+   "aciklama": "0-3,5 sn: Oyuncu kolunu kaldırıp sevinir. 3,5-6,9 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Üretim süresi için kaynaklar farklı sayılar veriyor. Bu yüzden süre konusunda kesin bir rakam söylemeyeceğim. Bu belirsizlik normal; geliştirme süreleri dışarıdan çoğu zaman net görülmez."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Geliştirici omuz silker. 2,9-5,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Burada küçük bir ders var: Bir fikir küçük başlayabilir. Ama ekip büyüdüğünü fark ederse, planı da büyütür. Bir ek paket olabilecek fikir, daha büyük bir yapım olarak yeniden şekillendi."
+    }
+   ],
+   "aciklama": "0-3,3 sn: Geliştirici ekrana işaret eder. 3,3-6,5 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun Ekim 2002'de PlayStation 2 için çıktı. Tarih kaynağa göre 27 ya da 29 Ekim diye geçiyor."
+    }
+   ],
+   "aciklama": "0-3,3 sn: Oyuncu ekrana işaret eder. 3,3-6,5 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Çıkış",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "PlayStation 2'de"
+   },
+   "buyukYazi": {
+    "ust": "EKİM 2002",
+    "alt": "PlayStation 2"
+   }
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Satışlar hızlı başladı. Birazdan rakamlara bakacağız, ama önce o dönemin oyuncusunun ekranında ne olduğunu hatırlayalım. Konsol dünyasında bu, ilgiyle beklenen bir çıkış sayılıyordu."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Oyuncu kolunu kaldırıp sevinir. 2,9-5,8 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "tup-tv-salon-2002-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Akşam, tüplü televizyonun karşısında bir kumanda, bir koltuk ve bir şehir. O dönemin ev eğlencesi buydu. O yıllarda oyun kültürü büyük ölçüde arkadaş tavsiyesiyle yayılıyordu, diye anlatılır."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Oyuncu ekrana işaret eder. 3,1-6,2 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor",
+     "esya": "oyun-kolu"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "tup-tv-salon-2002-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Mayıs 2003'te bilgisayar sürümü geldi. Bu tarih de bazı kaynaklarda bu şekilde geçiyor. Bu ayrıntı küçük, ama o dönemi anlatıyor: önce konsol, sonra bilgisayar."
+    }
+   ],
+   "aciklama": "0-2,5 sn: Oyuncu kıpırdamadan bakar. 2,5-5,0 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "MAYIS 2003",
+    "alt": "bilgisayar"
+   }
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bilgisayar sürümü, birçok oyuncunun anlattığına göre internet kafelerde kendine yer buldu. Bilgisayarda oynayanlar için hikâye biraz daha farklı bir yerde devam etti."
+    }
+   ],
+   "aciklama": "0-2,1 sn: Oyuncu ekrana işaret eder. 2,1-4,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Türkiye'de Efsane",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "İnternet Kafe Yılları"
+   }
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kafede bir koltuk kapıp saatlerce şehirde dolaşan çok kişi hatırlayabilir. Bunun resmi bir rakamı yok, ama anılar canlı. Bu yüzden anılar, bölgeden bölgeye ve kişiden kişiye değişiyor."
+    }
+   ],
+   "aciklama": "0-3,5 sn: Oyuncu düşünür. 3,5-6,9 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Anlatılanlara göre arkadaşlar sırayla oynar, birinin takıldığı görevi diğeri denerdi."
+    }
+   ],
+   "aciklama": "0-2,0 sn: Oyuncu ekrana işaret eder. 2,0-4,0 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "O günlerde bazı oyuncular için Vice City bir oyundan çok, mahalle sohbetiydi. Herkesin anlatacak bir hikâyesi vardı. Böyle ortak anılar bir oyunu yıllarca canlı tutar."
+    }
+   ],
+   "aciklama": "0-3,3 sn: Oyuncu kıpırdamadan bakar. 3,3-6,5 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "tup-tv-salon-2002-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki sizin ilk Vice City anınız ne? Eve kumandayla mı geldiniz, internet kafede mi oynadınız?"
+    }
+   ],
+   "aciklama": "0-2,9 sn: Oyuncu ekrana işaret eder. 2,9-5,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "grafik",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Satış rakamlarına bakalım. Take-Two'ya göre oyun ilk üç ayda 8,5 milyon kopyayı geçti. Bu açıklama, oyunun ilk dönem başarısını gösteren en net veri."
+    }
+   ],
+   "aciklama": "0-2,5 sn: Geliştirici ekrana işaret eder. 2,5-5,0 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Patlama ve Kriz",
+   "kart": {
+    "ust": "DÖRDÜNCÜ KISIM",
+    "alt": "Rakamlar"
+   },
+   "buyukYazi": {
+    "ust": "8,5 MİLYON",
+    "alt": "ilk üç ay"
+   }
+  },
+  {
+   "mekan": "grafik",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir veri sitesine göre toplam satış, Mart 2008'e kadar 17,5 milyona ulaştı. Bu rakam kaynaklara göre değişebilir. Bu rakam, o dönem için oldukça büyük bir başarı olarak anılıyor."
+    }
+   ],
+   "aciklama": "0-3,3 sn: Geliştirici ekrana işaret eder. 3,3-6,5 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "17,5 MİLYON",
+    "alt": "2008'e kadar"
+   }
+  },
+  {
+   "mekan": "grafik",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Rakamlar büyük, ama aynı sayıları her kaynakta göremezsiniz. Bu yüzden bu videoda iki ayrı kaynaktan iki ayrı sayı veriyorum. Rakamların farklı olması şaşırtıcı değil; satış verileri kaynağa göre değişiyor."
+    }
+   ],
+   "aciklama": "0-3,7 sn: Geliştirici kıpırdamadan bakar. 3,7-7,3 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu başarıyı büyük yapan şey rakamlardan çok, oyunun bir marka olması oldu. Vice City artık bir şehir değil, bir kültür adıydı. Marka olmak, tek oyunu aşmaktır."
+    }
+   ],
+   "aciklama": "0-4,0 sn: Geliştirici ekrana işaret eder. 4,0-8,1 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Elbette her efsanenin bir kriz sayfası vardır. Vice City'nin hikâyesi 2021'de yeniden yapım koleksiyonuyla yeniden gündeme geldi. Başarı hikâyelerinin yanında, yeni yapımların zorluklarını da anlatmak gerekiyor."
+    }
+   ],
+   "aciklama": "0-3,3 sn: Geliştirici kıpırdamadan bakar. 3,3-6,5 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2021",
+    "alt": "yeniden yapım"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kaynaklara göre bu koleksiyon çıkışında teknik sorunlar nedeniyle eleştirildi. Yani efsaneyi yeniden yapmak, ilk yapmaktan kolay değil. Bu yeniden yapım, eski oyunun anılarını yeni oyunculara taşımayı hedefliyordu."
+    }
+   ],
+   "aciklama": "0-3,3 sn: Geliştirici düşünür. 3,3-6,5 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Eski bir oyunu yeniden yapmak ölçü gerektirir. Oyuncu kafasında bir görüntü taşır ve ona tam sadık kalmak ister. Beklentiler yüksek olunca eleştiri de yüksek geliyor."
+    }
+   ],
+   "aciklama": "0-3,5 sn: Geliştirici ekrana işaret eder. 3,5-6,9 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki bugün Vice City'yi nasıl oynarsınız? Önce bir uyarı: korsan sürümler, crack ve yama dosyalarını anlatmıyorum. Bu kanalın değişmez kuralı: yalnızca resmi ve yasal yollar."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Geliştirici ekrana işaret eder. 3,1-6,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Bugün",
+   "kart": {
+    "ust": "BEŞİNCİ KISIM",
+    "alt": "Cevap Zamanı"
+   },
+   "buyukYazi": {
+    "ust": "YASAL YOL",
+    "alt": "tek yol"
+   }
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yasal yol, oyunun ya da koleksiyonun resmi mağazalarda satışta olup olmadığına bakmak. Satışta ne var, o hafta değişebilir. Bugün oynamak isteyenler için en önemli konu, yasal olan yolu seçmek."
+    }
+   ],
+   "aciklama": "0-3,5 sn: Geliştirici kıpırdamadan bakar. 3,5-6,9 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "tup-tv-salon-2002-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Şimdi videonun başındaki soruya dönelim. Vice City ilk başta nasıl bir şeydi? Ek paket mi, tam oyun mu? Tahmininizi aklınızda tutun, cevap hemen geliyor."
+    }
+   ],
+   "aciklama": "0-3,5 sn: Oyuncu ekrana işaret eder. 3,5-6,9 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "tup-tv-salon-2002-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: ek paket fikri. Anlatılana göre iş, GTA III için bir ek paket olarak düşünülmüştü."
+    }
+   ],
+   "aciklama": "0-3,1 sn: Oyuncu kolunu kaldırıp sevinir. 3,1-6,2 sn: Arkadaşı ekrana işaret eder.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "DOĞRU CEVAP",
+    "alt": "ek paket fikri"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Ama bu fikir büyüdü. Yeni bir şehir, yeni bir yıl, yeni bir ana karakter ve yeni bir müzik dünyası ortaya çıktı. Tahmininiz neydi? Yorumlarda bir kişiyle tartışabilirsiniz."
+    }
+   ],
+   "aciklama": "0-4,0 sn: Geliştirici ekrana işaret eder. 4,0-8,1 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yani bu hikâyenin dersi şu: bir ek paket olabilirdi, ama ekip daha büyük bir şeyin peşine düştü. Bu, oyun dünyasında oldukça yaygın bir yol: küçük başla, büyüt."
+    }
+   ],
+   "aciklama": "0-3,3 sn: Geliştirici düşünür. 3,3-6,5 sn: Arkadaşı kolunu kaldırıp sevinir.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "neon-miami-gecesi-1986",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bugün bile 1986'nın neon renklerini hatırlayanlar çok. Bu yüzden Vice City, yaşlandı ama silinmedi. Bu da oyunun bugün hâlâ aranmasının nedenlerinden biri."
+    }
+   ],
+   "aciklama": "0-2,7 sn: Oyuncu ekrana işaret eder. 2,7-5,4 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Vice City'nin hikâyesi bize bir şey gösteriyor: büyük oyunlar bazen küçük bir fikirden doğuyor. Müzik, renk ve atmosfer birleşince oyun bir zaman kapsülüne dönüşüyor."
+    }
+   ],
+   "aciklama": "0-2,7 sn: Oyuncu ekrana işaret eder. 2,7-5,4 sn: Arkadaşı kolunu kaldırıp sevinir.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Cuma günü bir efsane oyunun daha hikâyesi seni bekliyor. Yeni oyun hikâyelerini kaçırmamak için abone olup takip et, videoyu beğen."
+    }
+   ],
+   "aciklama": "0-3,8 sn: Oyuncu ekrana işaret eder. 3,8-7,7 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  }
+ ],
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: 5 kaynak kaynaklar alanında; kesin olmayanlar kaynaklara göre/anlatılana göre diye geçiyor; üretim süresi söylenmedi",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "U1": "evet: basliklar alanında 3 başlık, her biri 50 karakter altında",
+  "U2": "evet: başlık 50 karakter altında",
+  "U3": "evet: bkz. senaryo",
+  "U4": "evet: bkz. senaryo",
+  "U5": "evet: bkz. senaryo",
+  "U6": "evet: 5 kısım, ilki ilk sahnede",
+  "U7": "evet: bkz. senaryo",
+  "U8": "evet: bkz. senaryo",
+  "U9": "evet: oynatmaListesi alanında",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ }
+}
