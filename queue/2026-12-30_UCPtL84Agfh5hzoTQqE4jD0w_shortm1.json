@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-30_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-30T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #30",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-12-29_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Arçelik: 1955'te Sütlüce'de kurulan çelik eşya üreticisi, 1956 kalorifer peteği, 1959 çamaşır makinesi",
+ "title": "Arçelik Önce Ne Üretiyordu?",
+ "description": "Markaların Hikâyesi #30\nArçelik, kaynaklara göre 1955'te İstanbul Sütlüce'de kuruldu. Çelikten kalorifer peteği üretimi 1956'da lisansla başladı; çamaşır makinesi 1959'da, buzdolabı 1960'ta geldi.\n\nKaynaklar: Arçelik; Gazete Oksijen\n\n#arçelik #markalarınhikayesi #markahikayesi",
+ "tags": [
+  "arçelik",
+  "arçelik hikayesi",
+  "kalorifer peteği",
+  "markaların hikayesi",
+  "lamba altında",
+  "türk markaları"
+ ],
+ "baslikKart": [
+  "Arçelik'in ilk ürünü",
+  "makine değildi"
+ ],
+ "soru": {
+  "metin": "Arçelik 1956'da ne üretmeye başladı?",
+  "a": "Kalorifer peteği",
+  "b": "Buzdolabı",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin evde hâlâ Arçelik var mı?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Arçelik çamaşır makinesinden önce ne üretiyordu?",
+  "cevap": "Çelikten kalorifer peteği",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: PETEK? ve BUZDOLABI? etiketli iki nesne"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://www.arcelikglobal.com/en/company/about-us/history/",
+   "not": "1955'te Sütlüce'de kuruluş, 1959 ilk çamaşır makinesi, 1960 ilk buzdolabı (arama özeti; sayfa açılamadı, yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://gazeteoksijen.com/koc-100-yil-gazetesi/arcelik-devrimi-275929",
+   "not": "Şirketin çelik eşya amacıyla kurulması ve 1956'da lisansla çelik kalorifer peteği üretimi (tek kaynak; arama özeti, 'kaynaklara göre' diye geçer, yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "What Did Arçelik Make First?",
+   "description": "Brand Stories #30\nArçelik was reportedly founded in 1955 in Istanbul's Sütlüce to make steel goods. Licensed steel radiator production began in 1956; the washing machine came in 1959 and the refrigerator in 1960.\n\n#arcelik #brandstory #turkishbrands"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "muzik-seviye",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; 1956 petek bilgisi tek kaynaktan, 'kaynaklara göre' diye geçer; sayfalar açılamadı, yayın öncesi gözden geçirilmeli"
+ },
+ "scenes": [
+  {
+   "narration": "Arçelik çamaşır makinesiyle başlamadı. Sence 1956'da ne üretiyordu? Kalorifer peteği mi, buzdolabı mı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst BIS=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x-30*s,y-22*s,60*s,44*s,'#E3B66B','#B8863A',3));for(let i=0;i<3;i++)for(let j=0;j<2;j++)ink(ell(x-16*s+i*16*s,y-8*s+j*14*s,2.5*s,2.5*s,6),{close:true,fill:'#7A5420',w:1,seed:i*3+j});ctx.restore();};\nconst MAN=(x,y,s,c,a,sw)=>{ctx.save();ctx.globalAlpha=a;const z=Math.sin(T*3)*(sw||0);ink(ell(x,y-70*s,16*s,16*s,14),{close:true,fill:'#F2E2C4',w:3,seed:Math.round(x)});dolgu([[x-14*s,y-52*s],[x+14*s,y-52*s],[x+16*s,y-8*s],[x-16*s,y-8*s]],[c,'#2A2A2A'],{w:3});ink(ln([x-14*s,y-48*s],[x-30*s,y-22*s+z],6),{w:5,seed:4});ink(ln([x+14*s,y-48*s],[x+30*s,y-22*s-z],6),{w:5,seed:5});ink(ln([x-8*s,y-8*s],[x-10*s,y+30*s],6),{w:5,seed:6});ink(ln([x+8*s,y-8*s],[x+10*s,y+30*s],6),{w:5,seed:7});ctx.restore();};\nconst FUM=(x,y,n)=>{for(let i=0;i<n;i++){const p=(T*.35+i/n)%1;ctx.save();ctx.globalAlpha=(1-p)*.55;ink(ell(x+Math.sin(T*2+i)*14+p*30,y-p*130,12+p*20,10+p*16,12),{close:true,fill:'#CFCFCF',w:2,seed:90+i});ctx.restore();}};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,70,520,{a:.5});const a=w('Kalorifer'),b=w('buzdolabı');dolgu([[40,640],[960,640],[960,540],[40,540]],['#8a6a42','#4a3220'],{w:4});\n{const p=eo(pr(u,a+0.00,a+.7+0.00));ctx.save();ctx.globalAlpha=p;golge(()=>dolgu([[130,540],[120,400],[150,360],[250,360],[280,400],[270,540]],['#F4EEDD','#C8BC9E'],{w:5}));ink(ln([160,370],[240,370],6),{w:3,seed:0});ctx.restore();etk('petek',200,605,p,{size:40});}\n{const p=eo(pr(u,b+0.15,b+.7+0.15));ctx.save();ctx.globalAlpha=p;golge(()=>BOX(730,430,140,110,'#C03A2B','#7A1E14',5));BOX(730,430,140,30,'#E8B64A','#B8862A',4);txt('buzdolabı',800,510,34,{c:'#FBF6EA'});ctx.restore();etk('buzdolabı',800,605,p,{size:40});}\ntxt('1956',500,150,80,{c:K.ak,a:eo(pr(u,b,b+.6))});tabanGolge(500,560,420);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Kaynaklara göre şirket 1955'te İstanbul Sütlüce'de, çelikten eşya yapmak için kuruldu.",
+   "ifade": "anlatiyor",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst BIS=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x-30*s,y-22*s,60*s,44*s,'#E3B66B','#B8863A',3));for(let i=0;i<3;i++)for(let j=0;j<2;j++)ink(ell(x-16*s+i*16*s,y-8*s+j*14*s,2.5*s,2.5*s,6),{close:true,fill:'#7A5420',w:1,seed:i*3+j});ctx.restore();};\nconst MAN=(x,y,s,c,a,sw)=>{ctx.save();ctx.globalAlpha=a;const z=Math.sin(T*3)*(sw||0);ink(ell(x,y-70*s,16*s,16*s,14),{close:true,fill:'#F2E2C4',w:3,seed:Math.round(x)});dolgu([[x-14*s,y-52*s],[x+14*s,y-52*s],[x+16*s,y-8*s],[x-16*s,y-8*s]],[c,'#2A2A2A'],{w:3});ink(ln([x-14*s,y-48*s],[x-30*s,y-22*s+z],6),{w:5,seed:4});ink(ln([x+14*s,y-48*s],[x+30*s,y-22*s-z],6),{w:5,seed:5});ink(ln([x-8*s,y-8*s],[x-10*s,y+30*s],6),{w:5,seed:6});ink(ln([x+8*s,y-8*s],[x+10*s,y+30*s],6),{w:5,seed:7});ctx.restore();};\nconst FUM=(x,y,n)=>{for(let i=0;i<n;i++){const p=(T*.35+i/n)%1;ctx.save();ctx.globalAlpha=(1-p)*.55;ink(ell(x+Math.sin(T*2+i)*14+p*30,y-p*130,12+p*20,10+p*16,12),{close:true,fill:'#CFCFCF',w:2,seed:90+i});ctx.restore();}};\nzemin('gok');kamera(1.06-.04*eo(pr(u,0,6)));isik(780,90,480,{a:.5});const a=w('Sütlüce'),b=w('çelikten');\ndolgu([[0,700],[0,540],[1000,540],[1000,700]],['#9A8A6A','#5A4A32'],{w:4});\nconst p=eo(pr(u,0,.9));ctx.save();ctx.globalAlpha=p;golge(()=>BOX(120,330,520,210,'#C8B89A','#8A7A5A',5));\nfor(let i=0;i<4;i++){dolgu([[120+i*130,330],[120+i*130,260],[250+i*130,330]],['#A8503A','#6A2A1E'],{w:4});}\nfor(let i=0;i<5;i++)ink(kutu(150+i*100,400,58,60),{close:true,fill:'rgba(255,220,140,'+(.7+.25*Math.sin(T*3+i))+')',w:3,seed:70+i});\nBOX(680,200,70,340,'#8A5A42','#5A3A2A',5);BOX(780,260,60,280,'#8A5A42','#5A3A2A',5);ctx.restore();FUM(715,200,3);FUM(810,260,3);\nconst q=eo(pr(u,a,a+.6));kart(330,100,340,70,{a:q,c:'#EFE4CB'});txt('SÜTLÜCE',500,150,42,{a:q,c:K.bordo});\nsayac(1955,500,640,90,b,b+1,{c:K.ak});for(let i=0;i<3;i++){const x=((T*60+i*350)%1200)-100;MAN(x,570,.8,'#555',1,6);}tabanGolge(380,545,300);parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Çamaşır makinesi 1959'da, buzdolabı ise 1960'ta geldi.",
+   "ifade": "anlatiyor",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst BIS=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x-30*s,y-22*s,60*s,44*s,'#E3B66B','#B8863A',3));for(let i=0;i<3;i++)for(let j=0;j<2;j++)ink(ell(x-16*s+i*16*s,y-8*s+j*14*s,2.5*s,2.5*s,6),{close:true,fill:'#7A5420',w:1,seed:i*3+j});ctx.restore();};\nconst MAN=(x,y,s,c,a,sw)=>{ctx.save();ctx.globalAlpha=a;const z=Math.sin(T*3)*(sw||0);ink(ell(x,y-70*s,16*s,16*s,14),{close:true,fill:'#F2E2C4',w:3,seed:Math.round(x)});dolgu([[x-14*s,y-52*s],[x+14*s,y-52*s],[x+16*s,y-8*s],[x-16*s,y-8*s]],[c,'#2A2A2A'],{w:3});ink(ln([x-14*s,y-48*s],[x-30*s,y-22*s+z],6),{w:5,seed:4});ink(ln([x+14*s,y-48*s],[x+30*s,y-22*s-z],6),{w:5,seed:5});ink(ln([x-8*s,y-8*s],[x-10*s,y+30*s],6),{w:5,seed:6});ink(ln([x+8*s,y-8*s],[x+10*s,y+30*s],6),{w:5,seed:7});ctx.restore();};\nconst FUM=(x,y,n)=>{for(let i=0;i<n;i++){const p=(T*.35+i/n)%1;ctx.save();ctx.globalAlpha=(1-p)*.55;ink(ell(x+Math.sin(T*2+i)*14+p*30,y-p*130,12+p*20,10+p*16,12),{close:true,fill:'#CFCFCF',w:2,seed:90+i});ctx.restore();}};\nzemin('belge');kamera(1+.04*eo(pr(u,0,6)));isik(500,80,520,{a:.45});const a=w('1959'),b=w('1960');\ndolgu([[60,420],[940,420],[940,440],[60,440]],['#6A4A2A','#3A2A1A'],{w:4});ink(ln([100,430],[900,430],20),{w:5,pp:eo(pr(u,0,1))});\n{const p=eo(pr(u,a+0.0,a+.6+0.0));ctx.save();ctx.globalAlpha=p;ink(ell(180,430,20,20,14),{close:true,fill:K.ak,w:4,seed:130});ctx.restore();txt('1959',180,330,64,{c:K.bordo,a:p});etk('çamaşır makinesi',180,520,p,{size:36});}\n{const p=eo(pr(u,b+0.2,b+.6+0.2));ctx.save();ctx.globalAlpha=p;ink(ell(820,430,20,20,14),{close:true,fill:K.ak,w:4,seed:131});ctx.restore();txt('1960',820,310,64,{c:K.bordo,a:p});etk('buzdolabı',820,520,p,{size:36});}\ntabanGolge(500,450,420);parcacik('kivilcim',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: kalorifer peteği. Çelikten petek üretimi, kaynaklara göre 1956'da lisansla başladı.",
+   "ifade": "gururlu",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst BIS=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x-30*s,y-22*s,60*s,44*s,'#E3B66B','#B8863A',3));for(let i=0;i<3;i++)for(let j=0;j<2;j++)ink(ell(x-16*s+i*16*s,y-8*s+j*14*s,2.5*s,2.5*s,6),{close:true,fill:'#7A5420',w:1,seed:i*3+j});ctx.restore();};\nconst MAN=(x,y,s,c,a,sw)=>{ctx.save();ctx.globalAlpha=a;const z=Math.sin(T*3)*(sw||0);ink(ell(x,y-70*s,16*s,16*s,14),{close:true,fill:'#F2E2C4',w:3,seed:Math.round(x)});dolgu([[x-14*s,y-52*s],[x+14*s,y-52*s],[x+16*s,y-8*s],[x-16*s,y-8*s]],[c,'#2A2A2A'],{w:3});ink(ln([x-14*s,y-48*s],[x-30*s,y-22*s+z],6),{w:5,seed:4});ink(ln([x+14*s,y-48*s],[x+30*s,y-22*s-z],6),{w:5,seed:5});ink(ln([x-8*s,y-8*s],[x-10*s,y+30*s],6),{w:5,seed:6});ink(ln([x+8*s,y-8*s],[x+10*s,y+30*s],6),{w:5,seed:7});ctx.restore();};\nconst FUM=(x,y,n)=>{for(let i=0;i<n;i++){const p=(T*.35+i/n)%1;ctx.save();ctx.globalAlpha=(1-p)*.55;ink(ell(x+Math.sin(T*2+i)*14+p*30,y-p*130,12+p*20,10+p*16,12),{close:true,fill:'#CFCFCF',w:2,seed:90+i});ctx.restore();}};\nzemin('belge');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,520,{a:.45});const a=w('Doğru'),b=w('lisansla');\ngolge(()=>BOX(250,380,500,180,'#B8A890','#7A6A52',5));for(let i=0;i<3;i++){BOX(290+i*150,330,60,100,'#8A5A42','#5A3A2A',4);FUM(320+i*150,330,2);}\ntxt('1956',500,200,120,{c:K.ak,a:eo(pr(u,a,a+.6))});etk('çelik petek',500,640,eo(pr(u,b,b+.6)),{size:46});tabanGolge(500,590,420);parcacik('kivilcim',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Sizin evde hâlâ Arçelik var mı? Yorumlara yazın. Aynı serinin uzun videosu ilgili videoda; abone olun, takip edin.",
+   "ifade": "merakli",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst BIS=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x-30*s,y-22*s,60*s,44*s,'#E3B66B','#B8863A',3));for(let i=0;i<3;i++)for(let j=0;j<2;j++)ink(ell(x-16*s+i*16*s,y-8*s+j*14*s,2.5*s,2.5*s,6),{close:true,fill:'#7A5420',w:1,seed:i*3+j});ctx.restore();};\nconst MAN=(x,y,s,c,a,sw)=>{ctx.save();ctx.globalAlpha=a;const z=Math.sin(T*3)*(sw||0);ink(ell(x,y-70*s,16*s,16*s,14),{close:true,fill:'#F2E2C4',w:3,seed:Math.round(x)});dolgu([[x-14*s,y-52*s],[x+14*s,y-52*s],[x+16*s,y-8*s],[x-16*s,y-8*s]],[c,'#2A2A2A'],{w:3});ink(ln([x-14*s,y-48*s],[x-30*s,y-22*s+z],6),{w:5,seed:4});ink(ln([x+14*s,y-48*s],[x+30*s,y-22*s-z],6),{w:5,seed:5});ink(ln([x-8*s,y-8*s],[x-10*s,y+30*s],6),{w:5,seed:6});ink(ln([x+8*s,y-8*s],[x+10*s,y+30*s],6),{w:5,seed:7});ctx.restore();};\nconst FUM=(x,y,n)=>{for(let i=0;i<n;i++){const p=(T*.35+i/n)%1;ctx.save();ctx.globalAlpha=(1-p)*.55;ink(ell(x+Math.sin(T*2+i)*14+p*30,y-p*130,12+p*20,10+p*16,12),{close:true,fill:'#CFCFCF',w:2,seed:90+i});ctx.restore();}};\nzemin('sokak');kamera(1+.04*eo(pr(u,0,6)));isik(500,80,520,{a:.4});const a=w('Sizin'),b=w('abone');\ndolgu([[0,700],[0,560],[1000,560],[1000,700]],['#5A5A66','#2A2A33'],{w:4});for(let i=0;i<6;i++)BOX(((i*220-T*120)%1300)-100,628,110,10,'#E8E0CC','#C8C0AC',2);\nconst x=-300+eo(pr(u,0,3))*620;ctx.save();ctx.translate(x,0);golge(()=>BOX(120,400,300,170,'#8A6A42','#5A3E22',5));BOX(420,440,130,130,'#2B5FD9','#1A3A8A',5);BOX(450,455,70,45,'#BFE2F2','#7FB6D6',3);\nfor(let i=0;i<3;i++){ink(ell(190+i*130,575,36,36,18),{close:true,fill:'#2A2A2A',w:5,seed:140+i});ink(ell(190+i*130,575,12,12,10),{close:true,fill:'#999',w:2,seed:144+i});}\nfor(let i=0;i<3;i++)BOX(150+i*90,350,80,50,'#C03A2B','#7A1E14',3);ctx.restore();\nconst q=eo(pr(u,b,b+.6));kart(300,120,400,70,{a:q,c:'#EFE4CB'});txt('ARÇELİK',500,170,46,{a:q,c:K.bordo});tabanGolge(x+300,580,320);parcacik('toz',{adet:10,a:.4});"
+  }
+ ]
+}

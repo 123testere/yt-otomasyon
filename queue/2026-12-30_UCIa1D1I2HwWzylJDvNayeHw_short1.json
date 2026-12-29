@@ -1,0 +1,206 @@
+{
+ "id": "2026-12-30_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "publishAt": "2026-12-30T16:00:00.000Z",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "bolum": {
+  "no": 52,
+  "ad": "Stardew Valley"
+ },
+ "ilgiliVideo": "2026-12-29_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "title": "Stardew Valley'i Tek Kişi Kaç Yılda Yaptı?",
+ "description": "Stardew Valley'i Eric Barone tek başına yaptı. Sence kaç yıl sürdü: bir yıl mı, dört yıl mı? Cevap videoda, yorumlara yaz!\n\n#stardewvalley #oyunhikayeleri #indieoyun",
+ "tags": [
+  "stardew valley",
+  "stardew valley hikayesi",
+  "eric barone",
+  "oyun hikayeleri",
+  "indie oyun",
+  "tek kişilik oyun"
+ ],
+ "topic": "Stardew Valley'in tek kişi tarafından yaklaşık dört yılda yapılması",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "ceviriler": {
+  "en": {
+   "title": "How Many Years Did One Person Spend on Stardew Valley?",
+   "description": "Eric Barone made Stardew Valley alone. How long did it take: one year or four? Find out in the video and tell us in the comments!\n\n#stardewvalley #gamestories #indiegame"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN TAHMİNİN?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen bir çiftlik oyununda en son kaç saat harcadın?"
+ },
+ "tanitim": [
+  "Tek kişi",
+  "Kaç yıl sürdü?"
+ ],
+ "soru": {
+  "metin": "Stardew Valley kaç yılda yapıldı?",
+  "a": "Bir yıl",
+  "b": "Yaklaşık dört yıl",
+  "dogru": "b"
+ },
+ "paket": {
+  "merak": "Stardew Valley'i tek kişi kaç yılda yaptı: bir yıl mı, dört yıl mı?",
+  "cevap": "Yaklaşık dört yıl",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev TEK KİŞİ yazısı, gece odasında düşünen geliştirici"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Stardew_Valley",
+   "not": "Çıkış tarihi 26 Şubat 2016 ve yapımcının Eric Barone (ConcernedApe) olduğu (arama sonucu özetiyle doğrulandı; sayfa ağ sınırı nedeniyle açılamadı)"
+  },
+  {
+   "url": "https://www.pcgamer.com/games/rpg/im-in-this-whole-new-world-heres-what-eric-barone-had-to-say-about-the-life-changing-stardew-valley-10-years-ago-this-month/",
+   "not": "Kodu, resimleri, sesi ve müziği tek başına yazması ve yaklaşık dört yıllık geliştirme süresi (arama özeti; kaynaklara göre dört ile dört buçuk yıl arasında değiştiği için metinde yaklaşık denir)"
+  },
+  {
+   "url": "https://gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-",
+   "not": "Oyunun ilk Harvest Moon oyunlarından esinlenmesi (arama özeti; anlatılana göre diye geçer)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; süre kaynaklara göre yaklaşık dört yıl diye geçer, Harvest Moon ilhamı anlatılana göre; sayfalar açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "mekan": "yalniz-gelistirici-ay-isigi-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Stardew Valley'i tek kişi yaptı. Sence kaç yıl sürdü? Bir yıl mı, dört yıl mı? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-3 sn: geliştirici gece odasında monitörün önünde durur, dev yazı ekranda. 3-7 sn: başını kaşıyıp düşünür.",
+   "kisim": "Kanca",
+   "buyukYazi": {
+    "ust": "TEK KİŞİ",
+    "alt": "Stardew Valley"
+   },
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    }
+   ]
+  },
+  {
+   "mekan": "yalniz-gelistirici-ay-isigi-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Eric Barone kodu, resimleri, sesi ve müziği tek başına yazdı. Bir ekibi yoktu."
+    }
+   ],
+   "aciklama": "0-3 sn: geliştirici elleri belinde masaya bakar. 3-6 sn: omuz silkip bilgisayara döner.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "eller-belde",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "yalniz-gelistirici-ay-isigi-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Anlatılana göre ona ilham veren, eski Harvest Moon oyunlarıydı."
+    }
+   ],
+   "aciklama": "0-3 sn: geliştirici kitaba bakar gibi eğilir. 3-5 sn: gülümseyerek doğrulur.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": -1,
+     "poz": "egil",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "yalniz-gelistirici-ay-isigi-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: yaklaşık dört yıl. Oyun Şubat 2016'da çıktı."
+    }
+   ],
+   "aciklama": "0-3 sn: geliştirici elini kaldırıp parmakla dört gösterir. 3-5 sn: gururla durur.",
+   "buyukYazi": {
+    "ust": "≈ 4 YIL",
+    "alt": "Şubat 2016'da çıktı"
+   },
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen bir çiftlik oyununda en son kaç saat harcadın? Yorumlara yaz; yeni hikâyeleri kaçırmamak için abone ol, takip et ve beğen!"
+    }
+   ],
+   "aciklama": "0-3 sn: kalabalık alkışlar, oyuncu kupayı kaldırır. 3-7 sn: el sallar.",
+   "kalabalik": 1,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ]
+  }
+ ]
+}

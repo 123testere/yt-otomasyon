@@ -1,0 +1,246 @@
+{
+ "id": "2026-12-30_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-30T16:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 14,
+  "ad": "Kargan'ın itirafı",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-12-27_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "duygusal",
+ "muzikSeviye": 0.08,
+ "tanitim": [
+  "Zindanda itiraf",
+  "Dev ne sakladı?"
+ ],
+ "title": "Dev Kargan Zindanda Neyi İtiraf Etti?",
+ "description": "Zincirli dizisinde yenilmeyen dev Kargan, zindanda Arın'a bir şey itiraf ediyor. Sence ne? Cevap videoda. Kurgu animasyon dizi.\nSen olsan ona güvenir miydin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kargan"
+ ],
+ "topic": "Zincirli kesiti: Kargan zindanda çocukken köyünden alındığını itiraf eder",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan Kargan'a güvenir miydin?",
+  "a": "Güvenirdim",
+  "b": "Güvenmezdim"
+ },
+ "soru": {
+  "metin": "Kargan zindanda neyi itiraf etti?",
+  "a": "Satıldığını",
+  "b": "Korktuğunu",
+  "dogru": "a"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "What Did Giant Kargan Confess in the Dungeon?",
+   "description": "In the series Zincirli, the unbeaten giant Kargan confesses something to Arin in the dungeon. What was it? Find out in the video. (Fictional animated series)\nWould you have trusted him? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Yenilmeyen dev Kargan zindanda Arın'a ne itiraf etti?",
+  "cevap": "Çocukken köyünden alınıp satıldığını",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev KARGAN İTİRAF ETTİ yazısı, zindanda Kargan ve Arın karşı karşıya"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu gerçek olay gibi sunulmuyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında Zincirli uzun videosu",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "aciklama": "0-3 sn: zindanda Kargan duvar dibinde durur, Arın karşısında bekler, dev yazı ekranda. 3-7 sn: Kargan başını eğer.",
+   "mekan": "zindan",
+   "sure": 4,
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "arin",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kargan zindanda bana bir şey itiraf etti. Sence ne? Çocukken satıldığını mı, benden korktuğunu mu? Cevap sonda."
+    }
+   ],
+   "buyukYazi": {
+    "ust": "İTİRAF",
+    "alt": "Kargan zindanda"
+   }
+  },
+  {
+   "aciklama": "0-3 sn: Kargan dizlerinin üstüne çöküp yere bakar. 3-5 sn: Arın sessizce ona yaklaşır.",
+   "mekan": "zindan",
+   "sure": 3,
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "diz-cok",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "arin",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "yuru",
+     "ifade": "endiseli",
+     "hareket": {
+      "x0": 0.8,
+      "x1": 0.6,
+      "sure": 2
+     }
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kırk dövüş yenilmeyen dev, duvara yaslanıp yere baktı."
+    }
+   ]
+  },
+  {
+   "aciklama": "0-3 sn: Kargan başını kaldırıp Arın'a bakar, konuşur. 3-5 sn: Arın şaşkınlıkla dinler.",
+   "mekan": "zindan",
+   "sure": 3,
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "kargan",
+     "metin": "Ben de senin gibi bir köyden alındım. Çocukken.",
+     "once": 0.4
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "kargan",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.8,
+     "sure": 2.2,
+     "zoom": 2.6
+    }
+   ]
+  },
+  {
+   "aciklama": "0-3 sn: Arın Kargan'a bakıp başını sallar. 3-6 sn: Kargan elini göğsüne koyar, yere bakar.",
+   "mekan": "zindan",
+   "sure": 3,
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "arin",
+     "x": 0.62,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: satıldığını. Bağışladığım dev sustu, sonra bana borçlu olduğunu söyledi."
+    }
+   ]
+  },
+  {
+   "aciklama": "0-3 sn: Arın Kargan'ın omzuna elini koyar. 3-6 sn: ikisi birbirine bakar, Arın gülümser.",
+   "mekan": "zindan",
+   "sure": 3,
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "arin",
+     "x": 0.6,
+     "yon": -1,
+     "poz": "omuz",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen olsan ona güvenir miydin? Yorumlara yaz; devamı için abone ol, takip et ve beğen!"
+    }
+   ]
+  }
+ ]
+}

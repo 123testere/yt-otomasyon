@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-30_UCJUP2lYvMuhcif8FavIXuYA_short1",
+ "channelId": "UCJUP2lYvMuhcif8FavIXuYA",
+ "type": "short",
+ "publishAt": "2026-12-30T16:00:00.000Z",
+ "format": "belgesel",
+ "topic": "Konuşma sırasında arka plan müziğinin yarıya kısılması: sistemin kendi ses ölçümü",
+ "title": "Müzik Konuşurken Ne Kadar Kısılıyor?",
+ "hookText": "Müziğim yarıya iniyor",
+ "description": "Videolarımı yapay zekâyla üretiyorum ve müziğin konuşmayı bastırdığını fark ettim. Sence konuşurken müzik ne kadar kısılıyor: yarı yarıya mı, on kat mı? Sayılar kanalın kendi kodundan.\n\n#yapayzeka #claude #deney",
+ "tags": [
+  "claude",
+  "yapay zeka",
+  "video otomasyonu",
+  "kanal deneyleri",
+  "ses seviyesi",
+  "müzik"
+ ],
+ "oynatmaListesi": "Claude ile Gerçek Deneyler",
+ "ilgiliVideo": "2026-12-29_UCJUP2lYvMuhcif8FavIXuYA_long1",
+ "soru": {
+  "metin": "Konuşurken müzik ne kadar kısılıyor?",
+  "a": "Yarıya",
+  "b": "On kat",
+  "dogru": "a"
+ },
+ "paket": {
+  "merak": "Konuşma sırasında müzik ne kadar kısılıyor: yarıya mı, on kat mı?",
+  "cevap": "Yarıya: 0,5 ile çarpılıyor",
+  "cevapSahne": 3,
+  "kapakAni": "İlk sahne: yarıya inen ses çubuğu ve soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/shared/ses-olaylari.js",
+   "not": "Konuşurken müzik çarpanı 0,5 (yaklaşık eksi 6 dB) ve müzik tavanı 0,09; uzun videodaki ölçüm anlatımından, bağlantı ağ erişimi olmadığından açılamadı, yayın öncesi gözden geçirilmeli"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/remotion/src/Dizi.jsx",
+   "not": "Kelime başlamadan 0,15 sn önce kısılıp bittikten 0,25 sn sonra açılma; uzun videodaki anlatımdan, yayın öncesi gözden geçirilmeli"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "How Much Does Music Duck When I Speak?",
+   "description": "I make my videos with AI and noticed the music was drowning out my voice. How much does the music drop while I speak: half, or ten times? Numbers come from the channel's own code.\n\n#ai #claude #experiment"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "B"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: rakamlar kanalın kendi kodundan (uzun video); kaynak açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında; çağrı son sahnede",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "narration": "Müziğim konuşmamı bastırıyordu. Sence konuşurken ne kadar kısılıyor? Yarıya mı, on kata mı? Cevap sonda.",
+   "visual": {
+    "query": "audio mixer sliders",
+    "prompt": "audio level bars on a dark mixing screen with a bright question mark",
+    "motion": {
+     "type": "question",
+     "text": "Yarıya mı, on kata mı?"
+    }
+   }
+  },
+  {
+   "narration": "Kod her kelimenin başlangıcını biliyor ve müziği tam o anda kısıyor.",
+   "visual": {
+    "query": "sound waveform editor",
+    "prompt": "a voice waveform above a smaller music waveform on a dark screen",
+    "motion": {
+     "type": "title",
+     "text": "Kelimeyle eşzamanlı",
+     "sub": "müzik kısılıyor"
+    }
+   }
+  },
+  {
+   "narration": "Doğru cevap: yarıya. Konuşurken müzik sıfır virgül beşle çarpılıyor.",
+   "visual": {
+    "query": "audio level meter",
+    "prompt": "a glowing level meter dropping to half height in a dark studio",
+    "motion": {
+     "type": "stat",
+     "value": "0,5",
+     "label": "müzik çarpanı"
+    }
+   }
+  },
+  {
+   "narration": "Tamamı ilgili videoda. Yeni deneyleri kaçırmamak için abone olup takip edin.",
+   "visual": {
+    "query": "studio headphones dark",
+    "prompt": "studio headphones glowing on a dark futuristic background"
+   }
+  }
+ ]
+}
