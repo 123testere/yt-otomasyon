@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-31_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2026-12-31T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #31",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-12-29_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Kleenex: 1924'te krem silme kâğıdı olarak çıktı, sonra mendil oldu",
+ "title": "Kleenex İlk Önce Ne İçin Satıldı?",
+ "description": "Markaların Hikâyesi #31\nKleenex, kaynaklara göre 1924'te yüz kremi silmek için tek kullanımlık kâğıt olarak satışa çıktı; müşteriler onu zamanla mendil gibi kullandı.\n\nKaynaklar: Kleenex marka hikâyesi; Kimberly-Clark\n\n#kleenex #markalarınhikayesi #markahikayesi",
+ "tags": [
+  "kleenex",
+  "kleenex hikayesi",
+  "kimberly-clark",
+  "markaların hikayesi",
+  "lamba altında",
+  "mendil"
+ ],
+ "baslikKart": [
+  "Kleenex'in ilk işi",
+  "mendil değildi"
+ ],
+ "soru": {
+  "metin": "Kleenex ilk önce ne için satıldı?",
+  "a": "Yüz kremi silmek",
+  "b": "Burun silmek",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin evde hâlâ Kleenex diyen var mı?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Kleenex mendil değilse ilk önce ne içindi?",
+  "cevap": "Yüz kremi silmek",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: Kleenex kutusu ve KREM? / BURUN? etiketleri"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://kleenex.com/en-ca/about-us/our-history",
+   "not": "Kleenex'in Birinci Dünya Savaşı'nda geliştirilen emici kâğıttan doğması (arama özeti; sayfa açılamadı, yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://www.kimberly-clark.com/-/media/kimberly/pdf/innovation/ProductEvol_FacialTissue_umbracoFile.pdf",
+   "not": "1924'te krem silme ürünü olarak çıkışı ve müşterilerin çoğunun onu mendil gibi kullanması (arama özeti; sayfa açılamadı, yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "What Was Kleenex First Sold For?",
+   "description": "Brand Stories #31\nKleenex was reportedly launched in 1924 as a disposable tissue for removing face cream; customers later used it as a handkerchief.\n\n#kleenex #brandstory #tissue"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "muzik-seviye",
+  "kol": "B"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; ayrıntılar 'kaynaklara göre' diye geçer, sayfalar açılamadı, yayın öncesi gözden geçirilmeli"
+ },
+ "scenes": [
+  {
+   "narration": "Kleenex'in ilk işi mendil değildi. Sence 1924'te ne için satıldı? Yüz kremi silmek için mi, burun silmek için mi? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst KUT=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x,y,200*s,120*s,'#7FB6D9','#3E7CA6',5));ink(ell(x+100*s,y+4*s,62*s,9*s,16),{close:true,fill:'#2A2A2A',w:3,seed:5});dolgu([[x+70*s,y+2*s],[x+95*s,y-60*s+Math.sin(T*3)*7],[x+140*s,y-45*s+Math.sin(T*3+1)*5],[x+132*s,y+2*s]],['#FFFFFF','#E3DCCB'],{w:3});txt('KLEENEX',x+100*s,y+78*s,30*s+6,{c:'#FBF6EA'});ctx.restore();};\nconst MAN=(x,y,s,c,a,sw)=>{ctx.save();ctx.globalAlpha=a;const z=Math.sin(T*3)*(sw||0);ink(ell(x,y-70*s,16*s,16*s,14),{close:true,fill:'#F2E2C4',w:3,seed:Math.round(x)});dolgu([[x-14*s,y-52*s],[x+14*s,y-52*s],[x+16*s,y-8*s],[x-16*s,y-8*s]],[c,'#2A2A2A'],{w:3});ink(ln([x-14*s,y-48*s],[x-30*s,y-22*s+z],6),{w:5,seed:4});ink(ln([x+14*s,y-48*s],[x+30*s,y-22*s-z],6),{w:5,seed:5});ink(ln([x-8*s,y-8*s],[x-10*s,y+30*s],6),{w:5,seed:6});ink(ln([x+8*s,y-8*s],[x+10*s,y+30*s],6),{w:5,seed:7});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,70,520,{a:.5});const a=w('Kleenex'),b=w('kremi'),c=w('burun');dolgu([[40,640],[960,640],[960,540],[40,540]],['#8a6a42','#4a3220'],{w:4});\nKUT(380,420,1.3,eo(pr(u,a,a+.6)));tabanGolge(500,560,380);\n{const p=eo(pr(u,b,b+.5));ctx.save();ctx.globalAlpha=p;golge(()=>dolgu([[110,540],[110,470],[200,470],[200,540]],['#F4EEDD','#C8BC9E'],{w:4}));ctx.restore();etk('krem?',155,600,p,{size:40});}\n{const p=eo(pr(u,c,c+.5));ctx.save();ctx.globalAlpha=p;MAN(830,560,.9,'#6A4A3A',1,5);ctx.restore();etk('burun?',830,615,p,{size:40});}\nsayac(1924,500,150,90,w('1924'),w('1924')+1,{c:K.ak});parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Kaynaklara göre her şey Birinci Dünya Savaşı'nda, gaz maskesi filtresinde kullanılan emici bir kâğıtla başladı.",
+   "ifade": "anlatiyor",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst KUT=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x,y,200*s,120*s,'#7FB6D9','#3E7CA6',5));ink(ell(x+100*s,y+4*s,62*s,9*s,16),{close:true,fill:'#2A2A2A',w:3,seed:5});dolgu([[x+70*s,y+2*s],[x+95*s,y-60*s+Math.sin(T*3)*7],[x+140*s,y-45*s+Math.sin(T*3+1)*5],[x+132*s,y+2*s]],['#FFFFFF','#E3DCCB'],{w:3});txt('KLEENEX',x+100*s,y+78*s,30*s+6,{c:'#FBF6EA'});ctx.restore();};\nconst MAN=(x,y,s,c,a,sw)=>{ctx.save();ctx.globalAlpha=a;const z=Math.sin(T*3)*(sw||0);ink(ell(x,y-70*s,16*s,16*s,14),{close:true,fill:'#F2E2C4',w:3,seed:Math.round(x)});dolgu([[x-14*s,y-52*s],[x+14*s,y-52*s],[x+16*s,y-8*s],[x-16*s,y-8*s]],[c,'#2A2A2A'],{w:3});ink(ln([x-14*s,y-48*s],[x-30*s,y-22*s+z],6),{w:5,seed:4});ink(ln([x+14*s,y-48*s],[x+30*s,y-22*s-z],6),{w:5,seed:5});ink(ln([x-8*s,y-8*s],[x-10*s,y+30*s],6),{w:5,seed:6});ink(ln([x+8*s,y-8*s],[x+10*s,y+30*s],6),{w:5,seed:7});ctx.restore();};\nzemin('belge');kamera(1.05-.04*eo(pr(u,0,6)));isik(300,90,480,{a:.45});const a=w('gaz'),b=w('filtresinde'),c=w('emici');\ndolgu([[0,700],[0,560],[1000,560],[1000,700]],['#7A6A4A','#4A3A28'],{w:4});\nconst p=eo(pr(u,a,a+.8));ctx.save();ctx.globalAlpha=p;golge(()=>{ink(ell(620,330,110,140,18),{close:true,fill:'#B7B79A',w:5,seed:11});});BOX(560,400,120,110,'#6E7A5A','#3E4A32',5);ink(ell(620,455,34,34,14),{close:true,fill:'#2A2A2A',w:4,seed:12});ink(ell(590,310,16,16,10),{close:true,fill:'#222',w:3,seed:13});ink(ell(650,310,16,16,10),{close:true,fill:'#222',w:3,seed:14});ctx.restore();\nconst q=eo(pr(u,b,b+.6));ctx.save();ctx.globalAlpha=q;ctx.translate(620,455);ctx.rotate(T*2);for(let i=0;i<6;i++){ink(ln([0,0],[28,0],4),{w:3,seed:20+i});ctx.rotate(1.047);}ctx.restore();\nconst r=eo(pr(u,c,c+.7));ctx.save();ctx.globalAlpha=r;golge(()=>BOX(160,340,170,150,'#F8F4EA','#D9D0B8',5));ink(ell(245,340,85,18,16),{close:true,fill:'#FFFFFF',w:4,seed:30});for(let i=0;i<4;i++)ink(ln([180,380+i*28],[310,380+i*28],8),{w:2,c:K.s,seed:40+i});ctx.restore();etk('emici kâğıt',245,560,r,{size:38});ink(ln([330,440],[520,455+Math.sin(T*3)*6],10),{w:4,c:K.ak,pp:r,seed:50});parcacik('toz',{adet:10,a:.4});"
+  },
+  {
+   "narration": "Savaştan sonra şirket aynı kâğıttan yeni bir ürün çıkardı. Adı Kleenex'ti.",
+   "ifade": "anlatiyor",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst KUT=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x,y,200*s,120*s,'#7FB6D9','#3E7CA6',5));ink(ell(x+100*s,y+4*s,62*s,9*s,16),{close:true,fill:'#2A2A2A',w:3,seed:5});dolgu([[x+70*s,y+2*s],[x+95*s,y-60*s+Math.sin(T*3)*7],[x+140*s,y-45*s+Math.sin(T*3+1)*5],[x+132*s,y+2*s]],['#FFFFFF','#E3DCCB'],{w:3});txt('KLEENEX',x+100*s,y+78*s,30*s+6,{c:'#FBF6EA'});ctx.restore();};\nconst MAN=(x,y,s,c,a,sw)=>{ctx.save();ctx.globalAlpha=a;const z=Math.sin(T*3)*(sw||0);ink(ell(x,y-70*s,16*s,16*s,14),{close:true,fill:'#F2E2C4',w:3,seed:Math.round(x)});dolgu([[x-14*s,y-52*s],[x+14*s,y-52*s],[x+16*s,y-8*s],[x-16*s,y-8*s]],[c,'#2A2A2A'],{w:3});ink(ln([x-14*s,y-48*s],[x-30*s,y-22*s+z],6),{w:5,seed:4});ink(ln([x+14*s,y-48*s],[x+30*s,y-22*s-z],6),{w:5,seed:5});ink(ln([x-8*s,y-8*s],[x-10*s,y+30*s],6),{w:5,seed:6});ink(ln([x+8*s,y-8*s],[x+10*s,y+30*s],6),{w:5,seed:7});ctx.restore();};\nzemin('atolye');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,500,{a:.45});const a=w('kâğıttan'),b=w('Kleenex');\ndolgu([[0,700],[0,560],[1000,560],[1000,700]],['#8a6a42','#4a3220'],{w:4});\nfor(let i=0;i<4;i++){const p=eo(pr(u,a+i*.25,a+.6+i*.25));ctx.save();ctx.globalAlpha=p;golge(()=>BOX(140+i*40,330+i*14-p*0,150,110,'#F8F4EA','#D9D0B8',4));ctx.restore();}\nctx.save();ctx.translate(0,Math.sin(T*3)*4);ink(ln([360,420],[470,420],6),{w:5,c:K.ak,pp:eo(pr(u,a+.4,a+1)),seed:60});ctx.restore();\nKUT(520,380,1.5,eo(pr(u,b,b+.7)));const q=eo(pr(u,b,b+.6));kart(300,120,400,80,{a:q,c:'#EFE4CB'});txt('KLEENEX',500,180,56,{a:q,c:K.bordo});tabanGolge(500,570,400);parcacik('kivilcim',{adet:8,a:.4});"
+  },
+  {
+   "narration": "Doğru cevap: yüz kremi silmek. 1924'te Kleenex tek kullanımlık krem silme kâğıdı olarak çıktı.",
+   "ifade": "gururlu",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst KUT=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x,y,200*s,120*s,'#7FB6D9','#3E7CA6',5));ink(ell(x+100*s,y+4*s,62*s,9*s,16),{close:true,fill:'#2A2A2A',w:3,seed:5});dolgu([[x+70*s,y+2*s],[x+95*s,y-60*s+Math.sin(T*3)*7],[x+140*s,y-45*s+Math.sin(T*3+1)*5],[x+132*s,y+2*s]],['#FFFFFF','#E3DCCB'],{w:3});txt('KLEENEX',x+100*s,y+78*s,30*s+6,{c:'#FBF6EA'});ctx.restore();};\nconst MAN=(x,y,s,c,a,sw)=>{ctx.save();ctx.globalAlpha=a;const z=Math.sin(T*3)*(sw||0);ink(ell(x,y-70*s,16*s,16*s,14),{close:true,fill:'#F2E2C4',w:3,seed:Math.round(x)});dolgu([[x-14*s,y-52*s],[x+14*s,y-52*s],[x+16*s,y-8*s],[x-16*s,y-8*s]],[c,'#2A2A2A'],{w:3});ink(ln([x-14*s,y-48*s],[x-30*s,y-22*s+z],6),{w:5,seed:4});ink(ln([x+14*s,y-48*s],[x+30*s,y-22*s-z],6),{w:5,seed:5});ink(ln([x-8*s,y-8*s],[x-10*s,y+30*s],6),{w:5,seed:6});ink(ln([x+8*s,y-8*s],[x+10*s,y+30*s],6),{w:5,seed:7});ctx.restore();};\nzemin('masa');kamera(1.06-.04*eo(pr(u,0,6)));isik(500,80,520,{a:.5});const a=w('yüz'),b=w('1924'),c=w('tek');\ndolgu([[40,660],[960,660],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});\nconst f=eo(pr(u,a,a+.6));ctx.save();ctx.globalAlpha=f;golge(()=>ink(ell(500,330,130,160,24),{close:true,fill:'#F2D9B8',w:5,seed:70}));ink(ell(455,300,12,10,10),{close:true,fill:'#222',w:3,seed:71});ink(ell(545,300,12,10,10),{close:true,fill:'#222',w:3,seed:72});ink(ln([465,390],[535,390],8),{w:4,seed:73});ctx.restore();\nfor(let i=0;i<3;i++)ink(ell(430+i*70,340,26,16,10),{close:true,fill:'rgba(255,250,240,'+(.9*(1-eo(pr(u,a+.6+i*.3,a+1.2+i*.3))))+')',w:2,seed:80+i});\nconst x=400+200*(.5+.5*Math.sin(T*4));dolgu([[x-50,320],[x+50,320],[x+60,400],[x-60,400]],['#FFFFFF','#E3DCCB'],{w:3});\nconst g=eo(pr(u,c,c+.6));ctx.save();ctx.globalAlpha=g;golge(()=>BOX(790,500,120,70,'#E8B64A','#B8862A',4));ctx.restore();etk('krem',850,610,g,{size:38});sayac(1924,200,150,70,b,b+1,{c:K.ak});parcacik('toz',{adet:8,a:.3});"
+  },
+  {
+   "narration": "Kaynaklara göre müşterilerin çoğu onu burun silmek için kullanıyordu. Ürün mendile dönüştü.",
+   "ifade": "merakli",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst KUT=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x,y,200*s,120*s,'#7FB6D9','#3E7CA6',5));ink(ell(x+100*s,y+4*s,62*s,9*s,16),{close:true,fill:'#2A2A2A',w:3,seed:5});dolgu([[x+70*s,y+2*s],[x+95*s,y-60*s+Math.sin(T*3)*7],[x+140*s,y-45*s+Math.sin(T*3+1)*5],[x+132*s,y+2*s]],['#FFFFFF','#E3DCCB'],{w:3});txt('KLEENEX',x+100*s,y+78*s,30*s+6,{c:'#FBF6EA'});ctx.restore();};\nconst MAN=(x,y,s,c,a,sw)=>{ctx.save();ctx.globalAlpha=a;const z=Math.sin(T*3)*(sw||0);ink(ell(x,y-70*s,16*s,16*s,14),{close:true,fill:'#F2E2C4',w:3,seed:Math.round(x)});dolgu([[x-14*s,y-52*s],[x+14*s,y-52*s],[x+16*s,y-8*s],[x-16*s,y-8*s]],[c,'#2A2A2A'],{w:3});ink(ln([x-14*s,y-48*s],[x-30*s,y-22*s+z],6),{w:5,seed:4});ink(ln([x+14*s,y-48*s],[x+30*s,y-22*s-z],6),{w:5,seed:5});ink(ln([x-8*s,y-8*s],[x-10*s,y+30*s],6),{w:5,seed:6});ink(ln([x+8*s,y-8*s],[x+10*s,y+30*s],6),{w:5,seed:7});ctx.restore();};\nzemin('sokak');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,520,{a:.45});const a=w('çoğu'),b=w('burun'),c=w('mendile');\ndolgu([[0,700],[0,560],[1000,560],[1000,700]],['#9A8A6A','#5A4A32'],{w:4});\nfor(let i=0;i<3;i++){const p=eo(pr(u,a+i*.3,a+.6+i*.3));MAN(220+i*280,580,1,['#6A4A3A','#4A5A6A','#7A5A3A'][i],p,5);ctx.save();ctx.globalAlpha=p;const y=450+Math.sin(T*5+i)*6;dolgu([[190+i*280,y],[236+i*280,y],[240+i*280,y+36],[186+i*280,y+36]],['#FFFFFF','#E3DCCB'],{w:3});ctx.restore();}\netk('burun',500,160,eo(pr(u,b,b+.5)),{size:44});const q=eo(pr(u,c,c+.7));KUT(380,200,.9,q);tabanGolge(500,600,420);parcacik('toz',{adet:8,a:.3});"
+  },
+  {
+   "narration": "Kleenex'in ilk işi mendil değildi. Sizin evde hâlâ Kleenex diyen var mı? Yeni hikâyeleri kaçırmamak için abone olup takip edin.",
+   "ifade": "gulumsuyor",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst KUT=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x,y,200*s,120*s,'#7FB6D9','#3E7CA6',5));ink(ell(x+100*s,y+4*s,62*s,9*s,16),{close:true,fill:'#2A2A2A',w:3,seed:5});dolgu([[x+70*s,y+2*s],[x+95*s,y-60*s+Math.sin(T*3)*7],[x+140*s,y-45*s+Math.sin(T*3+1)*5],[x+132*s,y+2*s]],['#FFFFFF','#E3DCCB'],{w:3});txt('KLEENEX',x+100*s,y+78*s,30*s+6,{c:'#FBF6EA'});ctx.restore();};\nconst MAN=(x,y,s,c,a,sw)=>{ctx.save();ctx.globalAlpha=a;const z=Math.sin(T*3)*(sw||0);ink(ell(x,y-70*s,16*s,16*s,14),{close:true,fill:'#F2E2C4',w:3,seed:Math.round(x)});dolgu([[x-14*s,y-52*s],[x+14*s,y-52*s],[x+16*s,y-8*s],[x-16*s,y-8*s]],[c,'#2A2A2A'],{w:3});ink(ln([x-14*s,y-48*s],[x-30*s,y-22*s+z],6),{w:5,seed:4});ink(ln([x+14*s,y-48*s],[x+30*s,y-22*s-z],6),{w:5,seed:5});ink(ln([x-8*s,y-8*s],[x-10*s,y+30*s],6),{w:5,seed:6});ink(ln([x+8*s,y-8*s],[x+10*s,y+30*s],6),{w:5,seed:7});ctx.restore();};\nzemin('masa');kamera(1+.04*eo(pr(u,0,6)));isik(500,80,520,{a:.5});dolgu([[40,650],[960,650],[960,560],[40,560]],['#8a6a42','#4a3220'],{w:4});const a=w('Kleenex'),b=w('var');KUT(330,400,1.7,eo(pr(u,a,a+.6)));txt('?',MX,280+Math.sin(T*3)*8,200,{c:K.ak,a:eo(pr(u,b,b+.5))});tabanGolge(500,570,420);parcacik('toz',{adet:10,a:.4});"
+  }
+ ]
+}

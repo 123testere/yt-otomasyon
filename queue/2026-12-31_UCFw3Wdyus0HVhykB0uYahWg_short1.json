@@ -1,0 +1,308 @@
+{
+ "id": "2026-12-31_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2026-12-31T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 14,
+  "ad": "Kargan'ın işareti",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-12-27_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.08,
+ "tanitim": [
+  "Tribündeki işaret",
+  "Zincir hamlesi"
+ ],
+ "title": "Kargan Başını Bir Kez Neden Eğdi?",
+ "description": "Zincirli dizisinde Kargan tribünde başını bir kez eğiyor ve Arın'ın hamlesi başlıyor. Sence ne demek istedi? Cevap videoda. Kurgu animasyon dizi.\nSen olsan bu işareti anlar mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kargan"
+ ],
+ "topic": "Zincirli kesiti: Kargan'ın tribünden verdiği işaret ve Arın'ın zincir hamlesi",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan işareti anlar mıydın?",
+  "a": "Anlardım",
+  "b": "Anlamazdım"
+ },
+ "soru": {
+  "metin": "Kargan'ın işareti ne demekti?",
+  "a": "Plan hazır",
+  "b": "Vazgeç",
+  "dogru": "a"
+ },
+ "ceviriler": {
+  "en": {
+   "title": "Why Did Kargan Bow His Head Once?",
+   "description": "In the series Zincirli, Kargan bows his head once in the stands and Arin makes his move. What did it mean? Find out in the video. (Fictional animated series)\nWould you have understood the sign? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Kargan tribünde başını bir kez eğince ne demek istedi?",
+  "cevap": "Plan hazırdı",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev BİR KEZ yazısı, Kargan başını eğerken yerde yatan Arın"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, kurgu gerçek olay gibi sunulmuyor",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: ilgiliVideo alanında Zincirli uzun videosu",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo"
+ },
+ "scenes": [
+  {
+   "aciklama": "0-3 sn: Arın yerde yatar, bileğinde zincir. Kargan sağda ayakta durur. 3,0-4 sn: Kargan başını bir kez eğer.",
+   "mekan": "arena",
+   "sure": 4,
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "kargan",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "notr",
+     "adimlar": [
+      {
+       "sn": 2.6,
+       "poz": "egil"
+      },
+      {
+       "sn": 3.4,
+       "poz": "dur"
+      }
+     ]
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kargan tribünde başını bir kez eğdi. Sence ne demek istedi? Plan hazır mı, vazgeç mi? Cevap sonda."
+    }
+   ],
+   "buyukYazi": {
+    "ust": "BİR KEZ",
+    "alt": "Kargan başını eğdi"
+   },
+   "yakinPlan": [
+    {
+     "id": "kargan",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 1.2,
+     "sure": 2,
+     "zoom": 2.6
+    }
+   ]
+  },
+  {
+   "aciklama": "0-1,5 sn: Sungur kılıcını iki eliyle başının üstüne kaldırır, kollar açık. 1,5-3 sn: Arın yerden zincirin ucunu avucunda tutar.",
+   "mekan": "arena",
+   "sure": 3,
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "kilic-kaldir",
+     "esya": "kilic",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "kizgin"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur kılıcını iki eliyle gökyüzüne kaldırdı. Kazandığını sanıyordu."
+    }
+   ]
+  },
+  {
+   "aciklama": "0-0,5 sn: Arın ayağa fırlar. 0,5-1,2 sn: zinciri Sungur'a fırlatır, zincir kılıç tutan bileğe dolanır. 1,2-2 sn: kılıç elinden fırlar, Sungur geri sendeler.",
+   "mekan": "arena",
+   "sure": 2.5,
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "kilic-kaldir",
+     "esya": "kilic",
+     "ifade": "gulumsuyor",
+     "adimlar": [
+      {
+       "sn": 1.2,
+       "poz": "darbe",
+       "esya": null,
+       "ifade": "korkmus",
+       "x": 0.78
+      }
+     ]
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "kizgin",
+     "adimlar": [
+      {
+       "sn": 0.3,
+       "poz": "kalk"
+      },
+      {
+       "sn": 0.6,
+       "poz": "saldir",
+       "x": 0.36
+      },
+      {
+       "sn": 1.1,
+       "darbe": true
+      }
+     ]
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Zinciri fırlattım. Kılıç Sungur'un elinden uçtu."
+    }
+   ],
+   "zincir": {
+    "a": "arin",
+    "b": "sungur",
+    "sn": 0.7
+   },
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.2,
+     "aci": 1.4,
+     "ucus": {
+      "x0": 0.7,
+      "sn0": 1.2,
+      "sn1": 2
+     }
+    }
+   ]
+  },
+  {
+   "aciklama": "0-3 sn: Kargan tribünde ikinci kez başını eğer. Arın ona bakıp başını sallar.",
+   "mekan": "arena",
+   "sure": 3,
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor",
+     "adimlar": [
+      {
+       "sn": 0.5,
+       "poz": "egil"
+      },
+      {
+       "sn": 1.5,
+       "poz": "dur"
+      }
+     ]
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "notr"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: plan hazırdı. Kargan'ın başı, her şey yerine oturdu demekti."
+    }
+   ]
+  },
+  {
+   "aciklama": "0-3 sn: Sungur dizlerinin üstünde, Arın karşısında ayakta; Arın kılıca uzanmaz.",
+   "mekan": "arena",
+   "sure": 3,
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "sungur",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "diz-cok",
+     "ifade": "korkmus"
+    },
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur'un gülümsemesi söndü. Sen olsan Kargan'ın işaretini anlar mıydın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ]
+  }
+ ]
+}
