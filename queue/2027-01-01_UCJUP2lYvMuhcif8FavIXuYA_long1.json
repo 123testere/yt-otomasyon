@@ -1,0 +1,546 @@
+{
+ "id": "2027-01-01_UCJUP2lYvMuhcif8FavIXuYA_long1",
+ "channelId": "UCJUP2lYvMuhcif8FavIXuYA",
+ "type": "long",
+ "publishAt": "2027-01-01T15:00:00.000Z",
+ "format": "belgesel",
+ "topic": "Claude'un yazdığı senaryonun GitHub iş akışlarıyla bilgisayar kapalıyken videoya dönüşmesi",
+ "title": "Bilgisayarım Kapalıyken Video Kim Üretiyor?",
+ "basliklar": [
+  "Bilgisayarım Kapalıyken Video Kim Üretiyor?",
+  "15 İş Akışı Kanallarımı Nasıl Yönetiyor?",
+  "Claude Senaryoyu Yazınca Ne Oluyor?"
+ ],
+ "titleAlt": "15 İş Akışı Kanallarımı Nasıl Yönetiyor?",
+ "hookText": "Kim üretiyor?",
+ "description": "Bilgisayarım kapalıyken videom nasıl üretiliyor? Claude'un yazdığı senaryonun GitHub iş akışlarından geçip videoya dönüşmesini depodaki gerçek dosyalardan açtım: 15 iş akışı dosyası, kuyruğa iki saatte bir bakan zamanlayıcı, 682 satırlık doğrulayıcı ve nedeni kaydedilmemiş 5 başarısız video. Sence kuyruğa ne sıklıkla bakılıyor? Cevap videonun ikinci yarısında.\n\nKendi sistemin için kontrol listesi: ara dal, doğrulayıcı, boş kuyrukta kurulum atlama ve hatanın nedenini de kaydetme. Rakamlar depodaki dosyalardan alındı; GitHub ve Firebase faturaları ölçülmedi.\n\n#yapayzeka #claude #otomasyon",
+ "tags": [
+  "yapay zeka",
+  "claude",
+  "github actions",
+  "youtube otomasyon",
+  "video otomasyonu",
+  "kanal deneyleri"
+ ],
+ "thumbnailText": "KİM ÜRETİYOR?",
+ "thumbnailTextAlt": "KUYRUĞA KİM BAKIYOR?",
+ "thumbnailTextAlt2": "15 DOSYA NE YAPAR?",
+ "thumbnailPrompt": "a closed dark laptop glowing green from inside with a cloud of floating file cards above it on the right side, dramatic high contrast",
+ "kapak": {
+  "konu": "Kapalı dizüstü bilgisayarın üstünde bulutta uçuşan video ve dosya kartları",
+  "kanit": "15 İŞ AKIŞI",
+  "arka": "koyu masa, yeşil ışıklı bulut"
+ },
+ "soru": {
+  "metin": "Kuyruğa kaç saatte bir bakılıyor?",
+  "a": "2 saatte bir",
+  "b": "Her dakika",
+  "dogru": "a"
+ },
+ "oynatmaListesi": "Claude ile Gerçek Deneyler",
+ "kaynaklar": [
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/.github/workflows/produce.yml",
+   "not": "Üretim iş akışı: main'e queue/ değişikliğinde tetiklenme, zamanlayıcı 41 */2 * * * (iki saatte bir), kuyruk boşsa kurulumun atlanması, concurrency group produce ve cancel-in-progress false, timeout 340 dakika, TIME_BUDGET_MIN 300, ubuntu-latest, ffmpeg/Python 3.12/Node 22/Remotion kurulumu, anahtarların secrets'tan okunması, always() ile kuyruk durumunu kaydetme ve 'kuyruk: işlenen videolar' commit mesajı"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/.github/workflows/ingest.yml",
+   "not": "Senaryoları al: claude/** dallarına push ile tetiklenme, yalnız queue/ vb. yeni dosyaların main'e alınması, validate.js çalıştırma, dalın silinmesi, üç kez yeniden deneme, produce.yml'in gh workflow run ile başlatılması; dosya başındaki açıklama (bulut rutinleri genelde main'e yazamaz)"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/.github/workflows/sync.yml",
+   "not": "Ayarları senkronize et: cron 17 * * * * (saatte bir), node src/sync.js, timeout 35 dakika"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/engine/src/sync.js",
+   "not": "Dosya başı yorumu: uygulamadaki kanal ayarlarını Firestore'dan repoya aktarır ve config/needed.json işlerini hesaplar; YouTube'dan son 50 başlığın günde bir okunması (~2 kota birimi, kod yorumu)"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/engine/src/validate.js",
+   "not": "Doğrulayıcı dosyası 682 satır (wc -l ile sayıldı); doğrulamadan geçmeyenlerin üretimde geçersiz sayılması ingest.yml mesajında"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/tree/main/.github/workflows",
+   "not": "Bu videoyu yazarken iş akışı klasöründe 15 dosya, done/ klasöründe 300 dosya, failed/ klasöründe 5 dosya vardı (ls ile sayıldı); başarısız dosyalarda hata nedeni alanı bulunamadı"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/kanallar/kaan-ai-lab/PLAN.md",
+   "not": "Planda tek ücretli parçanın mevcut ElevenLabs aboneliği olduğu yazıyor; GitHub ve Firebase faturaları bu videoda ölçülmedi, ücretsiz denmiyor"
+  }
+ ],
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Who Makes My Videos When My Computer Is Off?",
+   "description": "How does my video get made while my computer is off? I opened the real files in the repo: 15 workflow files, a timer that checks the queue every two hours, a 682-line validator and 5 failed videos whose cause was never recorded. Do you think the queue is checked every minute or every two hours? The answer comes in the second half.\n\nChecklist for your own system: a side branch, a validator, skipping setup on an empty queue, and recording why something failed. Numbers come from files in the repo; GitHub and Firebase bills were not measured.\n\n#ai #claude #automation"
+  }
+ },
+ "paket": {
+  "merak": "Bilgisayarım kapalıyken video kim üretiyor ve kuyruğa ne sıklıkla bakılıyor?",
+  "cevap": "GitHub'ın bulut çalıştırıcısı; kuyruk iki saatte bir kontrol ediliyor",
+  "cevapSahne": 18,
+  "kapakAni": "İlk sahne: kapalı dizüstü bilgisayar ve üstünde parlayan Bilgisayar kapalı yazısı"
+ },
+ "kurgu": false,
+ "scenes": [
+  {
+   "narration": "Bilgisayarım kapalıyken videom üretiliyor. Sence bu işi kim yapıyor? Evdeki bir sunucu mu, yoksa bulutta bir bilgisayar mı? Cevap videonun ikinci yarısında. Önce bu kanalın arkasındaki sisteme birlikte bakalım.",
+   "visual": {
+    "query": "closed laptop night",
+    "prompt": "a closed laptop on a dark desk with a glowing green progress bar floating above it, dramatic contrast",
+    "motion": {
+     "type": "title",
+     "text": "Bilgisayar kapalı",
+     "sub": "video üretiliyor"
+    }
+   },
+   "bolum": {
+    "ad": "Giriş"
+   }
+  },
+  {
+   "narration": "Bu kanalda videoları yapay zekâyla üretiyorum. Senaryoyu Claude yazıyor, görüntüyü kod çiziyor, sesi ElevenLabs okuyor. Ama hepsini birbirine bağlayan bir hat var. Bu videoda o hattı depodaki gerçek dosyalardan göstereceğim.",
+   "visual": {
+    "query": "code editor dark",
+    "prompt": "a dark code editor with a long pipeline diagram connecting four glowing boxes, close-up"
+   }
+  },
+  {
+   "narration": "Kuralım şu. Gösterdiğim her sayı, depodaki dosyalardan geliyor. Faturaları ya da yüklenme sürelerini ölçmedim, o yüzden onlar hakkında tahmin yürütmeyeceğim. Emin olmadığım yerde bunu açıkça söyleyeceğim.",
+   "visual": {
+    "query": "checklist screen",
+    "prompt": "a dark screen with a green checklist and one yellow question mark item, soft glow",
+    "motion": {
+     "type": "list",
+     "title": "Bu videonun kuralı",
+     "items": [
+      "Sayı depodan gelir",
+      "Ölçmediğimi söylerim",
+      "Tahmin yok"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Önce parçaları sayalım. Depoda, GitHub'ın iş akışı klasöründe 15 dosya var. Her biri ayrı bir görev: biri video üretiyor, biri ayarları senkronize ediyor, biri rakip taraması yapıyor, biri Instagram'a paylaşıyor.",
+   "visual": {
+    "query": "folder many files",
+    "prompt": "a glowing folder opening into fifteen small file cards arranged in a grid, dark background",
+    "motion": {
+     "type": "stat",
+     "value": "15",
+     "label": "iş akışı dosyası"
+    }
+   }
+  },
+  {
+   "narration": "Bu videoda sadece üçüne odaklanacağım. Senaryoları alan, kuyruğu üreten ve ayarları senkronize eden. Üçü birleşince, kimse bir düğmeye basmadan bir senaryo videoya dönüşüyor. İlk durak, senaryonun yazıldığı yer.",
+   "visual": {
+    "query": "three gears",
+    "prompt": "three interlocking glowing gears labeled by colored lights on a dark panel",
+    "motion": {
+     "type": "list",
+     "title": "Odak: 3 iş akışı",
+     "items": [
+      "Senaryoları al",
+      "Video üret ve yükle",
+      "Ayarları senkronize et"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Senaryoyu yazan Claude, depoya doğrudan yazamıyor. Bu bir hata değil, bir kısıt. Depodaki iş akışının kendi açıklaması bunu söylüyor: bulut rutinleri genelde ana dala doğrudan yazamaz. Peki o zaman senaryo oraya nasıl giriyor?",
+   "visual": {
+    "query": "locked door code",
+    "prompt": "a glowing padlock on a branch of a tree diagram labeled main, dark blueprint style",
+    "motion": {
+     "type": "question",
+     "text": "Claude ana dala yazamıyorsa senaryo nasıl giriyor?"
+    }
+   },
+   "bolum": {
+    "ad": "Kuyruk"
+   }
+  },
+  {
+   "narration": "Çözüm bir ara dal. Claude senaryoyu adı claude ile başlayan yeni bir dala gönderiyor. Bu gönderim, Senaryoları al adlı iş akışını kendiliğinden başlatıyor. Yani Claude kapıyı çalıyor, kapıyı açan ise başka bir kod.",
+   "visual": {
+    "query": "git branch diagram",
+    "prompt": "a glowing git branch diagram with a side branch merging into the main line, dark background",
+    "motion": {
+     "type": "timeline",
+     "items": [
+      {
+       "year": "1",
+       "label": "Claude dal açar"
+      },
+      {
+       "year": "2",
+       "label": "İş akışı başlar"
+      },
+      {
+       "year": "3",
+       "label": "Ana dala alınır"
+      }
+     ],
+     "highlight": 1
+    }
+   }
+  },
+  {
+   "narration": "Bu iş akışı yalnızca kuyruk klasöründe yeni eklenen senaryo dosyalarını ana dala alıyor. Başka bir değişikliğe, yani koda ya da ayarlara dokunmuyor. Sonra doğrulayıcıyı çalıştırıyor ve dalı siliyor. Bu yüzden Claude yanlışlıkla bir ayarı bozamıyor.",
+   "visual": {
+    "query": "file filter",
+    "prompt": "a funnel filtering many file icons so only json scenario cards pass through, dark glowing style"
+   }
+  },
+  {
+   "narration": "Doğrulayıcı da ayrı bir kod, 682 satır. Başlık uzunluğunu, kaynakları, kapak yazısını, ilk cümleyi kontrol ediyor. Bir kural tutmazsa dosya üretimde geçersiz olarak işaretleniyor. Yani Claude'un sözüne güvenmiyoruz, doğruluyoruz.",
+   "visual": {
+    "query": "validation checkmarks",
+    "prompt": "a dark panel with a long list of green check marks and one red cross, close-up",
+    "motion": {
+     "type": "stat",
+     "value": "682",
+     "label": "doğrulayıcı satırı"
+    }
+   }
+  },
+  {
+   "narration": "Bu kontrol kapısı önemli çünkü bir kanalda yanlış bir başlık ya da eksik bir kaynak, YouTube'a yüklendikten sonra düzeltmesi zor bir şey. Yüklemeden önce reddetmek, sonradan silmekten çok daha ucuz. Zaten silip yeniden yüklemeyi de kendimize yasakladık.",
+   "visual": {
+    "query": "stop sign gate",
+    "prompt": "a glowing gate with a red stop barrier in front of a video file card, dark background"
+   }
+  },
+  {
+   "narration": "Senaryo ana dala girince son adım geliyor. İş akışı, video üretme iş akışını kendisi başlatıyor. Ayrıca yedek olarak, kuyruğa düzenli aralıklarla bakan bir zamanlayıcı da var. Ne kadar sıklıkla baktığını birazdan soracağım. Yarım kalan işleri bu zamanlayıcı toplıyor.",
+   "visual": {
+    "query": "timer clock",
+    "prompt": "a glowing clock face with two hands over a conveyor belt of file cards, dark"
+   }
+  },
+  {
+   "narration": "Bu iş akışının kendisi küçük. Zaman sınırı yalnızca on dakika, çünkü yaptığı iş dosya taşımak ve kontrol etmek. Video üretmek gibi ağır işler başka iş akışında. İşleri böyle bölmek, bir hata olunca neyin bozulduğunu bulmayı kolaylaştırıyor.",
+   "visual": {
+    "query": "small gear and big gear",
+    "prompt": "a small glowing gear next to a much larger gear in a dark workshop, close-up",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Senaryoyu al",
+      "value": "10 dk"
+     },
+     "right": {
+      "title": "Video üret",
+      "value": "340 dk"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Burada hatırlatma yapayım. Ana dala yazan iki iş aynı anda çalışırsa çakışma çıkabilir. Depodaki kodda bunun için üç kez yeniden deneme döngüsü var. Bu bir tahmin değil, dosyada bire bir yazıyor. Yani çakışma bu sistemde gerçek bir olasılık.",
+   "visual": {
+    "query": "merge conflict code",
+    "prompt": "two glowing arrows colliding at a junction with a retry loop circle drawn around it, dark",
+    "motion": {
+     "type": "stat",
+     "value": "3",
+     "label": "yeniden deneme"
+    }
+   },
+   "bolum": {
+    "ad": "Hata Hikâyesi"
+   }
+  },
+  {
+   "narration": "Sıra soruda. Şimdi tahmin etme zamanı. Sence kuyruğa zamanlayıcıyla ne sıklıkla bakılıyor? Her dakika mı, iki saatte bir mi? Cevabı birkaç dakika içinde dosyadan okuyup söyleyeceğim. Önce üretimin içine girelim.",
+   "visual": {
+    "query": "question mark clock",
+    "prompt": "a large glowing question mark made of clock hands on a dark background",
+    "motion": {
+     "type": "question",
+     "text": "Zamanlayıcı kuyruğa kaç saatte bir bakıyor?"
+    }
+   }
+  },
+  {
+   "narration": "Üretim iş akışı önce basit bir soru soruyor: kuyrukta dosya var mı? Yoksa kalan bütün kurulum adımları atlanıyor, iş akışı hemen bitiyor. Bu küçük kontrol, boş çalışmalarda hiçbir araç kurmamak demek.",
+   "visual": {
+    "query": "empty folder",
+    "prompt": "an empty glowing folder with a green stop sign hovering over it, dark minimal"
+   },
+   "bolum": {
+    "ad": "Üretim Hattı"
+   }
+  },
+  {
+   "narration": "Dosya varsa araçlar kuruluyor. Videoyu birleştiren ffmpeg, Python, Node ve görüntüyü çizen Remotion. İş akışı bunları her seferinde sıfırdan, geçici bir bulut bilgisayarında kuruyor. Evdeki bilgisayarımın işi bu yüzden bu hatta hiç yok.",
+   "visual": {
+    "query": "server rack",
+    "prompt": "a cloud shaped glowing server with tool icons orbiting it, dark background",
+    "motion": {
+     "type": "list",
+     "title": "Bulutta kurulanlar",
+     "items": [
+      "ffmpeg",
+      "Python 3.12",
+      "Node 22",
+      "Remotion"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Aynı anda iki üretim çalışmasın diye iş akışında bir kilit grubu var. Yeni tetikleme gelirse çalışan iş iptal edilmiyor, sırasını bekliyor. Bu ayar, çalışan işi yarıda kesmiyor. Yarım kalmış bir video yüklemesi bu sistemde istenmeyen bir şey.",
+   "visual": {
+    "query": "queue lock line",
+    "prompt": "a line of glowing file cards waiting politely behind one working machine, dark"
+   }
+  },
+  {
+   "narration": "Soruma cevap burada. Bilgisayarım kapalıyken videoyu kim üretiyor? GitHub'ın ubuntu çalıştırıcısı, yani bulutta geçici bir Linux bilgisayarı. İş bitince bu makine siliniyor, yalnızca sonuç dosyaları depoya geri yazılıyor.",
+   "visual": {
+    "query": "cloud computer",
+    "prompt": "a glowing cloud with a small linux computer inside and an arrow returning a video file, dark",
+    "motion": {
+     "type": "title",
+     "text": "Doğru cevap",
+     "sub": "GitHub'ın bulut çalıştırıcısı"
+    }
+   }
+  },
+  {
+   "narration": "Zamanlayıcının cevabını da dosyadan okuyalım. Zamanlama satırında yıldız bölü iki yazıyor, yani iki saatte bir. Doğru cevap iki saatte bir. Yani bir senaryo ana dala girmese bile, en geç birkaç saat içinde kuyruk yine kontrol ediliyor.",
+   "visual": {
+    "query": "cron schedule text",
+    "prompt": "a glowing cron schedule line on a dark terminal, close-up",
+    "motion": {
+     "type": "stat",
+     "value": "2 saat",
+     "label": "kuyruk kontrolü"
+    }
+   }
+  },
+  {
+   "narration": "Sesler için ayrı bir önbellek var. Aynı satır ikinci kez seslendirilmesin diye ElevenLabs sonuçları saklanıyor. Dizi bölümünün Shorts'u aynı cümleleri yeniden kullanıyor, yani ikinci kez ses üretmeye gerek kalmıyor.",
+   "visual": {
+    "query": "audio waveform cache",
+    "prompt": "a glowing audio waveform stored in a small vault box, dark background"
+   }
+  },
+  {
+   "narration": "Anahtarlar kodda değil. YouTube, ElevenLabs ve diğer servislerin anahtarları GitHub'ın gizli değerler bölümünde duruyor. İş akışı onları yalnızca çalışırken okuyor. Kod dosyalarında yazan tek şey, o gizli değerin adı.",
+   "visual": {
+    "query": "secret vault",
+    "prompt": "a glowing vault door with a keyhole and blurred key icons, dark background",
+    "motion": {
+     "type": "title",
+     "text": "Anahtarlar kodda yok",
+     "sub": "gizli değer olarak saklanır"
+    }
+   }
+  },
+  {
+   "narration": "Bu sırada bir zaman sınırı da var. İş akışı en fazla üç yüz kırk dakika çalışabiliyor, içeride ise üç yüz dakikalık bir bütçe ayarlı. Yani bütçe dolunca kod bırakıp bir sonraki turu bekliyor.",
+   "visual": {
+    "query": "stopwatch",
+    "prompt": "a big glowing stopwatch with a budget bar nearly full, dark background",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "Üst sınır",
+      "value": "340 dk"
+     },
+     "right": {
+      "title": "Kod bütçesi",
+      "value": "300 dk"
+     }
+    }
+   }
+  },
+  {
+   "narration": "Sonra üretim bitince sonuçlar depoya yazılıyor. Biten senaryo kuyruktan işlenmiş klasörüne taşınıyor, yarım kalan ya da başarısız olanlar başarısız klasörüne düşüyor. Bu kayıt adımı, iş akışı hata verse bile çalışsın diye özel olarak işaretlenmiş.",
+   "visual": {
+    "query": "folders moving files",
+    "prompt": "three folders labeled by colored lights with files sliding between them, dark"
+   },
+   "bolum": {
+    "ad": "Kayıt ve Hatalar"
+   }
+  },
+  {
+   "narration": "Kayıt adımının kendi commit mesajı bile var: kuyruk, işlenen videolar. Her üretim turundan sonra depoda bu mesajla bir kayıt düşüyor. Yani bir videonun ne zaman işlendiğini, depodaki geçmişe bakarak sonradan takip etmek mümkün.",
+   "visual": {
+    "query": "git commit log",
+    "prompt": "a dark terminal with a git commit line glowing and a timeline under it, close-up"
+   }
+  },
+  {
+   "narration": "Bu videoyu yazarken işlenmiş klasöründe 300 dosya vardı. Başarısız klasöründe ise 5 dosya duruyor. Bu 5 dosyanın içine baktım ama hatanın nedenini yazan bir alan bulamadım. O yüzden nedenini uydurmayacağım.",
+   "visual": {
+    "query": "failed folder",
+    "prompt": "a dark folder with five red marked file cards and a magnifying glass, dramatic",
+    "motion": {
+     "type": "compare",
+     "left": {
+      "title": "İşlenen",
+      "value": "300"
+     },
+     "right": {
+      "title": "Başarısız",
+      "value": "5"
+     }
+    }
+   }
+  },
+  {
+   "narration": "İşte bu bir eksik. Kayıtta sebep alanı olsaydı bu 5 videonun neden düştüğünü bilirdim. Şimdilik bildiğim şu: her dosya bir kanal ve bir gün içeriyor. Bundan sonraki videoda bu eksiği kapatmayı deneyeceğim.",
+   "visual": {
+    "query": "missing puzzle piece",
+    "prompt": "a dark scene with a puzzle missing one glowing piece, soft light"
+   }
+  },
+  {
+   "narration": "Bu hatadan bir ders çıkardım. Bir hatayı kaydediyorsan nedenini de kaydetmelisin. Yoksa elinde yalnızca bir sayı kalır. Beş başarısız video, beş tane cevapsız soru demek.",
+   "visual": {
+    "query": "notebook lesson",
+    "prompt": "a dark notebook with a handwritten glowing lesson line and a pen, close-up"
+   }
+  },
+  {
+   "narration": "Ayarların nereden geldiğine de bakalım. Üçüncü iş akışı saatte bir çalışıyor. Uygulamadaki kanal ayarlarını Firebase'den okuyup depoya aktarıyor ve Claude'un yazması gereken işleri hesaplıyor. Bu hesabın çıktısı yazılacak videoların listesi.",
+   "visual": {
+    "query": "database sync",
+    "prompt": "a glowing database cylinder sending arrows to a repository icon, dark background",
+    "motion": {
+     "type": "timeline",
+     "items": [
+      {
+       "year": "1",
+       "label": "Ayar uygulamada"
+      },
+      {
+       "year": "2",
+       "label": "Firebase"
+      },
+      {
+       "year": "3",
+       "label": "Depo"
+      }
+     ],
+     "highlight": 2
+    }
+   },
+   "bolum": {
+    "ad": "Ayarlar ve Plan"
+   }
+  },
+  {
+   "narration": "Yani Claude'a her gün aynı kutu geliyor. Hangi kanal, hangi gün, kaç kelime, hangi saatte yayın. Claude bu listeyi okuyup yazıyor. Bu videoyu yazan rutin de bu listeye bakarak başladı. Yani sistem kendini besliyor.",
+   "visual": {
+    "query": "task list",
+    "prompt": "a glowing task list card with columns channel day and word count, dark background"
+   }
+  },
+  {
+   "narration": "Sistem aynı zamanda YouTube'dan her kanalın son elli başlığını günde bir kez okuyor. Dosyadaki yoruma göre bu okuma çok az kota harcıyor. Amaç, Claude aynı konuyu ikinci kez yazmasın diye geçmişi bilmesi.",
+   "visual": {
+    "query": "video titles list",
+    "prompt": "a dark screen listing video titles with a green dedupe filter icon, close-up",
+    "motion": {
+     "type": "stat",
+     "value": "50",
+     "label": "başlık okunur"
+    }
+   }
+  },
+  {
+   "narration": "Peki neye ödüyoruz? Planımızda tek ücretli parçanın ElevenLabs aboneliği olduğu yazıyor. GitHub ve Firebase faturalarını ben ölçmedim, o yüzden ücretsiz demeyeceğim. Bunu ölçtüğümde ayrı bir videoda gerçek rakamlarla göstereceğim.",
+   "visual": {
+    "query": "price tag",
+    "prompt": "a dark scene with a single price tag glowing and two other tags blank, minimal",
+    "motion": {
+     "type": "title",
+     "text": "Fatura ölçülmedi",
+     "sub": "tahmin yok"
+    }
+   },
+   "bolum": {
+    "ad": "Sonuç"
+   }
+  },
+  {
+   "narration": "Özetleyelim. Claude ara dala yazıyor, ilk iş akışı senaryoyu ana dala alıyor, ikincisi bulutta videoyu üretiyor, üçüncüsü ayarları ve işleri güncel tutuyor. Hata olursa kayıt düşüyor, ama nedenini henüz yazmıyor.",
+   "visual": {
+    "query": "pipeline summary",
+    "prompt": "a glowing five step pipeline diagram from script to video, dark background",
+    "motion": {
+     "type": "list",
+     "title": "Hat",
+     "items": [
+      "Claude yazar",
+      "Dal gelir",
+      "Ana dala alınır",
+      "Bulutta üretilir"
+     ]
+    }
+   }
+  },
+  {
+   "narration": "Bu sistemi sıfırdan kurmak isteyen biri için ücretsiz bir kontrol listesi bırakıyorum. Birinci adım ara dal, ikincisi doğrulayıcı, üçüncüsü kuyruğu boşsa atlayan üretim, dördüncüsü hatanın nedenini de kaydetmek. Bunu önce ben eksik bıraktım.",
+   "visual": {
+    "query": "checklist glow",
+    "prompt": "a dark glowing checklist with four items and one warning mark, close-up"
+   }
+  },
+  {
+   "narration": "Bir sonraki deneyi sen seç. Sistemin hangi parçasını ölçeyim? İş akışlarının bulutta kaç dakika sürdüğünü mü, yoksa başarısız beş videonun gerçek nedenini mi? Yorumlara yaz, en çok yazılanı ölçüp göstereyim.",
+   "visual": {
+    "query": "vote poll glow",
+    "prompt": "two glowing doors labeled by colored lights on a dark stage, one blue one orange",
+    "motion": {
+     "type": "question",
+     "text": "Hangisini ölçeyim: süre mi, başarısız beş video mu?"
+    }
+   }
+  },
+  {
+   "narration": "Kanalda yeni deneyleri kaçırmamak için abone olup takip et, videoyu beğen.",
+   "visual": {
+    "query": "subscribe glow",
+    "prompt": "a dark screen with a glowing subscribe button and a bell, minimal"
+   }
+  }
+ ],
+ "kontrol": {
+  "O1": "evet: kendi sistemimizin kendi dosyalarından özgün anlatı",
+  "O2": "evet: şablon değil, hassas konu yok",
+  "O3": "evet: 7 kaynak kaynaklar alanında; sayılar ls ve wc ile sayıldı, nedeni bilinmeyen başarısızlıklar uydurulmadı, fatura ölçülmedi diye belirtildi",
+  "O4": "evet: başlık vaadi (kim üretiyor) videoda cevaplanıyor",
+  "O5": "evet: klon ses, yüklemede sentetik işareti motordan",
+  "O6": "evet: koşulsuz kontrol listesi, ödül yok",
+  "O7": "evet: kendi görsel ve müziğimiz",
+  "O8": "evet: motor ölçer",
+  "O9": "evet: SRT motordan",
+  "O10": "evet: kanalın nişi: Claude ile gerçek deneyler",
+  "O11": "evet: silme/tekrar yükleme yok",
+  "O12": "evet: 6 etiket",
+  "U1": "evet: basliklar alanında 3 başlık, her biri ≤50",
+  "U2": "evet: başlık 43 karakter, vaat ilk 40'ta",
+  "U3": "evet: kapak ilk sahnedeki gerçek ana dayanır",
+  "U4": "evet: ilk cümle doğrudan vaat, selam/logo yok",
+  "U5": "evet: süreyi hikâye belirler",
+  "U6": "evet: bölümler ilk sahneden başlar, en az 3 bölüm",
+  "U7": "evet: son sahne sade",
+  "U8": "evet: büyük yazılar",
+  "U9": "evet: oynatmaListesi alanında",
+  "Y1": "evet: haftalık ritim",
+  "Y2": "evet: deneme dönemi",
+  "Y3": "evet: 72 saatte karar yok",
+  "Y4": "evet: gerekirse yeniden paketlenir"
+ }
+}

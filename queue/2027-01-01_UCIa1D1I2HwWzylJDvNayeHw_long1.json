@@ -1,0 +1,1227 @@
+{
+ "id": "2027-01-01_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "long",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "hiz": 1.12,
+ "publishAt": "2027-01-01T15:00:00.000Z",
+ "bolum": {
+  "no": 53,
+  "ad": "PES 6"
+ },
+ "tanitim": [
+  "Gizli Japonya adı",
+  "Üç ayrı çıkış tarihi",
+  "Cevap sonda"
+ ],
+ "title": "PES 6'nın Japonya'daki Adı Neydi?",
+ "basliklar": [
+  "PES 6'nın Japonya'daki Adı Neydi?",
+  "PES 6 Neden Hâlâ Efsane?",
+  "PES 6 Neden Bu Kadar Çok Oynandı?"
+ ],
+ "titleAlt": "PES 6 Neden Hâlâ Efsane?",
+ "topic": "PES 6'nın çıkışı, Japonya'daki adı, Master League, internet kafe hatırası ve eFootball'a geçiş",
+ "description": "PES 6 bugün nasıl oynanır, Japonya'daki adı neydi? Konami'nin 2006 futbol oyununun Avrupa, Japonya ve Amerika çıkışlarını, Master League ve düzenleme modunu, kaynaklara göre PES adının 2021'de bırakılmasını ve eFootball'u anlatıyorum. Sence Japonya'daki ad Winning Eleven 10 muydu, Pro Soccer 6 mı? Cevap videonun ikinci yarısında.\n\nBu videoda resmî olmayan dosya ya da kopya sürüm anlatılmaz. Satış bilgisi şirketin sevkiyat açıklamasına dayanır, satış rekoru değildir.\n\n#pes6 #efsaneoyunlar #oyunhikayeleri",
+ "tags": [
+  "pes 6",
+  "pro evolution soccer",
+  "winning eleven",
+  "efsane oyunlar",
+  "efootball",
+  "oyun hikayeleri"
+ ],
+ "thumbnailText": "ADI NEYDİ?",
+ "thumbnailTextAlt": "NEDEN HÂLÂ EFSANE?",
+ "thumbnailTextAlt2": "PES NEDEN BİTTİ?",
+ "kapak": {
+  "sahne": 0,
+  "sn": 2,
+  "konu": "2006 akşamı tüplü televizyonda yeşil futbol sahası ve kumanda tutan şaşkın oyuncu",
+  "kanit": "2006 · 3 MİLYON",
+  "ifade": "saskin",
+  "arka": "konsol-salonu-2006-aksam"
+ },
+ "kapaklar": [
+  {
+   "sahne": 0,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.75,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 5,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "saskin",
+     "olcek": 1.8
+    }
+   ]
+  },
+  {
+   "sahne": 30,
+   "sn": 2,
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.72,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "olcek": 1.8
+    }
+   ]
+  }
+ ],
+ "soru": {
+  "metin": "PES 6'nın Japonya'daki adı?",
+  "a": "Winning Eleven 10",
+  "b": "Pro Soccer 6",
+  "dogru": "a"
+ },
+ "oynatmaListesi": "Efsane Oyunlar",
+ "muzik": "oyun",
+ "kapanis": {
+  "baslik": "SENİN OYUNUN?",
+  "sonraki": "Cuma: bir efsane oyunun daha hikâyesi",
+  "soru": "PES 6'da hangi takımla başlardın?"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pro_Evolution_Soccer_6",
+   "not": "Japonya PS2 çıkışı 27 Nisan 2006 (Winning Eleven 10), Avrupa PS2/Xbox 360/PC 27 Ekim 2006, Kuzey Amerika Şubat 2007 (arama sonucu özeti; sayfa ağ sınırı nedeniyle açılamadı, yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://www.giantbomb.com/pro-evolution-soccer-6/3030-67768/releases/",
+   "not": "Bölgesel çıkış tarihleri (Japonya PS2 27 Nisan 2006, Kuzey Amerika 6 Şubat 2007; Avrupa'da gün 26/27 Ekim diye ayrışıyor, arama özeti)"
+  },
+  {
+   "url": "https://gamezone.com/news/konami_scores_with_pro_evolution_soccer_6",
+   "not": "3 Kasım 2006 tarihli haber: şirket bildirimine göre üç milyon adet sevk edildi (satış değil sevkiyat; arama özeti)"
+  },
+  {
+   "url": "https://www.gamesradar.com/pes-2022-renamed-efootball-and-going-free-to-play",
+   "not": "PES adının Temmuz 2021'de bırakılması ve serinin ücretsiz eFootball'a dönüşmesi (arama özeti)"
+  },
+  {
+   "url": "https://www.nme.com/news/gaming-news/efootball-2022-launches-worldwide-for-consoles-and-pc-september-30-3035701",
+   "not": "eFootball 2022'nin 30 Eylül 2021'de çıkışı (arama özeti)"
+  },
+  {
+   "url": "https://www.pcgamer.com/rip-pro-evolution-soccer-too-good-for-this-cruel-world-long-live-efootball",
+   "not": "PES serisinin 26 yıl sonra sona ermesi ve satış sıkıntılarına dair yorum (eleştirmen görüşü olarak aktarılır; arama özeti)"
+  }
+ ],
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "What Was PES 6 Called in Japan?",
+   "description": "What was PES 6 called in Japan? A look at Konami's 2006 football game: its releases in Japan, Europe and North America, Master League and the edit mode, the end of the PES name in 2021 and eFootball. Do you think the Japanese name was Winning Eleven 10 or Pro Soccer 6? The answer comes in the second half.\n\nNo unofficial files or copied versions are covered. The sales figure is a shipment statement, not a sales record.\n\n#pes6 #retrogaming #gamestories"
+  }
+ },
+ "paket": {
+  "merak": "PES 6'nın Japonya'daki adı neydi?",
+  "cevap": "Winning Eleven 10",
+  "cevapSahne": 29,
+  "kapakAni": "1. sahne: tüplü televizyonda yeşil saha, kumanda tutan şaşkın oyuncu, dev GİZLİ AD? yazısı"
+ },
+ "kurgu": false,
+ "scenes": [
+  {
+   "mekan": "konsol-salonu-2006-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "PES 6'nın Japonya'daki adı farklıydı. Sence hangisiydi? Winning Eleven 10 mu, Pro Soccer 6 mı? Cevap videonun ikinci yarısında. Önce o akşama dönelim."
+    }
+   ],
+   "aciklama": "0-4,4 sn: Oyuncu ekrana işaret eder. 4,4-8,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Soğuk Açılış",
+   "buyukYazi": {
+    "ust": "GİZLİ AD?",
+    "alt": "PES 6'nın Japonya adı"
+   }
+  },
+  {
+   "mekan": "konsol-salonu-2006-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2006 akşamı. Tüplü televizyonda yeşil bir saha var, elinde kumanda, odada herkes sırasını bekliyor. Kimse düdüğün ne zaman çalacağını sormuyor, çünkü maç çoktan başladı."
+    }
+   ],
+   "aciklama": "0-4,6 sn: Oyuncu ekrana işaret eder. 4,6-9,2 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Türkiye'de bu oyunun internet kafelerde ve evlerde çok oynandığı anlatılır. Peki bir futbol oyunu, nasıl bir kuşağın ortak hatırası oldu? Bunu bir izlenim olarak söylüyorum, ölçüm olarak değil."
+    }
+   ],
+   "aciklama": "0-5,4 sn: Oyuncu ekrana işaret eder. 5,4-10,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Cevap için önce oyunu kimin yaptığına bakacağız. Sonra neden bu kadar sevildiğini, sonra da bugün ne olduğunu konuşacağız. Adı sonda açıklayacağım, çünkü o ad hikâyenin anahtarı."
+    }
+   ],
+   "aciklama": "0-5,0 sn: Geliştirici ekrana işaret eder. 5,0-10,0 sn: Yönetici omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "tokyo-yazilim-ofisi-2006-gun",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "PES 6, Japon şirket Konami'nin futbol serisinin bir bölümüdür. Seri ülkeden ülkeye farklı adlarla çıkıyordu. Bu yüzden aynı oyuna dünyanın başka yerinde başka bir isimle bakılıyordu."
+    }
+   ],
+   "aciklama": "0-5,0 sn: Geliştirici ekrana işaret eder. 5,0-10,0 sn: Yönetici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Doğuş",
+   "kart": {
+    "ust": "BİRİNCİ KISIM",
+    "alt": "Konami'nin Futbol Oyunu"
+   },
+   "buyukYazi": {
+    "ust": "KONAMİ",
+    "alt": "Japon yayıncı"
+   }
+  },
+  {
+   "mekan": "tokyo-yazilim-ofisi-2006-gun",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Avrupa'da seri Pro Evolution Soccer adıyla satılıyordu. Kısaca PES. Numara ise serinin o yılki sürümünü gösteriyordu. Altıncı oyun, serinin 2006 sürümüydü."
+    }
+   ],
+   "aciklama": "0-4,0 sn: Geliştirici ekrana işaret eder. 4,0-8,1 sn: Yönetici omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "2006, Dünya Kupası yılıydı. Turnuva Almanya'da oynandı. Aynı yıl serinin yeni oyunu da çıktı. Yani futbol heyecanı sokakta da ekranda da aynı dönemdeydi."
+    }
+   ],
+   "aciklama": "0-4,4 sn: Geliştirici ekrana işaret eder. 4,4-8,8 sn: Yönetici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyun, Konami'nin Tokyo'daki futbol ekibi tarafından geliştirildi, diye aktarılıyor. Seri her yıl yeni sürümle geliyordu. Ekip, yılın futbolunu oyuna sığdırmak zorundaydı."
+    }
+   ],
+   "aciklama": "0-4,0 sn: Geliştirici ekrana işaret eder. 4,0-8,1 sn: Yönetici omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Avrupa'da oyun 27 Ekim 2006'da PlayStation 2, Xbox 360 ve bilgisayar için çıktı. Kaynaklarda gün bazen bir gün farklı yazılıyor. Ben kaynaklarda en çok görüleni söylüyorum."
+    }
+   ],
+   "aciklama": "0-5,0 sn: Oyuncu ekrana işaret eder. 5,0-10,0 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "27 EKİM 2006",
+    "alt": "Avrupa çıkışı"
+   }
+  },
+  {
+   "mekan": "tokyo-yazilim-ofisi-2006-gun",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Japonya'da ise oyun daha önce, 27 Nisan 2006'da PlayStation 2 için çıktı. Orada adı bambaşkaydı. Ama onu şimdilik saklıyorum. Çünkü önce izleyicinin neden bağlandığına bakmalıyız."
+    }
+   ],
+   "aciklama": "0-4,8 sn: Geliştirici ekrana işaret eder. 4,8-9,6 sn: Yönetici omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "27 NİSAN 2006",
+    "alt": "Japonya çıkışı"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Amerika'ya oyun 2007 Şubat'ında geldi. Aynı oyun, üç kıtada üç ayrı takvimle raflara girdi. O dönemde bu, internet forumlarında bile karışıklık yaratıyordu."
+    }
+   ],
+   "aciklama": "0-4,2 sn: Geliştirici ekrana işaret eder. 4,2-8,5 sn: Yönetici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki oyunda ne vardı? Bu bağlılığı tek bir özellikle açıklamak zor, ama birkaç ipucu var."
+    }
+   ],
+   "aciklama": "0-2,9 sn: Geliştirici ekrana işaret eder. 2,9-5,8 sn: Yönetici omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunun en çok konuşulan modu Master League'di. Oyuncu bir takımı yönetiyor, transfer yapıyor ve sezonlar boyunca kadroyu büyütüyordu. Bir sezonu bitirince bir sonrakini merak ediyordun."
+    }
+   ],
+   "aciklama": "0-4,8 sn: Oyuncu ekrana işaret eder. 4,8-9,6 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Türkiye'de Efsane",
+   "kart": {
+    "ust": "İKİNCİ KISIM",
+    "alt": "Neden Bu Kadar Sevildi"
+   },
+   "buyukYazi": {
+    "ust": "MASTER LEAGUE",
+    "alt": "uzun soluklu mod"
+   }
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu mod tek maçlık eğlenceyi uzun bir hikâyeye çeviriyordu. Maçı kaybedersen sezon bozulur, kazanırsan bir sonraki hafta için sabırsızlanırdın. Oyunun bağımlılık yapan yanı belki de buydu."
+    }
+   ],
+   "aciklama": "0-5,0 sn: Oyuncu ekrana işaret eder. 5,0-10,0 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Oyunda ayrıca bir düzenleme modu vardı. Oyuncular takım adlarını, formaları ve oyuncu isimlerini kendi elleriyle değiştirebiliyordu. Kimi zaman bir takımı baştan kurmak bir maç kadar eğlenceliydi."
+    }
+   ],
+   "aciklama": "0-5,0 sn: Geliştirici ekrana işaret eder. 5,0-10,0 sn: Yönetici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bazı kulüp ve lig lisanslarının oyunda bulunmadığı söylenir. Eksik isimleri oyuncular kendi çabasıyla tamamlıyordu. Bu da oyunu, birlikte düzeltilen ortak bir uğraşa çevirdi."
+    }
+   ],
+   "aciklama": "0-4,4 sn: Oyuncu ekrana işaret eder. 4,4-8,8 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Türkiye'de internet kafeler bu oyunun buluşma noktalarındandı, diye anlatılır. Çay söylenir, saat yazılır, maça başlanırdı. Hatırlanan manzara kabaca böyledir."
+    }
+   ],
+   "aciklama": "0-3,6 sn: Oyuncu ekrana işaret eder. 3,6-7,3 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "internet-kafe",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kapıdan girip sıra bekleyen biri için PES küçük bir turnuvaydı. Kazanan koltukta kalır, kaybeden kuyruğa geçerdi. Kural yazılı değildi ama herkes onu bilirdi."
+    }
+   ],
+   "aciklama": "0-4,4 sn: Oyuncu ekrana işaret eder. 4,4-8,8 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "mahalle-lan-salonu-2001-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir mahalle takımı, bir okul sınıfı, bir kuzenler grubu. Herkesin bir favori takımı, herkesin bir bahanesi vardı. Yenilen, hakemi suçlamasa bile kumandayı suçlardı."
+    }
+   ],
+   "aciklama": "0-4,4 sn: Oyuncu ekrana işaret eder. 4,4-8,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "tup-tv-salon-2002-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "İşte bu yüzden PES, bir oyundan çok ortak bir dil gibi hatırlanıyor. Bunu bir ölçü değil, bir izlenim olarak söylüyorum. Ama izlenim bile bazen en güçlü kanıttır."
+    }
+   ],
+   "aciklama": "0-5,2 sn: Oyuncu ekrana işaret eder. 5,2-10,4 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Tam bu noktada soruyu hatırlayalım. Aynı oyun Japonya'da başka bir adla çıkmıştı. Peki o ad, oyunun bu kadar sevilmesiyle ilgili miydi? Önce rakamlara bakalım."
+    }
+   ],
+   "aciklama": "0-4,6 sn: Oyuncu ekrana işaret eder. 4,6-9,2 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "grafik",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kasım 2006 tarihli bir haber, Konami'nin oyunun üç milyon adedinin sevk edildiğini söylediğini aktardı. Bu, çıkıştan kısa süre sonraki bir rakam."
+    }
+   ],
+   "aciklama": "0-4,0 sn: Geliştirici ekrana işaret eder. 4,0-8,1 sn: Yönetici omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Patlama ve Kriz",
+   "kart": {
+    "ust": "ÜÇÜNCÜ KISIM",
+    "alt": "Rakamlar"
+   },
+   "buyukYazi": {
+    "ust": "3 MİLYON",
+    "alt": "sevk edilen adet"
+   }
+  },
+  {
+   "mekan": "grafik",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sevk edilen adet ile satılan adet aynı şey değildir. O yüzden bu sayıyı tek başına bir zafer olarak okumuyorum. Şirketin kendi açıkladığı bir sevkiyat bilgisi bu."
+    }
+   ],
+   "aciklama": "0-5,0 sn: Geliştirici ekrana işaret eder. 5,0-10,0 sn: Yönetici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Seri her yıl yenilendi. Altıncı oyunun ardından yeni sürümler geldi ama birçok oyuncunun altıncıyı bırakmadığı söylenir. Her yeni sürüm, eskisiyle yarışmak zorunda kaldı."
+    }
+   ],
+   "aciklama": "0-4,4 sn: Geliştirici ekrana işaret eder. 4,4-8,8 sn: Yönetici omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Aradan yıllar geçti. 2021'in Temmuz ayında Konami, Pro Evolution Soccer adını bıraktığını açıkladı. Yani PES markası, kaynaklara göre, 26 yıl sonra kapanmış oldu."
+    }
+   ],
+   "aciklama": "0-4,4 sn: Geliştirici ekrana işaret eder. 4,4-8,8 sn: Yönetici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "TEMMUZ 2021",
+    "alt": "PES adı bırakıldı"
+   }
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yerine ücretsiz oynanan eFootball geldi. İlk sürümü 30 Eylül 2021'de çıktı. Eski serinin yıllık, satın alınan oyun düzeni, yerini sürekli güncellenen bir platforma bıraktı."
+    }
+   ],
+   "aciklama": "0-4,6 sn: Geliştirici ekrana işaret eder. 4,6-9,2 sn: Yönetici omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "eFOOTBALL",
+    "alt": "30 Eylül 2021"
+   }
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Eleştirmenlerin bir kısmı, son yıllardaki satış sıkıntılarının bu kararda etkili olduğunu yazdı. Ben bunu kesin bir neden olarak değil, kaynaklardaki bir yorum olarak aktarıyorum."
+    }
+   ],
+   "aciklama": "0-4,6 sn: Geliştirici ekrana işaret eder. 4,6-9,2 sn: Yönetici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "tup-tv-salon-2002-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Yeni oyun varken eskisini neden hâlâ anıyoruz? Cevaba çok yakınız. Ama önce senin bir tahmin yapmanı istiyorum. Japonya'daki ad, Winning Eleven 10 muydu, Pro Soccer 6 mı?"
+    }
+   ],
+   "aciklama": "0-5,2 sn: Oyuncu ekrana işaret eder. 5,2-10,4 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "konsol-salonu-2006-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Cevap zamanı. Japonya'da oyunun adı Winning Eleven 10'du. Yani PES 6, orada onuncu Winning Eleven olarak biliniyordu. Doğru cevap bu."
+    }
+   ],
+   "aciklama": "0-3,9 sn: Oyuncu ekrana işaret eder. 3,9-7,7 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "kisim": "Bugün",
+   "kart": {
+    "ust": "DÖRDÜNCÜ KISIM",
+    "alt": "Cevap Zamanı"
+   },
+   "buyukYazi": {
+    "ust": "DOĞRU CEVAP",
+    "alt": "Winning Eleven 10"
+   }
+  },
+  {
+   "mekan": "konsol-salonu-2006-aksam",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Numara bile farklıydı. Avrupa'da altı, Japonya'da on. Kaynaklara göre Japonya'da seri daha önce başlamış ve her sürüm kendi sayacıyla ilerlemişti. İki ad, aynı oyuna bakan iki ayrı takvimdi."
+    }
+   ],
+   "aciklama": "0-5,4 sn: Oyuncu ekrana işaret eder. 5,4-10,8 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "tokyo-yazilim-ofisi-2006-gun",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Amerika'da ise oyun Winning Eleven Pro Evolution Soccer 2007 adıyla çıktı. Yani aynı oyunu üç ayrı adla aramak mümkündü. Mağazada, forumda ve sohbette hep farklı bir isimle karşına çıkardı."
+    }
+   ],
+   "aciklama": "0-5,6 sn: Geliştirici ekrana işaret eder. 5,6-11,2 sn: Yönetici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "tokyo-yazilim-ofisi-2006-gun",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu ad karışıklığı, oyunun hatırasını daha da canlı tutan küçük bir ayrıntı olabilir. Ama bunu kanıtlayamam. Sadece ilginç bir tesadüf olarak bırakıyorum."
+    }
+   ],
+   "aciklama": "0-4,2 sn: Geliştirici ekrana işaret eder. 4,2-8,5 sn: Yönetici omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki bugün oynamak istersen yasal yol ne? PES 6'nın bugün resmî mağazalarda satıldığını doğrulayamadım. O yüzden bunu net söyleyemem ve sana kesin vaatte bulunmam."
+    }
+   ],
+   "aciklama": "0-4,6 sn: Geliştirici ekrana işaret eder. 4,6-9,2 sn: Yönetici kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "garaj",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Konami'nin güncel oyunu eFootball ücretsiz. Eski oyunun ruhunu yeniden aramak istiyorsan resmî yol bu. Resmî olmayan dosyaları ya da kopya sürümleri anlatmıyorum."
+    }
+   ],
+   "aciklama": "0-4,2 sn: Geliştirici ekrana işaret eder. 4,2-8,5 sn: Yönetici omuz silker.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "patron",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "YASAL YOL",
+    "alt": "eFootball, ücretsiz"
+   }
+  },
+  {
+   "mekan": "oyun-odasi",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Elinde orijinal bir PlayStation 2 diski ya da bilgisayar sürümü varsa, o anıyı yaşatmanın en dürüst yolu da budur. Satın aldığın şey senin hatıran, kimse onu senden alamaz."
+    }
+   ],
+   "aciklama": "0-5,4 sn: Oyuncu ekrana işaret eder. 5,4-10,8 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "oyun-salonu",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "PES 6 neden hâlâ efsane? Çünkü sadece bir futbol oyunu değildi. Bir sıra bekleme, bir mahalle, bir yenilgi kabul etmeme duygusuydu. Rakamlar bunu ölçmez ama anılar ölçer."
+    }
+   ],
+   "aciklama": "0-5,2 sn: Oyuncu ekrana işaret eder. 5,2-10,4 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki sen PES 6'yı neden hâlâ unutmadın? Takım yüzünden mi, arkadaşların yüzünden mi? Yorumlara yaz, hangi takımla başlardın, birlikte konuşalım."
+    }
+   ],
+   "aciklama": "0-3,9 sn: Oyuncu ekrana işaret eder. 3,9-7,7 sn: Arkadaşı kıpırdamadan bakar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "SENİN OYUNUN?",
+    "alt": "yorumlara yaz"
+   }
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Cuma günü bir efsane oyunun daha hikâyesi seni bekliyor. Yeni oyun hikâyelerini kaçırmamak için abone olup takip et, videoyu beğen."
+    }
+   ],
+   "aciklama": "0-3,9 sn: Oyuncu ekrana işaret eder. 3,9-7,7 sn: Arkadaşı omuz silker.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "saskin"
+    },
+    {
+     "id": "oyuncu-2",
+     "x": 0.38,
+     "yon": 1,
+     "poz": "omuz",
+     "ifade": "saskin"
+    }
+   ]
+  }
+ ],
+ "kontrol": {
+  "O1": "evet: bu oyuna özgü araştırma, kendi anlatı ve çizimler",
+  "O2": "evet: şablon değil, sağlık/hukuk/finans yok",
+  "O3": "evet: 6 kaynak kaynaklar alanında; sevkiyat sayısı sevkiyat diye, belirsizler kaynaklara göre/anlatılır diye geçiyor; Wikipedia sayfası açılamadı, yayın öncesi gözden geçirilmeli",
+  "O4": "evet: başlık Japonya adını soruyor, video ikinci yarıda cevaplıyor",
+  "O5": "evet: klon ses, yüklemede sentetik işareti motordan",
+  "O6": "evet: ödül/çekiliş yok, yalnız abone/beğeni çağrısı",
+  "O7": "evet: yalnız kendi müziğimiz, oyunun görseli/logosu çizilmiyor",
+  "O8": "evet: motor ölçer",
+  "O9": "evet: SRT motordan",
+  "O10": "evet: konu kanalın oyun nişinde",
+  "O11": "evet: silme/tekrar yükleme yok",
+  "O12": "evet: 6 etiket",
+  "U1": "evet: 3 başlık basliklar alanında, her biri ≤50",
+  "U2": "evet: başlık 33 karakter, vaat ilk 40'ta",
+  "U3": "evet: kapak sahnesi videoda, sağ alt boş",
+  "U4": "evet: ilk sahne doğrudan vaat, selam/logo yok",
+  "U5": "evet: süreyi hikâye belirler",
+  "U6": "evet: 5 kısım, ilki ilk sahnede",
+  "U7": "evet: son sahne sade",
+  "U8": "evet: büyük yazılar",
+  "U9": "evet: oynatmaListesi alanında",
+  "Y1": "evet: haftalık ritim",
+  "Y2": "evet: deneme dönemi",
+  "Y3": "evet: 72 saatte karar yok",
+  "Y4": "evet: paket değişimi gerekirse yeniden paketlenir"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "id": "2027-01-01_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2027-01-01T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #31",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Coca-Cola: 1886'da Atlanta'da eczanede satışa çıkış, ilk yıl günde ortalama 9 bardak",
+ "title": "Coca-Cola İlk Yıl Kaç Bardak Sattı?",
+ "description": "Markaların Hikâyesi #31\nCoca-Cola, şirketin anlatısına göre 1886'da Atlanta'da Jacobs eczanesinde bir bardağı 5 sente satışa çıktı ve ilk yıl günde ortalama yalnızca 9 bardak sattı.\n\nKaynaklar: Coca-Cola Company tarihçesi\n\n#cocacola #markalarınhikayesi #markahikayesi",
+ "tags": [
+  "coca-cola",
+  "coca cola hikayesi",
+  "1886",
+  "markaların hikayesi",
+  "lamba altında",
+  "marka hikayeleri"
+ ],
+ "baslikKart": [
+  "Coca-Cola'nın ilk yılı",
+  "kaç bardak sattı?"
+ ],
+ "soru": {
+  "metin": "İlk yıl günde kaç bardak satıldı?",
+  "a": "9 bardak",
+  "b": "900 bardak",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin evde hâlâ Coca-Cola içilir mi?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Coca-Cola ilk yıl günde kaç bardak sattı?",
+  "cevap": "Günde ortalama 9 bardak",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: eczane rafları, tezgâhta bir bardak ve 9 mu? 900 mü? yazıları"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://www.coca-colacompany.com/about-us/history/the-birth-of-a-refreshing-idea",
+   "not": "8 Mayıs 1886'da Atlanta'da doğuş, Dr. John Pemberton'ın Jacobs eczanesinde ilk bardağı satması, ilk yıl günde ortalama 9 bardak satış (şirketin kendi anlatısı; arama özeti, sayfa açılamadı, yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://www.coca-cola.com/ie/en/about-us/faq/how-was-coca-cola-invented",
+   "not": "Bardağın 5 sente satılması ve içeceğin eczanede ortaya çıkışı (arama özeti; HistoryNet'te ilk yıl için 25 galon gibi farklı bir ölçü geçiyor, metinde şirketin günlük ortalama anlatısı kullanıldı ve 'anlatısına göre' denildi)"
+  }
+ ],
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "How Many Glasses Did Coca-Cola Sell in Year One?",
+   "description": "Brand Stories #31\nAccording to the company, Coca-Cola went on sale in 1886 at Jacobs' Pharmacy in Atlanta for 5 cents a glass and averaged only about 9 glasses a day in its first year.\n\n#cocacola #brandstory #brandhistory"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "muzik-seviye",
+  "kol": "A"
+ },
+ "scenes": [
+  {
+   "narration": "Coca-Cola 1886'da bir eczanede satışa çıktı. Sence ilk yıl günde kaç bardak sattı? 9 mu, 900 mü? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst BARDAK=(x,y,s,a,lv)=>{ctx.save();ctx.globalAlpha=a;golge(()=>dolgu([[x-22*s,y-60*s],[x+22*s,y-60*s],[x+16*s,y],[x-16*s,y]],['#F4EEDD','#C8BC9E'],{w:3}));dolgu([[x-19*s,y-60*s+(1-lv)*44*s],[x+19*s,y-60*s+(1-lv)*44*s],[x+14*s,y-4*s],[x-14*s,y-4*s]],['#5A2A1E','#2A140E'],{w:2});for(let i=0;i<3;i++){const p=(T*.8+i/3)%1;ctx.globalAlpha=a*(1-p)*.8;ink(ell(x-8*s+i*8*s,y-6*s-p*40*s*lv,2.5*s,2.5*s,6),{close:true,fill:'#F4EEDD',w:1,seed:60+i});}ctx.restore();};\nconst RAF=(y)=>{for(let i=0;i<5;i++){const x=90+i*180;dolgu([[x,y],[x+34,y],[x+30,y+80],[x+4,y+80]],['#9ABF9A','#4A6A4A'],{w:3});BOX(x+8,y-18,18,20,'#C8B88A','#8A7A52',2);}ink(ln([60,y+84],[940,y+84],10),{w:6,seed:3});};\nzemin('atolye');kamera(1+.05*eo(pr(u,0,6)));isik(500,90,520,{a:.5});\nconst a=w('eczanede'),b=w('9'),c=w('900');\nRAF(220);RAF(380);\nconst p=eo(pr(u,a,a+.7));kart(300,60,400,80,{a:p,c:'#EFE4CB'});txt('ECZANE',500,118,52,{a:p,c:K.bordo});\nBOX(120,520,760,110,'#8a6a42','#4a3220',5);BARDAK(500,520,1.4,eo(pr(u,0,.6)),.9);\nconst q1=eo(pr(u,b,b+.5)),q2=eo(pr(u,c,c+.5));txt('9 mu?',250,610,56,{a:q1,c:K.ak});txt('900 mü?',750,610,56,{a:q2,c:K.bordo});\nsayac(1886,500,200,70,w('1886'),w('1886')+1,{c:K.ak});tabanGolge(500,520,260);parcacik('toz',{adet:12,a:.4});"
+  },
+  {
+   "narration": "Kaynaklara göre içeceği Atlanta'da Dr. John Pemberton hazırladı. Bir bardağı Jacobs eczanesinde 5 sente satılıyordu.",
+   "ifade": "anlatiyor",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst BARDAK=(x,y,s,a,lv)=>{ctx.save();ctx.globalAlpha=a;golge(()=>dolgu([[x-22*s,y-60*s],[x+22*s,y-60*s],[x+16*s,y],[x-16*s,y]],['#F4EEDD','#C8BC9E'],{w:3}));dolgu([[x-19*s,y-60*s+(1-lv)*44*s],[x+19*s,y-60*s+(1-lv)*44*s],[x+14*s,y-4*s],[x-14*s,y-4*s]],['#5A2A1E','#2A140E'],{w:2});for(let i=0;i<3;i++){const p=(T*.8+i/3)%1;ctx.globalAlpha=a*(1-p)*.8;ink(ell(x-8*s+i*8*s,y-6*s-p*40*s*lv,2.5*s,2.5*s,6),{close:true,fill:'#F4EEDD',w:1,seed:60+i});}ctx.restore();};\nconst RAF=(y)=>{for(let i=0;i<5;i++){const x=90+i*180;dolgu([[x,y],[x+34,y],[x+30,y+80],[x+4,y+80]],['#9ABF9A','#4A6A4A'],{w:3});BOX(x+8,y-18,18,20,'#C8B88A','#8A7A52',2);}ink(ln([60,y+84],[940,y+84],10),{w:6,seed:3});};\nzemin('sokak');kamera(1.05-.03*eo(pr(u,0,6)));isik(780,100,420,{a:.45});\nconst a=w('Atlanta'),b=w('Pemberton'),c=w('5');\ndolgu([[0,700],[0,560],[1000,560],[1000,700]],['#9A8A6A','#5A4A32'],{w:4});\nBOX(120,260,520,300,'#C8B89A','#8A7A5A',5);for(let i=0;i<3;i++)ink(kutu(160+i*150,340,100,120),{close:true,fill:'rgba(255,220,140,'+(.65+.25*Math.sin(T*3+i))+')',w:3,seed:70+i});\ndolgu([[100,260],[660,260],[620,210],[140,210]],['#A8503A','#6A2A1E'],{w:4});\nconst p=eo(pr(u,a,a+.6));kart(250,130,320,64,{a:p,c:'#EFE4CB'});txt('ATLANTA',410,176,40,{a:p,c:K.bordo});\nconst x=300+Math.sin(T*1.2)*10;ctx.save();ctx.globalAlpha=eo(pr(u,b,b+.6));ink(ell(720,430,22,22,14),{close:true,fill:'#F2E2C4',w:3,seed:11});dolgu([[698,455],[742,455],[748,560],[692,560]],['#F4F0E6','#CFC8B6'],{w:3});ink(ln([742,470],[790,500],6),{w:5,seed:12});ctx.restore();\nBARDAK(800,500,1,eo(pr(u,c,c+.5)),.9);const q=eo(pr(u,c,c+.7));txt('5 sent',800,610,48,{a:q,c:K.ak});tabanGolge(720,560,200);parcacik('toz',{adet:10,a:.35});"
+  },
+  {
+   "narration": "Pemberton'ın ayrıntıları kaynaklarda değişebilir. Ama sonuç belli: başlangıç çok küçüktü.",
+   "ifade": "dusunceli",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst BARDAK=(x,y,s,a,lv)=>{ctx.save();ctx.globalAlpha=a;golge(()=>dolgu([[x-22*s,y-60*s],[x+22*s,y-60*s],[x+16*s,y],[x-16*s,y]],['#F4EEDD','#C8BC9E'],{w:3}));dolgu([[x-19*s,y-60*s+(1-lv)*44*s],[x+19*s,y-60*s+(1-lv)*44*s],[x+14*s,y-4*s],[x-14*s,y-4*s]],['#5A2A1E','#2A140E'],{w:2});for(let i=0;i<3;i++){const p=(T*.8+i/3)%1;ctx.globalAlpha=a*(1-p)*.8;ink(ell(x-8*s+i*8*s,y-6*s-p*40*s*lv,2.5*s,2.5*s,6),{close:true,fill:'#F4EEDD',w:1,seed:60+i});}ctx.restore();};\nconst RAF=(y)=>{for(let i=0;i<5;i++){const x=90+i*180;dolgu([[x,y],[x+34,y],[x+30,y+80],[x+4,y+80]],['#9ABF9A','#4A6A4A'],{w:3});BOX(x+8,y-18,18,20,'#C8B88A','#8A7A52',2);}ink(ln([60,y+84],[940,y+84],10),{w:6,seed:3});};\nzemin('kagit');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,500,{a:.4});\nconst a=w('değişebilir'),b=w('küçüktü');\nBOX(120,470,760,100,'#8a6a42','#4a3220',5);\nBARDAK(500,470,1.2,1,.9);\nconst s=1+.6*eo(pr(u,b-.6,b));ctx.save();ctx.globalAlpha=eo(pr(u,0,.6));\nfor(let i=0;i<3;i++){const q=eo(pr(u,a+i*.15,a+.6+i*.15));ctx.globalAlpha=q*.8;ink(ell(250+i*250,300+Math.sin(T*2+i)*8,26,26,14),{close:true,fill:'#EFE4CB',w:3,seed:20+i});txt('?',250+i*250,318+Math.sin(T*2+i)*8,40,{c:K.bordo,a:q});}\nctx.restore();\netk('başlangıç çok küçüktü',500,640,eo(pr(u,b-.2,b+.5)),{size:44});tabanGolge(500,470,220);parcacik('toz',{adet:10,a:.35});"
+  },
+  {
+   "narration": "Doğru cevap: 9 bardak. Şirketin anlatısına göre ilk yıl günde ortalama 9 bardak satılmış.",
+   "ifade": "gururlu",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst BARDAK=(x,y,s,a,lv)=>{ctx.save();ctx.globalAlpha=a;golge(()=>dolgu([[x-22*s,y-60*s],[x+22*s,y-60*s],[x+16*s,y],[x-16*s,y]],['#F4EEDD','#C8BC9E'],{w:3}));dolgu([[x-19*s,y-60*s+(1-lv)*44*s],[x+19*s,y-60*s+(1-lv)*44*s],[x+14*s,y-4*s],[x-14*s,y-4*s]],['#5A2A1E','#2A140E'],{w:2});for(let i=0;i<3;i++){const p=(T*.8+i/3)%1;ctx.globalAlpha=a*(1-p)*.8;ink(ell(x-8*s+i*8*s,y-6*s-p*40*s*lv,2.5*s,2.5*s,6),{close:true,fill:'#F4EEDD',w:1,seed:60+i});}ctx.restore();};\nconst RAF=(y)=>{for(let i=0;i<5;i++){const x=90+i*180;dolgu([[x,y],[x+34,y],[x+30,y+80],[x+4,y+80]],['#9ABF9A','#4A6A4A'],{w:3});BOX(x+8,y-18,18,20,'#C8B88A','#8A7A52',2);}ink(ln([60,y+84],[940,y+84],10),{w:6,seed:3});};\nzemin('masa');kamera(1.06-.04*eo(pr(u,0,6)));isik(500,80,520,{a:.5});\nconst a=w('9'),b=w('ortalama');\nBOX(60,520,880,100,'#8a6a42','#4a3220',5);\nfor(let i=0;i<9;i++){const t0=a+.1+i*.22;BARDAK(120+i*95,520,.85,eo(pr(u,t0,t0+.35)),.9);}\nsayac(9,500,230,170,a,a+1.6,{c:K.ak});etk('günde ortalama',500,330,eo(pr(u,b,b+.6)),{size:44});\ndamga('DOĞRU',830,150,eo(pr(u,0,.5)));tabanGolge(500,520,420);parcacik('kivilcim',{adet:8,a:.5});"
+  },
+  {
+   "narration": "Yani Coca-Cola 1886'da bir eczanede, günde 9 bardakla başladı. Yeni hikâyeleri kaçırmamak için abone olun, takip edin.",
+   "ifade": "merakli",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst BARDAK=(x,y,s,a,lv)=>{ctx.save();ctx.globalAlpha=a;golge(()=>dolgu([[x-22*s,y-60*s],[x+22*s,y-60*s],[x+16*s,y],[x-16*s,y]],['#F4EEDD','#C8BC9E'],{w:3}));dolgu([[x-19*s,y-60*s+(1-lv)*44*s],[x+19*s,y-60*s+(1-lv)*44*s],[x+14*s,y-4*s],[x-14*s,y-4*s]],['#5A2A1E','#2A140E'],{w:2});for(let i=0;i<3;i++){const p=(T*.8+i/3)%1;ctx.globalAlpha=a*(1-p)*.8;ink(ell(x-8*s+i*8*s,y-6*s-p*40*s*lv,2.5*s,2.5*s,6),{close:true,fill:'#F4EEDD',w:1,seed:60+i});}ctx.restore();};\nconst RAF=(y)=>{for(let i=0;i<5;i++){const x=90+i*180;dolgu([[x,y],[x+34,y],[x+30,y+80],[x+4,y+80]],['#9ABF9A','#4A6A4A'],{w:3});BOX(x+8,y-18,18,20,'#C8B88A','#8A7A52',2);}ink(ln([60,y+84],[940,y+84],10),{w:6,seed:3});};\nzemin('atolye');kamera(1+.05*eo(pr(u,0,5)));isik(500,90,520,{a:.5});\nconst a=w('1886'),b=w('eczanede'),c=w('9');\nRAF(220);RAF(380);\nconst p=eo(pr(u,b,b+.7));kart(300,60,400,80,{a:p,c:'#EFE4CB'});txt('ECZANE',500,118,52,{a:p,c:K.bordo});\nBOX(120,520,760,110,'#8a6a42','#4a3220',5);BARDAK(500,520,1.4,1,.9);\nsayac(1886,500,200,70,a,a+1,{c:K.ak});const q=eo(pr(u,c,c+.6));txt('günde 9',500,610,60,{a:q,c:K.ak});tabanGolge(500,520,260);parcacik('toz',{adet:12,a:.4});"
+  }
+ ],
+ "kontrol": {
+  "O1": "evet: bu markaya özgü anlatı ve çizim",
+  "O2": "evet: şablon değil",
+  "O4": "evet: başlık vaadi videoda karşılanıyor",
+  "O5": "evet: klon ses, motor işaretler",
+  "O6": "evet: ödül yok, kişisel soru kartı",
+  "O7": "evet: kendi müzik ve çizimler, logo çizilmedi",
+  "O8": "evet: motor ölçer",
+  "O9": "evet: SRT motordan",
+  "O10": "evet: kanalın marka hikâyesi nişinde",
+  "O11": "evet: silme/tekrar yükleme yok",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: ilk kare eczane + soru, ilk cümle doğrudan konuya girer",
+  "S2": "evet: 9:16, yazılar güvenli alanda",
+  "S3": "evet: süre kısa, hikâye belirler",
+  "S4": "evet: ilgiliVideo alanında son uzun video; konu farklı olduğundan sözlü yönlendirme eklenmedi",
+  "S5": "evet: haftalık plan Shorts ≤ uzun",
+  "S6": "evet: başlık 35 karakter",
+  "Y1": "evet: ritim",
+  "Y2": "evet: deneme dönemi",
+  "Y3": "evet: 72 saatte karar yok",
+  "Y4": "evet: yeniden paketlenir",
+  "O3": "evet: kaynaklar alanında; kaynak sayfaları açılamadı (arama özeti), ilk yıl rakamı şirketin anlatısı diye geçiyor, HistoryNet'teki farklı ölçü belirtildi; yayın öncesi gözden geçirilmeli"
+ }
+}

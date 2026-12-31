@@ -1,0 +1,258 @@
+{
+ "id": "2027-01-01_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2027-01-01T16:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 14,
+  "ad": "Kargan'ın sırrı",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-12-27_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "duygusal",
+ "tanitim": [
+  "Zindanda bir itiraf",
+  "Yenilmez devin sırrı"
+ ],
+ "title": "Kargan 40 Dövüşten Önce Kimdi?",
+ "description": "Zincirli dizisinde 40 dövüş kazanan Kargan, zindanda Arın'a bir şey itiraf ediyor. Sence ne dedi? Cevap videoda. Kurgu animasyon dizi.\nSen olsan ona ne cevap verirdin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "kargan"
+ ],
+ "topic": "Zincirli kesiti: Kargan'ın zindanda Arın'a çocukken satıldığını söylemesi",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "B"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan Kargan'a ne derdin?",
+  "a": "Yanındayım",
+  "b": "Hesaplaşırız"
+ },
+ "soru": {
+  "metin": "Kargan zindanda ne söyledi?",
+  "a": "Ben de köylüydüm",
+  "b": "Seni yeneceğim",
+  "dogru": "a"
+ },
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Who Was Kargan Before 40 Fights?",
+   "description": "In the series Zincirli, Kargan, who won 40 fights, confesses something to Arin in the dungeon. What did he say? Find out in the video. (Fictional animated series)\nWhat would you have answered? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Kargan zindanda Arın'a ne söyledi?",
+  "cevap": "Ben de bir köyün çocuğuydum, beni de küçükken sattılar",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev 40 DÖVÜŞ yazısı, zindanda başı eğik Kargan ve Arın"
+ },
+ "kontrol": {
+  "O1": "evet: bu sahneye özgü senaryo",
+  "O2": "evet: şablon değil",
+  "O3": "evet: kurgu dizi, gerçek olay gibi sunulmuyor",
+  "O4": "evet: başlık vaadi videoda karşılanıyor",
+  "O5": "evet: sentetik ses, motor işaretler",
+  "O6": "evet: ödül yok",
+  "O7": "evet: kendi müzik ve çizimler",
+  "O8": "evet: motor ölçer",
+  "O9": "evet: SRT motordan",
+  "O10": "evet: kanalın dizi nişinde",
+  "O11": "evet: silme yok",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: ilk cümle doğrudan çelişkiyle girer",
+  "S2": "evet: dikey, karakterler x 0,3-0,7",
+  "S3": "evet: kısa, hikâyeye göre",
+  "S4": "evet: ilgiliVideo alanında Zincirli uzun videosu",
+  "S5": "evet: Shorts payı sınırda",
+  "S6": "evet: başlık 30 karakter",
+  "Y1": "evet: ritim",
+  "Y2": "evet: deneme dönemi",
+  "Y3": "evet: 72 saatte karar yok",
+  "Y4": "evet: yeniden paketlenir"
+ },
+ "scenes": [
+  {
+   "aciklama": "0-3 sn: Zindanda Arın ve Kargan karşı karşıya durur; Kargan başını yere eğer. 3-6 sn: Arın sessizce ona bakar.",
+   "mekan": "zindan",
+   "sure": 5,
+   "zaman": "gece",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dusun",
+     "ifade": "uzgun"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kargan 40 dövüş kazandı, çocukken satılmıştı. Sence zindanda bana ne söyledi? Ben de köylüydüm mü, seni yeneceğim mi? Cevap sonda."
+    }
+   ],
+   "buyukYazi": {
+    "ust": "40 DÖVÜŞ",
+    "alt": "çocukken satılmıştı"
+   }
+  },
+  {
+   "aciklama": "0-2,5 sn: Kargan duvara yaslanır, elleri önünde. 2,5-5 sn: Arın ona doğru bir adım yürür.",
+   "mekan": "zindan",
+   "sure": 4,
+   "zaman": "gece",
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "arin",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "yuru",
+     "ifade": "notr",
+     "hareket": {
+      "x0": 0.22,
+      "x1": 0.34,
+      "sure": 1.5
+     }
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Karşımdaki dev, herkesin korktuğu şampiyondu. Ama o gece zindanın taş duvarına yaslanmış, kendi ellerine bakıyordu."
+    }
+   ]
+  },
+  {
+   "aciklama": "0-3 sn: Arın Kargan'ın yanına oturur. 3-5 sn: Kargan başını kaldırıp ona bakar.",
+   "mekan": "zindan",
+   "sure": 4,
+   "zaman": "gece",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "kargan",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "endiseli"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bağışladığım adam, ilk kez silahsız konuşuyordu. Sesi arenadakinden çok daha kısıktı."
+    }
+   ]
+  },
+  {
+   "aciklama": "0-2 sn: Kargan yüzünü Arın'a döner. 2-5 sn: Kargan yavaşça konuşur, Arın şaşkınlıkla dinler.",
+   "mekan": "zindan",
+   "sure": 5,
+   "zaman": "gece",
+   "kadraj": [
+    {
+     "id": "kargan",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "arin",
+     "x": 0.32,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "saskin"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap buydu."
+    },
+    {
+     "kim": "kargan",
+     "metin": "Ben de bir köyün çocuğuydum Arın. Beni de küçükken sattılar.",
+     "ifade": "uzgun",
+     "once": 0.4
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "kargan",
+     "hedef": "yuz",
+     "satir": 1,
+     "sn": 0.2,
+     "sure": 2.5,
+     "zoom": 2.6
+    }
+   ]
+  },
+  {
+   "aciklama": "0-3 sn: Arın Kargan'ın omzuna elini koyar. 3-6 sn: ikisi sessizce duvara bakar.",
+   "mekan": "zindan",
+   "sure": 5,
+   "zaman": "gece",
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.34,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "kargan",
+     "x": 0.66,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "O gece anladım: yenilmez diye anılan dev, benim gibi bir kayıptı. Sen olsan ona ne cevap verirdin? Yeni hikâyeleri kaçırmamak için abone olup takip et."
+    }
+   ]
+  }
+ ]
+}
