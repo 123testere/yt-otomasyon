@@ -1,0 +1,387 @@
+{
+ "id": "2027-01-02_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2027-01-02T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 14,
+  "ad": "Dört kılıç",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-12-27_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.08,
+ "tanitim": [
+  "Dört kılıç, tek sap",
+  "Titreyen eller"
+ ],
+ "title": "Dört Muhafızın Eli Neden Titredi?",
+ "description": "Zincirli dizisinde Arın'ın çevresini dört muhafız sarıyor ama hiçbirinin kılıcı inmiyor. Sence neden? Cevap videoda. Kurgu animasyon dizi.\nSen olsan kılıcı indirir miydin? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "muhafız"
+ ],
+ "topic": "Zincirli kesiti: dört muhafız Arın'ı kuşatır ama kalabalığın önünde kimse vurmaz",
+ "deney": {
+  "id": "kanca-soru",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan kılıcı indirir miydin?",
+  "a": "İndirirdim",
+  "b": "İndirmezdim"
+ },
+ "soru": {
+  "metin": "Muhafızlar neden vurmadı?",
+  "a": "Kalabalıktan",
+  "b": "Arın'dan",
+  "dogru": "a"
+ },
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Why Did Four Guards' Hands Shake?",
+   "description": "In the series Zincirli, four guards surround Arin but not one sword comes down. Why? Find out in the video. (Fictional animated series)\nWould you have lowered your sword? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Dört muhafız Arın'ı kuşatınca kılıçlar neden inmedi?",
+  "cevap": "Kalabalığın önünde kimse ilk vuran olmak istemedi",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev 4 KILIÇ yazısı, ortada Arın ve çevresinde dört muhafız"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, gerçek olay gibi sunulmuyor"
+ },
+ "scenes": [
+  {
+   "aciklama": "0-3 sn: Arın kumun ortasında durur, dört muhafız iki yandan kılıç çevirir. 3-6 sn: kılıçlar yerinde asılı kalır.",
+   "mekan": "arena",
+   "sure": 5,
+   "zaman": "gunduz",
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.2,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "notr"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "notr"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "notr"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "notr"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Dört kılıç bana neden inmedi? Sence muhafızlar kalabalıktan mı korktu, benden mi? Cevap sonda."
+    }
+   ],
+   "buyukYazi": {
+    "ust": "4 KILIÇ",
+    "alt": "hiçbiri inmedi"
+   }
+  },
+  {
+   "aciklama": "0-2 sn: muhafızlar bir adım yaklaşır, birinin kılıcı titrer. 2-5 sn: Arın kıpırdamadan bekler.",
+   "mekan": "arena",
+   "sure": 5,
+   "zaman": "gunduz",
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.2,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "endiseli"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "muhafiz",
+     "metin": "Kralın emri, şampiyon."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ama muhafızlardan birinin kılıcı elinde titriyordu.",
+     "once": 0.3
+    }
+   ]
+  },
+  {
+   "aciklama": "0-2 sn: Arın boş ellerini açar. 2-4 sn: muhafızlar birbirine bakar.",
+   "mekan": "arena",
+   "sure": 4,
+   "zaman": "gunduz",
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "uzgun"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.2,
+     "yon": 1,
+     "poz": "blok",
+     "esya": "kilic",
+     "ifade": "korkmus"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "blok",
+     "esya": "kilic",
+     "ifade": "korkmus"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "blok",
+     "esya": "kilic",
+     "ifade": "korkmus"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "blok",
+     "esya": "kilic",
+     "ifade": "korkmus"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "arin",
+     "metin": "Hiçbirinize zarar vermek istemedim."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kimse cevap vermedi."
+    }
+   ]
+  },
+  {
+   "aciklama": "0-3 sn: Arın yüzünü tribüne çevirir. 3-6 sn: muhafızların kılıcı hâlâ havada, eller titrer.",
+   "mekan": "arena",
+   "sure": 6,
+   "zaman": "gunduz",
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.2,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "korkmus"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "korkmus"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "korkmus"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "korkmus"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: kalabalıktan. Tribünlerin önünde hiçbiri bana ilk vuran olmak istemiyordu."
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "yuz",
+     "satir": 0,
+     "sn": 0.3,
+     "sure": 2.5,
+     "zoom": 2.6
+    }
+   ]
+  },
+  {
+   "aciklama": "0-3 sn: kılıçlar titrer, Arın olduğu yerde durur. 3-6 sn: Arın kameraya bakar.",
+   "mekan": "arena",
+   "sure": 6,
+   "zaman": "gunduz",
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.2,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "endiseli"
+    },
+    {
+     "id": "muhafiz",
+     "x": 0.8,
+     "yon": -1,
+     "poz": "kilic-hazir",
+     "esya": "kilic",
+     "ifade": "endiseli"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kılıçlar titredi, ben kıpırdamadım. Sen olsan ne yapardın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ]
+  }
+ ]
+}

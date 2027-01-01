@@ -1,0 +1,120 @@
+{
+ "id": "2027-01-02_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2027-01-02T15:00:00.000Z",
+ "format": "cizim",
+ "rozet": "Eşyaların Hikâyesi #114",
+ "oynatmaListesi": "Evdeki Eşyaların Hikayesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Cırt cırt (Velcro): köpeğin tüyüne yapışan dikenli tohumdan doğan buluş",
+ "title": "Cırt Cırt Bir Köpeğin Tüyünden mi Doğdu?",
+ "description": "Eşyaların Hikâyesi #114\nCırt cırtlı bandın fikri, kaynaklara göre mühendis George de Mestral'in köpeğinin tüyüne yapışan dikenli tohumlardan doğdu; mikroskobun altında minik kancalar gördü.\n\nKaynaklar: Ulusal Mucitler Onur Listesi; WIPO; History.com\n\n#cırtcırt #velcro #eşyalarınhikayesi",
+ "tags": [
+  "cırt cırt",
+  "velcro",
+  "velcro hikayesi",
+  "george de mestral",
+  "eşyaların hikayesi",
+  "lamba altında"
+ ],
+ "baslikKart": [
+  "Cırt cırtın fikri",
+  "köpekten mi geldi?"
+ ],
+ "soru": {
+  "metin": "Mühendis mikroskopta ne gördü?",
+  "a": "Kanca",
+  "b": "Yapışkan",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Sizin evde hâlâ cırt cırtlı bir şey var mı?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Cırt cırtın fikri köpeğin tüyünden geldiyse mühendis mikroskopta ne gördü?",
+  "cevap": "Minik kancalar",
+  "cevapSahne": 3,
+  "kapakAni": "İlk kare: dikenli tohum ve KANCA? / YAPIŞKAN? etiketleri"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://www.invent.org/blog/inventors/walk-in-the-woods-velcro",
+   "not": "De Mestral'in dağ yürüyüşünde paltosuna ve köpeğine yapışan tohumları inceleyip mikroskopta kancaları görmesi, 1955 patenti ve adın velours ile crochet kelimelerinden gelmesi (arama özetiyle doğrulandı; sayfa açılamadı)"
+  },
+  {
+   "url": "https://www.wipo.int/fr/web/ip-advantage/w/stories/the-velcro-ip-story",
+   "not": "Velcro'nun buluş ve patent hikâyesi (arama özeti; yürüyüş yılı kaynaklarda 1941 ya da 1948 diye değiştiği için metinde yıl verilmez)"
+  },
+  {
+   "url": "https://www.history.com/articles/velcro-invention",
+   "not": "Tohumun mikroskop altında kancalı yapısı (arama özeti; sayfa açılamadı, yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Was Velcro Born From a Dog's Fur?",
+   "description": "Object Stories #114\nAccording to sources, the idea for hook-and-loop tape came from burrs stuck to engineer George de Mestral's dog; under a microscope he saw tiny hooks.\n\n#velcro #objectstories #invention"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "muzik-seviye",
+  "kol": "B"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; yürüyüş yılı kaynaklarda çelişkili olduğundan yıl verilmiyor, sayfalar açılamadı, yayın öncesi gözden geçirilmeli"
+ },
+ "scenes": [
+  {
+   "narration": "Cırt cırtın fikri köpeğin tüyünden geldi. Sence mühendis mikroskopta ne gördü? Kanca mı, yapışkan mı? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const BUR=(x,y,s,a=1,r=0)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r);ctx.scale(s,s);for(let i=0;i<16;i++){const q=i/16*6.283,c=Math.cos(q),d=Math.sin(q),c2=Math.cos(q+.4),d2=Math.sin(q+.4);ink(ln([c*30,d*30],[c*62,d*62],4),{w:3,seed:i});ink(ln([c*62,d*62],[c2*72,d2*72],3),{w:3,seed:i+30});}dolgu(ell(0,0,34,34,20),['#9A7A46','#4E3A1E'],{w:3});ctx.restore();};\nconst FUR=(x,y,wd,a=1)=>{ctx.save();ctx.globalAlpha=a;for(let i=0;i<24;i++)ink(ln([x+i*wd/24,y],[x+i*wd/24+Math.sin(T*3+i)*7,y-46-h(i)*26],5),{w:4,seed:60+i,c:'#7A5634'});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,520,{a:.45});const A=w('köpeğin'),B=w('Kanca'),C=w('yapışkan');\ndolgu([[100,600],[100,470],[900,470],[900,600]],['#A8794A','#6E4A28'],{w:5});tabanGolge(500,604,380);FUR(120,470,760,eo(pr(u,0,.5)));\nBUR(300+Math.sin(T*2)*6,400,1.1,eo(pr(u,A,A+.5)),T*.3);BUR(640,380+Math.sin(T*3)*5,.9,eo(pr(u,A+.2,A+.7)),-T*.2);\ndolgu(ell(860,430,60,50,18),['#A8794A','#6E4A28'],{w:4});dolgu([[820,390],[800,340],[850,380]],['#8A5E36','#5A3A1C'],{w:3});dolgu(ell(880,420,8,8,8),['#1A1A1A','#000'],{w:2});\ntxt('?',500,210,170,{c:K.ak,a:.6+.4*Math.sin(T*4)});\n{const p=eo(pr(u,B,B+.5));etk('kanca?',230,660,p,{size:44});}{const p=eo(pr(u,C,C+.5));etk('yapışkan?',770,660,p,{size:44});}parcacik('toz',{adet:10,a:.35});"
+  },
+  {
+   "narration": "İsviçreli mühendis George de Mestral, dağ yürüyüşünden dönünce paltosuna ve köpeğine yapışmış dikenli tohumları fark etti.",
+   "ifade": "anlatiyor",
+   "cizim": "const BUR=(x,y,s,a=1,r=0)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r);ctx.scale(s,s);for(let i=0;i<16;i++){const q=i/16*6.283,c=Math.cos(q),d=Math.sin(q),c2=Math.cos(q+.4),d2=Math.sin(q+.4);ink(ln([c*30,d*30],[c*62,d*62],4),{w:3,seed:i});ink(ln([c*62,d*62],[c2*72,d2*72],3),{w:3,seed:i+30});}dolgu(ell(0,0,34,34,20),['#9A7A46','#4E3A1E'],{w:3});ctx.restore();};\nconst FUR=(x,y,wd,a=1)=>{ctx.save();ctx.globalAlpha=a;for(let i=0;i<24;i++)ink(ln([x+i*wd/24,y],[x+i*wd/24+Math.sin(T*3+i)*7,y-46-h(i)*26],5),{w:4,seed:60+i,c:'#7A5634'});ctx.restore();};\nzemin('gok');kamera(1+.05*eo(pr(u,0,6)));isik(800,90,420,{a:.35});const A=w('dağ'),B=w('paltosuna'),C=w('köpeğine');\ndolgu([[0,560],[180,250],[360,560]],['#8C97A6','#4E5866'],{w:4});dolgu([[260,560],[520,180],[780,560]],['#9AA5B4','#566070'],{w:4});dolgu([[620,560],[820,300],[1000,560]],['#8C97A6','#4E5866'],{w:4});\ndolgu([[0,700],[0,560],[1000,560],[1000,700]],['#6A7F4E','#3A4A28'],{w:4});\nconst bx=130+eo(pr(u,0,A+1))*260,bob=Math.sin(T*6)*5;tabanGolge(bx,640,60);\ndolgu([[bx-30,640],[bx-26,500],[bx+26,500],[bx+30,640]],['#7A8FA8','#3E4E66'],{w:4});dolgu(ell(bx,465,24,26,18),['#F1D2AE','#D2A77C'],{w:3});dolgu([[bx-30,445+bob],[bx+30,445+bob],[bx+20,420+bob],[bx-20,420+bob]],['#5A4A3A','#33281C'],{w:3});\nink(ln([bx-26,520],[bx-50,580+bob],6),{w:7,seed:3});ink(ln([bx+26,520],[bx+50,575-bob],6),{w:7,seed:4});\nconst dx=bx+150;dolgu(ell(dx,610,50,26,18),['#A8794A','#6E4A28'],{w:3});dolgu(ell(dx+44,590,20,18,14),['#A8794A','#6E4A28'],{w:3});ink(ln([dx-40,625],[dx-40,660+bob],5),{w:5,seed:8});ink(ln([dx+30,625],[dx+30,660-bob],5),{w:5,seed:9});\nBUR(bx+6,540,.22,eo(pr(u,B,B+.4)),T);BUR(bx-12,560,.2,eo(pr(u,B+.2,B+.6)),-T);BUR(dx-10,600,.22,eo(pr(u,C,C+.4)),T);\netk('dağ yürüyüşü',500,110,eo(pr(u,A,A+.6)),{size:44});parcacik('yaprak',{adet:8,a:.5});"
+  },
+  {
+   "narration": "Doğru cevap: kanca. Mikroskobun altında tohumun ucunda küçük kancalar gördü.",
+   "ifade": "gururlu",
+   "cizim": "const BUR=(x,y,s,a=1,r=0)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r);ctx.scale(s,s);for(let i=0;i<16;i++){const q=i/16*6.283,c=Math.cos(q),d=Math.sin(q),c2=Math.cos(q+.4),d2=Math.sin(q+.4);ink(ln([c*30,d*30],[c*62,d*62],4),{w:3,seed:i});ink(ln([c*62,d*62],[c2*72,d2*72],3),{w:3,seed:i+30});}dolgu(ell(0,0,34,34,20),['#9A7A46','#4E3A1E'],{w:3});ctx.restore();};\nconst FUR=(x,y,wd,a=1)=>{ctx.save();ctx.globalAlpha=a;for(let i=0;i<24;i++)ink(ln([x+i*wd/24,y],[x+i*wd/24+Math.sin(T*3+i)*7,y-46-h(i)*26],5),{w:4,seed:60+i,c:'#7A5634'});ctx.restore();};\nzemin('gece');kamera(1+.06*eo(pr(u,0,6)));isik(500,300,560,{a:.5});const A=w('kancalar'),B=w('kanca'),D=w('mikroskobun');\ndolgu(ell(500,340,250,250,40),['#1E2A3A','#0E1620'],{w:8});\nctx.save();ctx.beginPath();ctx.arc(500,340,242,0,7);ctx.clip();BUR(500,340+Math.sin(T*2)*4,3.1,eo(pr(u,D,D+.6)),Math.sin(T)*.08);ctx.restore();\nfor(let k=0;k<5;k++){const q=k/5*6.283+.3,cx=500+Math.cos(q)*210,cy=340+Math.sin(q)*210,p=eo(pr(u,A+k*.12,A+.5+k*.12));ctx.save();ctx.globalAlpha=p;ink(ell(cx,cy,26,26,14,q,q+3.6),{w:7,c:K.ak,seed:70+k});ctx.restore();}\ndolgu([[620,560],[700,690],[740,650],[660,540]],['#7A5A34','#3E2A16'],{w:5});\ndolgu([[60,640],[60,560],[160,560],[160,640]],['#C9B48A','#8F7A52'],{w:4});dolgu(ell(860,600,50,30,16),['#8C97A6','#4E5866'],{w:4});\ndamga('KANCA',500,640,eo(pr(u,B,B+.5)));parcacik('toz',{adet:8,a:.3});"
+  },
+  {
+   "narration": "Kancalı ve halkalı iki şeridi birleştirdi, 1955'te patentini aldı. Adı Fransızca kadife ve kanca sözlerinden geldi: Velcro.",
+   "ifade": "anlatiyor",
+   "cizim": "const BUR=(x,y,s,a=1,r=0)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r);ctx.scale(s,s);for(let i=0;i<16;i++){const q=i/16*6.283,c=Math.cos(q),d=Math.sin(q),c2=Math.cos(q+.4),d2=Math.sin(q+.4);ink(ln([c*30,d*30],[c*62,d*62],4),{w:3,seed:i});ink(ln([c*62,d*62],[c2*72,d2*72],3),{w:3,seed:i+30});}dolgu(ell(0,0,34,34,20),['#9A7A46','#4E3A1E'],{w:3});ctx.restore();};\nconst FUR=(x,y,wd,a=1)=>{ctx.save();ctx.globalAlpha=a;for(let i=0;i<24;i++)ink(ln([x+i*wd/24,y],[x+i*wd/24+Math.sin(T*3+i)*7,y-46-h(i)*26],5),{w:4,seed:60+i,c:'#7A5634'});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,80,520,{a:.45});const A=w('birleştirdi'),B=w('1955'),C=w('Velcro');\nconst RB=(x,y,a)=>{ctx.save();ctx.globalAlpha=a;dolgu([[x,y],[x+340,y],[x+340,y+90],[x,y+90]],['#3F7FD0','#1F4A8C'],{w:4});ctx.restore();};\nconst j=eo(pr(u,A,A+.8));\nRB(80,170,1);for(let i=0;i<10;i++)ink(ell(110+i*32,262+Math.sin(T*3+i)*2,13,16,10,0,3.6),{w:4,seed:90+i});\nRB(80+j*0,400-j*130,1);\ndolgu([[580,160],[920,160],[920,250],[580,250]],['#E8503E','#A3281B'],{w:4});for(let i=0;i<10;i++)ink(ln([600+i*32,250],[600+i*32,285],4),{w:4,seed:110+i,c:K.mavi});\nfor(let i=0;i<10;i++)ink(ln([600+i*32,250],[600+i*32,265+Math.sin(T*3+i)*3],4),{w:4,seed:120+i});\ndolgu([[60,480],[60,640],[940,640],[940,480]],['#E8DFC8','#BFB192'],{w:4});dolgu(ell(500,470,80,14,16),['#D8C894','#A8985E'],{w:3});\nsayac(1955,500,560,110,B,B+1,{c:K.ak});const p=eo(pr(u,C,C+.5));etk('Velcro = velours + crochet',500,655,p,{size:40});tabanGolge(500,430,340);parcacik('toz',{adet:8,a:.3});"
+  },
+  {
+   "narration": "Sizin evde hâlâ cırt cırtlı bir şey var mı? Daha fazlası ilgili videoda. Yeni hikâyeleri kaçırmamak için abone olup takip edin.",
+   "ifade": "merakli",
+   "cizim": "const BUR=(x,y,s,a=1,r=0)=>{ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.rotate(r);ctx.scale(s,s);for(let i=0;i<16;i++){const q=i/16*6.283,c=Math.cos(q),d=Math.sin(q),c2=Math.cos(q+.4),d2=Math.sin(q+.4);ink(ln([c*30,d*30],[c*62,d*62],4),{w:3,seed:i});ink(ln([c*62,d*62],[c2*72,d2*72],3),{w:3,seed:i+30});}dolgu(ell(0,0,34,34,20),['#9A7A46','#4E3A1E'],{w:3});ctx.restore();};\nconst FUR=(x,y,wd,a=1)=>{ctx.save();ctx.globalAlpha=a;for(let i=0;i<24;i++)ink(ln([x+i*wd/24,y],[x+i*wd/24+Math.sin(T*3+i)*7,y-46-h(i)*26],5),{w:4,seed:60+i,c:'#7A5634'});ctx.restore();};\nzemin('masa');kamera(1+.05*eo(pr(u,0,6)));isik(500,90,520,{a:.4});const A=w('evde'),B=w('ilgili'),C=w('abone');\ndolgu([[200,500],[200,350],[800,350],[800,500]],['#3F7FD0','#1F4A8C'],{w:5});for(let i=0;i<16;i++)ink(ln([230+i*34,350],[230+i*34,322-Math.abs(Math.sin(T*3+i))*10],4),{w:4,seed:130+i,c:K.ak});\nBUR(500,200+Math.sin(T*2)*8,1.1,eo(pr(u,A,A+.5)),T*.4);txt('?',500,130,110,{c:K.ak,a:.6+.4*Math.sin(T*4)});\netk('abone olun',500,650,eo(pr(u,C,C+.5)),{size:46});tabanGolge(500,504,300);parcacik('toz',{adet:8,a:.35});"
+  }
+ ]
+}

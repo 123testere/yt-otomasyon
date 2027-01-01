@@ -1,0 +1,125 @@
+{
+ "id": "2027-01-02_UCJUP2lYvMuhcif8FavIXuYA_short1",
+ "channelId": "UCJUP2lYvMuhcif8FavIXuYA",
+ "type": "short",
+ "publishAt": "2027-01-02T16:00:00.000Z",
+ "format": "belgesel",
+ "topic": "Üretim hattında başarısız klasöründeki 5 video ve nedeninin kaydedilmemesi",
+ "title": "Beş Video Neden Başarısız Klasöründe?",
+ "hookText": "Beş video, sebebi yok",
+ "description": "Yapay zekâyla kurduğum video hattı hata veren dosyaları başarısız adlı klasöre taşıyor. Sence kayıtta nedeni yazıyor mu? Sayılar kanalın kendi deposundan.\n\n#yapayzeka #claude #deney",
+ "tags": [
+  "claude",
+  "yapay zeka",
+  "video otomasyonu",
+  "kanal deneyleri",
+  "hata kaydı",
+  "github"
+ ],
+ "oynatmaListesi": "Claude ile Gerçek Deneyler",
+ "ilgiliVideo": "2027-01-01_UCJUP2lYvMuhcif8FavIXuYA_long1",
+ "soru": {
+  "metin": "Kayıtta hatanın nedeni yazıyor mu?",
+  "a": "Yazıyor",
+  "b": "Yazmıyor",
+  "dogru": "b"
+ },
+ "paket": {
+  "merak": "Başarısız klasöründeki beş videonun nedeni kayıtlı mı?",
+  "cevap": "Hayır, kayıtta neden alanı yok",
+  "cevapSahne": 3,
+  "kapakAni": "İlk sahne: dev 5 rakamı ve soru işareti"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/tree/main/failed",
+   "not": "failed klasöründe bu videoyu yazarken 5 dosya bulunması ve dosyalarda hata nedeni alanı olmaması (depoyu yerelde sayarak doğrulandı)"
+  },
+  {
+   "url": "https://github.com/123testere/yt-otomasyon/blob/main/.github/workflows/produce.yml",
+   "not": "Üretim iş akışının kuyruk, işlenen ve başarısız klasörlerini commit etmesi (depodaki dosyadan doğrulandı; yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Why Are 5 Videos in the Failed Folder?",
+   "description": "The video pipeline I built with AI moves failed files into a folder called failed. Does the record say why? Numbers come from the channel's own repository.\n\n#ai #claude #experiment"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "sure-kisa",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: rakam depodan sayıldı; yayın öncesi gözden geçirilmeli"
+ },
+ "scenes": [
+  {
+   "narration": "Beş videom neden başarısız klasöründe? Sence kayıtta nedeni yazıyor mu? Yazıyor mu, yazmıyor mu? Cevap sonda.",
+   "visual": {
+    "query": "server logs dark screen",
+    "prompt": "a dark monitor with a glowing question mark next to a folder icon",
+    "motion": {
+     "type": "question",
+     "text": "Nedeni kayıtlı mı?"
+    }
+   }
+  },
+  {
+   "narration": "Bilgisayar kapalıyken video üreten hat, hata veren dosyaları başarısız adlı klasöre taşıyor. Bu videoyu yazarken orada beş dosya duruyordu.",
+   "visual": {
+    "query": "folder of files on screen",
+    "prompt": "five file icons in a folder on a dark futuristic screen",
+    "motion": {
+     "type": "stat",
+     "value": "5",
+     "label": "başarısız video"
+    }
+   }
+  },
+  {
+   "narration": "Doğru cevap: yazmıyor. Beş dosyanın içinde hata alanı bulamadım, o yüzden nedenini uydurmayacağım.",
+   "visual": {
+    "query": "empty error log",
+    "prompt": "an empty log file on a dark monitor, cursor blinking",
+    "motion": {
+     "type": "title",
+     "text": "Neden alanı yok",
+     "sub": "uydurmuyorum"
+    }
+   }
+  },
+  {
+   "narration": "Ders şu: hatayı kaydediyorsan nedenini de kaydet. Tamamı ilgili videoda. Yeni deneyleri kaçırmamak için abone olup takip edin.",
+   "visual": {
+    "query": "notebook checklist desk",
+    "prompt": "a glowing checklist on a dark desk with a pen"
+   }
+  }
+ ]
+}

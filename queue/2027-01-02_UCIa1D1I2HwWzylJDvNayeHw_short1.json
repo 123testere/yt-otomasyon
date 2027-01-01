@@ -1,0 +1,234 @@
+{
+ "id": "2027-01-02_UCIa1D1I2HwWzylJDvNayeHw_short1",
+ "channelId": "UCIa1D1I2HwWzylJDvNayeHw",
+ "type": "short",
+ "publishAt": "2027-01-02T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "oyun-hikayeleri",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "bolum": {
+  "no": 54,
+  "ad": "Portal"
+ },
+ "ilgiliVideo": "2026-12-29_UCIa1D1I2HwWzylJDvNayeHw_long1",
+ "title": "Portal Bir Öğrenci Projesinden mi Çıktı?",
+ "description": "Portal'ın temeli, DigiPen öğrencilerinin yaptığı Narbacular Drop oyunuydu. Sence Valve o ekibi ne yaptı: işe mi aldı, yoksa sadece fikri mi aldı? Cevap videoda, yorumlara yaz!\n\n#portal #oyunhikayeleri #valve",
+ "tags": [
+  "portal",
+  "portal hikayesi",
+  "narbacular drop",
+  "valve",
+  "oyun hikayeleri",
+  "orange box"
+ ],
+ "topic": "Portal'ın öğrenci projesi Narbacular Drop'tan doğması ve Valve'in ekibi işe alması",
+ "deney": {
+  "id": "yayin-saati",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Efsane Oyunların Hikâyesi",
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Did Portal Come From a Student Project?",
+   "description": "Portal grew out of Narbacular Drop, a game made by DigiPen students. What did Valve do with that team: hire them or just take the idea? Find out in the video and tell us in the comments!\n\n#portal #gamestories #valve"
+  }
+ },
+ "kapanis": {
+  "baslik": "SENİN TAHMİNİN?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Portal'ı ilk kez nerede oynadın?"
+ },
+ "tanitim": [
+  "Öğrenci projesi",
+  "Valve ne yaptı?"
+ ],
+ "soru": {
+  "metin": "Valve öğrenci ekibini ne yaptı?",
+  "a": "İşe aldı",
+  "b": "Sadece fikri aldı",
+  "dogru": "a"
+ },
+ "paket": {
+  "merak": "Valve Portal'ın öğrenci ekibini işe mi aldı, yoksa sadece fikri mi aldı?",
+  "cevap": "Ekibi işe aldı",
+  "cevapSahne": 3,
+  "kapakAni": "1. sahne: dev ÖĞRENCİ İŞİ yazısı, kariyer fuarında iki geliştirici"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://www.engadget.com/2006/07/31/students-snatched-up-to-develop-portal/",
+   "not": "Narbacular Drop ekibinin Valve tarafından Portal'ı geliştirmek için işe alınması (arama özetiyle doğrulandı; sayfa açılamadı)"
+  },
+  {
+   "url": "https://www.digipen.edu/showcase/student-games/narbacular-drop",
+   "not": "Narbacular Drop'un DigiPen öğrenci oyunu olması ve Valve'in oyunu okulun kariyer gününde görmesi (arama özeti; anlatılana göre diye geçer)"
+  },
+  {
+   "url": "https://gameinformer.com/b/features/archive/2010/03/08/narbacular-drop",
+   "not": "Portal'ın 10 Ekim 2007'de The Orange Box paketiyle çıkışı (arama özeti; sayfa açılamadı, yayın öncesi gözden geçirilmeli)"
+  }
+ ],
+ "kurgu": false,
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "O12": "evet: 6 etiket",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "S6": "evet: başlık 40 karakteri geçmiyor",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kaynaklar alanında; sayfalar açılamadı, arama özetleriyle doğrulandı, yayın öncesi gözden geçirilmeli"
+ },
+ "scenes": [
+  {
+   "mekan": "ogrenci-kariyer-fuari-2005",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Portal bir öğrenci projesinden doğdu. Sence Valve o ekibi ne yaptı? İşe mi aldı, fikri mi aldı? Cevap sonda."
+    }
+   ],
+   "aciklama": "0-3 sn: iki geliştirici fuar salonunda monitöre bakar, dev yazı ekranda. 3-7 sn: biri düşünceli başını kaşır.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "dusun",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "ÖĞRENCİ İŞİ",
+    "alt": "Portal'ın ilk hali"
+   }
+  },
+  {
+   "mekan": "ogrenci-kariyer-fuari-2005",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Narbacular Drop adlı oyunu DigiPen öğrencileri yaptı. Anlatılana göre Valve onu okulun kariyer gününde gördü."
+    }
+   ],
+   "aciklama": "0-3 sn: iki geliştirici oyunlarını gösterir. 3-6 sn: tasarımcı heyecanla el sallar.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "isaret",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici-2",
+     "x": 0.65,
+     "yon": -1,
+     "poz": "el-salla",
+     "ifade": "gulumsuyor"
+    }
+   ]
+  },
+  {
+   "mekan": "ogrenci-kariyer-fuari-2005",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: işe aldı. Valve öğrenci ekibini Portal'ı yapmaları için kadrosuna kattı."
+    }
+   ],
+   "aciklama": "0-3 sn: yönetici ekibin elini sıkar. 3-6 sn: iki geliştirici sevinir.",
+   "kadraj": [
+    {
+     "id": "patron",
+     "x": 0.7,
+     "yon": -1,
+     "poz": "dur",
+     "ifade": "gulumsuyor"
+    },
+    {
+     "id": "gelistirici",
+     "x": 0.3,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "İŞE ALDI",
+    "alt": "ekip Valve'e katıldı"
+   }
+  },
+  {
+   "mekan": "ofis",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Portal, 2007'de The Orange Box paketinin içinde çıktı."
+    }
+   ],
+   "aciklama": "0-3 sn: geliştirici kupayı kaldırır. 3-5 sn: grafik yükselir.",
+   "kadraj": [
+    {
+     "id": "gelistirici",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ],
+   "buyukYazi": {
+    "ust": "2007",
+    "alt": "The Orange Box"
+   }
+  },
+  {
+   "mekan": "fuar",
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sen Portal'ı ilk kez nerede oynadın? Yorumlara yaz; yeni hikâyeleri kaçırmamak için abone ol, takip et ve beğen!"
+    }
+   ],
+   "aciklama": "0-3 sn: kalabalık alkışlar, oyuncu kupayı kaldırır. 3-7 sn: el sallar.",
+   "kadraj": [
+    {
+     "id": "oyuncu",
+     "x": 0.5,
+     "yon": 1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kupa"
+    }
+   ],
+   "kalabalik": 1
+  }
+ ]
+}
