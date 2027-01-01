@@ -1,1 +1,65 @@
-[]
+[
+  {
+    "id": "2027-01-03_UCFw3Wdyus0HVhykB0uYahWg_short1",
+    "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+    "type": "short",
+    "publishAt": "2027-01-03T09:00:00.000Z",
+    "targetWords": 86,
+    "dil": "tr",
+    "masterV4": true,
+    "format": "dizi",
+    "dizi": "zincirli",
+    "dikey": true,
+    "ceviriDilleri": [
+      "en"
+    ],
+    "bolum": {
+      "no": 14,
+      "mini": true
+    },
+    "deney": {
+      "id": "baslik-kalip",
+      "kol": "A",
+      "talimat": "Başlık bir soru olsun ve soru işaretiyle bitsin; rakam kullanma."
+    }
+  },
+  {
+    "id": "2027-01-03_UCFw3Wdyus0HVhykB0uYahWg_long1",
+    "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+    "type": "long",
+    "publishAt": "2027-01-03T15:00:00.000Z",
+    "targetWords": 1020,
+    "dil": "tr",
+    "masterV4": true,
+    "format": "dizi",
+    "dizi": "zincirli",
+    "ceviriDilleri": [
+      "en"
+    ],
+    "bolum": {
+      "no": 15
+    }
+  },
+  {
+    "id": "2027-01-03_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+    "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+    "type": "short",
+    "publishAt": "2027-01-03T15:00:00.000Z",
+    "targetWords": 86,
+    "dil": "tr",
+    "seri": {
+      "id": "markalar",
+      "ad": "Markaların Hikâyesi",
+      "no": 32
+    },
+    "masterV4": true,
+    "format": "cizim",
+    "ceviriDilleri": [
+      "en"
+    ],
+    "deney": {
+      "id": "muzik-seviye",
+      "kol": "A"
+    }
+  }
+]
