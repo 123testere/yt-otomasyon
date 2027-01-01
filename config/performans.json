@@ -665,7 +665,7 @@
     "aramaTerimleri": [
       {
         "terim": "cs 1.5 nasıl indirilir",
-        "izlenme": 43
+        "izlenme": 42
       },
       {
         "terim": "hikayeli oyunlar",
@@ -684,10 +684,6 @@
         "izlenme": 10
       },
       {
-        "terim": "iki kişilik oyun",
-        "izlenme": 5
-      },
-      {
         "terim": "cihat ve haçlılar mod v7",
         "izlenme": 4
       },
@@ -702,24 +698,28 @@
       {
         "terim": "korku oyunları",
         "izlenme": 4
+      },
+      {
+        "terim": "gyomei",
+        "izlenme": 3
       }
     ],
     "videolar": [
       {
         "youtubeId": "vbvasxcr7_4",
         "jobId": "2026-12-23_UCIa1D1I2HwWzylJDvNayeHw_short1",
-        "gosterim7": 169,
+        "gosterim7": 170,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "DayZ Önce Oyun Değil, Bir Moddu 🎮",
         "tip": "short",
         "yayin": "2026-12-23",
-        "izlenme7": 815,
-        "tutma": 77.6,
+        "izlenme7": 817,
+        "tutma": 77.43,
         "kancaOran": 0.425,
-        "izlenme": 815,
-        "izlenmeArtis": 0,
-        "hedef": 1630,
+        "izlenme": 817,
+        "izlenmeArtis": 2,
+        "hedef": 1634,
         "abone7": 0,
         "begeni7": 3,
         "yorum7": 0,
@@ -727,9 +727,8 @@
         "tiklanma7": 0,
         "etiket": "iyi",
         "nedenler": [
-          "Tıklanma %0 (kanal ortalaması %0,3): kapak ve başlık izleyiciyi çekmedi.",
           "İzlemeyi seçen %43 (ortalama %32): açılış güçlü.",
-          "Ortalama izlenme %77,6 (ortalama %41,6): izleyici sonuna kadar kaldı."
+          "Ortalama izlenme %77,4 (ortalama %41,6): izleyici sonuna kadar kaldı."
         ],
         "deney": "yayin-saati/A"
       },
@@ -745,8 +744,8 @@
         "izlenme7": 20,
         "tutma": 18.6,
         "kancaOran": 0.35,
-        "izlenme": 20,
-        "izlenmeArtis": 0,
+        "izlenme": 21,
+        "izlenmeArtis": 1,
         "hedef": 100,
         "abone7": 0,
         "begeni7": 0,
@@ -823,8 +822,8 @@
         "izlenme7": 3,
         "tutma": 17.29,
         "kancaOran": 1,
-        "izlenme": 3,
-        "izlenmeArtis": 0,
+        "izlenme": 4,
+        "izlenmeArtis": 1,
         "hedef": 100,
         "abone7": 0,
         "begeni7": 0,
@@ -871,9 +870,9 @@
         "izlenme7": 439,
         "tutma": 28.71,
         "kancaOran": 0.355,
-        "izlenme": 441,
-        "izlenmeArtis": 0,
-        "hedef": 882,
+        "izlenme": 442,
+        "izlenmeArtis": 1,
+        "hedef": 884,
         "abone7": 0,
         "begeni7": 2,
         "yorum7": 1,
@@ -954,8 +953,8 @@
         "izlenme7": 1,
         "tutma": 0.16,
         "kancaOran": 1,
-        "izlenme": 1,
-        "izlenmeArtis": 0,
+        "izlenme": 2,
+        "izlenmeArtis": 1,
         "hedef": 100,
         "abone7": 0,
         "begeni7": 0,
@@ -1429,7 +1428,7 @@
     "aramaTerimleri": [
       {
         "terim": "kibrit videosu",
-        "izlenme": 37
+        "izlenme": 32
       },
       {
         "terim": "kibrit hikayesi",
@@ -1452,10 +1451,6 @@
         "izlenme": 5
       },
       {
-        "terim": "kibrit baba",
-        "izlenme": 5
-      },
-      {
         "terim": "aura",
         "izlenme": 4
       },
@@ -1466,13 +1461,41 @@
       {
         "terim": "tokyo drift",
         "izlenme": 4
+      },
+      {
+        "terim": "01",
+        "izlenme": 3
       }
     ],
     "videolar": [
       {
+        "youtubeId": "dcS6YdOWUC4",
+        "jobId": "2026-12-31_UCPtL84Agfh5hzoTQqE4jD0w_short1",
+        "gosterim7": null,
+        "kapakDeneme": null,
+        "sonIyilestirme": null,
+        "baslik": "Kleenex İlk Önce Ne İçin Satıldı?",
+        "tip": "short",
+        "yayin": "2026-12-31",
+        "izlenme7": 0,
+        "tutma": null,
+        "kancaOran": null,
+        "izlenme": 0,
+        "izlenmeArtis": null,
+        "hedef": 100,
+        "abone7": 0,
+        "begeni7": 0,
+        "yorum7": 0,
+        "tutma30": null,
+        "tiklanma7": null,
+        "etiket": "erken",
+        "nedenler": [],
+        "deney": "muzik-seviye/B"
+      },
+      {
         "youtubeId": "zHLjpDYtXuM",
         "jobId": "2026-12-30_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
-        "gosterim7": null,
+        "gosterim7": 155,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Arçelik Önce Ne Üretiyordu?",
@@ -1488,7 +1511,7 @@
         "begeni7": 0,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": null,
+        "tiklanma7": 1.29,
         "etiket": "erken",
         "nedenler": [],
         "deney": "muzik-seviye/A"
@@ -1496,73 +1519,74 @@
       {
         "youtubeId": "9na8E0bj4Ik",
         "jobId": "2026-12-29_UCPtL84Agfh5hzoTQqE4jD0w_short1",
-        "gosterim7": 21,
+        "gosterim7": 48,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "LEGO'nun Adı Ne Demek?",
         "tip": "short",
         "yayin": "2026-12-29",
-        "izlenme7": 0,
-        "tutma": null,
-        "kancaOran": null,
-        "izlenme": 0,
-        "izlenmeArtis": null,
-        "hedef": 100,
+        "izlenme7": 78,
+        "tutma": 40.6,
+        "kancaOran": 0.41,
+        "izlenme": 78,
+        "izlenmeArtis": 78,
+        "hedef": 156,
         "abone7": 0,
-        "begeni7": 0,
+        "begeni7": 1,
         "yorum7": 0,
         "tutma30": null,
         "tiklanma7": 0,
-        "etiket": "erken",
+        "etiket": "az-veri",
         "nedenler": [],
         "deney": "muzik-seviye/B"
       },
       {
         "youtubeId": "Ypp8FgCWr0k",
         "jobId": "2026-12-28_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
-        "gosterim7": 47,
+        "gosterim7": 59,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Starbucks'ın Adı Kahveden Gelmiyor",
         "tip": "short",
         "yayin": "2026-12-28",
-        "izlenme7": 552,
-        "tutma": 40.6,
-        "kancaOran": 0.446,
-        "izlenme": 552,
-        "izlenmeArtis": 552,
-        "hedef": 1104,
+        "izlenme7": 892,
+        "tutma": 37.2,
+        "kancaOran": 0.49,
+        "izlenme": 892,
+        "izlenmeArtis": 340,
+        "hedef": 1784,
         "abone7": 1,
-        "begeni7": 5,
+        "begeni7": 7,
         "yorum7": 0,
         "tutma30": null,
         "tiklanma7": 0,
-        "etiket": "zayif",
+        "etiket": "normal",
         "nedenler": [
-          "Tıklanma %0 (kanal ortalaması %0,4): kapak ve başlık izleyiciyi çekmedi."
+          "Tıklanma %0 (kanal ortalaması %0,4): kapak ve başlık izleyiciyi çekmedi.",
+          "Ortalama izlenme %37,2 (kanal ortalaması %47): izleyici videonun ortasında kopuyor. En büyük kopuş 0:07 civarında: “Starbucks'ın adı kahveden gelmiyor. Sence nereden? Romandaki bir gemiciden mi, bir kahv…”."
         ],
         "deney": "muzik-seviye/A"
       },
       {
         "youtubeId": "K22RYBQnr-U",
         "jobId": "2026-12-27_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
-        "gosterim7": 98,
+        "gosterim7": 99,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Nokia'nın İlk İşi Telefon Değildi",
         "tip": "short",
         "yayin": "2026-12-27",
-        "izlenme7": 1030,
-        "tutma": 50.8,
-        "kancaOran": 0.564,
-        "izlenme": 1030,
-        "izlenmeArtis": 98,
-        "hedef": 2060,
+        "izlenme7": 1031,
+        "tutma": 50.81,
+        "kancaOran": 0.565,
+        "izlenme": 1031,
+        "izlenmeArtis": 1,
+        "hedef": 2062,
         "abone7": 1,
         "begeni7": 10,
         "yorum7": 1,
         "tutma30": null,
-        "tiklanma7": 2.04,
+        "tiklanma7": 2.02,
         "etiket": "normal",
         "nedenler": [
           "Tıklanma %2 (ortalama %0,4): kapak ve başlık işe yaradı.",
@@ -1573,17 +1597,17 @@
       {
         "youtubeId": "D42KgxeomTU",
         "jobId": "2026-12-26_UCPtL84Agfh5hzoTQqE4jD0w_short1",
-        "gosterim7": 14,
+        "gosterim7": 18,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "WD-40'taki 40 Neyin Sayısı?",
         "tip": "short",
         "yayin": "2026-12-26",
         "izlenme7": 552,
-        "tutma": 39.79,
+        "tutma": 39.62,
         "kancaOran": 0.446,
         "izlenme": 552,
-        "izlenmeArtis": 11,
+        "izlenmeArtis": 0,
         "hedef": 1104,
         "abone7": 0,
         "begeni7": 0,
@@ -1599,23 +1623,23 @@
       {
         "youtubeId": "b8zuhn1atKA",
         "jobId": "2026-12-25_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
-        "gosterim7": 217,
+        "gosterim7": 227,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Lamborghini'nin İlk İşi Araba Değildi",
         "tip": "short",
         "yayin": "2026-12-25",
-        "izlenme7": 1032,
-        "tutma": 41.1,
+        "izlenme7": 1034,
+        "tutma": 41.19,
         "kancaOran": 0.516,
-        "izlenme": 1032,
+        "izlenme": 1034,
         "izlenmeArtis": 2,
-        "hedef": 2064,
+        "hedef": 2068,
         "abone7": 1,
         "begeni7": 8,
         "yorum7": 1,
         "tutma30": null,
-        "tiklanma7": 0.46,
+        "tiklanma7": 0.44,
         "etiket": "normal",
         "nedenler": [],
         "deney": "muzik-seviye/B"
@@ -1623,7 +1647,7 @@
       {
         "youtubeId": "IfVLJNTOx0A",
         "jobId": "2026-12-24_UCPtL84Agfh5hzoTQqE4jD0w_short1",
-        "gosterim7": 38,
+        "gosterim7": 40,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Teflon İlk Önce Nerede Kullanıldı?",
@@ -1639,11 +1663,11 @@
         "begeni7": 4,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": 2.63,
+        "tiklanma7": 2.5,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %2,6 (ortalama %0,4): kapak ve başlık işe yaradı.",
-          "Ortalama izlenme %31,9 (kanal ortalaması %47,4): izleyici videonun ortasında kopuyor. En büyük kopuş 0:06 civarında: “Teflon ilk önce tavada kullanılmadı. Peki nerede? Sence tavada mı, atom projesinde mi? …”."
+          "Tıklanma %2,5 (ortalama %0,4): kapak ve başlık işe yaradı.",
+          "Ortalama izlenme %31,9 (kanal ortalaması %47): izleyici videonun ortasında kopuyor. En büyük kopuş 0:06 civarında: “Teflon ilk önce tavada kullanılmadı. Peki nerede? Sence tavada mı, atom projesinde mi? …”."
         ],
         "deney": "muzik-seviye/A"
       },
@@ -1684,7 +1708,7 @@
         "tutma": 59.81000000000001,
         "kancaOran": 0.586,
         "izlenme": 1019,
-        "izlenmeArtis": 1,
+        "izlenmeArtis": 0,
         "hedef": 2038,
         "abone7": 0,
         "begeni7": 3,
@@ -1739,7 +1763,7 @@
         "tutma": 37,
         "kancaOran": 0.525,
         "izlenme": 421,
-        "izlenmeArtis": 2,
+        "izlenmeArtis": 0,
         "hedef": 842,
         "abone7": 0,
         "begeni7": 4,
@@ -1960,33 +1984,6 @@
           "İzlemeyi seçen %54 (ortalama %46): açılış güçlü."
         ],
         "deney": "sure-kisa/B"
-      },
-      {
-        "youtubeId": "L-CkZthniAQ",
-        "jobId": "2026-12-11_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
-        "gosterim7": 112,
-        "kapakDeneme": null,
-        "sonIyilestirme": null,
-        "baslik": "Sony Pirinç Pişiriciyle mi Başladı?",
-        "tip": "short",
-        "yayin": "2026-12-11",
-        "izlenme7": 763,
-        "tutma": 40.91,
-        "kancaOran": 0.362,
-        "izlenme": 764,
-        "izlenmeArtis": 0,
-        "hedef": 1528,
-        "abone7": 0,
-        "begeni7": 3,
-        "yorum7": 0,
-        "tutma30": null,
-        "tiklanma7": 2.68,
-        "etiket": "normal",
-        "nedenler": [
-          "Tıklanma %2,7 (ortalama %0,5): kapak ve başlık işe yaradı.",
-          "İzlemeyi seçen %36 (ortalama %48): ilk saniyelerde kaydırılıyor, kanca zayıf."
-        ],
-        "deney": "sure-kisa/A"
       }
     ],
     "sahneAnalizi": {
@@ -1997,20 +1994,20 @@
         "enCokKaybettiren": [
           {
             "ozellik": "rakam/tarih içeren cümle",
-            "sahne": 81,
+            "sahne": 79,
             "video": 41,
-            "oran": 1.3
+            "oran": 1.29
           }
         ],
         "enIyiTutan": [],
         "kanca": {
           "kisa": {
-            "video": 10,
+            "video": 9,
             "tutma3": 120
           },
           "uzun": {
-            "video": 34,
-            "tutma3": 117
+            "video": 35,
+            "tutma3": 116
           },
           "aciklama": "ilk sahne ≤10 kelime / >10 kelime iken 3. saniyede izleyicilerin yüzde kaçı kalıyor"
         }
@@ -2030,20 +2027,15 @@
       "Son 14 günde değerlendirilecek kadar izlenen video yok."
     ],
     "deney": {
-      "id": "muzik-seviye",
+      "id": "yayin-saati",
       "tip": "short",
-      "ad": "Müzik seviyesi: şimdiki mi, bir kademe kısık mı?",
-      "hipotez": "Müzik biraz kısılınca anlatım daha net duyulur, izleyici daha uzun kalır.",
-      "A": "Şimdiki seviye",
-      "B": "Bir kademe kısık",
-      "baslangic": "2026-12-31T18:50:53.398Z"
+      "ad": "Shorts yayın saati",
+      "hipotez": "Farklı bir yayın saati ilk hafta daha çok izlenme getirir.",
+      "A": "Şimdiki saat",
+      "B": "Alternatif saat",
+      "baslangic": "2027-01-01T17:30:25.035Z"
     },
     "sonDeneyler": [
-      {
-        "ad": "Shorts yayın saati",
-        "kazanan": "A",
-        "ders": "Shorts yayın saati böyle kalsın: alternatif saat daha az izlendi."
-      },
       {
         "ad": "Müzik seviyesi: şimdiki mi, bir kademe kısık mı?",
         "kazanan": "belirsiz",
@@ -2053,6 +2045,11 @@
         "ad": "Shorts yayın saati",
         "kazanan": "A",
         "ders": "Shorts yayın saati böyle kalsın: alternatif saat daha az izlendi."
+      },
+      {
+        "ad": "Müzik seviyesi: şimdiki mi, bir kademe kısık mı?",
+        "kazanan": "belirsiz",
+        "ders": null
       }
     ],
     "dersler": [],
@@ -2454,7 +2451,7 @@
       {
         "youtubeId": "Xf3OvTSpMC8",
         "jobId": "2026-11-16_UCyLqvRzGPIsjgOvr7RUxycA_short1",
-        "gosterim7": 134,
+        "gosterim7": 90,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Duell 14/30: Wer erntet die meisten Kiwis? 🥝",
@@ -2481,7 +2478,7 @@
       {
         "youtubeId": "p2ANRvG_o20",
         "jobId": "2026-11-15_UCyLqvRzGPIsjgOvr7RUxycA_short1",
-        "gosterim7": 43,
+        "gosterim7": 31,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Duell 13/30: Wer erntet die meisten Mandeln? 🌰",
@@ -2505,7 +2502,7 @@
       {
         "youtubeId": "T34kim837lk",
         "jobId": "2026-11-14_UCyLqvRzGPIsjgOvr7RUxycA_short1",
-        "gosterim7": 24,
+        "gosterim7": 21,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Duell 12/30: Wer erntet die meisten Pfirsiche? 🍑",
@@ -2529,7 +2526,7 @@
       {
         "youtubeId": "F7eLoYdwrqE",
         "jobId": "2026-11-13_UCyLqvRzGPIsjgOvr7RUxycA_short1",
-        "gosterim7": 21,
+        "gosterim7": 18,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Duell 11/30: Wer erntet den meisten Kohl? 🥬",
@@ -2578,20 +2575,15 @@
       "5 videoda tıklanma düşük: kapak ve başlıklar güçlendirilmeli."
     ],
     "deney": {
-      "id": "kanca-soru",
+      "id": "baslik-kalip",
       "tip": "short",
-      "ad": "Açılış cümlesi: soru mu, şaşırtıcı bilgi mi?",
-      "hipotez": "İlk cümlede şaşırtıcı bir bilgi vermek, soru sormaktan daha çok izleyici tutar.",
-      "A": "Soruyla açılış",
-      "B": "Şaşırtıcı bilgiyle açılış",
-      "baslangic": "2026-12-31T18:50:53.398Z"
+      "ad": "Başlık kalıbı: soru mu, rakam mı?",
+      "hipotez": "Somut rakam içeren başlıklar soru başlıklarından daha çok tıklanır.",
+      "A": "Soru başlık",
+      "B": "Rakamlı başlık",
+      "baslangic": "2027-01-01T17:30:25.035Z"
     },
     "sonDeneyler": [
-      {
-        "ad": "Açılış cümlesi: soru mu, şaşırtıcı bilgi mi?",
-        "kazanan": "belirsiz",
-        "ders": null
-      },
       {
         "ad": "Başlık kalıbı: soru mu, rakam mı?",
         "kazanan": "A",
@@ -2599,6 +2591,11 @@
       },
       {
         "ad": "Shorts yayın saati",
+        "kazanan": "belirsiz",
+        "ders": null
+      },
+      {
+        "ad": "Açılış cümlesi: soru mu, şaşırtıcı bilgi mi?",
         "kazanan": "belirsiz",
         "ders": null
       }
@@ -2652,26 +2649,26 @@
       {
         "youtubeId": "CTryq9ypBCs",
         "jobId": "2026-12-24_UCFw3Wdyus0HVhykB0uYahWg_short1",
-        "gosterim7": 57,
+        "gosterim7": 68,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Sahte Dövüşü Kral Fark Etti mi?",
         "tip": "short",
         "yayin": "2026-12-24",
-        "izlenme7": 1205,
-        "tutma": 39.54,
+        "izlenme7": 1209,
+        "tutma": 39.52,
         "kancaOran": 0.471,
-        "izlenme": 1205,
-        "izlenmeArtis": 0,
-        "hedef": 2410,
+        "izlenme": 1209,
+        "izlenmeArtis": 4,
+        "hedef": 2418,
         "abone7": 0,
         "begeni7": 3,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": 3.51,
+        "tiklanma7": 2.94,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %3,5 (ortalama %0,9): kapak ve başlık işe yaradı."
+          "Tıklanma %2,9 (ortalama %0,9): kapak ve başlık işe yaradı."
         ],
         "deney": "yayin-saati/B"
       },
@@ -2698,7 +2695,7 @@
         "etiket": "normal",
         "nedenler": [
           "Tıklanma %0,4 (kanal ortalaması %0,9): kapak ve başlık izleyiciyi çekmedi.",
-          "Ortalama izlenme %34,8 (kanal ortalaması %44,1): izleyici videonun ortasında kopuyor. En büyük kopuş 0:05 civarında: “Kargan gece yarısı hücreme geldi. Sence neden? Öç almaya mı, yardım etmeye mi? Cevap so…”."
+          "Ortalama izlenme %34,8 (kanal ortalaması %44,1): izleyici videonun ortasında kopuyor. En büyük kopuş 0:05 civarında."
         ],
         "deney": "yayin-saati/A"
       },
@@ -2824,7 +2821,7 @@
         "tutma": 44.52,
         "kancaOran": 0.388,
         "izlenme": 84,
-        "izlenmeArtis": 2,
+        "izlenmeArtis": 0,
         "hedef": 168,
         "abone7": 0,
         "begeni7": 3,
@@ -2979,7 +2976,7 @@
         "tutma": 7.000000000000001,
         "kancaOran": 0.851,
         "izlenme": 75,
-        "izlenmeArtis": 1,
+        "izlenmeArtis": 0,
         "hedef": 150,
         "abone7": 0,
         "begeni7": 0,
@@ -3116,9 +3113,9 @@
         "izlenme7": 923,
         "tutma": 37.59,
         "kancaOran": 0.31,
-        "izlenme": 928,
-        "izlenmeArtis": 0,
-        "hedef": 1856,
+        "izlenme": 930,
+        "izlenmeArtis": 2,
+        "hedef": 1860,
         "abone7": 0,
         "begeni7": 3,
         "yorum7": 0,
@@ -3398,10 +3395,6 @@
         "izlenme": 1
       },
       {
-        "terim": "gemini tasks",
-        "izlenme": 1
-      },
-      {
         "terim": "google asistan nasıl etkinleştirilir",
         "izlenme": 1
       },
@@ -3420,13 +3413,17 @@
       {
         "terim": "muse yapay zeka",
         "izlenme": 1
+      },
+      {
+        "terim": "ps4 ai",
+        "izlenme": 1
       }
     ],
     "videolar": [
       {
         "youtubeId": "gX86TlIQh-o",
         "jobId": "2026-12-30_UCJUP2lYvMuhcif8FavIXuYA_short1",
-        "gosterim7": null,
+        "gosterim7": 2,
         "kapakDeneme": null,
         "sonIyilestirme": null,
         "baslik": "Müzik Konuşurken Ne Kadar Kısılıyor?",
@@ -3442,7 +3439,7 @@
         "begeni7": 0,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": null,
+        "tiklanma7": 0,
         "etiket": "erken",
         "nedenler": [],
         "deney": "sure-kisa/B"
@@ -3450,24 +3447,24 @@
       {
         "youtubeId": "j6V2DharB8s",
         "jobId": "2026-12-29_UCJUP2lYvMuhcif8FavIXuYA_long1",
-        "gosterim7": 132,
-        "kapakDeneme": "bekliyor",
+        "gosterim7": 251,
+        "kapakDeneme": "atlandi",
         "sonIyilestirme": null,
         "baslik": "Arka Plan Müziği Konuşmayı Neden Bastırdı?",
         "tip": "long",
         "yayin": "2026-12-29",
-        "izlenme7": 0,
-        "tutma": null,
-        "kancaOran": null,
-        "izlenme": 0,
-        "izlenmeArtis": null,
+        "izlenme7": 5,
+        "tutma": 0.69,
+        "kancaOran": 0.6,
+        "izlenme": 5,
+        "izlenmeArtis": 5,
         "hedef": 100,
         "abone7": 0,
         "begeni7": 0,
         "yorum7": 0,
         "tutma30": null,
-        "tiklanma7": 1.52,
-        "etiket": "erken",
+        "tiklanma7": 1.2,
+        "etiket": "az-veri",
         "nedenler": [],
         "deney": null
       },
@@ -3493,7 +3490,7 @@
         "tiklanma7": 16.67,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %16,7 (ortalama %2,1): kapak ve başlık işe yaradı.",
+          "Tıklanma %16,7 (ortalama %2,4): kapak ve başlık işe yaradı.",
           "İzlemeyi seçen %18 (ortalama %32): ilk saniyelerde kaydırılıyor, kanca zayıf.",
           "Ortalama izlenme %56,9 (ortalama %37,2): izleyici sonuna kadar kaldı."
         ],
@@ -3508,16 +3505,16 @@
         "baslik": "Anlatıcı Testi Dedi, Ekranda Testi Yoktu",
         "tip": "long",
         "yayin": "2026-12-25",
-        "izlenme7": 27,
-        "tutma": 16.23,
-        "kancaOran": 0.481,
-        "izlenme": 27,
-        "izlenmeArtis": 0,
+        "izlenme7": 28,
+        "tutma": 15.289999999999997,
+        "kancaOran": 0.5,
+        "izlenme": 28,
+        "izlenmeArtis": 1,
         "hedef": 100,
         "abone7": 0,
         "begeni7": 0,
         "yorum7": 0,
-        "tutma30": 0.385,
+        "tutma30": 0.357,
         "tiklanma7": 1.12,
         "etiket": "az-veri",
         "nedenler": [],
@@ -3545,7 +3542,7 @@
         "tiklanma7": 8.33,
         "etiket": "normal",
         "nedenler": [
-          "Tıklanma %8,3 (ortalama %2,1): kapak ve başlık işe yaradı.",
+          "Tıklanma %8,3 (ortalama %2,4): kapak ve başlık işe yaradı.",
           "İzlemeyi seçen %18 (ortalama %32): ilk saniyelerde kaydırılıyor, kanca zayıf."
         ],
         "deney": "sure-kisa/B"
@@ -4783,9 +4780,9 @@
         "izlenme7": 379,
         "tutma": 35.78,
         "kancaOran": 0.309,
-        "izlenme": 379,
-        "izlenmeArtis": 0,
-        "hedef": 758,
+        "izlenme": 381,
+        "izlenmeArtis": 2,
+        "hedef": 762,
         "abone7": 4,
         "begeni7": 5,
         "yorum7": 2,
@@ -4836,9 +4833,9 @@
         "izlenme7": 274,
         "tutma": 26.400000000000002,
         "kancaOran": 0.226,
-        "izlenme": 309,
-        "izlenmeArtis": 10,
-        "hedef": 618,
+        "izlenme": 315,
+        "izlenmeArtis": 6,
+        "hedef": 630,
         "abone7": 0,
         "begeni7": 2,
         "yorum7": 0,
@@ -4889,9 +4886,9 @@
         "izlenme7": 1294,
         "tutma": 59.77,
         "kancaOran": 0.55,
-        "izlenme": 1300,
-        "izlenmeArtis": 0,
-        "hedef": 2600,
+        "izlenme": 1302,
+        "izlenmeArtis": 2,
+        "hedef": 2604,
         "abone7": 4,
         "begeni7": 28,
         "yorum7": 1,
@@ -4968,7 +4965,7 @@
         "tutma": 0.8,
         "kancaOran": 0.267,
         "izlenme": 84,
-        "izlenmeArtis": 3,
+        "izlenmeArtis": 0,
         "hedef": 168,
         "abone7": 0,
         "begeni7": 0,
@@ -4992,7 +4989,7 @@
         "tutma": 40.04,
         "kancaOran": 0.583,
         "izlenme": 70,
-        "izlenmeArtis": 2,
+        "izlenmeArtis": 0,
         "hedef": 140,
         "abone7": 0,
         "begeni7": 2,
@@ -5039,9 +5036,9 @@
         "izlenme7": 192,
         "tutma": 35.4,
         "kancaOran": 0.672,
-        "izlenme": 263,
-        "izlenmeArtis": 4,
-        "hedef": 526,
+        "izlenme": 264,
+        "izlenmeArtis": 1,
+        "hedef": 528,
         "abone7": 5,
         "begeni7": 10,
         "yorum7": 1,
