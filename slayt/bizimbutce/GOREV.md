@@ -9,6 +9,7 @@ Kullanıcı kararı (2026-12-13): @bizimbutce.app Instagram hesabında **her gü
 | Hafta sonu (Cmt–Paz) | 10:00 | 15:00 |
 - **Gündüz:** kısa, kaydedilmelik: bilgi ya da liste/hata türü.
 - **Akşam:** duygusal: hikaye ya da sorun→çözüm (haftada ≥2 hikaye akşama). Özellik tanıtımı iki yuvaya da gidebilir.
+- **3 Ocak 2027 15:00 yuvası ayrıldı** (ilk otomatik video oraya konacak): o yuvaya kaydırmalı gönderi koyma.
 - İkisi aynı gün aynı konuyu işlemez.
 - Deneme süresi 2 hafta (28 Aralık'a kadar); sonra gönderi başına erişime bakılır.
 
