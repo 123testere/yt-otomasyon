@@ -66,5 +66,9 @@
     "S5": "evet: bağımsız mini konu, uzun videonun kesiti değil",
     "S6": "evet: başlık 36 karakter (#Shorts dahil)"
   },
-  "publishAt": "2027-01-04T09:00:00.000Z"
+  "publishAt": "2027-01-04T09:00:00.000Z",
+  "hazirVideo": true,
+  "format": "hazir",
+  "youtubeId": "EOQ5WIPiU9Q",
+  "url": "https://youtu.be/EOQ5WIPiU9Q"
 }
