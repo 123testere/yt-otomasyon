@@ -1,0 +1,44 @@
+name: BizimBütçe video çiz
+
+# Günlük bulut görevi slayt/bizimbutce/videolar/<ad>.json dosyasını claude/bizimbutce-video-<ad> dalına gönderir.
+# Burada çizilir, "bizimbutce-video" sürümüne <ad>.mp4 olarak konur, sonra dal silinir (dalın silinmesi = video hazır).
+on:
+  push:
+    branches: ['claude/bizimbutce-video-*']
+
+permissions:
+  contents: write
+
+jobs:
+  ciz:
+    if: ${{ !github.event.deleted }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DAL: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Denetle
+        run: |
+          ad="${DAL#claude/bizimbutce-video-}"
+          [[ "$ad" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+$ ]] || { echo "Geçersiz ad: $ad"; exit 1; }
+          echo "AD=$ad" >> "$GITHUB_ENV"
+          node slayt/bizimbutce/video/reel.mjs "slayt/bizimbutce/videolar/$ad.json" x.mp4 --sina
+      - name: Araçlar
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-color-emoji > /dev/null
+          cd remotion && npm ci && npx remotion browser ensure
+      - name: Çiz
+        run: node slayt/bizimbutce/video/reel.mjs "slayt/bizimbutce/videolar/$AD.json" "$AD.mp4"
+      - name: Sürüme koy ve dalı sil
+        run: |
+          gh release view bizimbutce-video > /dev/null 2>&1 || gh release create bizimbutce-video --target main --prerelease --title "BizimBütçe videoları" --notes "Otomatik üretilen tanıtım videoları"
+          gh release upload bizimbutce-video "$AD.mp4" --clobber
+          git push origin --delete "$DAL"

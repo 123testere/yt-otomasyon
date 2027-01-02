@@ -1,0 +1,8 @@
+{"ad":"2027-01-03-kahve","konu":"Küçük harcamaların aylık toplamı","sahneler":[
+{"tur":"kanca","emoji":"☕","baslik":"“Sadece\nbir kahve”\n*yılda kaç lira?*","alt":"Sonuna kadar izle, rakam şaşırtacak."},
+{"tur":"sohbet","baslik":"Her evde *aynı konuşma*","mesajlar":[["A","Bu ay yine bitti para 😩"],["B","Ben bir şey almadım ki"],["A","Ben de almadım!"],["B","Sadece kahve, kargo falan…"]]},
+{"tur":"liste","baslik":"O *“falan”* dediğin","maddeler":[["☕","Günlük kahve",2400],["📦","Kargo ücretleri",540],["🍔","Eve sipariş",3200],["🎬","Abonelikler",860]],"toplam":"Ayda"},
+{"tur":"sayi","ust":"Bir yılda tam","deger":84000,"alt":"*bir tatil parası*"},
+{"tur":"ekran","baslik":"Artık *kendiliğinden*\nyazılıyor","bildirimler":[["☕","Kahve",-120],["🍔","Yemek",-460]]},
+{"tur":"kumbara","baslik":"Yarısını *kumbaraya* at","ad":"Yaz tatili","emoji":"🏖️","biriken":42000,"hedef":60000},
+{"tur":"cagri","baslik":"Siz ayda\n*kaç kahve* içiyorsunuz?","alt":"Eşini etiketle 👇"}]}

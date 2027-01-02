@@ -9,12 +9,12 @@ Kullanıcı kararı (2026-12-13): @bizimbutce.app Instagram hesabında **her gü
 | Hafta sonu (Cmt–Paz) | 10:00 | 15:00 |
 - **Gündüz:** kısa, kaydedilmelik: bilgi ya da liste/hata türü.
 - **Akşam:** duygusal: hikaye ya da sorun→çözüm (haftada ≥2 hikaye akşama). Özellik tanıtımı iki yuvaya da gidebilir.
-- **3 Ocak 2027 15:00 yuvası ayrıldı** (ilk otomatik video oraya konacak): o yuvaya kaydırmalı gönderi koyma.
+- **Her gün 18:00: video** (kullanıcı kararı 2027-01-02). Kaydırmalı gönderilere ektir, onların yerine geçmez. İki gönderi bittikten sonra `VIDEO.md`yi uygula.
 - İkisi aynı gün aynı konuyu işlemez.
 - Deneme süresi 2 hafta (28 Aralık'a kadar); sonra gönderi başına erişime bakılır.
 
 Bu görev **bulutta** (Claude bulut görevi, her gün) çalışır; bilgisayar kapalı olabilir. Her çalışmada **yarının iki** gönderisini hazırlayıp zamanla; vidIQ'da o yuvada zaten gönderi varsa o yuvayı atla. 2-3-4. adımları her gönderi için ayrı yap.
-Geçmiş kaynağı **vidIQ**: `vidiq_social_post_list` ile @bizimbutce.app (29634623592872541) gönderilerini oku (zamanlanmış dahil). Yarının tarihinde zaten zamanlanmış/yayınlanmış gönderi varsa bitir. `gecmis.json` yalnız ilk 3 gönderinin kaydıdır.
+Geçmiş kaynağı **vidIQ**: `vidiq_social_post_list` ile @bizimbutce.app (29634623592872541) gönderilerini oku (zamanlanmış dahil). Dolu yuvayı atla; kaydırmalılar tamamsa doğrudan videoya (3.2) geç. `gecmis.json` yalnız ilk 3 gönderinin kaydıdır.
 Kurulum: `pip install -q pillow` (yoksa). Komutlarda `py` yerine `python3`.
 
 ## 0. Tutarlılık (her gönderide zorunlu)
@@ -55,8 +55,11 @@ Uygulamada olmayan özellik ya da yanlış finans bilgisi yazma (özellikler: `u
 - Açıklama: kanca cümlesi + 3–4 emojili madde + "📲 Ücretsiz indirmek için bio'daki linke tıkla 👉 @bizimbutce.app" + etiketleme çağrısı + 10–12 Türkçe hashtag (#bizimbütçe her zaman).
 - Kullanıcı her günkü gönderiyi otomatik paylaşmayı onayladı: taslak `ready: true` ise `vidiq_social_post_publish` ile zamanla.
 
+## 3.2 Video (her gün zorunlu)
+`slayt/bizimbutce/VIDEO.md` dosyasını oku ve yarının 18:00 videosunu hazırlayıp zamanla. Günün/yarının kaydırmalı gönderileri zaten hazır olsa bile bu adımı yap. Kaydırmalı yuva kontrolünde 18:00 videosunu sayma.
+
 ## 3.5 X (Twitter)
 Kullanıcı kararı (2026-12-14): X şimdilik KAPALI (ücretsiz API yok, kredi yok). X'e hiçbir şey gönderme, kuyruk yazma.
 
 ## 4. Bitir
-Görsel dalı dışında depoya commit/push etme (geçmiş vidIQ'da). Tek satır özet ver: tarih, konu, slayt sayısı, postId.
+Görsel ve video dalları (betiklerin açtığı) dışında depoya commit/push etme (geçmiş vidIQ'da). Tek satır özet ver: tarih, konu, slayt sayısı, postId.
