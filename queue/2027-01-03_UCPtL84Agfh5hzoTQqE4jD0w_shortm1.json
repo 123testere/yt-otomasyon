@@ -1,0 +1,122 @@
+{
+ "id": "2027-01-03_UCPtL84Agfh5hzoTQqE4jD0w_shortm1",
+ "channelId": "UCPtL84Agfh5hzoTQqE4jD0w",
+ "type": "short",
+ "publishAt": "2027-01-03T15:00:00.000Z",
+ "format": "cizim",
+ "seri": "markalar",
+ "rozet": "Markaların Hikâyesi #32",
+ "oynatmaListesi": "Markaların Hikâyesi",
+ "ilgiliVideo": "2026-11-24_UCPtL84Agfh5hzoTQqE4jD0w_long1",
+ "topic": "Google: arama motorunun ilk adı BackRub, googol sayısından Google adı, 1997 alan adı kaydı",
+ "title": "Google'ın İlk Adı Google Değildi",
+ "description": "Markaların Hikâyesi #32\nGoogle'ın ilk adı Google değildi: Google'ın kendi anlatısına göre arama motoru önce BackRub adıyla çıktı, sonra adı değişti.\n\nKaynaklar: Google hakkında sayfası, Stanford Bilgisayar Grafiği sayfası\n\n#google #markaların #markahikayesi",
+ "tags": [
+  "google",
+  "backrub",
+  "google'ın ilk adı",
+  "markaların hikayesi",
+  "lamba altında",
+  "marka hikayeleri"
+ ],
+ "baslikKart": [
+  "Google'ın ilk adı",
+  "Google değildi"
+ ],
+ "soru": {
+  "metin": "Google'ın ilk adı neydi?",
+  "a": "BackRub",
+  "b": "Googol",
+  "dogru": "a"
+ },
+ "kapanis": {
+  "soru": "Siz ilk aramanızı hatırlıyor musunuz?",
+  "alt": "Yorumlara yazın"
+ },
+ "paket": {
+  "merak": "Google'ın ilk adı neydi?",
+  "cevap": "BackRub adıyla çıktı",
+  "cevapSahne": 4,
+  "kapakAni": "İlk kare: bilgisayar ekranı, arama kutusu ve BackRub mı Googol mu seçenekleri"
+ },
+ "kaynaklar": [
+  {
+   "url": "https://about.google/our-story/",
+   "not": "Arama motorunun önce Backrub olarak adlandırılması ve sonra Google olarak değişmesi (Google'ın kendi anlatısı; arama özeti, sayfa açılamadı, yayın öncesi gözden geçirilmeli)"
+  },
+  {
+   "url": "https://graphics.stanford.edu/~dk/google_name_origin.html",
+   "not": "Googol sayısı (bir ve ardında yüz sıfır) ve google.com alan adının 15 Eylül 1997'de kaydı (arama özeti, yayın öncesi gözden geçirilmeli; kaynaklarda 1997 ve 1998 arasında ayrıntı farkı var, metinde yalnız alan adı kaydı için 'kaynaklara göre' denildi)"
+  }
+ ],
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Google's First Name Wasn't Google",
+   "description": "Brand Stories #32\nAccording to Google's own story, the search engine first appeared under the name BackRub before it was renamed Google.\n\n#google #brandstory #brandhistory"
+  }
+ },
+ "kurgu": false,
+ "deney": {
+  "id": "muzik-seviye",
+  "kol": "A"
+ },
+ "kontrol": {
+  "O1": "evet: bu markaya özgü anlatı ve çizim",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "S6": "evet: başlık 32 karakter",
+  "O12": "evet: 6 etiket",
+  "O3": "evet: kaynaklar alanında; kaynak sayfaları açılamadı (arama özeti), yayın öncesi gözden geçirilmeli"
+ },
+ "scenes": [
+  {
+   "narration": "Google'ın ilk adı Google değildi. Sence neydi? BackRub mı, Googol mu? Cevap sonda.",
+   "ifade": "merakli",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst MON=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x,y,300*s,200*s,'#D8D2C2','#8A8472',5));BOX(x+16*s,y+16*s,268*s,150*s,'#FFF3D0','#E8B64A',3);BOX(x+120*s,y+200*s,60*s,40*s,'#B5AE9C','#7A7462',3);BOX(x+80*s,y+238*s,140*s,14*s,'#B5AE9C','#7A7462',3);ctx.restore();};\nzemin('gece');kamera(1+.05*eo(pr(u,0,6)));isik(500,260,520,{a:.5});\nconst a=w('neydi'),b=w('BackRub'),c=w('Googol');\nMON(350,140,1,eo(pr(u,0,.5)));\nBOX(390,200,220,44,'#FFFFFF','#E6DBC4',3);ink(ell(410,222,12,12,14),{w:3,seed:5,pp:eo(pr(u,0,.6))});ink(ln([419,231],[432,244],4),{w:4,seed:6,pp:eo(pr(u,.3,.8))});\nconst q=eo(pr(u,a,a+.5));txt('?',500,380,130,{a:q,c:K.ak});\nconst p1=eo(pr(u,b,b+.5)),p2=eo(pr(u,c,c+.5));kart(120,500,320,84,{a:p1,c:'#EFE4CB'});txt('BackRub',280,560,44,{a:p1,c:K.bordo});kart(560,500,320,84,{a:p2,c:'#EFE4CB'});txt('Googol',720,560,44,{a:p2,c:K.mavi});\ndolgu([[80,640],[920,640],[960,700],[40,700]],['#8A6A42','#4A3220'],{w:4});ink(ell(500,620,60,10,14),{close:true,fill:'rgba(232,182,74,.5)',w:1,seed:9});parcacik('toz',{adet:12,a:.4});tabanGolge(500,640,300);"
+  },
+  {
+   "narration": "Stanford'da iki doktora öğrencisi, Larry Page ile Sergey Brin, sayfaları birbirine verdikleri bağlantılarla sıralayan bir arama motoru kurdu.",
+   "ifade": "anlatiyor",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst MON=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x,y,300*s,200*s,'#D8D2C2','#8A8472',5));BOX(x+16*s,y+16*s,268*s,150*s,'#FFF3D0','#E8B64A',3);BOX(x+120*s,y+200*s,60*s,40*s,'#B5AE9C','#7A7462',3);BOX(x+80*s,y+238*s,140*s,14*s,'#B5AE9C','#7A7462',3);ctx.restore();};\nconst KISI=(x,y,s,a,c1,c2)=>{ctx.save();ctx.globalAlpha=a;golge(()=>dolgu([[x-30*s,y],[x+30*s,y],[x+24*s,y-110*s],[x-24*s,y-110*s]],[c1,c2],{w:3}));ink(ell(x,y-140*s,26*s,28*s,16),{close:true,fill:'#F2E2C4',w:3,seed:11});ctx.restore();};\nzemin('kagit');kamera(1.05-.03*eo(pr(u,0,7)));isik(500,80,500,{a:.4});\nconst a=w('Stanford'),b=w('Larry'),c=w('Sergey'),d=w('arama');\nBOX(120,190,760,300,'#D9C9A6','#A8946A',5);for(let i=0;i<6;i++)BOX(150+i*120,230,50,220,'#EFE4CB','#BFAE86',3);dolgu([[100,190],[900,190],[500,110]],['#B5432F','#7A2A1E'],{w:4});\nconst p=eo(pr(u,a,a+.6));kart(320,500,360,64,{a:p,c:'#EFE4CB'});txt('STANFORD',500,546,40,{a:p,c:K.bordo});\nKISI(260,470,1,eo(pr(u,b,b+.5)),'#4A6A8A','#2A3A4A');KISI(740,470,1,eo(pr(u,c,c+.5)),'#8A5A3A','#4A2E1E');\netk('Larry Page',260,600,eo(pr(u,b,b+.5)),{size:36});etk('Sergey Brin',740,600,eo(pr(u,c,c+.5)),{size:36});\nMON(380,250,.8,eo(pr(u,d,d+.6)));tabanGolge(500,560,300);parcacik('toz',{adet:10,a:.35});"
+  },
+  {
+   "narration": "Motor, bir sayfaya giden geri bağlantılara bakıyordu.",
+   "ifade": "dusunceli",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nzemin('atolye');kamera(1+.05*eo(pr(u,0,5)));isik(500,300,480,{a:.45});\nconst a=w('sayfaya'),b=w('geri');\nconst P=[[150,180],[850,180],[150,520],[850,520],[500,110],[500,600]];\nBOX(400,290,200,130,'#FFF3D0','#E8B64A',5);etk('sayfa',500,370,eo(pr(u,a,a+.5)),{size:40});\nfor(let i=0;i<6;i++){const k=eo(pr(u,b+i*.1,b+.6+i*.1));BOX(P[i][0]-50,P[i][1]-35,100,70,'#EFE4CB','#BFAE86',3);ok([P[i][0],P[i][1]],[500+(P[i][0]<500?-110:P[i][0]>500?110:0),P[i][1]<300?280:430],{pp:k,c:K.bordo,w:4,seed:20+i});}\nconst n=Math.round(6*eo(pr(u,b,b+1.2)));txt(n+' bağlantı',500,660,44,{c:K.ak,a:eo(pr(u,b,b+.5))});\ndolgu([[60,640],[940,640],[970,700],[30,700]],['#8A6A42','#4A3220'],{w:4});kart(330,30,340,56,{a:eo(pr(u,b,b+.5)),c:'#EFE4CB'});txt('geri bağlantı',500,72,34,{a:eo(pr(u,b,b+.5)),c:K.bordo});for(let i=0;i<6;i++)ink(ell(P[i][0],P[i][1]-48,9,9,10),{close:true,fill:K.ak,w:2,seed:60+i});golge(()=>BOX(400,290,200,20,'#E8B64A','#B5432F',3));parcacik('toz',{adet:10,a:.35});tabanGolge(500,420,180);"
+  },
+  {
+   "narration": "Doğru cevap: BackRub. Google'ın kendi anlatısına göre arama motoru önce bu adla çıktı.",
+   "ifade": "gururlu",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nconst MON=(x,y,s,a)=>{ctx.save();ctx.globalAlpha=a;golge(()=>BOX(x,y,300*s,200*s,'#D8D2C2','#8A8472',5));BOX(x+16*s,y+16*s,268*s,150*s,'#FFF3D0','#E8B64A',3);BOX(x+120*s,y+200*s,60*s,40*s,'#B5AE9C','#7A7462',3);BOX(x+80*s,y+238*s,140*s,14*s,'#B5AE9C','#7A7462',3);ctx.restore();};\nzemin('gece');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,250,520,{a:.55});\nconst a=w('BackRub'),b=w('önce');\nMON(350,150,1,1);const p=eo(pr(u,a,a+.5));txt('BackRub',500,270,72,{a:p,c:K.bordo});\ndamga('İLK AD',500,470,eo(pr(u,b,b+.5)),{size:64});\nfor(let i=0;i<5;i++){const x=200+i*150,y=600+Math.sin(T*3+i)*8;ink(ell(x,y,18,18,14),{close:true,fill:'#FFF3D0',w:3,seed:30+i,pp:p});}\ndolgu([[80,650],[920,650],[960,700],[40,700]],['#8A6A42','#4A3220'],{w:4});kart(300,560,400,70,{a:p,c:'#EFE4CB'});etk('arama motorunun ilk adı',500,608,p,{size:34});parilti([[350,150],[650,150]]);parcacik('kivilcim',{adet:14,a:.5});tabanGolge(500,400,230);"
+  },
+  {
+   "narration": "Sonra ad değişti. Googol, bir ve ardında yüz sıfır olan sayının adıdır.",
+   "ifade": "merakli",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nzemin('kagit');kamera(1+.05*eo(pr(u,0,6)));isik(500,120,500,{a:.4});\nconst a=w('değişti'),b=w('Googol'),c=w('sıfır');\nBOX(100,200,800,260,'#FFF3D0','#E6DBC4',5);\ntxt('1',160,380,150,{c:K.ak,a:eo(pr(u,b,b+.4))});\nconst z=Math.round(100*eo(pr(u,c,c+1.4)));for(let i=0;i<Math.min(z,24);i++){const x=250+(i%12)*52,y=(i<12?300:400);txt('0',x,y,64,{c:K.m,a:.9});}\nsayac(100,500,560,90,c,c+1.4,{c:K.bordo});etk('sıfır',500,640,eo(pr(u,c,c+.6)),{size:44});\nconst p=eo(pr(u,a,a+.5));ctx.save();ctx.globalAlpha=p;ink(ln([160,130],[840,130],16),{w:5,c:K.ak,seed:41,pp:p});ctx.restore();\ndolgu([[60,520],[940,520],[970,580],[30,580]],['#8A6A42','#4A3220'],{w:4});kart(300,40,400,60,{a:p,c:'#EFE4CB'});txt('İSİM DEĞİŞTİ',500,84,34,{a:p,c:K.bordo});ink(ell(880,300,28,28,14),{close:true,fill:'#E8B64A',w:3,seed:77});parcacik('toz',{adet:10,a:.35});tabanGolge(500,460,300);"
+  },
+  {
+   "narration": "Kaynaklara göre alan adı 15 Eylül 1997'de kaydedildi. İlk adı Google değildi. Yeni hikâyeleri kaçırmamak için abone olun, takip edin.",
+   "ifade": "anlatiyor",
+   "cizim": "const BOX=(x,y,w,h,c1,c2,wd)=>dolgu([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],[c1,c2],{w:wd||4});\nzemin('masa');kamera(1.05-.03*eo(pr(u,0,6)));isik(500,100,520,{a:.45});\nconst a=w('alan'),b=w('15'),c=w('1997');\nBOX(140,190,720,90,'#FFFFFF','#E6DBC4',5);const p=eo(pr(u,a,a+.5));txt('google.com',500,255,56,{a:p,c:K.m});ink(ell(190,235,16,16,14),{close:true,fill:'#EFE4CB',w:3,seed:51,pp:p});\nBOX(300,340,400,250,'#FBF6EA','#E6DBC4',5);BOX(300,340,400,70,'#B5432F','#7A2A1E',5);\ntxt('EYLÜL',500,392,44,{a:eo(pr(u,b,b+.4)),c:'#FBF6EA'});sayac(15,500,500,110,b,b+.8,{c:K.bordo});sayac(1997,500,570,60,c,c+1.2,{c:K.ak});\ndamga('KAYIT',760,320,eo(pr(u,c+.8,c+1.3)),{size:50});dolgu([[60,640],[940,640],[970,700],[30,700]],['#8A6A42','#4A3220'],{w:4});kart(300,100,400,60,{a:p,c:'#EFE4CB'});etk('alan adı kaydı',500,144,p,{size:34});ink(ell(300,615,40,14,14),{close:true,fill:'rgba(232,182,74,.55)',w:1,seed:88});golge(()=>BOX(300,340,400,20,'#B5432F','#7A2A1E',3));parcacik('toz',{adet:10,a:.35});tabanGolge(500,590,260);"
+  }
+ ]
+}

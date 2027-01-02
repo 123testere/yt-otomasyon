@@ -1,0 +1,349 @@
+{
+ "id": "2027-01-03_UCFw3Wdyus0HVhykB0uYahWg_short1",
+ "channelId": "UCFw3Wdyus0HVhykB0uYahWg",
+ "type": "short",
+ "publishAt": "2027-01-03T09:00:00.000Z",
+ "format": "dizi",
+ "dizi": "zincirli",
+ "dikey": true,
+ "acilis": false,
+ "hiz": 1.2,
+ "kurgu": true,
+ "bolum": {
+  "no": 14,
+  "ad": "Saklanan zincir",
+  "mini": true
+ },
+ "ilgiliVideo": "2026-12-27_UCFw3Wdyus0HVhykB0uYahWg_long1",
+ "muzik": "gerilim",
+ "muzikSeviye": 0.08,
+ "tanitim": [
+  "Yerdeki şampiyon",
+  "Avuçtaki zincir"
+ ],
+ "title": "Arın Zinciri Neden Çözmedi?",
+ "description": "Zincirli dizisinde Arın arenada yerde yatarken bileğindeki zinciri çözmez, avucunda saklar. Sence neden? Cevap videoda. Kurgu animasyon dizi.\nSen olsan zinciri saklar mıydın? Yorumlara yaz.",
+ "tags": [
+  "zincirli",
+  "çöp adam",
+  "animasyon",
+  "dizi",
+  "arın",
+  "gladyatör"
+ ],
+ "topic": "Zincirli kesiti: Arın yerdeyken zincirin ucunu saklar ve Sungur'un kılıcını düşürür",
+ "deney": {
+  "id": "baslik-kalip",
+  "kol": "A"
+ },
+ "oynatmaListesi": "Zincirli · 1. Sezon",
+ "kapanis": {
+  "baslik": "NE OLDU?",
+  "sonraki": "Devamı için abone ol ve beğen",
+  "soru": "Sen olsan zinciri saklar mıydın?",
+  "a": "Saklardım",
+  "b": "Saklamazdım"
+ },
+ "soru": {
+  "metin": "Arın zinciri neden saklamıştı?",
+  "a": "Hile için",
+  "b": "Korktuğu için",
+  "dogru": "a"
+ },
+ "ceviriDilleri": [
+  "en"
+ ],
+ "ceviriler": {
+  "en": {
+   "title": "Why Didn't Arin Unlock the Chain?",
+   "description": "In the series Zincirli, Arin lies in the arena and does not unlock the chain on his wrist; he hides it in his palm. Why? Find out in the video. (Fictional animated series)\nWould you have hidden the chain? Tell us in the comments."
+  }
+ },
+ "paket": {
+  "merak": "Yerdeki Arın bileğindeki zinciri neden çözmedi?",
+  "cevap": "Zinciri hile için avucunda sakladı",
+  "cevapSahne": 4,
+  "kapakAni": "1. sahne: dev ZİNCİRİ NEDEN yazısı, yerde yatan Arın ve kılıç kaldıran Sungur"
+ },
+ "kontrol": {
+  "O1": "evet: bkz. senaryo",
+  "O2": "evet: bkz. senaryo",
+  "O4": "evet: bkz. senaryo",
+  "O5": "evet: bkz. senaryo",
+  "O6": "evet: bkz. senaryo",
+  "O7": "evet: bkz. senaryo",
+  "O8": "evet: bkz. senaryo",
+  "O9": "evet: bkz. senaryo",
+  "O10": "evet: bkz. senaryo",
+  "O11": "evet: bkz. senaryo",
+  "S1": "evet: bkz. senaryo",
+  "S2": "evet: bkz. senaryo",
+  "S3": "evet: bkz. senaryo",
+  "S4": "evet: bkz. senaryo",
+  "S5": "evet: bkz. senaryo",
+  "Y1": "evet: bkz. senaryo",
+  "Y2": "evet: bkz. senaryo",
+  "Y3": "evet: bkz. senaryo",
+  "Y4": "evet: bkz. senaryo",
+  "O3": "evet: kurgu dizi, gerçek olay gibi sunulmuyor",
+  "O12": "evet: 6 etiket"
+ },
+ "scenes": [
+  {
+   "aciklama": "0-2,5 sn: Arın kumda yatar, Sungur tribüne dönüp kılıcını kaldırır. 2,5-5 sn: Arın'ın bileğindeki zincirin ucu kumda yatar.",
+   "mekan": "arena",
+   "zaman": "gunduz",
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "sungur",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Zinciri çözebilirdim. Çözmedim. Sence neden? Hile için mi, korktuğum için mi? Cevap sonda."
+    }
+   ],
+   "buyukYazi": {
+    "ust": "ZİNCİRİ NEDEN",
+    "alt": "çözmedim?"
+   },
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.5,
+     "aci": -0.9
+    }
+   ],
+   "sure": 4
+  },
+  {
+   "aciklama": "0-2,5 sn: Sungur kolunu kaldırıp tribünlere gülümser. 2,5-5 sn: Arın yerde kıpırdamadan bekler.",
+   "mekan": "arena",
+   "zaman": "gunduz",
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "yerde",
+     "ifade": "notr"
+    },
+    {
+     "id": "sungur",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Kumun üstünde yatıyordum, elimde yalnız kırık sap vardı. Sungur kazandığını sanıp tribüne dönmüştü."
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.5,
+     "aci": -0.9
+    }
+   ],
+   "sure": 4
+  },
+  {
+   "aciklama": "0-2,1 sn: Arın elini kumun üstünde yavaşça kaydırır. 2,1-4,2 sn: Zincirin ucunu avcuna kapatır, Sungur hâlâ tribüne bakar.",
+   "mekan": "arena",
+   "zaman": "gunduz",
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "egil",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "sungur",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "zafer",
+     "ifade": "gulumsuyor",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Bileğimdeki kelepçe basitti. Zincirin ucunu usulca avcuma aldım. Kimse bana bakmıyordu."
+    }
+   ],
+   "yakinPlan": [
+    {
+     "id": "arin",
+     "hedef": "el",
+     "satir": 0,
+     "sn": 1.0,
+     "sure": 2.5,
+     "zoom": 3.2
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.5,
+     "aci": -0.9
+    }
+   ],
+   "sure": 4
+  },
+  {
+   "aciklama": "0-1,9 sn: Arın zincirin ucunu sıkıca tutar. 1,9-3,8 sn: Sungur kılıcını iki eliyle başının üstüne kaldırır.",
+   "mekan": "arena",
+   "zaman": "gunduz",
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "egil",
+     "ifade": "notr"
+    },
+    {
+     "id": "sungur",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "kilic-kaldir",
+     "ifade": "gulumsuyor",
+     "esya": "kilic"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Doğru cevap: hile için. Zinciri saklamıştım, çünkü tek hamlem buydu."
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.5,
+     "aci": -0.9
+    }
+   ],
+   "sure": 4
+  },
+  {
+   "aciklama": "0-1,5 sn: Arın zinciri fırlatır, halkalar havada şakırdar. 1,5-3 sn: Zincir Sungur'un bileğine dolanır, kılıç kumda döner.",
+   "mekan": "arena",
+   "zaman": "gunduz",
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.35,
+     "yon": 1,
+     "poz": "kilic-savur",
+     "ifade": "kizgin"
+    },
+    {
+     "id": "sungur",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "kilic-kaldir",
+     "ifade": "saskin",
+     "esya": "kilic",
+     "adimlar": [
+      {
+       "sn": 2.0,
+       "poz": "darbe",
+       "esya": null,
+       "darbe": true
+      }
+     ]
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Zinciri fırlattım, bileğine dolandı. Kılıç elinden uçtu."
+    }
+   ],
+   "efektler": [
+    "agir-cekim"
+   ],
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.5,
+     "aci": -0.9
+    },
+    {
+     "tip": "kilic",
+     "x": 0.9,
+     "aci": 0.6,
+     "ucus": {
+      "x0": 0.68,
+      "sn0": 1.8,
+      "sn1": 2.6
+     }
+    }
+   ],
+   "sure": 4
+  },
+  {
+   "aciklama": "0-3,3 sn: Sungur dizlerinin üstüne çöker. 3,3-6,5 sn: Arın kameraya doğru bakar.",
+   "mekan": "arena",
+   "zaman": "gunduz",
+   "kalabalik": 0.9,
+   "kadraj": [
+    {
+     "id": "arin",
+     "x": 0.4,
+     "yon": 1,
+     "poz": "dur",
+     "ifade": "dusunceli"
+    },
+    {
+     "id": "sungur",
+     "x": 0.68,
+     "yon": -1,
+     "poz": "diz-cok",
+     "ifade": "saskin"
+    }
+   ],
+   "satirlar": [
+    {
+     "kim": "anlatici",
+     "metin": "Sungur'un yüzündeki gülümseme söndü. Sen olsan zinciri saklar mıydın? Yeni hikâyeleri kaçırmamak için abone olup takip edin."
+    }
+   ],
+   "nesneler": [
+    {
+     "tip": "kilic",
+     "x": 0.5,
+     "aci": -0.9
+    }
+   ],
+   "sure": 4
+  }
+ ]
+}
