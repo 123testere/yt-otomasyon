@@ -1,0 +1,4 @@
+chatterbox-tts @ git+https://github.com/resemble-ai/chatterbox.git
+faster-whisper==1.1.1
+scipy
+pillow

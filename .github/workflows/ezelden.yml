@@ -40,13 +40,20 @@ jobs:
       - if: steps.check.outputs.ids != ''
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: kanallar/ezelden-ebede/motor/ses-gerek.txt
+      - if: steps.check.outputs.ids != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: kalem-ses
+          key: kalem-klon-${{ github.run_id }}
+          restore-keys: kalem-klon-
       - if: steps.check.outputs.ids != ''
         uses: actions/cache@v4
         with:
-          path: kalem-ses
-          key: kalem-ses-${{ github.run_id }}
-          restore-keys: kalem-ses-
+          path: ~/.cache/huggingface
+          key: ses-modelleri-v1
       - if: steps.check.outputs.ids != ''
         name: Araçlar ve yazı tipleri
         run: |
@@ -56,14 +63,23 @@ jobs:
           curl -sSL -o ~/.local/share/fonts/Caveat.ttf "https://github.com/google/fonts/raw/main/ofl/caveat/Caveat%5Bwght%5D.ttf"
           fc-cache -f > /dev/null
           fc-list | grep -iE "caveat|amiri|pagella" | head -5
-          pip install -q numpy scipy pillow
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r kanallar/ezelden-ebede/motor/ses-gerek.txt
           (cd engine && npm ci)
           (cd remotion && npm ci && npx remotion browser ensure)
+      - if: steps.check.outputs.ids != ''
+        name: Kanal sahibinin ses örneği
+        working-directory: engine
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/ornek"
+          node src/voice.js indir UCIa1D1I2HwWzylJDvNayeHw "$RUNNER_TEMP/ornek/ornek.mp3"
+          ffmpeg -y -v error -i "$RUNNER_TEMP/ornek/ornek.mp3" -ac 1 -ar 24000 "$RUNNER_TEMP/ornek/ornek.wav"
       - if: steps.check.outputs.ids != ''
         name: İşleri üret ve yükle
         env:
           DEPO: ${{ github.workspace }}
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           GH_TOKEN: ${{ github.token }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -77,17 +93,26 @@ jobs:
           git config user.name "otomasyon-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for id in $IDS; do
+            # yeni işe geç başlama: kalanlar 3 saatlik zamanlamayla sürer (süre dolarsa yarım iş kaybolur)
+            if [ $SECONDS -gt 6600 ]; then echo "::notice::$id sonraki çalışmaya kaldı"; continue; fi
             Q="$DEPO/kanallar/ezelden-ebede/kuyruk/$id"
             P="$DEPO/remotion/kalem-is/$id"
             echo "::group::$id hazırla + ses"
             sonuc=tamam
+            # alt kabuk '||' ile bağlanırsa set -e çalışmaz; çıkış kodu ayrı okunur
+            set +e
             (
               set -e
               node "$M/hazirla.mjs" "$Q" "$P"
-              mkdir -p "$DEPO/kalem-ses/$id" && ln -sfn "$DEPO/kalem-ses/$id" "$P/ses"
-              cd "$P" && node ses.mjs && node cues.mjs && python tools/audio/mix.py public
+              mkdir -p "$DEPO/kalem-ses/ortak"; ln -sfn "$DEPO/kalem-ses/ortak" "$P/ses"
+              cd "$P"
+              python "$M/ses_klon.py" "$RUNNER_TEMP/ornek/ornek.wav" .
+              node cues.mjs
+              python tools/audio/mix.py public
               node "$M/sahne-dene.mjs" "$Q" "$P" || echo "::warning::$id: gerçek ses zamanlarıyla kadraj uyarısı (yukarıdaki HATA satırları)"
-            ) || sonuc="ses/sahne hatası"
+            )
+            [ $? -eq 0 ] || sonuc="ses/sahne hatası"
+            set -e
             echo "::endgroup::"
             if [ "$sonuc" = tamam ]; then
               echo "::group::$id çizim"
@@ -99,8 +124,8 @@ jobs:
             fi
             if [ "$sonuc" = tamam ] && [ "$(node -p "require('$Q/job.json').type")" = long ]; then
               i=0; for x in A B C; do
-                sn=$(node -p "require('$Q/job.json').kapaklar[$i].sn"); kare=$(node -p "Math.round($sn*30)")
-                (cd "$DEPO/remotion" && npx remotion still "kalem-is/$id/src/index.tsx" Kalem "kalem-is/$id/out/kk-$x.png" --frame=$kare --scale=2 --public-dir="kalem-is/$id/public" --log=error) || sonuc="kapak karesi hatası"
+                kare=$(node "$M/kapak-an.mjs" "$P" "$Q/job.json" $i)
+                (cd "$DEPO/remotion" && npx remotion still "kalem-is/$id/src/kapak.tsx" Kalem "kalem-is/$id/out/kk-$x.png" --frame=$kare --scale=2 --public-dir="kalem-is/$id/public" --log=error) || sonuc="kapak karesi hatası"
                 i=$((i+1))
               done
               [ "$sonuc" = tamam ] && { python "$M/kapak.py" "$P" "$Q/job.json" || sonuc="kapak hatası"; }
@@ -134,11 +159,17 @@ jobs:
             for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
           done
       - if: always() && steps.check.outputs.ids != ''
+        uses: actions/cache/save@v4
+        with:
+          path: kalem-ses
+          key: kalem-klon-${{ github.run_id }}
+      - if: always() && steps.check.outputs.ids != ''
         uses: actions/upload-artifact@v4
         with:
           name: ezelden-cikti
           path: |
             remotion/kalem-is/*/out/kontrol.json
+            remotion/kalem-is/*/public/data/*.json
             remotion/kalem-is/*/out/kapak-*.jpg
             remotion/kalem-is/*/out/ders.mp4
           retention-days: 7

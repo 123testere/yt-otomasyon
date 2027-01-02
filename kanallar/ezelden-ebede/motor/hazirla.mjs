@@ -18,6 +18,11 @@ if (!kalem.includes("from './sahne.mjs'") || (dikey && !kalem.includes('const W 
 fs.writeFileSync(path.join(hedef, 'src/Kalem.tsx'), kalem);
 let ix = fs.readFileSync(path.join(M, 'index.tsx'), 'utf8').replace('id="Tevhid60"', 'id="Kalem"').replace('width={1920} height={1080}', `width={${W}} height={${H}}`);
 fs.writeFileSync(path.join(hedef, 'src/index.tsx'), ix);
+// kapak kareleri altyazısız çizilir (aynı motor, yalnız altyazı kapalı)
+const altyazi = /const yaziGor = [^;]+;/;
+if (!altyazi.test(kalem)) throw new Error('Kalem.tsx altyazı satırı bulunamadı');
+fs.writeFileSync(path.join(hedef, 'src/KalemKapak.tsx'), kalem.replace(altyazi, 'const yaziGor = false;'));
+fs.writeFileSync(path.join(hedef, 'src/kapak.tsx'), ix.replace("from './Kalem'", "from './KalemKapak'"));
 fs.copyFileSync(path.join(isDir, 'sahne.mjs'), path.join(hedef, 'src/sahne.mjs'));
 fs.copyFileSync(path.join(isDir, 'script.json'), path.join(hedef, 'public/script.json'));
 fs.copyFileSync(path.join(M, 'kagit.png'), path.join(hedef, 'public/kagit.png'));
