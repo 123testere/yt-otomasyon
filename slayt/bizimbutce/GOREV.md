@@ -46,7 +46,10 @@ Uygulamada olmayan özellik ya da yanlış finans bilgisi yazma (özellikler: `u
 Çalıştır: `python3 uret.py gonderiler/<dosya>.json` → `cikti/<ad>/NN.jpg`. Üretilen slaytlardan en az ilki ve bir ekran slaytını Read ile gözle kontrol et (taşan yazı olmasın).
 
 ## 3. Yükle ve zamanla (vidIQ)
-- Her JPEG için: `vidiq_upload_image` (image yok, fileName) → uploadUrl'e `curl -X PUT -H "Content-Type: image/jpeg" --data-binary @NN.jpg` → aynı aracı transferId ile çağır → imageId. Aynı anda en fazla 5 açık bağlantı.
+- **Görseller depo adresinden verilir** (2027-01-02: bulutta vidIQ'nun PUT adresi kapalı; `curl -X PUT` DENEME). Adımlar:
+  1. `bash slayt/bizimbutce/gorsel-gonder.sh <ad>` → `cikti/<ad>/*.jpg` dosyalarını `claude/bizimbutce-gorsel` dalına gönderir ve her slaytın herkese açık adresini sırayla yazar. Başka dala ve main'e push etme.
+  2. Her adres için `vidiq_upload_image` (`image`: adres, `fileName`: `<ad>-NN.jpg`) → imageId. Sırayı koru. Aynı görseli ikinci kez yükleme.
+- **Bugünü kurtar:** bugünün henüz geçmemiş yuvası (en az 30 dk sonrası) boşsa önce onu doldur, sonra yarının iki gönderisini yap.
 - `vidiq_social_post_draft_create`: platform INSTAGRAM, platformAccountId `29634623592872541`, media sıralı, publishAt yarının ilgili yuva saati (+03:00).
 - Açıklama: kanca cümlesi + 3–4 emojili madde + "📲 Ücretsiz indirmek için bio'daki linke tıkla 👉 @bizimbutce.app" + etiketleme çağrısı + 10–12 Türkçe hashtag (#bizimbütçe her zaman).
 - Kullanıcı her günkü gönderiyi otomatik paylaşmayı onayladı: taslak `ready: true` ise `vidiq_social_post_publish` ile zamanla.
@@ -55,4 +58,4 @@ Uygulamada olmayan özellik ya da yanlış finans bilgisi yazma (özellikler: `u
 Kullanıcı kararı (2026-12-14): X şimdilik KAPALI (ücretsiz API yok, kredi yok). X'e hiçbir şey gönderme, kuyruk yazma.
 
 ## 4. Bitir
-Depoya commit/push etme (geçmiş vidIQ'da). Tek satır özet ver: tarih, konu, slayt sayısı, postId.
+Görsel dalı dışında depoya commit/push etme (geçmiş vidIQ'da). Tek satır özet ver: tarih, konu, slayt sayısı, postId.
