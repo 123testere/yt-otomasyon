@@ -2,7 +2,7 @@
 
 **Konu:** Din ve felsefe. Peygamber kıssaları, inançların ve düşüncenin tarihi, filozoflar, varlık-zaman-ahlak soruları. Türkçe.
 **Takvim:** Salı ve Cuma 18:00 uzun belgesel (10-12 dk); Pazartesi, Çarşamba, Cumartesi 12:00 bağımsız Shorts.
-**Ses:** ElevenLabs, **hızlı ve akıcı anlatım** (dakikada ~150 kelime; ElevenLabs hız 1,12). Ölü an yok; her cümle yeni bir çizim getirir.
+**Ses:** kanal sahibinin kendi sesi, ücretsiz (Chatterbox, `motor/ses_klon.py`; kullanıcı kararı 2027-01-02), **hızlı ve akıcı anlatım** (dakikada ~140-150 kelime). Ölü an yok; her cümle yeni bir çizim getirir.
 
 ## Kesin kurallar (ihlal = video yok)
 1. **Kaynak:** Ayet → sure adı ve ayet numarası (ör. "Bakara 2:255"); hadis → kaynak kitap ve numara (Buhârî, Müslim…), zayıf/uydurma olarak bilinen rivayet kullanılmaz; kıssa ayrıntısı Kur'an'da yoksa "rivayete göre / tefsirlerde" diye ayrılır. Felsefi alıntı → eser adı (Platon, Theaitetos 155d). Kaynaklar açıklamaya yazılır.

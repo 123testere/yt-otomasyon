@@ -3,7 +3,7 @@
 public/script.json okur; public/data/{narration.wav,lines.json,words.json} ve ses-rapor.json yazar (ses.mjs ile aynı biçim).
 Her cümle üretilir → geri yazıya dökülür → metinle karşılaştırılır; benzerlik düşükse başka tohumla yeniden okunur.
 Kelime zamanları gerçek sesten alınır (çizimler o kelimede başlar)."""
-import difflib, hashlib, json, re, sys
+import difflib, hashlib, json, re, sys, time
 from math import gcd
 from pathlib import Path
 import numpy as np
@@ -12,7 +12,7 @@ from scipy import signal
 from scipy.io import wavfile
 
 REF, P = sys.argv[1], Path(sys.argv[2] if len(sys.argv) > 2 else '.')
-SR, HEDEF, IYI, TABAN, DENEME = 48000, 15.5, 0.90, 0.72, 4   # HEDEF: harf/sn
+SR, HEDEF, IYI, TABAN, DENEME = 48000, 15.5, 0.90, 0.72, 3   # HEDEF: harf/sn
 S = json.loads((P / 'public/script.json').read_text(encoding='utf8'))
 O = P / 'ses'; O.mkdir(parents=True, exist_ok=True); (P / 'public/data').mkdir(parents=True, exist_ok=True)
 SOYLE = {"Sâhibü'l-hût": 'Sahibül hut', 'ilm-i ledün': 'ilmi ledün', 'Zünnûn': 'Zünnun', **S.get('soylenis', {})}
@@ -81,23 +81,38 @@ def hizala(metin, kel, sure):
     return oran, out, ''.join(w.word for w in kel).strip()
 
 
+EK_SURE, ek = 2700, 0.0   # kelime şüphesi için toplam yeniden okuma bütçesi (sn); uzun videoda iş süresini aşmasın
+YAKIN = str.maketrans('dbgğcvıüöş', 'tpkkçfiuos')   # d/t, b/p gibi sonda karışan sesler hata sayılmaz
+
+
+def yanlis(metin, duy):
+    """Bütün cümle benzese de tek kelime anlamı değiştirebilir (binmedi → bilmedi); farklı duyulan kelime çiftlerini verir."""
+    a, b = [sade(k).translate(YAKIN) for k in metin.split()], [sade(k).translate(YAKIN) for k in duy.split()]; out = []
+    for op, i, j, k, l in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        x, y = ''.join(a[i:j]), ''.join(b[k:l])
+        if op != 'equal' and x != y and max(len(x), len(y)) > 2: out.append(f'{x}→{y}')
+    return out
+
+
 def kirp(x):
     e = np.sqrt(signal.fftconvolve(x**2, np.ones(960) / 960, 'same').clip(0)); es = e.max() * 10 ** (-38 / 20); i = np.flatnonzero(e > es)
     a, b = max(0, i[0] - int(.04 * SR)), min(len(x), i[-1] + int(.10 * SR)); y = x[a:b].copy(); n = int(.012 * SR); y[:n] *= np.linspace(0, 1, n); y[-n:] *= np.linspace(1, 0, n); return y
 
 
 def parca(metin):
-    an = hashlib.sha1(('v1|' + soylenis(metin)).encode()).hexdigest()[:16]; fw, fj = O / f'{an}.npy', O / f'{an}.json'
+    global ek
+    an = hashlib.sha1(('v1|' + soylenis(metin)).encode()).hexdigest()[:16]; fw, fj = O / f'v2-{an}.npy', O / f'v2-{an}.json'
     if fw.exists() and fj.exists(): return np.load(fw), json.loads(fj.read_text(encoding='utf8'))
     eniyi = None
     for d in range(DENEME):
-        x = kirp(uret(metin, int(an[:7], 16) + d * 101, d > 0)); sure = len(x) / SR; oran, kel, duy = hizala(metin, dinle(x), sure)
+        bas = time.time(); x = kirp(uret(metin, int(an[:7], 16) + d * 101, d > 0)); sure = len(x) / SR; oran, kel, duy = hizala(metin, dinle(x), sure)
         if oran >= IYI and sure - kel[-1][2] > .45:   # cümle bittikten sonra kalan soluk/uğultu
             n = int((kel[-1][2] + .25) * SR); x = x[:n].copy(); x[-2400:] *= np.linspace(1, 0, 2400); sure = len(x) / SR
-        hiz = len(metin) / sure; puan = oran - (0.15 if not 8.5 < hiz < 23 else 0)
-        print(f'  [{d}] benzerlik {oran:.2f} hız {hiz:.1f} | {metin[:60]} → {duy[:80]}', flush=True)
-        if eniyi is None or puan > eniyi[0]: eniyi = (puan, x, dict(metin=metin, oran=round(oran, 3), hiz=round(hiz, 1), deneme=d + 1, duyulan=duy, kelimeler=kel))
-        if puan >= IYI: break
+        hiz = len(metin) / sure; fark = yanlis(metin, duy); puan = oran - (0.15 if not 8.5 < hiz < 23 else 0) - 0.02 * len(fark)
+        print(f'  [{d}] benzerlik {oran:.2f} hız {hiz:.1f} | {metin[:60]} | farklı duyulan: {fark}', flush=True)
+        if eniyi is None or puan > eniyi[0]: eniyi = (puan, x, dict(metin=metin, oran=round(oran, 3), hiz=round(hiz, 1), deneme=d + 1, duyulan=duy, fark=fark, kelimeler=kel))
+        if d and eniyi[2]['oran'] >= IYI: ek += time.time() - bas
+        if eniyi[0] >= IYI - 0.04 and (not fark or ek > EK_SURE): break
     _, x, b = eniyi; r = np.sqrt(np.mean(x[np.abs(x) > .01 * np.abs(x).max()] ** 2)); x = (x * (0.11 / r)); x = np.tanh(x * 1.05) / 1.05
     np.save(fw, x.astype(np.float32)); fj.write_text(json.dumps(b, ensure_ascii=False), encoding='utf8'); return x, b
 
@@ -107,6 +122,8 @@ par = [[parca(c) for c in parcala(l['text'])] for l in S['lines']]
 rapor = [b for l in par for _, b in l]; kotu = [b for b in rapor if b['oran'] < TABAN]
 (P / 'public/data/ses-rapor.json').write_text(json.dumps([{k: v for k, v in b.items() if k != 'kelimeler'} for b in rapor], ensure_ascii=False, indent=1), encoding='utf8')
 print('ortalama benzerlik', round(float(np.mean([b['oran'] for b in rapor])), 3), 'en düşük', min(b['oran'] for b in rapor), 'yeniden okunan', sum(b['deneme'] > 1 for b in rapor))
+for b in rapor:
+    if b.get('fark'): print('::notice::dinle:', b['metin'][:70], b['fark'])
 if kotu: sys.exit('SES DENETİMİ: anlaşılmayan cümle: ' + ' | '.join(f"{b['metin']} → {b['duyulan']}" for b in kotu[:5]))
 
 dogal = sum(len(b['metin']) for b in rapor) / (sum(len(x) for l in par for x, _ in l) / SR); tempo = float(np.clip(HEDEF / dogal, 1.0, 1.2)); print('doğal hız', round(dogal, 1), 'tempo', round(tempo, 3))

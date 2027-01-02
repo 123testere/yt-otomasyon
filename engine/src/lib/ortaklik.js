@@ -3,7 +3,7 @@
 export const ELEVENLABS_ORTAKLIK = 'https://try.elevenlabs.io/65kv3z6h7oo7';
 
 const SATIR = {
-  tr: `🎙️ Seslendirme: ElevenLabs → ${ELEVENLABS_ORTAKLIK} (ortaklık bağlantısı)`,
+  tr: `🎙️ Yapay zekâ seslendirme aracı: ElevenLabs → ${ELEVENLABS_ORTAKLIK} (ortaklık bağlantısı)`,
   de: `🎙️ Sprecherstimme: ElevenLabs → ${ELEVENLABS_ORTAKLIK} (Affiliate-Link)`,
   en: `🎙️ Voiceover: ElevenLabs → ${ELEVENLABS_ORTAKLIK} (affiliate link)`,
 };

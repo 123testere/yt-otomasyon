@@ -1,12 +1,13 @@
 // Sahne dosyasını ÇİZMEDEN sınar (bulut rutini her işte çalıştırır):
-//   node sahne-dene.mjs <kuyruk/<id> klasörü> [proje klasörü: gerçek ses zamanları public/data/ içinden]
+//   node sahne-dene.mjs <kuyruk/<id> klasörü> [proje klasörü: gerçek ses zamanları public/data/ içinden | --hizli]
+// --hizli: sesin en hızlı okuduğu hâli dener (17,3 harf/sn, kısa aralar); geç başlayan yazılar burada yakalanır.
 // Tahmini kelime zamanlarıyla sahneKur'u çalıştırır; kamera sırası, süre dışı işlem, bulunamayan kelime ve
 // "çizilirken kadraj dışında kalan" işlemleri (kamera boşluğa kaymış) raporlar. Hata varsa çıkış kodu 1.
 import fs from 'fs';
 import path from 'path';
 import { pathToFileURL } from 'url';
 
-const dir = process.argv[2];
+const dir = process.argv[2], HIZLI = process.argv.includes('--hizli');
 const job = JSON.parse(fs.readFileSync(path.join(dir, 'job.json'), 'utf8'));
 const S = JSON.parse(fs.readFileSync(path.join(dir, 'script.json'), 'utf8'));
 const dikey = job.type === 'short' || job.dikey === true;
@@ -17,8 +18,8 @@ const hatalar = [], uyarilar = [];
 let t = S.lead ?? 0.3; const words = [], lines = [];
 for (const [i, l] of S.lines.entries()) {
   const tok = l.text.split(/\s+/).filter(Boolean); const bas = t;
-  for (const w of tok) { const d = 0.16 + w.length * 0.045; words.push({ w, line: i, s: +t.toFixed(3), e: +(t + d * 0.9).toFixed(3) }); t += d; }
-  lines.push({ i, text: l.text, start: +bas.toFixed(3), end: +t.toFixed(3) }); t += (S.gap ?? 0.18) + 0.25;
+  for (const w of tok) { const d = HIZLI ? (w.length + 0.6) / 17.3 : 0.16 + w.length * 0.045; words.push({ w, line: i, s: +t.toFixed(3), e: +(t + d * 0.9).toFixed(3) }); t += d; }
+  lines.push({ i, text: l.text, start: +bas.toFixed(3), end: +t.toFixed(3) }); t += (S.gap ?? 0.18) + (HIZLI ? 0.12 : 0.25);
 }
 let sure = t + (S.outro ?? 3);
 const gercek = process.argv[3] && fs.existsSync(path.join(process.argv[3], 'public/data/words.json'));

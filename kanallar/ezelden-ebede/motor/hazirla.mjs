@@ -4,7 +4,7 @@
 import fs from 'fs';
 import path from 'path';
 
-const M = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
+const M = path.dirname(decodeURIComponent(new URL(import.meta.url).pathname).replace(/^\/([A-Za-z]:)/, '$1'));
 const [, , isDir, hedef] = process.argv;
 if (!isDir || !hedef) throw new Error('kullanım: node hazirla.mjs <iş klasörü> <hedef>');
 const job = JSON.parse(fs.readFileSync(path.join(isDir, 'job.json'), 'utf8'));
@@ -14,6 +14,8 @@ const [W, H] = dikey ? [1080, 1920] : [1920, 1080];
 for (const d of ['src', 'public/data', 'tools/audio', 'out']) fs.mkdirSync(path.join(hedef, d), { recursive: true });
 let kalem = fs.readFileSync(path.join(M, 'Kalem.tsx'), 'utf8').replace("from './tevhid60.mjs'", "from './sahne.mjs'");
 if (dikey) kalem = kalem.replace('const W = 1920, H = 1080;', 'const W = 1080, H = 1920;');
+// Dikeyde altyazı, YouTube Shorts arayüzünün (başlık, kanal adı) örttüğü alt şeridin üstünde ve telefonda okunur boyda durur.
+if (dikey) for (const [o, y] of [['bottom: 34,', 'bottom: 322,'], ["padding: '8px 22px'", "padding: '10px 26px', maxWidth: 960, textAlign: 'center'"], ['fontWeight: 600, fontSize: 38', 'fontWeight: 700, fontSize: 50'], ['cur / 6) * 6, Math.floor(cur / 6) * 6 + 6', 'cur / 4) * 4, Math.floor(cur / 4) * 4 + 4']]) { if (!kalem.includes(o)) throw new Error('Kalem.tsx dikey altyazı uyarlaması: ' + o); kalem = kalem.replace(o, () => y); }
 if (!kalem.includes("from './sahne.mjs'") || (dikey && !kalem.includes('const W = 1080'))) throw new Error('Kalem.tsx beklenen satırları içermiyor');
 fs.writeFileSync(path.join(hedef, 'src/Kalem.tsx'), kalem);
 let ix = fs.readFileSync(path.join(M, 'index.tsx'), 'utf8').replace('id="Tevhid60"', 'id="Kalem"').replace('width={1920} height={1080}', `width={${W}} height={${H}}`);
